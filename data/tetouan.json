@@ -1,32 +1,32 @@
 {
  "city": "tetouan",
  "label": "Tétouan",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tetouan",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "AL QODS",
-   "address": "1Rue Moritaniaرقم 1شارع موريتانيا",
-   "phone": "+212539700309",
-   "lat": 35.5726306,
-   "lng": -5.4158548,
-   "shift": "jour",
+   "name": "Pharmacie Lawada",
+   "address": "29 av. khalid Bnou Loualid, Tétouan",
+   "phone": "+212539700496",
+   "lat": 35.572867,
+   "lng": -5.3826,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE AL QODS",
-   "address": "1, rue moritaniaرقم 1شارع موريتانيا",
-   "phone": "+212539700309",
-   "lat": 35.5726306,
-   "lng": -5.4158548,
-   "shift": "jour",
+   "name": "Pharmacie Wilaya Center",
+   "address": "5 rue Caire - Autre ville imm Nouria, Tétouan",
+   "phone": "+212808519468",
+   "lat": 35.587288,
+   "lng": -5.341887,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.5726,
-  -5.4159
+  35.5801,
+  -5.3622
  ]
 }

@@ -1,32 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "PHARMACIE BEN JAMAL",
-   "address": "lotiss. Yassmine - Autre ville n°131",
-   "phone": "+212537594480",
-   "lat": 34.226412,
-   "lng": -5.711434,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Gharb",
-   "address": "279 bd Mohammed V, Sidi Kacem",
-   "phone": "+212537593192",
-   "lat": 34.222517,
-   "lng": -5.706917,
-   "shift": "jour",
+   "name": "Pharmacie Al Houda",
+   "address": "route de Tanger lot. n°241/2, Sidi Kacem",
+   "phone": "+212668713111",
+   "lat": 34.234807,
+   "lng": -5.714905,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2245,
-  -5.7092
+  34.2348,
+  -5.7149
  ]
 }

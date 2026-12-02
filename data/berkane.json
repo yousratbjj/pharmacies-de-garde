@@ -1,32 +1,41 @@
 {
  "city": "berkane",
  "label": "Berkane",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/berkane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie El Majd",
-   "address": "57 lot El Majd Rte de Saidia, Berkane",
-   "phone": "+212536617118",
-   "lat": 34.935917,
-   "lng": -2.323367,
-   "shift": "jour",
+   "name": "Pharmacie ElMassira",
+   "address": "67 bd Chouhada hay ElMassira, Berkane",
+   "phone": "+212536618479",
+   "lat": 34.927933,
+   "lng": -2.3337,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Populaire",
-   "address": "220 bd Hassan II, Berkane",
-   "phone": "+212536613638",
-   "lat": 34.920683,
-   "lng": -2.328183,
-   "shift": "jour",
+   "name": "Pharmacie Filali",
+   "address": "51 X rue Al Madina Elmounaouara, Berkane",
+   "phone": "+212536230428",
+   "lat": 34.918924,
+   "lng": -2.317707,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie hay Elqods",
+   "address": "51 rue Aïn Soltan hay Elqods, Berkane",
+   "phone": "+212536612336",
+   "lat": 34.91735,
+   "lng": -2.327683,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.9283,
-  -2.3258
+  34.9214,
+  -2.3264
  ]
 }

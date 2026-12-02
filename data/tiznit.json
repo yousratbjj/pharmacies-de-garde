@@ -1,32 +1,23 @@
 {
  "city": "tiznit",
  "label": "Tiznit",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiznit",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie AlAmal",
-   "address": "71 av Mly. ElHassan Ben Youssef Afrag, Tiznit",
-   "phone": "+212528861729",
-   "lat": 29.687433,
-   "lng": -9.7355,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Route Goulmim",
    "address": "bd bir Anzarane Rte Goulmim, Tiznit",
    "phone": "+212528866778",
    "lat": 29.69055,
    "lng": -9.724533,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  29.689,
-  -9.73
+  29.6906,
+  -9.7245
  ]
 }

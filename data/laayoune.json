@@ -1,41 +1,50 @@
 {
  "city": "laayoune",
  "label": "Laâyoune",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/laayoune",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibn Al Baytar",
-   "address": "lotiss. Al Amal 1 av Haboha, Laâyoune",
-   "phone": "+212528995555",
-   "lat": 27.15775,
-   "lng": -13.211767,
-   "shift": "jour",
+   "name": "Pharmacie 25 Mars",
+   "address": "Hay 25 Mars, Avenue 30 Près De La Mosquée El Adarissa",
+   "phone": "+212525136777",
+   "lat": 27.126862,
+   "lng": -13.151315,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nasrallah",
-   "address": "263 av Smara lot Al Wahda, Laâyoune",
-   "phone": "+212528991624",
-   "lat": 27.13455,
-   "lng": -13.1749,
-   "shift": "jour",
+   "name": "Pharmacie Amghagh",
+   "address": "1 hay Khrsitou, Laâyoune",
+   "phone": "+212528890846",
+   "lat": 27.157653,
+   "lng": -13.199514,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Walid",
-   "address": "1 bd Afghanistan place Oum Saad, Laâyoune",
-   "phone": "+212528892589",
-   "lat": 27.153304,
-   "lng": -13.207821,
-   "shift": "jour",
+   "name": "Pharmacie Aubege",
+   "address": "1752 hay El Qods - Autre ville Al Wifaq bloc G, Laâyoune",
+   "phone": "+212668776910",
+   "lat": 27.131332,
+   "lng": -13.17709,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Grenade صيدلية غرناطة",
+   "address": "Boulevard Mezouar شارع مزوار",
+   "phone": "+212528990766",
+   "lat": 27.140817,
+   "lng": -13.192533,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  27.1485,
-  -13.1982
+  27.1392,
+  -13.1801
  ]
 }

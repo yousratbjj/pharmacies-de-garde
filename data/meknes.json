@@ -1,59 +1,68 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie de l'Atlas",
-   "address": "173, Avenue Abdelkrim El Khattabi 50000",
-   "phone": "+212535536322",
-   "lat": 33.8796088,
-   "lng": -5.5640693,
+   "name": "Pharmacie Bab Rha",
+   "address": "57, bab Rha , Berrima",
+   "phone": "+212535554453",
+   "lat": 33.891692,
+   "lng": -5.56845,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mabrouka",
+   "address": "hay Sabonne 181, rue 38 sidi Bouzekri",
+   "phone": "+212535439611",
+   "lat": 33.855517,
+   "lng": -5.54465,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie 15 Mars",
+   "address": "23 lotiss. Al Bassatine - Autre ville Fathallah 3 Wislame, Meknès",
+   "phone": "+212535506000",
+   "lat": 33.884792,
+   "lng": -5.494247,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie de l'Atlas",
-   "address": "173, Avenue Abdelkrim El Khattabi 50000",
-   "phone": "+212535536322",
-   "lat": 33.879683,
-   "lng": -5.563867,
+   "name": "Pharmacie Asmae",
+   "address": "Agdal , n°1029",
+   "phone": "+212535558686",
+   "lat": 33.8781199,
+   "lng": -5.5444711,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Faculté de Droit",
-   "address": "23, Hay Takaddoum , Douar Jbala",
-   "phone": "+212535550646",
-   "lat": 33.885648,
-   "lng": -5.582255,
+   "name": "Pharmacie Badr",
+   "address": "bd Khalid Bnou Loualid secteur 11 Borj My omar, Meknès",
+   "phone": "+212535522914",
+   "lat": 33.9022611,
+   "lng": -5.5210486,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Addoha Dkhissa",
-   "address": "28 douar Zoualeth Dkhissa, Meknès",
-   "phone": "+212535433959",
-   "lat": 33.936894,
-   "lng": -5.465416,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Massira",
-   "address": "5 bd Khalid Bnou Loualid hay Al Massira, Meknès",
-   "phone": "+212535517474",
-   "lat": 33.900583,
-   "lng": -5.515317,
-   "shift": "jour",
+   "name": "Pharmacie Gustave Eiffel",
+   "address": "Lotissment kawtar 1",
+   "phone": "+212538985758",
+   "lat": 33.8489607,
+   "lng": -5.5931203,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8965,
-  -5.5382
+  33.8769,
+  -5.5443
  ]
 }

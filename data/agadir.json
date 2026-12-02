@@ -1,104 +1,77 @@
 {
  "city": "agadir",
  "label": "Agadir",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/agadir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Andalous",
-   "address": "2 bd Moukaouama imm. Asma, Agadir",
-   "phone": "+212528217759",
-   "lat": 30.418283,
-   "lng": -9.57595,
+   "name": "Pharmacie Agadir Oufella",
+   "address": "6 bd Mohammed V imm. Sabri Rte du Port, Agadir",
+   "phone": "+212528828165",
+   "lat": 30.4244851,
+   "lng": -9.6114672,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Amara",
-   "address": "14 cité Adrar Résid. Fadlallah Gh2 M1, Agadir",
-   "phone": "+212528218192",
-   "lat": 30.389356,
-   "lng": -9.504175,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ben Rahal El batoire",
-   "address": "rue Fès bloc 6 les Abattoires, Agadir",
-   "phone": "+212528230890",
-   "lat": 30.40885,
-   "lng": -9.58765,
+   "name": "Pharmacie Agharass",
+   "address": "95 bd Allal El Fassi Bouargane",
+   "phone": "+212528221015",
+   "lat": 30.4230144,
+   "lng": -9.5681188,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Dahabia",
-   "address": "535 sect K ElHouda, Agadir",
-   "phone": "+212528321426",
-   "lat": 30.39565,
-   "lng": -9.5417,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Bakri",
-   "address": "1173 Quartier Founty, Agadir",
-   "phone": "+212528291646",
-   "lat": 30.398414,
-   "lng": -9.572352,
+   "name": "Pharmacie Bachouch",
+   "address": "445 Extention Dakhla, Agadir",
+   "phone": "+212528238207",
+   "lat": 30.4057815,
+   "lng": -9.5607674,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Hajouji",
-   "address": "129 X rue Idrissi Nouveau Talborjt, Agadir",
-   "phone": "+212528822070",
-   "lat": 30.42345,
-   "lng": -9.587717,
+   "name": "Pharmacie Jardins de Souss",
+   "address": "hay Mohammadi résid. des Jardins du Souss, Agadir",
+   "phone": "+212528228427",
+   "lat": 30.4362442,
+   "lng": -9.5699058,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Faicel",
-   "address": "1042 Extension Dakhla, Agadir",
-   "phone": "+212528238383",
-   "lat": 30.405717,
-   "lng": -9.5531,
+   "name": "Pharmacie les Amicales",
+   "address": "rue Imam Malik cité les Amicales, Agadir",
+   "phone": "+212528228890",
+   "lat": 30.4309382,
+   "lng": -9.5801867,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Illigh",
-   "address": "465 Quartier Illigh clinique Illigh, Agadir",
-   "phone": "+212528824394",
-   "lat": 30.440017,
-   "lng": -9.5899,
+   "name": "Pharmacie Paris",
+   "address": "rue Talaâ résid. Darna imm.6 q. Adrar, Agadir",
+   "phone": "+212528262720",
+   "lat": 30.3877177,
+   "lng": -9.5075163,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie les Jardins d'Agadir",
-   "address": "2 hay Al Massira - Autre ville resid Kettani GH 3, Agadir",
-   "phone": "+212528222224",
-   "lat": 30.40652,
-   "lng": -9.59759,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Salam",
-   "address": "bd ElHaj Massoud ElWakfaoui Hay Salam, Agadir",
-   "phone": "+212528235636",
-   "lat": 30.402183,
-   "lng": -9.54915,
+   "name": "Pharmacie Rady",
+   "address": "150 bd Ibn Khaldoun, Agadir",
+   "phone": "+212528283163",
+   "lat": 30.390787,
+   "lng": -9.573632,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.4088,
-  -9.5659
+  30.4141,
+  -9.5674
  ]
 }

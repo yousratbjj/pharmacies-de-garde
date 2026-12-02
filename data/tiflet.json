@@ -1,23 +1,32 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-11-10",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie hay Al Amal",
-   "address": "9 rue Taza - Autre ville, Tiflet",
-   "phone": "+212537511311",
-   "lat": 33.89107,
-   "lng": -6.31057,
+   "name": "Pharmacie Arrachad",
+   "address": "rue de Kénitra, Tiflet",
+   "phone": "+212537512363",
+   "lat": 33.89909,
+   "lng": -6.31554,
    "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Etoile Verte",
+   "address": "6 av Egypte",
+   "phone": "+212537512254",
+   "lat": 33.88871,
+   "lng": -6.31691,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8911,
-  -6.3106
+  33.8939,
+  -6.3162
  ]
 }

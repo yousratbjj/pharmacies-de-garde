@@ -1,68 +1,32 @@
 {
  "city": "khouribga",
  "label": "Khouribga",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khouribga",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Citrwen",
-   "address": "lotiss. Ismailia - Autre ville // n°42, Khouribga",
-   "phone": "+212523585292",
-   "lat": 32.8856482,
-   "lng": -6.908798,
-   "shift": "jour",
+   "name": "Pharmacie Baghdad",
+   "address": "556 rue Baghdad, Khouribga",
+   "phone": "+212523491676",
+   "lat": 32.880823,
+   "lng": -6.923396,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Narjis",
-   "address": "6 bd Annasr - Autre ville, Khouribga",
-   "phone": "+212656084151",
-   "lat": 32.87881,
-   "lng": -6.93717,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Ahed",
-   "address": "164 rue Assaad Ibnou Al Yazid lotiss. Bad, Khouribga",
-   "phone": "+212523493313",
-   "lat": 32.871058,
-   "lng": -6.893128,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlAkhaouine",
-   "address": "50 lotiss. El Farah hay Riad, Khouribga",
-   "phone": "+212523491616",
-   "lat": 32.875704,
-   "lng": -6.924407,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlImam Malik",
-   "address": "26 bd Imam Malik, Khouribga",
-   "phone": "+212523561134",
-   "lat": 32.890497,
-   "lng": -6.917935,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Tofail",
-   "address": "19 rue Tinghir lot. Iqbal, Khouribga",
-   "phone": "+212523498242",
-   "lat": 32.886057,
-   "lng": -6.900784,
-   "shift": "jour",
+   "name": "Pharmacie Romouz Khair",
+   "address": "46 lotiss. Romouz Khair, Khouribga",
+   "phone": "+212523585909",
+   "lat": 32.884782,
+   "lng": -6.919941,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.8813,
-  -6.9137
+  32.8828,
+  -6.9217
  ]
 }

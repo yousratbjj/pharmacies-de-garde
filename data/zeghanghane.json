@@ -1,23 +1,23 @@
 {
  "city": "zeghanghane",
  "label": "Zeghanghane",
- "date": "2026-11-10",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/zeghanghane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Anoual",
-   "address": "Av. Mohamed V, Zghanghan",
-   "phone": "+212536352900",
-   "lat": 35.177267,
-   "lng": -2.9303,
+   "name": "Pharmacie Al Yasmine",
+   "address": "32 rue Al Qods lotiss. Al Yasmine, Zghanghan",
+   "phone": "+212536352020",
+   "lat": 35.15585,
+   "lng": -3.006233,
    "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1773,
-  -2.9303
+  35.1559,
+  -3.0062
  ]
 }

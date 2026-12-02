@@ -1,23 +1,23 @@
 {
  "city": "azrou",
  "label": "Azrou",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/azrou",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Maria Azrou",
-   "address": "280 Nakhil III Ahadaf, Azrou",
-   "phone": "+212535560333",
-   "lat": 33.44995,
-   "lng": -5.222183,
-   "shift": "jour",
+   "name": "Pharmacie Adam",
+   "address": "lotiss. Adam, Azrou",
+   "phone": "+212771855060",
+   "lat": 33.442942,
+   "lng": -5.224725,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.45,
-  -5.2222
+  33.4429,
+  -5.2247
  ]
 }

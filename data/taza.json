@@ -1,32 +1,32 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bit Ghoulam",
-   "address": "12 bd Beni Merine Bit Ghoulam, Taza",
-   "phone": "+212535673128",
-   "lat": 34.224667,
-   "lng": -4.0023,
-   "shift": "jour",
+   "name": "Pharmacie AlQods I",
+   "address": "hay ElQods I bloc 2 n°29, Taza",
+   "phone": "+212535211286",
+   "lat": 34.235617,
+   "lng": -3.983967,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ElAlaouiyine",
-   "address": "hay ElAlaouiyine n°45, Taza",
-   "phone": "+212535282973",
-   "lat": 34.228817,
-   "lng": -4.013933,
-   "shift": "jour",
+   "name": "Pharmacie Annahda",
+   "address": "Cité An-Nahda bloc \"A\" n°5, Taza",
+   "phone": "+212535673256",
+   "lat": 34.229733,
+   "lng": -4.02195,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2267,
-  -4.0081
+  34.2327,
+  -4.003
  ]
 }

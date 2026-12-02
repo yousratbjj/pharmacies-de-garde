@@ -1,32 +1,32 @@
 {
  "city": "khenifra",
  "label": "Khénifra",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khenifra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Amalou",
-   "address": "87 bd Massira hay Amalou Ighriben, Khénifra",
-   "phone": "+212535587344",
-   "lat": 32.9398,
-   "lng": -5.64985,
-   "shift": "jour",
+   "name": "Pharmacie Ghrissi",
+   "address": "66 bd Mohammed V cité Hassan II, Khénifra",
+   "phone": "+212535587857",
+   "lat": 32.942807,
+   "lng": -5.677274,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Najah",
-   "address": "hay Najah rue 3 n°2, Khénifra",
-   "phone": "+212535384545",
-   "lat": 32.933717,
-   "lng": -5.6692,
-   "shift": "jour",
+   "name": "Pharmacie Nouvelle",
+   "address": "237 bd. Mohamed V, Khénifra",
+   "phone": "+212535586521",
+   "lat": 32.94005,
+   "lng": -5.6756,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.9368,
-  -5.6595
+  32.9414,
+  -5.6764
  ]
 }

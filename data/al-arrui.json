@@ -1,23 +1,23 @@
 {
  "city": "al-arrui",
  "label": "Al Arrui",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-arrui",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElKhamrichi",
-   "address": "bd Oued Eddahab, Al Arrui",
-   "phone": "+212536362737",
-   "lat": 35.012,
-   "lng": -3.01338,
-   "shift": "jour",
+   "name": "Pharmacie AlKamal",
+   "address": "319 bd. Hassan II, Al Arrui",
+   "phone": "+212536362395",
+   "lat": 35.011233,
+   "lng": -3.0082,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.012,
-  -3.0134
+  35.0112,
+  -3.0082
  ]
 }

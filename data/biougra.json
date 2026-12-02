@@ -1,32 +1,23 @@
 {
  "city": "biougra",
  "label": "Biougra",
- "date": "2026-11-09",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/biougra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie El Qods",
-   "address": "109 lotiss. Al Ikhlass rte Ait Baha, Biougra",
-   "phone": "+212528818384",
-   "lat": 30.215733,
-   "lng": -9.3607,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie l'Antidot",
-   "address": "rue Joulan - Autre ville, Biougra",
-   "phone": "+212808657739",
-   "lat": 30.215194,
-   "lng": -9.381083,
-   "shift": "jour",
+   "name": "Pharmacie Bairouk",
+   "address": "1 Quartier les Chalets 2, Biougra",
+   "phone": "+212808614553",
+   "lat": 30.2231967,
+   "lng": -9.3793468,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.2155,
-  -9.3709
+  30.2232,
+  -9.3793
  ]
 }

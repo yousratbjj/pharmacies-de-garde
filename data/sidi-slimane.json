@@ -1,23 +1,23 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElMerini",
-   "address": "6 av Hassan II, Sidi Slimane",
-   "phone": "+212537504925",
-   "lat": 34.259667,
-   "lng": -5.922367,
+   "name": "Pharmacie Beni Hssen",
+   "address": "55 av Mohamed Zerktouni Ouled ElGhazi rte de Dar Amri",
+   "phone": "+212537502176",
+   "lat": 34.2604391,
+   "lng": -5.9347693,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2597,
-  -5.9224
+  34.2604,
+  -5.9348
  ]
 }

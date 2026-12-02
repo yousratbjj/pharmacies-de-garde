@@ -1,7 +1,7 @@
 {
  "city": "errachidia",
  "label": "Errachidia",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/errachidia",
  "kind": "roster",
@@ -12,21 +12,21 @@
    "phone": "+212535570195",
    "lat": 31.91823,
    "lng": -4.42926,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Azemmour",
-   "address": "Azemmour El Jadid rue 2 n°16, Errachidia",
-   "phone": "+212535573269",
-   "lat": 31.936016,
-   "lng": -4.44768,
-   "shift": "jour",
+   "name": "Pharmacie Eddakhla",
+   "address": "10 av Dakhla, Errachidia",
+   "phone": "+212535790719",
+   "lat": 31.923824,
+   "lng": -4.435191,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  31.9271,
-  -4.4385
+  31.921,
+  -4.4322
  ]
 }

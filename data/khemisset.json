@@ -1,32 +1,23 @@
 {
  "city": "khemisset",
  "label": "Khémisset",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khemisset",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Arrahma",
-   "address": "77 X rue Oued Tensift Zahrra, Khémisset",
-   "phone": "+212537558816",
-   "lat": 33.812591,
-   "lng": -6.071699,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Le Chateau",
-   "address": "393 av Mohamed Zerktouni hay ElFarah I, Khémisset",
-   "phone": "+212537559290",
-   "lat": 33.837883,
-   "lng": -6.07965,
-   "shift": "jour",
+   "name": "Pharmacie Al Maqdisse",
+   "address": "6 bd Al Quods, Khémisset",
+   "phone": "+212537553355",
+   "lat": 33.823517,
+   "lng": -6.09003,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8252,
-  -6.0757
+  33.8235,
+  -6.09
  ]
 }

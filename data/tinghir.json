@@ -1,23 +1,23 @@
 {
  "city": "tinghir",
  "label": "Tinghir",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tinghir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Dinara",
-   "address": "10 bd Mohammed V - Autre ville, Tinghir",
-   "phone": "+212808694821",
-   "lat": 31.496499,
-   "lng": -5.544805,
-   "shift": "jour",
+   "name": "Pharmacie Alyosr Tihite",
+   "address": "5 bd Annakhil, Tinghir",
+   "phone": "+212524835605",
+   "lat": 31.507616,
+   "lng": -5.531037,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  31.4965,
-  -5.5448
+  31.5076,
+  -5.531
  ]
 }

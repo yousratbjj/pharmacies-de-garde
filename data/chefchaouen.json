@@ -1,23 +1,23 @@
 {
  "city": "chefchaouen",
  "label": "Chefchaouen",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/chefchaouen",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibn Nafiss",
-   "address": "Unnamed Road, Chefchaouen",
-   "phone": "+212621009168",
-   "lat": 35.1686,
-   "lng": -5.262404,
-   "shift": "jour",
+   "name": "Pharmacie Ibn Sina",
+   "address": "53 rue Jamal Eddine Al Afghani, Chefchaouen",
+   "phone": "+212539986780",
+   "lat": 35.169067,
+   "lng": -5.270067,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1686,
-  -5.2624
+  35.1691,
+  -5.2701
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
@@ -12,84 +12,66 @@
    "phone": "+212536604408",
    "lat": 35.1751,
    "lng": -2.922383,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE DAR EL MAKHZEN",
-   "address": "Non spécifiée",
-   "phone": "+212536330361",
-   "lat": 35.162859,
-   "lng": -2.9697609,
-   "shift": "jour",
+   "name": "Pharmacie Afra",
+   "address": "96 av Mly. Rachid Jaadar, Nador",
+   "phone": "+212536350808",
+   "lat": 35.178594,
+   "lng": -2.925437,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE GRANADA",
-   "address": "39 Rte Principale Taouima",
-   "phone": "+212536606767",
-   "lat": 35.1629667,
-   "lng": -2.9313167,
-   "shift": "jour",
+   "name": "Pharmacie Benchellal",
+   "address": "58 rue Mly Ali Charif",
+   "phone": "+212536607834",
+   "lat": 35.1729098,
+   "lng": -2.9307534,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE TAHA HOUSSEIN",
-   "address": "Non spécifiée",
-   "phone": "+212536350017",
-   "lat": 35.1572037,
-   "lng": -2.9859846,
-   "shift": "jour",
+   "name": "Pharmacie Hamama",
+   "address": "K050 rte de Zghanghan km 5 Ehaddaden, Nador",
+   "phone": "+212536330425",
+   "lat": 35.161953,
+   "lng": -2.964738,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE ZAKARIA",
-   "address": "Hay El Fettouaki",
-   "phone": "+212536335821",
-   "lat": 35.1687193,
-   "lng": -2.9157592,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Amraoui",
-   "address": "258 rte de Taouima, Nador",
-   "phone": "+212536605736",
-   "lat": 35.15,
-   "lng": -2.929333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Babel",
-   "address": "65 rue Taha Houcein, Nador",
-   "phone": "+212536605544",
-   "lat": 35.152833,
-   "lng": -2.923283,
-   "shift": "jour",
+   "name": "Pharmacie Ismailia",
+   "address": "92 av. Abdelkhalek Torres, Nador",
+   "phone": "+212536332408",
+   "lat": 35.167417,
+   "lng": -2.9286,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Jaadar",
-   "address": "Rte de Zghanghan, Nador",
+   "address": "Rte de Zghanghan",
    "phone": "+212536352755",
-   "lat": 35.154267,
-   "lng": -2.983483,
-   "shift": "jour",
+   "lat": 35.15436,
+   "lng": -2.9834345,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mariam",
-   "address": "Ihaddaden, Nador",
-   "phone": "+212536351403",
-   "lat": 35.162974,
-   "lng": -2.975704,
-   "shift": "jour",
+   "name": "Pharmacie Le Monde",
+   "address": "rue 10 n°67 ouled Mimoun, Nador",
+   "phone": "+212536334384",
+   "lat": 35.171117,
+   "lng": -2.93515,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1608,
-  -2.9486
+  35.1688,
+  -2.9415
  ]
 }

@@ -1,54 +1,45 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Fajr",
-   "address": "622 av. Moulay Ali Cherif Massira I, Témara",
-   "phone": "+212537601592",
-   "lat": 33.927267,
-   "lng": -6.896883,
-   "shift": "jour",
+   "name": "Pharmacie Al Mostaocef",
+   "address": "Pharmacie Al Mostaocef, n 74 , hay maghreb arabi. bloc d . rue sebta .massira 2رقم 74 حي المغرب العربي بلوك د زنقة سبتة المسيرة 2",
+   "phone": "+212537604971",
+   "lat": 33.9212571,
+   "lng": -6.8998724,
+   "shift": "24h",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Centrale Annasr",
-   "address": "80 hay Annasr, Témara",
-   "phone": "+212537622710",
-   "lat": 33.89953,
-   "lng": -6.930648,
-   "shift": "jour",
+   "name": "Pharmacie Al Waha",
+   "address": "3 Casino plage bloc B imm. A, El Harhoura",
+   "phone": "+212537407575",
+   "lat": 33.9756127,
+   "lng": -6.8223086,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE GRANADA",
-   "address": "Secteur 3, Lot 109, Oulad Mataâ",
-   "phone": "+212537601353",
-   "lat": 33.9385341,
-   "lng": -6.8952443,
-   "shift": "jour",
+   "name": "Pharmacie Andaloussi",
+   "address": "62 bd Mohammed V, Témara",
+   "phone": "+212537642712",
+   "lat": 33.9169794,
+   "lng": -6.9201421,
+   "shift": "24h",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Sable d'Or",
-   "address": "bd Mustapha Essayeh centre commercial T-Galerie, El Harhoura",
-   "phone": "+212530375067",
-   "lat": 33.91676,
-   "lng": -6.97112,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE SOUSSAN",
-   "address": "Bd Abdallah Ben Yacine , résid. Al Omran la Vigne, tranche 3, imm. 16 mag. C1",
-   "phone": "+212537619055",
-   "lat": 33.917166,
-   "lng": -6.923804,
-   "shift": "jour",
+   "name": "Pharmacie l'Espoir",
+   "address": "3465 hay AlMaghrib AlArabi Massira II, Témara",
+   "phone": "+212537600833",
+   "lat": 33.9217,
+   "lng": -6.889317,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,12 +48,21 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "PHARMACIE RIAD FES (TEMARA)",
+   "address": "N°10, Résidence Riad Fes, Av Tarik Ibn Ziad",
+   "phone": "+212537741334",
+   "lat": 33.925333,
+   "lng": -6.917367,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9159,
-  -6.9255
+  33.9261,
+  -6.8974
  ]
 }

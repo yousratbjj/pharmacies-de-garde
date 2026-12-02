@@ -1,32 +1,41 @@
 {
  "city": "youssoufia",
  "label": "Youssoufia",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/youssoufia",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Louis Gentil",
-   "address": "14 X bd Sebta - Autre ville hay Mohammadi, Youssoufia",
-   "phone": "+212524660950",
-   "lat": 32.24642,
-   "lng": -8.52828,
-   "shift": "jour",
+   "name": "Pharmacie Ahmar",
+   "address": "24 Rue Oued Eddahab, Youssoufia",
+   "phone": "+212524649112",
+   "lat": 32.243183,
+   "lng": -8.536683,
+   "shift": "24h",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Zytouna",
-   "address": "65 hay Smara Al Arsa, Youssoufia",
-   "phone": "+212524660704",
-   "lat": 32.249,
-   "lng": -8.539387,
-   "shift": "jour",
+   "name": "Pharmacie Iksir",
+   "address": "25 rue El Hanaa - Autre ville q. Dakhla, Youssoufia",
+   "phone": "+212524646350",
+   "lat": 32.23386,
+   "lng": -8.5415,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Kachkat",
+   "address": "9 Rue Imam Malik, Youssoufia",
+   "phone": "+212524649270",
+   "lat": 32.2457,
+   "lng": -8.533333,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2477,
-  -8.5338
+  32.2409,
+  -8.5372
  ]
 }

@@ -1,23 +1,32 @@
 {
  "city": "souk-el-arba-du-gharb",
  "label": "Souk El Arba du Gharb",
- "date": "2026-11-11",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/souk-el-arba-du-gharb",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Adw",
-   "address": "bd Brahim Roudani - Autre ville grp Joulane, Souk El Arba du Gharb",
-   "phone": "+212658787608",
-   "lat": 34.683806,
-   "lng": -5.997503,
-   "shift": "nuit",
+   "name": "Pharmacie Al Yousr",
+   "address": "hay El Jadid Pam, Souk El Arba du Gharb",
+   "phone": "+212537903052",
+   "lat": 34.678358,
+   "lng": -6.01529,
+   "shift": "",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bismillah",
+   "address": "245 bd Mohamed Diouri grpe Saada Hay Salam, Souk El Arba du Gharb",
+   "phone": "+212808521003",
+   "lat": 34.674015,
+   "lng": -5.994587,
+   "shift": "",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6838,
-  -5.9975
+  34.6762,
+  -6.0049
  ]
 }

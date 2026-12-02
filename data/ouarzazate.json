@@ -1,32 +1,23 @@
 {
  "city": "ouarzazate",
  "label": "Ouarzazate",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouarzazate",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibn Al Atik",
-   "address": "Av Moulay Abdellah Lot chems 2 n° 65, Ouarzazate",
-   "phone": "+212524884078",
-   "lat": 30.929031,
-   "lng": -6.923518,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Qods Al Maghreb",
-   "address": "67 hay Al Qods, Ouarzazate",
-   "phone": "+212524885669",
-   "lat": 30.92535,
-   "lng": -6.892351,
-   "shift": "jour",
+   "name": "Pharmacie AlMasjid",
+   "address": "cité de la résistance bloc 18 n°18 bis, Ouarzazate",
+   "phone": "+212524890967",
+   "lat": 30.926,
+   "lng": -6.922783,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.9272,
-  -6.9079
+  30.926,
+  -6.9228
  ]
 }

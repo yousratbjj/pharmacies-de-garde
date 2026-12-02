@@ -1,32 +1,32 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Aïn Zoura",
-   "address": "104 av Mly Youssef, Guercif",
-   "phone": "+212535675450",
-   "lat": 34.22945,
-   "lng": -3.343633,
-   "shift": "jour",
+   "name": "Pharmacie Nougd (Hamria AlJadida)",
+   "address": "36 bd. Abdelkrim El Khattabi hay Nougd, Guercif",
+   "phone": "+212535200115",
+   "lat": 34.232395,
+   "lng": -3.353883,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Moderne",
-   "address": "lotissement laaricha, Guercif",
-   "phone": "+212535201321",
-   "lat": 34.2381,
-   "lng": -3.34483,
-   "shift": "jour",
+   "name": "Pharmacie Rochdi",
+   "address": "av Itihad, Guercif",
+   "phone": "+212535675857",
+   "lat": 34.22255,
+   "lng": -3.348883,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2338,
-  -3.3442
+  34.2275,
+  -3.3514
  ]
 }

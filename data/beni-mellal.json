@@ -1,50 +1,50 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Adarissa",
-   "address": "30 bd. El Farabi q. Al Adarissa, Beni Mellal",
-   "phone": "+212523487828",
-   "lat": 32.333333,
-   "lng": -6.36715,
+   "name": "Pharmacie AlBouchra",
+   "address": "15 bd des F.a.r. lotiss. Tassamit, Beni Mellal",
+   "phone": "+212523488875",
+   "lat": 32.350999,
+   "lng": -6.359352,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Kendy Atlas",
+   "address": "3 lotiss. Zohour - Autre ville B3 Ourbia, Beni Mellal",
+   "phone": "+212523484447",
+   "lat": 32.320324,
+   "lng": -6.357075,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Pasteur",
+   "address": "238 bd Mohammed V, Beni Mellal",
+   "phone": "+212523483372",
+   "lat": 32.3369167,
+   "lng": -6.353,
    "shift": "24h",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlMasjid",
-   "address": "6 hay El Hassani El Amria, Beni Mellal",
-   "phone": "+212523488392",
-   "lat": 32.33262,
-   "lng": -6.35225,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Principale",
-   "address": "bd Vingt Août Fadila 9 n°13 cplxe Oumnia, Beni Mellal",
-   "phone": "+212523423059",
-   "lat": 32.3485,
-   "lng": -6.365483,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zitoune",
-   "address": "17 av. AlQods q. ElFadel II, Beni Mellal",
-   "phone": "+212523486849",
-   "lat": 32.32715,
-   "lng": -6.36955,
-   "shift": "24h",
+   "name": "Pharmacie Quartier Administratif",
+   "address": "hay Darkoum bloc 7 n°14, Beni Mellal",
+   "phone": "+212523429997",
+   "lat": 32.33025,
+   "lng": -6.363717,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.3354,
-  -6.3636
+  32.3346,
+  -6.3583
  ]
 }

@@ -1,59 +1,77 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie 2020",
-   "address": "59 hay Ennahda 1 rue A15, Oujda",
-   "phone": "+212624367508",
-   "lat": 34.678021,
-   "lng": -1.953224,
+   "name": "Pharmacie Ajdaini",
+   "address": "18 rte Aouinia rue Bour Said, Oujda",
+   "phone": "+212536746782",
+   "lat": 34.7006,
+   "lng": -1.875311,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Abdelmoumen",
-   "address": "100 rue Ras Asfour, Oujda",
-   "phone": "+212536702819",
-   "lat": 34.67465,
-   "lng": -1.909483,
-   "shift": "jour",
+   "name": "Pharmacie Albakri",
+   "address": "162 bd. Mohamed Derfoufiرقم 162 شارع محمد درفوفي",
+   "phone": "+212536703078",
+   "lat": 34.6887738,
+   "lng": -1.9147854,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hay Essalam",
-   "address": "hay Essalam rue A1/98 Ain Serrak, Oujda",
-   "phone": "+212536533537",
-   "lat": 34.661648,
-   "lng": -1.924823,
-   "shift": "jour",
+   "name": "Pharmacie Al Haramayne",
+   "address": "rue Med Ben Abdelkader rte de Sidi Yahyaزنقة محمد بن عبد القادر، طريق سيدي يحيى",
+   "phone": "+212536501818",
+   "lat": 34.6843757,
+   "lng": -1.8738308,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mansour Eddahbi",
-   "address": "39 bd Mansour Eddahbi - Autre ville hay Koulouch, Oujda",
-   "phone": "+212536521529",
-   "lat": 34.699106,
-   "lng": -1.913008,
-   "shift": "jour",
+   "name": "Pharmacie Harcha صيدلية حرشة",
+   "address": "2 Rue B23",
+   "phone": "+212536511510",
+   "lat": 34.6834124,
+   "lng": -1.9321526,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE HAY ZAITOUN",
-   "address": "Rte. Bouknadel , lot Amri, rue K 14, n° 1, Hay Zaitoun OUJDA [+]",
-   "phone": "+212536503545",
-   "lat": 34.6689301,
-   "lng": -1.8826542,
+   "name": "Pharmacie Lalla Asmae",
+   "address": "8 Bd. Mansour Addahbi, Oujda",
+   "phone": "+212536682199",
+   "lat": 34.694837,
+   "lng": -1.9087455,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ouiam Al Fath صيدلية وئام الفتح",
+   "address": "1 Rue B20",
+   "phone": "+212 697375410",
+   "lat": 34.6941915,
+   "lng": -1.872121,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Wilaya Pharma",
+   "address": "av Hassan II rte Sidi Yahya, Oujda",
+   "phone": "+212 536712424",
+   "lat": 34.6654986,
+   "lng": -1.9126887,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6765,
-  -1.9166
+  34.6874,
+  -1.8985
  ]
 }

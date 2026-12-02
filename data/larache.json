@@ -1,32 +1,32 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "PHARMACIE ALKAWTAR",
-   "address": "56 av. Abderrahman ElGhafiki Appeler 05 39 91 •• •• Itinéraire Carte Partager Voir la fiche",
-   "phone": "+212539916006",
-   "lat": 35.1855537,
-   "lng": -6.1449387,
-   "shift": "jour",
+   "name": "Pharmacie Benali",
+   "address": "1627 Lot. Wafa Benaïch, Larache",
+   "phone": "+212539520252",
+   "lat": 35.1722889,
+   "lng": -6.144902,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Khaldoun",
-   "address": "49 bd Mohamed Ben Abdellah, Larache",
-   "phone": "+212539914531",
-   "lat": 35.191333,
-   "lng": -6.154283,
-   "shift": "jour",
+   "name": "Pharmacie des F.a.r",
+   "address": "106 bd des Far, Larache",
+   "phone": "+212539501818",
+   "lat": 35.182883,
+   "lng": -6.157017,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1884,
-  -6.1496
+  35.1776,
+  -6.151
  ]
 }

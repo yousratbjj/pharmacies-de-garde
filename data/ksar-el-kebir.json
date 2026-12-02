@@ -1,32 +1,32 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-11-12",
+ "date": "2026-12-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "PHARMACIE ADDOHA",
-   "address": "160 bd 6 Novembre Hay Salam",
-   "phone": "+212539902505",
-   "lat": 34.993092,
-   "lng": -5.897873,
-   "shift": "jour",
+   "name": "Pharmacie Badre",
+   "address": "Hay Oulad Hmaid 140 g/a Rue N°54",
+   "phone": "+212539904804",
+   "lat": 35.0207205,
+   "lng": -5.9179957,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Rochd",
-   "address": "20 av. des Briques, Ksar El Kébir",
-   "phone": "+212539918634",
-   "lat": 35.02212,
-   "lng": -5.91199,
-   "shift": "jour",
+   "name": "Pharmacie El Hassanate",
+   "address": "283 sidi Biyati, Ksar El Kébir",
+   "phone": "+212705430351",
+   "lat": 34.99578,
+   "lng": -5.88643,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0076,
-  -5.9049
+  35.0083,
+  -5.9022
  ]
 }
