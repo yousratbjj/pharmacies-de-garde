@@ -7,12 +7,12 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Arrachad",
-   "address": "rue de Kénitra, Tiflet",
-   "phone": "+212537512363",
-   "lat": 33.89909,
-   "lng": -6.31554,
-   "shift": "nuit",
+   "name": "Pharmacie Chifae",
+   "address": "27 rue d'Ifni hay ElAmal, Tiflet",
+   "phone": "+212537514834",
+   "lat": 33.89235,
+   "lng": -6.31028,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -26,7 +26,7 @@
   }
  ],
  "center": [
-  33.8939,
-  -6.3162
+  33.8905,
+  -6.3136
  ]
 }

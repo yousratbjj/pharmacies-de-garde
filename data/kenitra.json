@@ -7,62 +7,53 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Maghreb Arabi",
-   "address": "1791 bd Massira El Khadra lotiss. AlWafa I Saknia",
-   "phone": "+212537380267",
-   "lat": 34.2368117,
-   "lng": -6.5446931,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Wiam",
-   "address": "714 lotiss. Ismailia rte Mehdia",
-   "phone": "+212537353640",
-   "lat": 34.2753729,
-   "lng": -6.6071886,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Fôret",
-   "address": "rue de l' hôpital idrissi",
-   "phone": "+212537372280",
-   "lat": 34.251712,
-   "lng": -6.574654,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ramdani",
-   "address": "146 lotiss. Jnane 3",
-   "phone": "+212526077778",
-   "lat": 34.2238,
-   "lng": -6.62135,
-   "shift": "nuit",
+   "name": "Pharmacie Essalam",
+   "address": "Pam 2 grp 105 n°50",
+   "phone": "+212537387810",
+   "lat": 34.2517102,
+   "lng": -6.5416214,
+   "shift": "24h",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Fouarat",
    "address": "Lot Haj Mansour",
    "phone": "+212537380032",
-   "lat": 34.2527564,
-   "lng": -6.5217112,
-   "shift": "nuit",
+   "lat": 34.252844,
+   "lng": -6.52169,
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Sidi Al Boukhari",
    "address": "hay Al Maghrib Al Arabi bloc C Lot. 66, Kénitra",
-   "phone": "+212 537 364505",
-   "lat": 34.2544891,
-   "lng": -6.6070936,
-   "shift": "nuit",
+   "phone": "+212537364505",
+   "lat": 34.2426789,
+   "lng": -6.6110295,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ammour",
+   "address": "hay Al Amal extenssion ouled arfa, Kénitra",
+   "phone": "+212534259002",
+   "lat": 34.245184,
+   "lng": -6.539582,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Iskan Chaabi",
+   "address": "lotiss. Dar Salama bloc H n°32 mag 14000, Kénitra",
+   "phone": "+212537371583",
+   "lat": 34.273112,
+   "lng": -6.595644,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2492,
-  -6.5794
+  34.2531,
+  -6.5619
  ]
 }

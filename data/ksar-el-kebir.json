@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Badre",
-   "address": "Hay Oulad Hmaid 140 g/a Rue N°54",
-   "phone": "+212539904804",
-   "lat": 35.0207205,
-   "lng": -5.9179957,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Hassanate",
-   "address": "283 sidi Biyati, Ksar El Kébir",
-   "phone": "+212705430351",
-   "lat": 34.99578,
-   "lng": -5.88643,
-   "shift": "nuit",
+   "name": "Pharmacie Abouab Ksar El Kébir",
+   "address": "ouled Hmaid, Ksar El Kébir",
+   "phone": "+212684466730",
+   "lat": 35.003505,
+   "lng": -5.915323,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0083,
-  -5.9022
+  35.0035,
+  -5.9153
  ]
 }

@@ -12,16 +12,43 @@
    "phone": "+212535554453",
    "lat": 33.891692,
    "lng": -5.56845,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mabrouka",
-   "address": "hay Sabonne 181, rue 38 sidi Bouzekri",
-   "phone": "+212535439611",
-   "lat": 33.855517,
-   "lng": -5.54465,
-   "shift": "nuit",
+   "name": "Pharmacie des Urgences",
+   "address": "9 bd Yacoub El Mansour, Meknès",
+   "phone": "+212535523814",
+   "lat": 33.9021,
+   "lng": -5.544517,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Layane",
+   "address": "Meknès",
+   "phone": "+212535400653",
+   "lat": 33.907563,
+   "lng": -5.523089,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rabha",
+   "address": "18, Marjane I, T. I",
+   "phone": "+212668347390",
+   "lat": 33.8592,
+   "lng": -5.55205,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Saada",
+   "address": "78, Bd Abdelkrim Khattabi - Sbata 50000",
+   "phone": "+212535537717",
+   "lat": 33.881783,
+   "lng": -5.568183,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -41,28 +68,10 @@
    "lng": -5.5444711,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Badr",
-   "address": "bd Khalid Bnou Loualid secteur 11 Borj My omar, Meknès",
-   "phone": "+212535522914",
-   "lat": 33.9022611,
-   "lng": -5.5210486,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Gustave Eiffel",
-   "address": "Lotissment kawtar 1",
-   "phone": "+212538985758",
-   "lat": 33.8489607,
-   "lng": -5.5931203,
-   "shift": "nuit",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.8769,
-  -5.5443
+  33.8865,
+  -5.5421
  ]
 }

@@ -12,21 +12,21 @@
    "phone": "+212535200115",
    "lat": 34.232395,
    "lng": -3.353883,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Rochdi",
-   "address": "av Itihad, Guercif",
-   "phone": "+212535675857",
-   "lat": 34.22255,
-   "lng": -3.348883,
-   "shift": "nuit",
+   "name": "Pharmacie Tarik",
+   "address": "89 bd Mohammed V, Guercif",
+   "phone": "+212535676160",
+   "lat": 34.225183,
+   "lng": -3.348,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2275,
-  -3.3514
+  34.2288,
+  -3.3509
  ]
 }

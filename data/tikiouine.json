@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Des Quartiers",
+   "name": "Pharmacie des Quartiers",
    "address": "hay Alaarab bloc n°7 rue 30 n°190, Tikiouine",
    "phone": "+212528284951",
-   "lat": 30.3770945,
-   "lng": -9.4977649,
-   "shift": "nuit",
+   "lat": 30.377117,
+   "lng": -9.497883,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
   30.3771,
-  -9.4978
+  -9.4979
  ]
 }

@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Amal",
-   "address": "6 bd. ElMaghreb ElArabi rte Nationale hay Lakdim, Taourirt",
-   "phone": "+212536694082",
-   "lat": 34.40575,
-   "lng": -2.895717,
-   "shift": "nuit",
+   "name": "Pharmacie Taourirt",
+   "address": "578 rue Smara hay Jdid, Taourirt",
+   "phone": "+212536698018",
+   "lat": 34.4104,
+   "lng": -2.892183,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4057,
-  -2.8957
+  34.4104,
+  -2.8922
  ]
 }

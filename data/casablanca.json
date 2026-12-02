@@ -7,30 +7,66 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie AlAmal",
+   "address": "avenue D (hay Mohammadi) Bloc Kodia 1 n°44, Casablanca",
+   "phone": "+212522601319",
+   "lat": 33.5845,
+   "lng": -7.562512,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Fatiha",
+   "address": "3 rue Senhaja (la Villette) khalil II, Casablanca",
+   "phone": "+212522630723",
+   "lat": 33.594638,
+   "lng": -7.575607,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chaoui",
+   "address": "497 bd El Fida, Casablanca",
+   "phone": "+212522280821",
+   "lat": 33.571836,
+   "lng": -7.598459,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Dallas",
    "address": "303 bd Oued Abi Raqraq, Casablanca",
    "phone": "+212522898474",
    "lat": 33.5633,
    "lng": -7.68128,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE DAOU",
-   "address": "LOTISSEMENT TISSIR RUE 2 N° 35 - SIDI MOUMEN",
-   "phone": "+212522710405",
-   "lat": 33.5746963,
-   "lng": -7.5109201,
-   "shift": "nuit",
+   "name": "Pharmacie du Marché Central",
+   "address": "152 bd Mohammed V Massira 1B, Casablanca",
+   "phone": "+212522221948",
+   "lat": 33.594216,
+   "lng": -7.611288,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE GOURAUD",
-   "address": "142, BOULEVARD . MOULAY HASSAN 1ER - ANGLE BD. RACHIDI (CONSULAT BELGIQUE - FACE LYDEC AGENCE HASSAN 1ER)",
-   "phone": "+212522277145",
-   "lat": 33.5918,
-   "lng": -7.62675,
-   "shift": "nuit",
+   "name": "Pharmacie Essaada",
+   "address": "2 avenue Ali Yata -ex Foum Lahsan, Casablanca",
+   "phone": "+212522620353",
+   "lat": 33.592543,
+   "lng": -7.56427,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ghizlane",
+   "address": "120 X bd du Fouarat hay Jamal, Casablanca",
+   "phone": "+212522620050",
+   "lat": 33.573849,
+   "lng": -7.574002,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,7 +75,16 @@
    "phone": "+212522218749",
    "lat": 33.535174,
    "lng": -7.582475,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Tachfine",
+   "address": "278 bd Ibn Tachfine, Casablanca",
+   "phone": "+212522620650",
+   "lat": 33.585175,
+   "lng": -7.574615,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -48,48 +93,12 @@
    "phone": "+212522605515",
    "lat": 33.580685,
    "lng": -7.592841,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Palmeraie",
-   "address": "hay El Qods (Sidi Bernoussi) résid. Annakhil, Casablanca",
-   "phone": "+212522735993",
-   "lat": 33.615949,
-   "lng": -7.484101,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ménara",
-   "address": "derb El Miter I rue 1 n°9, Casablanca",
-   "phone": "+212522284023",
-   "lat": 33.568727,
-   "lng": -7.6092,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Route de Rabat",
-   "address": "route de Rabat (r.p. 1) résid. Al Manare n°4 El Gantour, Casablanca",
-   "phone": "+212522663278",
-   "lat": 33.602193,
-   "lng": -7.524384,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Wilaya Moulouya",
-   "address": "222 bd Oued Moulouya, Casablanca",
-   "phone": "+212522905113",
-   "lat": 33.550833,
-   "lng": -7.679378,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.5759,
-  -7.5879
+  33.5776,
+  -7.5917
  ]
 }

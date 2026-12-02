@@ -7,53 +7,80 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hay Chabab",
-   "address": "Bloc 18 appt 2 Hay Chabab Avenue Annour C.Y.Mبلوك 18 رقم 2 حي شاباب كيم الرباط",
-   "phone": "+212537692902",
-   "lat": 33.9957197,
-   "lng": -6.8657472,
+   "name": "Pharmacie Akkari",
+   "address": "57 rue Sidi Ahmed, Rabat",
+   "phone": "+212537691086",
+   "lat": 34.009813,
+   "lng": -6.858583,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mosquee O.l.M",
-   "address": "Rue Hamza Bnou Amr, O.L.M, Souissi IIزنقة هامزا بنو امر و م سويسسي يي",
-   "phone": "+212537638119",
-   "lat": 33.9917928,
-   "lng": -6.8287775,
+   "name": "Pharmacie Assounah",
+   "address": "497 avenue Mohammed V, Rabat",
+   "phone": "+212537765995",
+   "lat": 34.026325,
+   "lng": -6.840395,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Dar Achabab",
-   "address": "984 bd Armées Royales Amal 5 AlMassira, Rabat",
-   "phone": "+212537792254",
-   "lat": 33.979658,
-   "lng": -6.896048,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hay El Fath",
-   "address": "Yacoub El Mansour",
-   "phone": "+212703010203",
-   "lat": 33.9648165,
-   "lng": -6.9037249,
+   "name": "Pharmacie Azhar",
+   "address": "44 av Al Amir Fal Ould Oumeir Agdal, Rabat",
+   "phone": "+212537680817",
+   "lat": 33.97317,
+   "lng": -6.89721,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Oqba",
-   "address": "62 avenue Oqbah, Rabat",
-   "phone": "+212537772699",
-   "lat": 34.0031697,
-   "lng": -6.8496954,
+   "name": "Pharmacie Boucham",
+   "address": "18 rue Beni Malek Aviation, Rabat",
+   "phone": "+212537757800",
+   "lat": 33.988699,
+   "lng": -6.820319,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Ighata",
+   "address": "hay El Fath imm. 42 cité AlMontazah, Rabat",
+   "phone": "+212537792986",
+   "lat": 33.966832,
+   "lng": -6.906021,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sayarh",
+   "address": "3 avenue Kifah (c.y.m.) Résid. Essabah Imm. Hajar, Rabat",
+   "phone": "+212537292876",
+   "lat": 33.991687,
+   "lng": -6.866027,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Zina",
+   "address": "6 bd Mehdi Benbarka -ex Béni Znassen, Rabat",
+   "phone": "+212537758899",
+   "lat": 33.967195,
+   "lng": -6.848451,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Amwaj",
+   "address": "1350 hay El Manzeh (c.y.m.), Rabat",
+   "phone": "+212537790220",
+   "lat": 33.979356,
+   "lng": -6.892033,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.987,
-  -6.8688
+  33.9879,
+  -6.8661
  ]
 }

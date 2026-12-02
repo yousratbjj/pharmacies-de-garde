@@ -7,71 +7,44 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie AlFarabi",
+   "address": "5 Bd. Mohamed V, Nador",
+   "phone": "+212536606011",
+   "lat": 35.1807,
+   "lng": -2.9237,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie AlMahatta",
    "address": "254 av Hassan II, Nador",
    "phone": "+212536604408",
    "lat": 35.1751,
    "lng": -2.922383,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Afra",
-   "address": "96 av Mly. Rachid Jaadar, Nador",
-   "phone": "+212536350808",
-   "lat": 35.178594,
-   "lng": -2.925437,
-   "shift": "nuit",
+   "name": "Pharmacie Bouyzarzar",
+   "address": "commune Ihaddaden, Nador",
+   "phone": "+212536601192",
+   "lat": 35.163787,
+   "lng": -2.920697,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Benchellal",
-   "address": "58 rue Mly Ali Charif",
-   "phone": "+212536607834",
-   "lat": 35.1729098,
-   "lng": -2.9307534,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hamama",
-   "address": "K050 rte de Zghanghan km 5 Ehaddaden, Nador",
-   "phone": "+212536330425",
-   "lat": 35.161953,
-   "lng": -2.964738,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ismailia",
-   "address": "92 av. Abdelkhalek Torres, Nador",
-   "phone": "+212536332408",
-   "lat": 35.167417,
-   "lng": -2.9286,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jaadar",
-   "address": "Rte de Zghanghan",
-   "phone": "+212536352755",
-   "lat": 35.15436,
-   "lng": -2.9834345,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Le Monde",
-   "address": "rue 10 n°67 ouled Mimoun, Nador",
-   "phone": "+212536334384",
-   "lat": 35.171117,
-   "lng": -2.93515,
-   "shift": "nuit",
+   "name": "Pharmacie ElKendy",
+   "address": "431 av. Mly Hassan 1er, Nador",
+   "phone": "+212536603670",
+   "lat": 35.1703,
+   "lng": -2.9299,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1688,
-  -2.9415
+  35.1725,
+  -2.9242
  ]
 }

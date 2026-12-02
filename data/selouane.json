@@ -7,26 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Charki",
-   "address": "220 bd Mohamed V, Selouane",
-   "phone": "+212536358132",
-   "lat": 35.075967,
-   "lng": -2.9388,
-   "shift": "nuit",
+   "name": "Pharmacie Centrale la Perle",
+   "address": "2 Rte Nationale Al Omrane, Selouane",
+   "phone": "+212520715613",
+   "lat": 35.05945,
+   "lng": -2.91283,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Bougies",
-   "address": "5 Route Zaio espace El Habib, Selouane",
-   "phone": "+212536358218",
-   "lat": 35.064487,
-   "lng": -2.962604,
-   "shift": "nuit",
+   "name": "Pharmacie Taourirt Bousatta",
+   "address": "Taourirt Bousatta, Selouane",
+   "phone": "+212536609735",
+   "lat": 35.088742,
+   "lng": -2.939189,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0702,
-  -2.9507
+  35.0741,
+  -2.926
  ]
 }

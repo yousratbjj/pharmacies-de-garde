@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlQods I",
-   "address": "hay ElQods I bloc 2 n°29, Taza",
-   "phone": "+212535211286",
-   "lat": 34.235617,
-   "lng": -3.983967,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Annahda",
-   "address": "Cité An-Nahda bloc \"A\" n°5, Taza",
-   "phone": "+212535673256",
-   "lat": 34.229733,
-   "lng": -4.02195,
-   "shift": "nuit",
+   "name": "Pharmacie Chifae",
+   "address": "134 av. Mohammed V v.n, Taza",
+   "phone": "+212535281943",
+   "lat": 34.226117,
+   "lng": -4.005717,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2327,
-  -4.003
+  34.2261,
+  -4.0057
  ]
 }

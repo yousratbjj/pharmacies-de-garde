@@ -16,62 +16,44 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Albakri",
-   "address": "162 bd. Mohamed Derfoufiرقم 162 شارع محمد درفوفي",
-   "phone": "+212536703078",
-   "lat": 34.6887738,
-   "lng": -1.9147854,
-   "shift": "nuit",
+   "name": "Pharmacie la Victoire",
+   "address": "24 bd Fayçal Ben Abdelaziz hay Ben Hamou, Oujda",
+   "phone": "+212536516376",
+   "lat": 34.657443,
+   "lng": -1.937569,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Haramayne",
-   "address": "rue Med Ben Abdelkader rte de Sidi Yahyaزنقة محمد بن عبد القادر، طريق سيدي يحيى",
-   "phone": "+212536501818",
-   "lat": 34.6843757,
-   "lng": -1.8738308,
-   "shift": "nuit",
+   "name": "Pharmacie Oued Eddahab",
+   "address": "7 bd. Oued Eddahab lot. El Wafa hay Lazaret, Oujda",
+   "phone": "+212808504084",
+   "lat": 34.683717,
+   "lng": -1.8821,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Harcha صيدلية حرشة",
-   "address": "2 Rue B23",
-   "phone": "+212536511510",
-   "lat": 34.6834124,
-   "lng": -1.9321526,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lalla Asmae",
-   "address": "8 Bd. Mansour Addahbi, Oujda",
-   "phone": "+212536682199",
-   "lat": 34.694837,
-   "lng": -1.9087455,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ouiam Al Fath صيدلية وئام الفتح",
-   "address": "1 Rue B20",
-   "phone": "+212 697375410",
-   "lat": 34.6941915,
-   "lng": -1.872121,
-   "shift": "nuit",
+   "name": "Pharmacie Santé et Nature",
+   "address": "18 hay Andalous - Autre ville rue El Michkat, Oujda",
+   "phone": "+212536501320",
+   "lat": 34.6564,
+   "lng": -1.889619,
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Wilaya Pharma",
    "address": "av Hassan II rte Sidi Yahya, Oujda",
-   "phone": "+212 536712424",
-   "lat": 34.6654986,
-   "lng": -1.9126887,
+   "phone": "+212536712424",
+   "lat": 34.66535,
+   "lng": -1.912733,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6874,
-  -1.8985
+  34.6727,
+  -1.8995
  ]
 }

@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Beni Hssen",
-   "address": "55 av Mohamed Zerktouni Ouled ElGhazi rte de Dar Amri",
-   "phone": "+212537502176",
-   "lat": 34.2604391,
-   "lng": -5.9347693,
+   "name": "Pharmacie du Gharb",
+   "address": "28 bd Hassan II, Sidi Slimane",
+   "phone": "+212645512140",
+   "lat": 34.25985,
+   "lng": -5.926133,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2604,
-  -5.9348
+  34.2599,
+  -5.9261
  ]
 }

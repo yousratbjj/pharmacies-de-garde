@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Benali",
-   "address": "1627 Lot. Wafa Benaïch, Larache",
-   "phone": "+212539520252",
-   "lat": 35.1722889,
-   "lng": -6.144902,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des F.a.r",
-   "address": "106 bd des Far, Larache",
-   "phone": "+212539501818",
-   "lat": 35.182883,
-   "lng": -6.157017,
-   "shift": "nuit",
+   "name": "Pharmacie des Cliniques",
+   "address": "Lotiss. Chaabane, Larache",
+   "phone": "+212539521122",
+   "lat": 35.16487,
+   "lng": -6.144708,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1776,
-  -6.151
+  35.1649,
+  -6.1447
  ]
 }

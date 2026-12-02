@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Yasmine",
-   "address": "32 rue Al Qods lotiss. Al Yasmine, Zghanghan",
-   "phone": "+212536352020",
-   "lat": 35.15585,
-   "lng": -3.006233,
-   "shift": "nuit",
+   "name": "Pharmacie Le Prince",
+   "address": "bd Mohammed V Jouhara Soufla, Zghanghan",
+   "phone": "+212536351717",
+   "lat": 35.153767,
+   "lng": -2.959283,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1559,
-  -3.0062
+  35.1538,
+  -2.9593
  ]
 }

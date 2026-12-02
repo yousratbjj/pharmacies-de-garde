@@ -7,24 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlBouchra",
-   "address": "15 bd des F.a.r. lotiss. Tassamit, Beni Mellal",
-   "phone": "+212523488875",
-   "lat": 32.350999,
-   "lng": -6.359352,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kendy Atlas",
-   "address": "3 lotiss. Zohour - Autre ville B3 Ourbia, Beni Mellal",
-   "phone": "+212523484447",
-   "lat": 32.320324,
-   "lng": -6.357075,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Pasteur",
    "address": "238 bd Mohammed V, Beni Mellal",
    "phone": "+212523483372",
@@ -34,12 +16,30 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie AlBouchra",
+   "address": "15 bd des F.a.r. lotiss. Tassamit, Beni Mellal",
+   "phone": "+212523488875",
+   "lat": 32.350999,
+   "lng": -6.359352,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Kendy Atlas",
+   "address": "3 lotiss. Zohour - Autre ville B3 Ourbia, Beni Mellal",
+   "phone": "+212523484447",
+   "lat": 32.320324,
+   "lng": -6.357075,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Quartier Administratif",
    "address": "hay Darkoum bloc 7 n°14, Beni Mellal",
    "phone": "+212523429997",
    "lat": 32.33025,
    "lng": -6.363717,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

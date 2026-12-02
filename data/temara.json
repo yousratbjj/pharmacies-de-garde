@@ -16,12 +16,12 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Waha",
-   "address": "3 Casino plage bloc B imm. A, El Harhoura",
-   "phone": "+212537407575",
-   "lat": 33.9756127,
-   "lng": -6.8223086,
-   "shift": "nuit",
+   "name": "Pharmacie AlYousr",
+   "address": "lotiss. 24 H sect. 5 lot n°100 Massira I, Témara",
+   "phone": "+212537600006",
+   "lat": 33.92631,
+   "lng": -6.902563,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -34,12 +34,30 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie l'Espoir",
-   "address": "3465 hay AlMaghrib AlArabi Massira II, Témara",
-   "phone": "+212537600833",
-   "lat": 33.9217,
-   "lng": -6.889317,
-   "shift": "nuit",
+   "name": "Pharmacie des Cites",
+   "address": "Lotissement Warda",
+   "phone": "+212537560335",
+   "lat": 33.9371887,
+   "lng": -6.8933101,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Référence",
+   "address": "39 lotiss. Annasr n°334C imm GH 198, Témara",
+   "phone": "+212537616641",
+   "lat": 33.894643,
+   "lng": -6.932029,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Balsem",
+   "address": "lotiss. Ibn Khaldoun I ang. rue Oued Souss-Oued Amlil, El Harhoura",
+   "phone": "+212537744787",
+   "lat": 33.921791,
+   "lng": -6.957506,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -48,21 +66,12 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE RIAD FES (TEMARA)",
-   "address": "N°10, Résidence Riad Fes, Av Tarik Ibn Ziad",
-   "phone": "+212537741334",
-   "lat": 33.925333,
-   "lng": -6.917367,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9261,
-  -6.8974
+  33.9163,
+  -6.9201
  ]
 }

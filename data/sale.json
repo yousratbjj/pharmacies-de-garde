@@ -7,6 +7,60 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie AlAraf",
+   "address": "26 X rue El Fadl hay Chfaa, Salé",
+   "phone": "+212537808724",
+   "lat": 34.03664,
+   "lng": -6.797695,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Athènes",
+   "address": "Sala El Jadida, Salé",
+   "phone": "+212537531827",
+   "lat": 34.0035496,
+   "lng": -6.7433659,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chellaline",
+   "address": "70 X rue Chellaline, Salé",
+   "phone": "+212537845872",
+   "lat": 34.039616,
+   "lng": -6.821116,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dar Al Bahr",
+   "address": "bd Al Mouhit - Autre ville imm 2 mag. n:c11 résid. dar Al Bahr bloc H, Salé",
+   "phone": "+212537888782",
+   "lat": 34.087056,
+   "lng": -6.785639,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Inaya",
+   "address": "610 bd Abou Bakr Essedik sect. C hay Errahma, Salé",
+   "phone": "+212537862787",
+   "lat": 34.063588,
+   "lng": -6.790214,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rif",
+   "address": "6 bd Abderrahim Bouabid - Autre ville lot Mimosa mag.1, Salé",
+   "phone": "+212537866063",
+   "lat": 34.05256,
+   "lng": -6.79847,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Rima",
    "address": "Bd Boukraa n°64 Hay Cheikh Lamfadel",
    "phone": "+212537866063",
@@ -14,82 +68,10 @@
    "lng": -6.6273797,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Shems",
-   "address": "Avenue Zarbia, N°4 Hssain",
-   "phone": "+212537835289",
-   "lat": 34.2530477,
-   "lng": -6.6194913,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Annour",
-   "address": "126 bd Ibn El Haytem hay Inbiât, Salé",
-   "phone": "+212537800517",
-   "lat": 34.055086,
-   "lng": -6.779145,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ayoub Naji",
-   "address": "2 lotiss. Sidi Abdallah n°2727 sud de Layayda, Salé",
-   "phone": "+212537875889",
-   "lat": 34.076135,
-   "lng": -6.766849,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bennani",
-   "address": "lotiss. El Malki Imm. 39 n°1 Hors bab sebta, Salé",
-   "phone": "+212537781347",
-   "lat": 34.045094,
-   "lng": -6.820456,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dahab",
-   "address": "47 bd Six Novembre hay Hourya Tabriquet, Salé",
-   "phone": "+212537851291",
-   "lat": 34.048433,
-   "lng": -6.805617,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Eloumnia",
-   "address": "28 bd Riad hay el baraka sect. 4 - kariat ouled Moussa, Salé",
-   "phone": "+212537829989",
-   "lat": 34.021371,
-   "lng": -6.764098,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Etissir",
-   "address": "19 bd de la Base Aérienne Hay Inbiat, Salé",
-   "phone": "+212537800065",
-   "lat": 34.047615,
-   "lng": -6.774237,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Guelzim",
-   "address": "120 rue Ouargane hay Cheikh Lamfadel, Salé",
-   "phone": "+212537812736",
-   "lat": 34.052299,
-   "lng": -6.788479,
-   "shift": "nuit",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.0946,
-  -6.7495
+  34.0764,
+  -6.7663
  ]
 }
