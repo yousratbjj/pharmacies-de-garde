@@ -1,26 +1,35 @@
 {
  "city": "chichaoua",
  "label": "Chichaoua",
- "date": "2026-10-28",
+ "date": "2026-12-02",
  "source": "med.ma",
  "source_url": "https://www.med.ma/pharmacy/day-time/chichaoua",
  "kind": "directory",
  "pharmacies": [
   {
-   "name": "Pharmacie El Khirani",
-   "address": "Abwab Marrakech Doha 4, du côté de Hammam Zerktouni 2 et en face du Lycée Fatima Marnissi Kettara Kettara Marrakech",
-   "phone": "+212 761 62 16 27",
-   "lat": 31.655465,
-   "lng": -8.081396,
+   "name": "Pharmacie De La Nation",
+   "address": "4, Lot. 47 tranche 19 Les Portes de Marrakech, près de la Morgue (Bureau Communal d'Hygiène) et Hammam Palace Kettara Kettara Marrakech",
+   "phone": "+212 524 49 27 89",
+   "lat": 31.6332368,
+   "lng": -8.0757823,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Sahara",
-   "address": "414, Lot. Iziki en face du terminus du Bus n°66 et Hamam Darbida à Socoma Soudri MARRAKECH Kettara Kettara Marrakech",
-   "phone": "+212 524 34 48 20",
-   "lat": 31.6218572,
-   "lng": -8.0659883,
+   "name": "Pharmacie Al Fath",
+   "address": "398 Bis, Massira II, à côté du lycée salah Eddine Ayoubi rte Essouira station mobile, tournez à droite Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 34 67 55",
+   "lat": 31.6296457,
+   "lng": -8.0668227,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Kezibri",
+   "address": "Résidence Salama à 400m de la Mosquée Al Amira Maatallah Lamhamid (en face de Douar El Hafra) Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 20 24 00",
+   "lat": 31.596303,
+   "lng": -8.0597679,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
@@ -34,76 +43,22 @@
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Berradi Centrale",
-   "address": "34, Lot. Berradi 2 Lamhamid 7 (derrière Lot. Nassim) à côté de l'école El maali et Lycée Lamhamid 7 Marrakech Tahenaout Marrakech",
-   "phone": "+212 524 37 34 13",
-   "lat": 31.5845857,
-   "lng": -8.0557859,
+   "name": "Pharmacie El Mazani",
+   "address": "M'hamid 9 Op. Groupe Addoha, à côté de la grande Mosquée et terminus de bus Marrakech Tahenaout Marrakech",
+   "phone": "+212 524 37 11 44",
+   "lat": 31.5731008,
+   "lng": -8.0561112,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Adoha (azli)",
-   "address": "56, Av. Laâyoune Azli, rue en face de la Poste vers usine du couscous et Pâtisserie Bismillah Marrakech Kettara Kettara Marrakech",
-   "phone": "+212 524 34 22 10",
-   "lat": 31.6251317,
-   "lng": -8.0563447,
+   "name": "Pharmacie Socoma",
+   "address": "84, Lot. Socoma derrière Ferrane Trabe MARRAKECH Kettara Kettara Marrakech",
+   "phone": "+212 524 49 45 71",
+   "lat": 31.6189937,
+   "lng": -8.0583301,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie Maâtallah",
-   "address": "495, Lot. Maâtallah, Grande Avenue (Av. Al Ourouba), à côté d'IAM M’hamid MARRAKECH Kettara Kettara Marrakech",
-   "phone": "+212 524 36 06 68",
-   "lat": 31.5956653,
-   "lng": -8.0495146,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie Lahrech",
-   "address": "Douar Lahrech Massira I rue devant collège Quods, à côté de grillade Aziz El Hamsa Marrakech Kettara Kettara Marrakech",
-   "phone": "+212 524 49 62 48",
-   "lat": 31.634751,
-   "lng": -8.0531738,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie Sidi Dou",
-   "address": "124, Douar Sidi Dou Massmoudi entre l’Ecole Ouhoud et la Mosquée de Sidi Dou MARRAKECH Kettara Kettara Marrakech",
-   "phone": "+212 524 34 18 77",
-   "lat": 31.6568071,
-   "lng": -8.0535892,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie Al Ousra",
-   "address": "661, M'hamid II entre l'Arrondissement M'hamid et centre de Santé Marrakech Loudaya Loudaya Marrakech",
-   "phone": "+212 524 37 08 46",
-   "lat": 31.5893003,
-   "lng": -8.0396227,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie ouled yahya",
-   "address": "Douar Ouled Yahya, Route de Tameslouht, Région El haouz Tahenaout Marrakech",
-   "phone": "+212 524 38 15 16",
-   "lat": 31.541744646218,
-   "lng": -8.0335577176216,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie Nouara De Marjane",
-   "address": "10, Opération Nouara, Lot. Sraghna derrière les Résidences Essaada Marrakech Kettara Kettara Marrakech",
-   "phone": "+212 527 92 69 29",
-   "lat": 31.6294534,
-   "lng": -8.0797693,
-   "shift": "nuit",
-   "shift_label": "Pharmacies de nuit"
   },
   {
    "name": "Pharmacie Residence Annassim",
@@ -111,84 +66,129 @@
    "phone": "+212 524 39 44 83",
    "lat": 31.648682,
    "lng": -8.0614514,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Zerktouni",
+   "address": "391, Massira 1 «A», près du Lycée Zerktouni et l’école privée Oum Hani MARRAKECH Kettara Kettara Marrakech",
+   "phone": "+212 524 34 38 89",
+   "lat": 31.6303498,
+   "lng": -8.0547658,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Al Badr",
+   "address": "985, M’hamid 2 entre Ecoles Imam Muslim et med Bakal devant ancien Souk ( m’hamid 5) Marrakech Loudaya Loudaya Marrakech",
+   "phone": "+212 524 37 20 24",
+   "lat": 31.5918173,
+   "lng": -8.0420568,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Sidi M’barek",
+   "address": "460, Targa Sidi M’Barek en face du Bon Lait Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 34 90 96",
+   "lat": 31.6349186,
+   "lng": -8.0428988,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Fadil",
+   "address": "365, Massira II C Toualat Massira II à côté du terminus n° 8 et près de l'école Al Hikma Oua Al Fad Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 34 87 95",
+   "lat": 31.635444,
+   "lng": -8.0678246,
    "shift": "nuit",
    "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie Bassatine Targa",
-   "address": "Espaces Essaada, Op. Bassatine targa, près de l'Etablissement Targa Junior et le nouveau Rond Point de l'Azzouzia à gauche Marrakech Kettara Kettara Marrakech",
-   "phone": "+212 524 35 85 01",
-   "lat": 31.6721291,
-   "lng": -8.0533475,
+   "name": "Pharmacie La Gare Routiere",
+   "address": "27, Op. Bab Al Borj Azzouzia (Route Afaq et Agadir, à 250m de Mosquée Tribich) Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 35 66 93",
+   "lat": 31.6841669,
+   "lng": -8.075929,
    "shift": "nuit",
    "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie Salam",
-   "address": "240, Targa Sidi M’Barek à 400m de Centrale Laitière, chemin des villas sofia prés de l'école palmiers sofia MARRAKECH Kettara Kettara Marrakech",
-   "phone": "+212 524 34 37 18",
-   "lat": 31.6380256,
-   "lng": -8.0437168,
+   "name": "Pharmacie Ouirgane",
+   "address": "526, Lot. El Housna I, à côté de la Mosquée Al Mohcinine (Al Housna) Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 36 18 60",
+   "lat": 31.593291,
+   "lng": -8.05046,
    "shift": "nuit",
    "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie Assounna",
-   "address": "384, M'hamid C, près du café Al Boughaz en face du collège Tarek Ibn Ziad MARRAKECH Loudaya Loudaya Marrakech",
-   "phone": "+212 524 36 16 22",
-   "lat": 31.5922741,
-   "lng": -8.0348575,
+   "name": "Pharmacie de la Base",
+   "address": "19, Imm. 179, Hay saâda devant l'usine Somia à côté de la Base Militaire MARRAKECH Loudaya Loudaya Marrakech",
+   "phone": "+212 524 44 79 89",
+   "lat": 31.6240275,
+   "lng": -8.0303201,
    "shift": "nuit",
    "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie L’hÔpital Militaire",
-   "address": "3, prolongement de l’Avenue Mohamed VI vers l’Hôpital Militaire et à côté de l’Ecole El Hilali Marrakech Loudaya Loudaya Marrakech",
-   "phone": "+212 524 44 93 16",
-   "lat": 31.6365029,
-   "lng": -8.0201284,
+   "name": "Pharmacie Pestana",
+   "address": "33 bd Moulay Hassan - Autre ville résid. Hivernage Garden imm. DM Marrakech - Maroc Loudaya Loudaya Marrakech",
+   "phone": "+212 524 43 90 70",
+   "lat": 31.6229177,
+   "lng": -8.0158688,
    "shift": "nuit",
    "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie Kamilia",
-   "address": "7, Quartier Assif C, en face de la mosquée Assif C Lot. Bouamria MARRAKECH Kettara Kettara Marrakech",
-   "phone": "+212 524 30 63 22",
-   "lat": 31.6533554,
-   "lng": -8.0051676,
+   "name": "Pharmacie Cadi Ayyad",
+   "address": "253, Sidi Abbad en face de la Pâtisserie Ayman MARRAKECH Kettara Kettara Marrakech",
+   "phone": "+212 524 30 67 19",
+   "lat": 31.657194,
+   "lng": -8.016173,
    "shift": "nuit",
    "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie Al Ahbass",
-   "address": "10, Imm. Habouss Bab Doukkala Marrakech Kettara Kettara Marrakech",
-   "phone": "+212 524 43 21 83",
-   "lat": 31.6335452,
-   "lng": -8.0015688,
+   "name": "Pharmacie Tichka",
+   "address": "183, Bd. Berrada, en face du 9ème Arrondissement de Police et centre Koutoubia à 300m de Souk Boularbah MARRAKECH Kettara Kettara Marrakech",
+   "phone": "+212 524 40 42 63",
+   "lat": 31.6610938,
+   "lng": -8.0158579,
    "shift": "nuit",
    "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie Ibn Al Aouam",
-   "address": "Imm. Al Ahbass Al Massira 1 en face de Cosmos et à côté du Bon Coin Marrakech Kettara Kettara Marrakech",
-   "phone": "+212 524 34 65 46",
-   "lat": 31.633333,
-   "lng": -8.0,
+   "name": "Pharmacie Atlas Targa",
+   "address": "Centre Commercial Carrefour TARGA Marrakech Loudaya Loudaya Marrakech",
+   "phone": "+212 524 39 28 39",
+   "lat": 31.634972,
+   "lng": -8.0095465,
    "shift": "nuit",
    "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie Morakab Souk Lkhmiss",
-   "address": "1, Morakab Bab Lkhmiss ( à côté de Souk Lkhmiss) MARRAKECH Loudaya Loudaya Marrakech",
-   "phone": "+212 524 39 07 38",
-   "lat": 31.6273345,
-   "lng": -7.98953,
+   "name": "Pharmacie Hani",
+   "address": "Rue Souraya Lot. Saâdia Résidence El Amane à côté Clinique Chifa et école ESIAG en face école des Sœ Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 43 99 14",
+   "lat": 31.6362604,
+   "lng": -8.0069458,
+   "shift": "nuit",
+   "shift_label": "Pharmacies de nuit"
+  },
+  {
+   "name": "Pharmacie Dyour Marjane",
+   "address": "à 200m de Marjane (Rte Casa) Imm. Dyour Marjane, derrière les Magasins Mr. Bricolage et Kitea Geant Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 05 54 63",
+   "lat": 31.671768,
+   "lng": -8.010651,
    "shift": "nuit",
    "shift_label": "Pharmacies de nuit"
   }
  ],
  "center": [
-  31.622,
-  -8.0418
+  31.6274,
+  -8.0437
  ]
 }

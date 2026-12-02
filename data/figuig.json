@@ -1,59 +1,50 @@
 {
  "city": "figuig",
  "label": "Figuig",
- "date": "2026-10-28",
+ "date": "2026-12-02",
  "source": "med.ma",
  "source_url": "https://www.med.ma/pharmacy/day-time/figuig",
  "kind": "directory",
  "pharmacies": [
   {
-   "name": "Pharmacie Khalil",
-   "address": "1218 Zalagh Ben Sefar SEFROU Ahermoumou Sefrou",
-   "phone": "+212 535 66 07 37",
-   "lat": 33.8253851,
-   "lng": -4.8219393,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie la Victoire",
+   "address": "24 bd Fayçal Ben Abdelaziz hay Ben Hamou Oujda Ain Bni Mathar Oujda",
+   "phone": "+212 536 51 63 76",
+   "lat": 34.6575343,
+   "lng": -1.937591,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie Zahrat Al Jabal",
-   "address": "1 Massay q.i. SEFROU Ahermoumou Sefrou",
-   "phone": "+212 535 96 97 84",
-   "lat": 33.8176654,
-   "lng": -4.8290643,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Santé et Nature",
+   "address": "18 hay Andalous - Autre ville rue El Michkat Oujda Oujda",
+   "phone": "+212 536 50 13 20",
+   "lat": 34.6564244,
+   "lng": -1.8897115,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie Chabbak",
-   "address": "Q. Chabbak 1 , n°117 bis Sefrou Bhalil Bhalil Sefrou",
-   "phone": "+212 535 96 92 07",
-   "lat": 33.829958553312,
-   "lng": -4.8383291077039,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Wilaya Pharma",
+   "address": "av hassan ii , rte sidi yahya Oujda Oujda",
+   "phone": "+212 536 71 24 24",
+   "lat": 34.6654599,
+   "lng": -1.9126792,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie Imane",
-   "address": "rte El Menzel n°82/1 lotiss. El Hachmia bloc 6 Sefrou Ahermoumou Sefrou",
-   "phone": "+212 532 02 15 50",
-   "lat": 33.8252958,
-   "lng": -4.8181188,
-   "shift": "nuit",
-   "shift_label": "Pharmacies de nuit"
-  },
-  {
-   "name": "Pharmacie centrale",
-   "address": "1 pl. Bab El Mrabaa Sefrou Bhalil Bhalil Sefrou",
-   "phone": "+212 535 66 04 84",
-   "lat": 33.8280646,
-   "lng": -4.8375041,
-   "shift": "nuit",
-   "shift_label": "Pharmacies de nuit"
+   "name": "Pharmacie Ajdaini",
+   "address": "18 rte Aouinia rue Bour Said Oujda - Maroc Oujda",
+   "phone": "+212 536 74 67 82",
+   "lat": 34.681962,
+   "lng": -1.900155,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   }
  ],
  "center": [
-  33.8253,
-  -4.829
+  34.6653,
+  -1.91
  ]
 }

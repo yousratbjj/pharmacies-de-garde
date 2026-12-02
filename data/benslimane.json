@@ -1,7 +1,7 @@
 {
  "city": "benslimane",
  "label": "Ben Slimane",
- "date": "2026-10-28",
+ "date": "2026-12-02",
  "source": "med.ma",
  "source_url": "https://www.med.ma/pharmacy/day-time/benslimane",
  "kind": "directory",
@@ -16,29 +16,20 @@
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Chaker",
-   "address": "65, lotiss. Riad Essalam Mohammedia Mohammedia",
-   "phone": "+212 523 30 03 28",
-   "lat": 33.7021934,
-   "lng": -7.3542875,
+   "name": "Pharmacie Rif",
+   "address": "4, bd Sebta, résid. Nabil imm. B Mohammedia Mohammedia",
+   "phone": "+212 523 28 13 60",
+   "lat": 33.6906178,
+   "lng": -7.366685,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Monica plage",
-   "address": "30 lotiss. Ounasser bd Hassan II Mohammedia - Maroc Mohammedia",
-   "phone": "+212 523 32 18 47",
-   "lat": 33.7113056,
-   "lng": -7.354,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie Al Akssa",
-   "address": "bd palestine, lotiss. ben hamdoun n°5 Mohammedia Mohammedia",
-   "phone": "+212 523 28 10 80",
-   "lat": 33.6880271,
-   "lng": -7.3740094,
+   "name": "Pharmacie Anfa 2000",
+   "address": "bd Sebta, C. Com. d'Anfa n°34 Mohammedia Mohammedia",
+   "phone": "+212 523 30 55 70",
+   "lat": 33.702852,
+   "lng": -7.372212,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
@@ -52,62 +43,152 @@
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Mekka",
-   "address": "27, lotiss. Grini 1, ElAlia Mohammedia Mohammedia",
-   "phone": "+212 523 31 71 92",
-   "lat": 33.6915902,
-   "lng": -7.3826705,
+   "name": "Pharmacie AlMajd",
+   "address": "34, bd Al Moukaouama, Riad I Mohammedia Mohammedia",
+   "phone": "+212 523 31 29 92",
+   "lat": 33.6858962,
+   "lng": -7.3826697,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Hamza",
-   "address": "hay Errachidia III, bloc B n°314, El Alia Mohammedia Mohammedia",
-   "phone": "+212 523 28 00 71",
-   "lat": 33.673494837167,
-   "lng": -7.3908993226234,
+   "name": "Pharmacie Nasr",
+   "address": "pharmacie nasr, bloc b numéro 2 rachidia 3, complexe zouhour Mohammedia Mohammedia",
+   "phone": "+212 523 28 16 77",
+   "lat": 33.6835086,
+   "lng": -7.3848547,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie El Hassania",
-   "address": "pharmacie elhassania, n° 165 bd la résistance hay hassania Mohammedia Mohammedia",
-   "phone": "+212 523 28 76 61",
-   "lat": 33.6795437,
-   "lng": -7.3910333,
+   "name": "Pharmacie Radia",
+   "address": "2 rue de souss Mohammedia Mohammedia",
+   "phone": "+212 523 32 22 77",
+   "lat": 33.700698,
+   "lng": -7.38453,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Ibn Rochd",
-   "address": "501, bd Abdelkrim Khattabi, El Alia Mohammedia Mohammedia",
-   "phone": "+212 523 32 31 29",
-   "lat": 33.6901375,
-   "lng": -7.3873488,
+   "name": "Pharmacie Mesbahiate",
+   "address": "13, bd kadi tazi, hassania 1 Mohammedia",
+   "phone": "+212 523 28 15 61",
+   "lat": 33.6747412,
+   "lng": -7.3962336,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie de l'Hôpital",
-   "address": "56, rue la Fontaine, hay Nicolas Mohammedia Mohammedia",
-   "phone": "+212 523 31 51 66",
-   "lat": 33.6990823,
-   "lng": -7.384465,
+   "name": "Pharmacie de l'Avenue",
+   "address": "bd Mohammed V ang. rue du Rif Mohammedia Mohammedia",
+   "phone": "+212 523 32 05 02",
+   "lat": 33.6994359,
+   "lng": -7.3929395,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Chadi",
-   "address": "Pharmacie Chadi BENSLIMANE Ben Slimane Ben Slimane Benslimane",
-   "phone": "+212 523 29 16 50",
-   "lat": 33.6134615,
-   "lng": -7.1204324,
+   "name": "Pharmacie Karama",
+   "address": "douar El Haj , n°1 Mohammedia Mohammedia",
+   "phone": "+212 523 32 62 72",
+   "lat": 33.6787093,
+   "lng": -7.4124838,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie El Mahjoubi",
+   "address": "39 rue Bir Anzarane Bouznika Ben Slimane Ben Slimane Bouznika",
+   "phone": "+212 635 62 00 60",
+   "lat": 33.7684586,
+   "lng": -7.1563103,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Najmi",
+   "address": "1193, Hay Riad Ben Slimane Bouznika",
+   "phone": "+212 537 64 92 18",
+   "lat": 33.778305480553,
+   "lng": -7.1581855656067,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Zahra",
+   "address": "111 hay nbichate, Bouznika 13100 Bouznika",
+   "phone": "+212 537 74 51 93",
+   "lat": 33.7902978,
+   "lng": -7.160714,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Malak",
+   "address": "résidence ya mulki, bd fatema zahra, nassim Mohammedia Mohammedia",
+   "phone": "+212 523 32 05 06",
+   "lat": 33.6830162,
+   "lng": -7.4003245,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie la Palmeraie",
+   "address": "hay El Qods (Sidi Bernoussi) résid. Annakhil Sidi Bernoussi Casablanca Sidi Bernoussi Casablanca",
+   "phone": "+212 522 73 59 93",
+   "lat": 33.615921910085,
+   "lng": -7.484108343379,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Moubaraka",
+   "address": "cité Sidi Bernoussi 6 bloc 1 hay Moubaraka Sidi Bernoussi Casablanca Sidi Bernoussi Casablanca",
+   "phone": "+212 522 76 76 41",
+   "lat": 33.615338,
+   "lng": -7.5032413,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Daou",
+   "address": "hay Sidi Moumen lotiss. Tissir rue 2 n°35 Sidi Moumen Casablanca Sidi moumen Casablanca",
+   "phone": "+212 522 02 26 18",
+   "lat": 33.5739237,
+   "lng": -7.5112285,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie AlManar",
+   "address": "lot. Jouhara (Si Moumen Jdid) rue 5 n°90 Casablanca Casablanca",
+   "phone": "+212 522 71 77 48",
+   "lat": 33.592000888907,
+   "lng": -7.5196852611521,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Route de Rabat",
+   "address": "route de Rabat (r.p. 1), résid. Al Manare n°4 Casablanca Casablanca",
+   "phone": "+212 522 66 32 78",
+   "lat": 33.6021541,
+   "lng": -7.5240977,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Fourkane",
+   "address": "lot El Oulja II (Ain Sebaa) bd C n°209 Aïn Sebaâ Casablanca Ain Sebaa Casablanca",
+   "phone": "+212 522 35 29 28",
+   "lat": 33.616351912954,
+   "lng": -7.5293695828419,
    "shift": "24h",
    "shift_label": "Pharmacies 24h/24"
   }
  ],
  "center": [
-  33.6961,
-  -7.3333
+  33.683,
+  -7.3784
  ]
 }
