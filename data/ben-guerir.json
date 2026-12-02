@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ifriquia",
-   "address": "415 X Hay Ifriqia, Ben Guerir",
-   "phone": "+212524316887",
-   "lat": 32.246733,
-   "lng": -7.94765,
+   "name": "Pharmacie Bab Ennakhil",
+   "address": "33 lotiss. Annakhil - Autre ville, Ben Guerir",
+   "phone": "+212709606220",
+   "lat": 32.23346,
+   "lng": -7.93557,
    "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2467,
-  -7.9477
+  32.2335,
+  -7.9356
  ]
 }
