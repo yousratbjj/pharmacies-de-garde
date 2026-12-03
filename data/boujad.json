@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bab Mimouna",
-   "address": "Pharmacie Bab Mimouna, derb Mimouna",
-   "phone": "+212523413341",
-   "lat": 32.772751,
-   "lng": -6.389574,
-   "shift": "nuit",
+   "name": "Pharmacie Ard AlKhair",
+   "address": "lotiss. Ard AlKhair, Boujad",
+   "phone": "+212523413655",
+   "lat": 32.767562,
+   "lng": -6.391713,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7728,
-  -6.3896
+  32.7676,
+  -6.3917
  ]
 }
