@@ -7,26 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Nougd (Hamria AlJadida)",
-   "address": "36 bd. Abdelkrim El Khattabi hay Nougd, Guercif",
-   "phone": "+212535200115",
-   "lat": 34.232395,
-   "lng": -3.353883,
-   "shift": "nuit",
+   "name": "Pharmacie Idrissi",
+   "address": "Lotissement Omrane, Guercif",
+   "phone": "+212535202442",
+   "lat": 34.21662,
+   "lng": -3.35986,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Tarik",
-   "address": "89 bd Mohammed V, Guercif",
-   "phone": "+212535676160",
-   "lat": 34.225183,
-   "lng": -3.348,
-   "shift": "nuit",
+   "name": "Pharmacie Labiad",
+   "address": "85 bd Abdelkrim Khattabi - Autre ville hay Annajd, Guercif",
+   "phone": "+212535203897",
+   "lat": 34.234,
+   "lng": -3.35017,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2288,
-  -3.3509
+  34.2253,
+  -3.355
  ]
 }

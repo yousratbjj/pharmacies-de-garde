@@ -7,12 +7,21 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlFarabi",
-   "address": "5 Bd. Mohamed V, Nador",
-   "phone": "+212536606011",
-   "lat": 35.1807,
-   "lng": -2.9237,
-   "shift": "nuit",
+   "name": "Pharmacie Alikhlass",
+   "address": "route Zghanghan Ihddaden, Nador",
+   "phone": "+212536330508",
+   "lat": 35.159633,
+   "lng": -2.969467,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlKhattabi",
+   "address": "130 bd. Prince Sidi Mohamed, Nador",
+   "phone": "+212536606520",
+   "lat": 35.169465,
+   "lng": -2.924911,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,30 +30,39 @@
    "phone": "+212536604408",
    "lat": 35.1751,
    "lng": -2.922383,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bouyzarzar",
-   "address": "commune Ihaddaden, Nador",
-   "phone": "+212536601192",
-   "lat": 35.163787,
-   "lng": -2.920697,
-   "shift": "nuit",
+   "name": "Pharmacie Errazi",
+   "address": "425 Avenue des far, Nador",
+   "phone": "+212536603117",
+   "lat": 35.170683,
+   "lng": -2.930717,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ElKendy",
-   "address": "431 av. Mly Hassan 1er, Nador",
-   "phone": "+212536603670",
-   "lat": 35.1703,
-   "lng": -2.9299,
-   "shift": "nuit",
+   "name": "Pharmacie Kachadiya",
+   "address": "Douar Kachadia, Nador",
+   "phone": "+212536609183",
+   "lat": 35.097187,
+   "lng": -2.940959,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Taha Houssein",
+   "address": "av Prince Héritier Sidi Mohamed, Nador",
+   "phone": "+212536350017",
+   "lat": 35.157033,
+   "lng": -2.985917,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1725,
-  -2.9242
+  35.1549,
+  -2.9457
  ]
 }

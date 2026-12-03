@@ -7,6 +7,15 @@
  "kind": "directory",
  "pharmacies": [
   {
+   "name": "Pharmacie Athènes",
+   "address": "3, bd Abderrahim Bouabid, C4, Sala Al Jadida Sale Sidi Allal El Bahraoui Sale",
+   "phone": "+212 537 53 18 27",
+   "lat": 34.0035496,
+   "lng": -6.7433659,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
    "name": "Pharmacie Bassatine El Menzeh",
    "address": "N°6, bloc 10, Bassatine El Menzeh - El Menzeh Harhoura Harhoura Rabat",
    "phone": "+212 537 01 19 66",
@@ -16,53 +25,44 @@
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Shems",
-   "address": "avenue zarbia, n°4 hssain - Sale Sale",
-   "phone": "+212 537 83 52 89",
-   "lat": 34.0583443,
-   "lng": -6.811498,
+   "name": "Pharmacie Assounah",
+   "address": "Harhoura Harhoura Rabat",
+   "phone": "+212 537 76 59 95",
+   "lat": 34.0112734,
+   "lng": -6.8291119,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie de la Tour Hassan",
-   "address": "1, pl. de l' Unité Africaine Rabat Harhoura Harhoura Rabat",
-   "phone": "+212 537 72 02 50",
-   "lat": 34.0178836,
-   "lng": -6.8291889,
+   "name": "Pharmacie Al Yousr",
+   "address": "lot 24 ha sect 5 lot n° 100 massira 1 Temara Harhoura Harhoura Temara",
+   "phone": "+212 537 60 00 06",
+   "lat": 33.9567963,
+   "lng": -6.8676324,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie l'espoir",
-   "address": "hay al maghrib al arabi n°3465 massira 2 Témara Harhoura Harhoura Temara",
-   "phone": "+212 537 60 08 33",
-   "lat": 33.9215623,
-   "lng": -6.8898278,
+   "name": "Pharmacie Amwaj",
+   "address": "avenue des far n°1350 hay al manzeh derrière la feray cym Rabat Harhoura Harhoura Rabat",
+   "phone": "+212 537 79 02 20",
+   "lat": 33.9800045,
+   "lng": -6.8914727,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Hay Echabab",
-   "address": "Pharmacie Hay Echabab RABAT Harhoura Harhoura Rabat",
-   "phone": "+212 537 69 29 02",
-   "lat": 33.9957197,
-   "lng": -6.8657472,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie Al Masbah Al kabir",
-   "address": "avenue chbanat 9 rue ibn taimia en face de la cimetiere c.y.m - Rabat Harhoura Harhoura Rabat",
-   "phone": "+212 537 29 06 73",
-   "lat": 33.9869147,
-   "lng": -6.8875708,
+   "name": "Pharmacie Al Ighata",
+   "address": "1,imm 42 cité al mountazah hay el fath c.y.m - Rabat Harhoura Harhoura Rabat",
+   "phone": "+212 537 79 29 86",
+   "lat": 33.9668763,
+   "lng": -6.9059703,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   }
  ],
  "center": [
-  33.9729,
-  -6.8562
+  33.9626,
+  -6.8485
  ]
 }

@@ -7,17 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Route Goulmim",
-   "address": "bd bir Anzarane Rte Goulmim, Tiznit",
-   "phone": "+212528866778",
-   "lat": 29.69055,
-   "lng": -9.724533,
-   "shift": "nuit",
+   "name": "Pharmacie Fouk El Wad",
+   "address": "152 bd Sidi Abderrahmane, Tiznit",
+   "phone": "+212528601061",
+   "lat": 29.7028,
+   "lng": -9.72835,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Provinciale",
+   "address": "8 bd. Lalla Abla lot. Assaka 3, Tiznit",
+   "phone": "+212528600775",
+   "lat": 29.693483,
+   "lng": -9.724017,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  29.6906,
-  -9.7245
+  29.6981,
+  -9.7262
  ]
 }

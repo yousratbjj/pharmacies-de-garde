@@ -7,89 +7,62 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlAraf",
-   "address": "26 X rue El Fadl hay Chfaa, Salé",
-   "phone": "+212537808724",
-   "lat": 34.03664,
-   "lng": -6.797695,
+   "name": "Pharmacie Azzedine",
+   "address": "rte de Mehdia Bouchouk résid. Annajah 2 imm.17 n°1, Salé",
+   "phone": "+212537849195",
+   "lat": 34.087504,
+   "lng": -6.780839,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Hayat",
-   "address": "PHARMACIE LABORATOIRE, AL HAYAT, Av. De L'Atlas Al Kabir N°5 Imm. des enseignants",
-   "phone": "+212537808401",
-   "lat": 34.0428231,
-   "lng": -6.7909556,
+   "name": "Pharmacie Lazrak",
+   "address": "Secteur 11 Bloc 22 N°608 Pres de la REDAL deحي السلام قطاع 11 رقم 608",
+   "phone": "+212537809747",
+   "lat": 34.0465707,
+   "lng": -6.7806908,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Athènes",
-   "address": "Sala El Jadida, Salé",
-   "phone": "+212537531827",
-   "lat": 34.0035496,
-   "lng": -6.7433659,
+   "name": "Pharmacie Lyazid",
+   "address": "Bloc 1 N° 319 Hay Moulay Ismail",
+   "phone": "+212537808201",
+   "lat": 34.0285531,
+   "lng": -6.7828377,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Chellaline",
-   "address": "70 X rue Chellaline, Salé",
-   "phone": "+212537845872",
-   "lat": 34.039616,
-   "lng": -6.821116,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dar Al Bahr",
-   "address": "bd Al Mouhit - Autre ville imm 2 mag. n:c11 résid. dar Al Bahr bloc H, Salé",
-   "phone": "+212537888782",
-   "lat": 34.044889,
-   "lng": -6.814017,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Inaya",
-   "address": "610 bd Abou Bakr Essedik sect. C hay Errahma, Salé",
-   "phone": "+212537862787",
-   "lat": 34.063588,
-   "lng": -6.790214,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rif",
-   "address": "6 bd Abderrahim Bouabid - Autre ville lot Mimosa mag.1, Salé",
-   "phone": "+212537866063",
-   "lat": 34.05256,
-   "lng": -6.79847,
+   "name": "Pharmacie Mail Central",
+   "address": "Av Al wahda Imb A1 commerce N°1",
+   "phone": "+212537533327",
+   "lat": 33.9956835,
+   "lng": -6.7382401,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Rima",
-   "address": "Bd Boukraa n°64 Hay Cheikh Lamfadel",
-   "phone": "+212537866063",
-   "lat": 34.2520283,
-   "lng": -6.6273797,
-   "shift": "nuit",
+   "address": "64 X bd Boukraâ hay Cheikh M'fadel, Salé",
+   "phone": "+212537803125",
+   "lat": 34.05057,
+   "lng": -6.787331,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Serji",
-   "address": "101.Bis Av Allal Ben Abdellah Hay El Farah Sect 4",
-   "phone": "+212537831777",
-   "lat": 34.025147,
-   "lng": -6.7645028,
+   "name": "Pharmacie AlManara",
+   "address": "501 bd de la Base Aérienne hay inbiaât, Salé",
+   "phone": "+212537802963",
+   "lat": 34.053486,
+   "lng": -6.773362,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0623,
-  -6.772
+  34.0437,
+  -6.7739
  ]
 }

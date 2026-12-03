@@ -176,10 +176,19 @@
    "lng": -7.9950368,
    "shift": "nuit",
    "shift_label": "Pharmacies de nuit"
+  },
+  {
+   "name": "Pharmacie Atlas Targa",
+   "address": "Centre Commercial Carrefour TARGA Marrakech Loudaya Loudaya Marrakech",
+   "phone": "+212 524 39 28 39",
+   "lat": 31.634972,
+   "lng": -8.0095465,
+   "shift": "nuit",
+   "shift_label": "Pharmacies de nuit"
   }
  ],
  "center": [
-  31.6481,
-  -7.9912
+  31.6475,
+  -7.9922
  ]
 }

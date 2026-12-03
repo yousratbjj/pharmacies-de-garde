@@ -25,56 +25,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Attadamoun",
-   "address": "Hay Bensergao résid. Attadamoun 2 imm. Bicha mag. 22, Agadir",
-   "phone": "+212528320335",
-   "lat": 30.390221,
-   "lng": -9.547248,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Attawhid",
-   "address": "348 X hay Al Houda sect. E, Agadir",
-   "phone": "+212528320002",
-   "lat": 30.394917,
-   "lng": -9.5379,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Bachouch",
    "address": "445 Extention Dakhla, Agadir",
    "phone": "+212528238207",
    "lat": 30.405933,
    "lng": -9.560533,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bayane Al Houda",
-   "address": "Adresse : CF29+V7W, Agadir 80000",
-   "phone": "+212528326217",
-   "lat": 30.4023154,
-   "lng": -9.5320575,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Centrale",
-   "address": "101 bd Moukaouama, Agadir",
-   "phone": "+212528822101",
-   "lat": 30.412867,
-   "lng": -9.588717,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElHassania",
-   "address": "56 lotiss. Hassania Bloc B, Agadir",
-   "phone": "+212528205244",
-   "lat": 30.457328,
-   "lng": -9.660423,
    "shift": "jour",
    "shift_label": ""
   },
@@ -95,10 +50,37 @@
    "lng": -9.58025,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Paris",
+   "address": "rue Talaâ résid. Darna imm.6 q. Adrar, Agadir",
+   "phone": "+212528262720",
+   "lat": 30.387623,
+   "lng": -9.507548,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rady",
+   "address": "150 bd Ibn Khaldoun, Agadir",
+   "phone": "+212528283163",
+   "lat": 30.390787,
+   "lng": -9.573632,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Souk El Had",
+   "address": "13 X lotiss. Kasbah q.i, Agadir",
+   "phone": "+212528226584",
+   "lat": 30.41345,
+   "lng": -9.58175,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  30.4179,
-  -9.5756
+  30.4141,
+  -9.5691
  ]
 }

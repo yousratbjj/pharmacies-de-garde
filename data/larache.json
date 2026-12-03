@@ -7,17 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie de l'hôpital",
+   "address": "468 bd des far, Larache",
+   "phone": "+212539500306",
+   "lat": 35.186233,
+   "lng": -6.156033,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie des Cliniques",
-   "address": "Lotiss. Chaabane, Larache",
+   "address": "Lotiss. Chaabaneتجزئة شعبان 1",
    "phone": "+212539521122",
    "lat": 35.16487,
    "lng": -6.144708,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1649,
-  -6.1447
+  35.1756,
+  -6.1504
  ]
 }

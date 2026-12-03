@@ -104,10 +104,19 @@
    "lng": -8.010651,
    "shift": "nuit",
    "shift_label": "Pharmacies de nuit"
+  },
+  {
+   "name": "Pharmacie Hani",
+   "address": "Rue Souraya Lot. Saâdia Résidence El Amane à côté Clinique Chifa et école ESIAG en face école des Sœ Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 43 99 14",
+   "lat": 31.6362604,
+   "lng": -8.0069458,
+   "shift": "nuit",
+   "shift_label": "Pharmacies de nuit"
   }
  ],
  "center": [
-  31.6417,
-  -7.9778
+  31.6412,
+  -7.9802
  ]
 }

@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Hikma",
-   "address": "170 q. Bouitat, Mechraa Bel Ksiri",
-   "phone": "+212537906464",
-   "lat": 34.581474,
-   "lng": -5.943569,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Populaire",
-   "address": "av. Mohammed V, Mechraa Bel Ksiri",
-   "phone": "+212537905387",
-   "lat": 34.57541,
-   "lng": -5.955459,
-   "shift": "nuit",
+   "name": "Pharmacie Mechraa Bel Ksiri",
+   "address": "2 Avenue Mohammed V, Mechraa Bel Ksiri",
+   "phone": "+212537906086",
+   "lat": 34.575398,
+   "lng": -5.955381,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.5784,
-  -5.9495
+  34.5754,
+  -5.9554
  ]
 }

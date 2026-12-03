@@ -7,48 +7,30 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Mostaocef",
-   "address": "Pharmacie Al Mostaocef, n 74 , hay maghreb arabi. bloc d . rue sebta .massira 2رقم 74 حي المغرب العربي بلوك د زنقة سبتة المسيرة 2",
-   "phone": "+212537604971",
-   "lat": 33.9212571,
-   "lng": -6.8998724,
+   "name": "Pharmacie AlMaarifa -Ex Adrar",
+   "address": "240 bd. Mohammed V hay Masrour, Témara",
+   "phone": "+212537641237",
+   "lat": 33.915417,
+   "lng": -6.922367,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlYousr",
-   "address": "lotiss. 24 H sect. 5 lot n°100 Massira I, Témara",
-   "phone": "+212537600006",
-   "lat": 33.92631,
-   "lng": -6.902563,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Andaloussi",
-   "address": "62 bd Mohammed V, Témara",
-   "phone": "+212537642712",
-   "lat": 33.9169794,
-   "lng": -6.9201421,
+   "name": "Pharmacie des Cites",
+   "address": "Lotissement Warda",
+   "phone": "+212537560335",
+   "lat": 33.9371887,
+   "lng": -6.8933101,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Référence",
-   "address": "39 lotiss. Annasr n°334C imm GH 198, Témara",
-   "phone": "+212537616641",
-   "lat": 33.894643,
-   "lng": -6.932029,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Balsem",
-   "address": "lotiss. Ibn Khaldoun I ang. rue Oued Souss-Oued Amlil, El Harhoura",
-   "phone": "+212537744787",
-   "lat": 33.921791,
-   "lng": -6.957506,
-   "shift": "nuit",
+   "name": "Pharmacie Nassim Albahr",
+   "address": "Roches Blanches 2 lot 2 n°47, El Harhoura",
+   "phone": "+212537774699",
+   "lat": 33.927288,
+   "lng": -6.949803,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -57,12 +39,12 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9128,
-  -6.9246
+  33.919,
+  -6.9253
  ]
 }

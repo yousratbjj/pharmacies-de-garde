@@ -7,20 +7,20 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Essalam",
-   "address": "Pam 2 grp 105 n°50",
-   "phone": "+212537387810",
-   "lat": 34.2517102,
-   "lng": -6.5416214,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Fouarat",
    "address": "439 lotiss. El Menzeh sect. B",
    "phone": "+212537380032",
    "lat": 34.252844,
    "lng": -6.52169,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Iskan Chaabi",
+   "address": "Lotissement Dar Salama, Bloc H n 32, Magasin 14000, Kénitra",
+   "phone": "+212537371583",
+   "lat": 34.2731122,
+   "lng": -6.5956443,
    "shift": "jour",
    "shift_label": ""
   },
@@ -30,30 +30,39 @@
    "phone": "+212537364505",
    "lat": 34.2426789,
    "lng": -6.6110295,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Ammour",
-   "address": "hay Al Amal extenssion ouled arfa, Kénitra",
+   "address": "Hay Al Amal Extension, Ouled Arfaحي الامل إمتداد أولاد عرفة",
    "phone": "+212534259002",
-   "lat": 34.245184,
-   "lng": -6.539582,
-   "shift": "nuit",
+   "lat": 34.2452136,
+   "lng": -6.5395468,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Iskan Chaabi",
-   "address": "lotiss. Dar Salama bloc H n°32 mag 14000, Kénitra",
-   "phone": "+212537371583",
-   "lat": 34.273112,
-   "lng": -6.595644,
-   "shift": "nuit",
+   "name": "Pharmacie Ilyas Assam",
+   "address": "2 rte de Tanger - Autre ville résid. City Malak bloc 6, Kénitra",
+   "phone": "+212537307657",
+   "lat": 34.28151,
+   "lng": -6.53636,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie l'Avenir",
+   "address": "hay Ouled Oujih lot 29 sect. C, Kénitra",
+   "phone": "+212537352472",
+   "lat": 34.256157,
+   "lng": -6.625465,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2531,
-  -6.5619
+  34.2586,
+  -6.5716
  ]
 }

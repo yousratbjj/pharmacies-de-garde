@@ -7,62 +7,62 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ait Skattou صيدلية ايت سقاطو",
-   "address": "AIT SKATTO HAY SAADA",
-   "phone": "+212535748673",
-   "lat": 34.026283,
-   "lng": -5.001083,
+   "name": "Pharmacie Agadir",
+   "address": "hay Essalam Ain Kaddous lot.2 n°9, Fès",
+   "phone": "+212535646070",
+   "lat": 34.062669,
+   "lng": -5.015125,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bvd Mohamed VI",
-   "address": "70 lotiss. Mohammedia, Fès",
-   "phone": "+212535604135",
-   "lat": 34.021805,
-   "lng": -5.026441,
+   "name": "Pharmacie Echadli",
+   "address": "lotiss. Anbra S3 45 fin rte Ain Smen, Fès",
+   "phone": "+212535964899",
+   "lat": 34.007717,
+   "lng": -5.03235,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lilas - Hasnaoui",
-   "address": "lotiss. Moulay Driss 1 1 imm. 51 Oued Fés, Fès",
-   "phone": "+212535702509",
-   "lat": 34.052767,
-   "lng": -5.042003,
+   "name": "Pharmacie Ibn Baytar",
+   "address": "4 rue Senhaja Jnane suissi, Fès",
+   "phone": "+212535669035",
+   "lat": 34.067717,
+   "lng": -4.963361,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Manabie Ain Chkef",
-   "address": "lotiss. Jinane 2 Ain Chkef, Fès",
-   "phone": "+212676761179",
-   "lat": 33.950088,
-   "lng": -5.035514,
+   "name": "Pharmacie Jerondi",
+   "address": "Jenane Fes Ain Chkef, Fès",
+   "phone": "+212535691638",
+   "lat": 33.988472,
+   "lng": -4.985346,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nasma",
-   "address": "211 lotiss. Nasma hay Tahryeine, Fès",
-   "phone": "+212653607202",
-   "lat": 34.045195,
-   "lng": -4.954347,
+   "name": "Pharmacie Mont Fleuri",
+   "address": "103 bd Karama Mont Fleuri 1-rte de Sefrou, Fès",
+   "phone": "+212535644006",
+   "lat": 34.015333,
+   "lng": -4.986083,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nour Al Houda",
-   "address": "146 bd Al Israe hay Al Amal rte de Sefrou, Fès",
-   "phone": "+212535617152",
-   "lat": 34.012674,
-   "lng": -4.965673,
+   "name": "Pharmacie Rachidia 3",
+   "address": "Pharmacie Rachidia 3, n°33 hay errachidia 3 rte ain chkef",
+   "phone": "+212535644918",
+   "lat": 34.01246,
+   "lng": -5.01433,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0181,
-  -5.0042
+  34.0257,
+  -4.9994
  ]
 }

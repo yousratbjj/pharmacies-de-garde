@@ -7,12 +7,12 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chifae",
-   "address": "27 rue d'Ifni hay ElAmal, Tiflet",
-   "phone": "+212537514834",
-   "lat": 33.89235,
-   "lng": -6.31028,
-   "shift": "nuit",
+   "name": "Pharmacie du centre",
+   "address": "Rue Ben Smim, Tiflet",
+   "phone": "+212537512359",
+   "lat": 33.8931,
+   "lng": -6.30854,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -26,7 +26,7 @@
   }
  ],
  "center": [
-  33.8905,
-  -6.3136
+  33.8909,
+  -6.3127
  ]
 }

@@ -7,12 +7,21 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bab Rha",
-   "address": "57, bab Rha , Berrima",
-   "phone": "+212535554453",
-   "lat": 33.891692,
-   "lng": -5.56845,
-   "shift": "nuit",
+   "name": "Pharmacie Abderrahmane Ben Zaidane",
+   "address": "1149, Douar Jdid , Sidi Baba",
+   "phone": "+212535531638",
+   "lat": 33.9075,
+   "lng": -5.575317,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chbicheb",
+   "address": "Pharmacie Chbicheb, lotiss. zitouna - autre ville km 6",
+   "phone": "+212535511904",
+   "lat": 33.853781,
+   "lng": -5.5132114,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -25,11 +34,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hôpital Militaire",
-   "address": "233 hay Al Bassatine Alem 6, Meknès",
-   "phone": "+212535501219",
-   "lat": 33.889158,
-   "lng": -5.513856,
+   "name": "Pharmacie Layane",
+   "address": "Meknès",
+   "phone": "+212535400653",
+   "lat": 33.8540675,
+   "lng": -5.547342,
    "shift": "jour",
    "shift_label": ""
   },
@@ -43,62 +52,53 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Roche Rouge",
-   "address": "18 bd Al Madarisse - Autre ville hay Al Nasr, Meknès",
-   "phone": "+212535410242",
-   "lat": 33.9147942,
-   "lng": -5.4785162,
+   "name": "Pharmacie Touhama",
+   "address": "Meknès",
+   "phone": "+212535466815",
+   "lat": 33.852239,
+   "lng": -5.555987,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Saada",
-   "address": "78, Bd Abdelkrim Khattabi - Sbata 50000",
-   "phone": "+212535537717",
-   "lat": 33.881783,
-   "lng": -5.568183,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bahajji",
-   "address": "655 Bis, hay Riad, Toulal655 مكرر رياض التولال",
-   "phone": "+212535460194",
-   "lat": 33.8903573,
-   "lng": -5.5948114,
+   "name": "Pharmacie Ain Chebbik",
+   "address": "542 rue Sakia El Hamra Ain Chebbik, Meknès",
+   "phone": "+212535521559",
+   "lat": 33.907583,
+   "lng": -5.538795,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Dar Achifae",
-   "address": "1104 Lot. El Bassatine 7 Tranche 21104 تجزئة البساتين 7 شطر 2 - مكناس -",
-   "phone": "+212535502697",
-   "lat": 33.8831181,
-   "lng": -5.5029383,
+   "name": "Pharmacie AlMajd",
+   "address": "228 hay Ouislane lot AlYassmine 2, Meknès",
+   "phone": "+212535549469",
+   "lat": 33.91709,
+   "lng": -5.492845,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Gustave Eiffel",
-   "address": "Immeuble N°550, Rez de chaussee, Tranche B, Manazil Kawtar",
-   "phone": "+212538985758",
-   "lat": 33.8489607,
-   "lng": -5.5931203,
+   "name": "Pharmacie Al Mouna",
+   "address": "hay Al Bassatine - Autre ville, Meknès",
+   "phone": "+212535500570",
+   "lat": 33.889881,
+   "lng": -5.516579,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hassan Premier",
-   "address": "bd Hassan 1er résid. 20 Août, Meknès",
-   "phone": "+212535401332",
-   "lat": 33.9003938,
-   "lng": -5.534788,
+   "name": "Pharmacie Azzahra",
+   "address": "5 hay Toulal - Autre ville av. n°1, Meknès",
+   "phone": "+212535558399",
+   "lat": 33.886337,
+   "lng": -5.592579,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8862,
-  -5.5451
+  33.883,
+  -5.5429
  ]
 }

@@ -7,17 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlKhawarizmi",
-   "address": "Nouveau Quartier rue 20 n°2, Sidi Kacem",
+   "name": "Pharmacie Alkhawarizmi",
+   "address": "Nouveau Quartier rue 20 n°2",
    "phone": "+212690875123",
-   "lat": 34.22318,
-   "lng": -5.704959,
+   "lat": 34.2231728,
+   "lng": -5.7048787,
    "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chams",
+   "address": "hay El Yassmine bloc B n°312, Sidi Kacem",
+   "phone": "+212537591919",
+   "lat": 34.227516,
+   "lng": -5.727896,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2232,
-  -5.705
+  34.2253,
+  -5.7164
  ]
 }

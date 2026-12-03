@@ -10,14 +10,14 @@
    "name": "Pharmacie Abdelkerim El Khattabi",
    "address": "61 av Bir Anzarane, Al Hoceima",
    "phone": "+212539982270",
-   "lat": 35.244433,
-   "lng": -3.918783,
-   "shift": "nuit",
+   "lat": 35.2442648,
+   "lng": -3.9354457,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2444,
-  -3.9188
+  35.2443,
+  -3.9354
  ]
 }

@@ -8,16 +8,34 @@
  "pharmacies": [
   {
    "name": "Pharmacie Chifae",
-   "address": "134 av. Mohammed V v.n, Taza",
+   "address": "134 av. Mohammed V v.n",
    "phone": "+212535281943",
    "lat": 34.226117,
    "lng": -4.005717,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Douar Ayad",
+   "address": "hay Ennahda bloc B n°17, Taza",
+   "phone": "+212535674595",
+   "lat": 34.227494,
+   "lng": -4.023118,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Nouvelle Gare",
+   "address": "361 Rte d'Oujda lot Massoudi Amine Sakane, Taza",
+   "phone": "+212535211079",
+   "lat": 34.225841,
+   "lng": -3.975188,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2261,
-  -4.0057
+  34.2265,
+  -4.0013
  ]
 }

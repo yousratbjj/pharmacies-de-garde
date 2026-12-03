@@ -7,20 +7,20 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Iksir",
-   "address": "25 rue El Hanaa - Autre ville q. Dakhla, Youssoufia",
-   "phone": "+212524646350",
-   "lat": 32.23386,
-   "lng": -8.5415,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Ahmar",
    "address": "24 Rue Oued Eddahab, Youssoufia",
    "phone": "+212524649112",
    "lat": 32.243183,
    "lng": -8.536683,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Iksir",
+   "address": "25 rue El Hanaa - Autre ville q. Dakhla, Youssoufia",
+   "phone": "+212524646350",
+   "lat": 32.23386,
+   "lng": -8.5415,
    "shift": "24h",
    "shift_label": ""
   },

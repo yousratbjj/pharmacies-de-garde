@@ -7,53 +7,53 @@
  "kind": "directory",
  "pharmacies": [
   {
-   "name": "Pharmacie Bassatine El Menzeh",
-   "address": "N°6, bloc 10, Bassatine El Menzeh - El Menzeh Harhoura Harhoura Rabat",
-   "phone": "+212 537 01 19 66",
-   "lat": 33.8571711,
-   "lng": -6.8536304,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Nasma",
+   "address": "n°211. lotissement nasma 1. hay tahryeine. sehb al ward Fes Ain Cheggag Fes",
+   "phone": "+212 653 60 72 02",
+   "lat": 33.9958361,
+   "lng": -4.9956438,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie de la Tour Hassan",
-   "address": "1, pl. de l' Unité Africaine Rabat Harhoura Harhoura Rabat",
-   "phone": "+212 537 72 02 50",
-   "lat": 34.0178836,
-   "lng": -6.8291889,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Manabie Ain Chkef",
+   "address": "lotiss. Jinane 2 Ain Chkef Fès - Maroc Fes",
+   "phone": "+212 676 76 11 79",
+   "lat": 33.9940014,
+   "lng": -5.0059592,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie Shems",
-   "address": "avenue zarbia, n°4 hssain - Sale Sale",
-   "phone": "+212 537 83 52 89",
-   "lat": 34.0583443,
-   "lng": -6.811498,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Nour ElHouda",
+   "address": "146 bd Al Israe hay Al Amal rte de Sefrou Fès Ville Nouvelle ville nouvelle Fes",
+   "phone": "+212 535 61 71 52",
+   "lat": 34.0126313,
+   "lng": -4.9656111,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie l'espoir",
-   "address": "hay al maghrib al arabi n°3465 massira 2 Témara Harhoura Harhoura Temara",
-   "phone": "+212 537 60 08 33",
-   "lat": 33.9215623,
-   "lng": -6.8898278,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Ait Skatto",
+   "address": "29, rue soulaimane el mouahidi , hay ait skatto. près du café bronto FES Ville Nouvelle ville nouvelle Fes",
+   "phone": "+212 535 74 86 73",
+   "lat": 34.02628333333,
+   "lng": -5.001083333333,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie Hay Echabab",
-   "address": "Pharmacie Hay Echabab RABAT Harhoura Harhoura Rabat",
-   "phone": "+212 537 69 29 02",
-   "lat": 33.9957197,
-   "lng": -6.8657472,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Avenue Mohamed Vi",
+   "address": "70 lot. el mhamdia, la route menant au quartier lalla soukaina Fes Ville Nouvelle ville nouvelle Fes",
+   "phone": "+212 535 60 41 35",
+   "lat": 34.0310185,
+   "lng": -5.029735,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   }
  ],
  "center": [
-  33.9701,
-  -6.85
+  34.012,
+  -4.9996
  ]
 }

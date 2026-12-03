@@ -7,17 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Al Qods",
+   "address": "83 bd Mly Abdellah hay Al Massira, Taourirt",
+   "phone": "+212536694510",
+   "lat": 34.409133,
+   "lng": -2.8935,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Taourirt",
-   "address": "578 rue Smara hay Jdid, Taourirt",
+   "address": "578 rue Smara hay Jdid",
    "phone": "+212536698018",
    "lat": 34.4104,
    "lng": -2.892183,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4104,
-  -2.8922
+  34.4098,
+  -2.8928
  ]
 }

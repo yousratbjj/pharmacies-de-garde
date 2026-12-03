@@ -7,26 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Haoumat Issaoua",
-   "address": "84 av. Otman Ibn Affan, Tétouan",
-   "phone": "+212539713355",
-   "lat": 35.5779,
-   "lng": -5.37715,
-   "shift": "nuit",
+   "name": "Pharmacie Laamrani",
+   "address": "bd Slimane Ben Mahran rte Tanger, Tétouan",
+   "phone": "+212539969058",
+   "lat": 35.562134,
+   "lng": -5.54641,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Rochd",
-   "address": "66 av. Abderrahim Bouabid lotiss. Wilaya, Tétouan",
-   "phone": "+212539991026",
-   "lat": 35.579033,
-   "lng": -5.455333,
-   "shift": "nuit",
+   "name": "Pharmacie Ziana",
+   "address": "254 rue Mohamed Ameziane, Tétouan",
+   "phone": "+212539990190",
+   "lat": 35.57545,
+   "lng": -5.3633,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.5785,
-  -5.4162
+  35.5688,
+  -5.4549
  ]
 }

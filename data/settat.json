@@ -7,53 +7,62 @@
  "kind": "directory",
  "pharmacies": [
   {
-   "name": "Pharmacie Ryad Ahl Alwifaq",
-   "address": "Lot 38 rue elwifak, Deroua Berrechid Berrechid Settat",
-   "phone": "+212 522 51 40 83",
-   "lat": 33.3652807,
-   "lng": -7.5325664,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Dyour Marjane",
+   "address": "à 200m de Marjane (Rte Casa) Imm. Dyour Marjane, derrière les Magasins Mr. Bricolage et Kitea Geant Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 05 54 63",
+   "lat": 31.671768,
+   "lng": -8.010651,
+   "shift": "nuit",
+   "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie des Familles",
-   "address": "229, bd Abdellah Echafchaouni , bloc \"F\", hay Hassani Berrechid Berrechid Settat",
-   "phone": "+212 522 32 58 23",
-   "lat": 33.27426,
-   "lng": -7.571736,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie La Gare Routiere",
+   "address": "27, Op. Bab Al Borj Azzouzia (Route Afaq et Agadir, à 250m de Mosquée Tribich) Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 35 66 93",
+   "lat": 31.6841669,
+   "lng": -8.075929,
+   "shift": "nuit",
+   "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie Principale",
-   "address": "bd 2 mars , hay Al Houda, derb Tahri Berrechid Ben Ahmed Ben Ahmed Settat",
-   "phone": "+212 522 32 78 38",
-   "lat": 33.2720963,
-   "lng": -7.589379,
-   "shift": "24h",
-   "shift_label": "Pharmacies 24h/24"
+   "name": "Pharmacie Wilayat Al Amne",
+   "address": "N°4 et 5, Complexe commercial Saqar à côté de la préfecture de police et du centre de la visite technique e Marrakech Kettara Kettara Marrakech",
+   "phone": "+212 524 30 03 05",
+   "lat": 31.661263,
+   "lng": -7.996109,
+   "shift": "nuit",
+   "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie AlWahda",
-   "address": "257, bd Brahim Roudani , lotiss. Al Wahda Berrechid Berrechid Settat",
-   "phone": "+212 522 32 40 76",
-   "lat": 33.2636266,
-   "lng": -7.5735265,
-   "shift": "24h",
-   "shift_label": "Pharmacies 24h/24"
+   "name": "Pharmacie Tichka",
+   "address": "183, Bd. Berrada, en face du 9ème Arrondissement de Police et centre Koutoubia à 300m de Souk Boularbah MARRAKECH Kettara Kettara Marrakech",
+   "phone": "+212 524 40 42 63",
+   "lat": 31.6610938,
+   "lng": -8.0158579,
+   "shift": "nuit",
+   "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie El Fath",
-   "address": "460, bd Rahal El Meskini Berrechid Berrechid Settat",
-   "phone": "+212 522 33 71 15",
-   "lat": 33.270499147191,
-   "lng": -7.5719126504654,
-   "shift": "24h",
-   "shift_label": "Pharmacies 24h/24"
+   "name": "Pharmacie Cadi Ayyad",
+   "address": "253, Sidi Abbad en face de la Pâtisserie Ayman MARRAKECH Kettara Kettara Marrakech",
+   "phone": "+212 524 30 67 19",
+   "lat": 31.657194,
+   "lng": -8.016173,
+   "shift": "nuit",
+   "shift_label": "Pharmacies de nuit"
+  },
+  {
+   "name": "Pharmacie Salle Couverte",
+   "address": "185, Hay Mohammadi, Unité 2 Daoudiate à côté du Cinéma Al Massira et la Salle Couverte MARRAKECH Kettara Kettara Marrakech",
+   "phone": "+212 524 31 17 23",
+   "lat": 31.6477231,
+   "lng": -7.9946998,
+   "shift": "nuit",
+   "shift_label": "Pharmacies de nuit"
   }
  ],
  "center": [
-  33.2892,
-  -7.5678
+  31.6639,
+  -8.0182
  ]
 }
