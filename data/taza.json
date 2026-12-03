@@ -1,7 +1,7 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212535281943",
    "lat": 34.226117,
    "lng": -4.005717,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

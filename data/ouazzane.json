@@ -1,7 +1,7 @@
 {
  "city": "ouazzane",
  "label": "Ouezzane",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouazzane",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212537507778",
    "lat": 34.798317,
    "lng": -5.572517,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

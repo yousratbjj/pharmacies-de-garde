@@ -1,11 +1,38 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie ElMsalla",
+   "address": "Hay Aït Kourchi rue 1 n°54 Ouled Ayad, Beni Mellal",
+   "phone": "+212523422709",
+   "lat": 32.3296445,
+   "lng": -6.378777,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ennajat",
+   "address": "av. Laayoune n°151 bloc 15 hay El Houda, Beni Mellal",
+   "phone": "+212523485982",
+   "lat": 32.3409167,
+   "lng": -6.3485,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Rochd",
+   "address": "hay ElFath n°65حي الفتح رقم 65",
+   "phone": "+212523483663",
+   "lat": 32.3441167,
+   "lng": -6.36055,
+   "shift": "24h",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Pasteur",
    "address": "238 bd Mohammed V, Beni Mellal",
@@ -21,7 +48,7 @@
    "phone": "+212523488875",
    "lat": 32.350999,
    "lng": -6.359352,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +57,7 @@
    "phone": "+212523484447",
    "lat": 32.320324,
    "lng": -6.357075,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,12 +66,12 @@
    "phone": "+212523429997",
    "lat": 32.33025,
    "lng": -6.363717,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.3346,
-  -6.3583
+  32.3362,
+  -6.3601
  ]
 }

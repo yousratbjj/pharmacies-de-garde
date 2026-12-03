@@ -1,7 +1,7 @@
 {
  "city": "khemisset",
  "label": "Khémisset",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khemisset",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212537553355",
    "lat": 33.823517,
    "lng": -6.09003,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

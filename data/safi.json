@@ -1,7 +1,7 @@
 {
  "city": "safi",
  "label": "Safi",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/safi",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212524668353",
    "lat": 32.318154,
    "lng": -9.233513,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212524621010",
    "lat": 32.280254,
    "lng": -9.23999,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,48 +30,12 @@
    "phone": "+212524650221",
    "lat": 32.265397,
    "lng": -9.249373,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Massira",
-   "address": "42 lotis. Massira, Safi",
-   "phone": "+212524627224",
-   "lat": 32.31279,
-   "lng": -9.21254,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bensassi",
-   "address": "56 rte dar Caid rue 16, Safi",
-   "phone": "+212524625635",
-   "lat": 32.27472,
-   "lng": -9.231516,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lafraidi",
-   "address": "330 Lot. Sidi Abdelkerim, Safi",
-   "phone": "+212524668073",
-   "lat": 32.320883,
-   "lng": -9.2289,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Populaire",
-   "address": "quartier ElQors, Safi",
-   "phone": "+212524652584",
-   "lat": 32.274289,
-   "lng": -9.245422,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2924,
-  -9.2345
+  32.2879,
+  -9.241
  ]
 }

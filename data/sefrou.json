@@ -1,23 +1,32 @@
 {
  "city": "sefrou",
  "label": "Sefrou",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sefrou",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Zghari",
-   "address": "12 x bd Hassan II lot Karim hay Ennasr",
-   "phone": "+212659797970",
-   "lat": 33.8243181,
-   "lng": -4.8247475,
-   "shift": "",
+   "name": "Pharmacie Mhirez",
+   "address": "lotiss. Essalam n°32 Mhirez, Séfrou",
+   "phone": "+212535682650",
+   "lat": 33.829498,
+   "lng": -4.836013,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Slaoui Al Jadida",
+   "address": "530 av Yacoub El Mansour, Séfrou",
+   "phone": "+212535969200",
+   "lat": 33.830133,
+   "lng": -4.831583,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8243,
-  -4.8247
+  33.8298,
+  -4.8338
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212535554453",
    "lat": 33.891692,
    "lng": -5.56845,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -25,11 +25,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Layane",
-   "address": "Meknès",
-   "phone": "+212535400653",
-   "lat": 33.907563,
-   "lng": -5.523089,
+   "name": "Pharmacie Hôpital Militaire",
+   "address": "233 hay Al Bassatine Alem 6, Meknès",
+   "phone": "+212535501219",
+   "lat": 33.889158,
+   "lng": -5.513856,
    "shift": "jour",
    "shift_label": ""
   },
@@ -43,35 +43,62 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Roche Rouge",
+   "address": "18 bd Al Madarisse - Autre ville hay Al Nasr, Meknès",
+   "phone": "+212535410242",
+   "lat": 33.9147942,
+   "lng": -5.4785162,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Saada",
    "address": "78, Bd Abdelkrim Khattabi - Sbata 50000",
    "phone": "+212535537717",
    "lat": 33.881783,
    "lng": -5.568183,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bahajji",
+   "address": "655 Bis, hay Riad, Toulal655 مكرر رياض التولال",
+   "phone": "+212535460194",
+   "lat": 33.8903573,
+   "lng": -5.5948114,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie 15 Mars",
-   "address": "23 lotiss. Al Bassatine - Autre ville Fathallah 3 Wislame, Meknès",
-   "phone": "+212535506000",
-   "lat": 33.884792,
-   "lng": -5.494247,
+   "name": "Pharmacie Dar Achifae",
+   "address": "1104 Lot. El Bassatine 7 Tranche 21104 تجزئة البساتين 7 شطر 2 - مكناس -",
+   "phone": "+212535502697",
+   "lat": 33.8831181,
+   "lng": -5.5029383,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Asmae",
-   "address": "Agdal , n°1029",
-   "phone": "+212535558686",
-   "lat": 33.8781199,
-   "lng": -5.5444711,
+   "name": "Pharmacie Gustave Eiffel",
+   "address": "Immeuble N°550, Rez de chaussee, Tranche B, Manazil Kawtar",
+   "phone": "+212538985758",
+   "lat": 33.8489607,
+   "lng": -5.5931203,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hassan Premier",
+   "address": "bd Hassan 1er résid. 20 Août, Meknès",
+   "phone": "+212535401332",
+   "lat": 33.9003938,
+   "lng": -5.534788,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8865,
-  -5.5421
+  33.8862,
+  -5.5451
  ]
 }

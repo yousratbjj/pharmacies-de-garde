@@ -1,7 +1,7 @@
 {
  "city": "souk-el-arba-du-gharb",
  "label": "Souk El Arba du Gharb",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/souk-el-arba-du-gharb",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212537902751",
    "lat": 34.683955,
    "lng": -5.988784,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212808521003",
    "lat": 34.674015,
    "lng": -5.994587,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   }
  ],

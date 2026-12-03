@@ -1,41 +1,32 @@
 {
  "city": "khouribga",
  "label": "Khouribga",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khouribga",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibn Yassine",
-   "address": "362 hay ElHana, Khouribga",
-   "phone": "+212523491087",
-   "lat": 32.870474,
-   "lng": -6.916742,
-   "shift": "jour",
+   "name": "Pharmacie Baghdad",
+   "address": "556 rue Baghdad, Khouribga",
+   "phone": "+212523491676",
+   "lat": 32.880823,
+   "lng": -6.923396,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Pasteur",
-   "address": "lotiss. El Aidi n° 32, Khouribga",
-   "phone": "+212523564785",
-   "lat": 32.89981,
-   "lng": -6.915577,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Tariq",
-   "address": "305 bd Abderrahim Bouabid q. AlAmal, Khouribga",
-   "phone": "+212523560323",
-   "lat": 32.882833,
-   "lng": -6.931331,
-   "shift": "jour",
+   "name": "Pharmacie Romouz Khair",
+   "address": "46 lotiss. Romouz Khair, Khouribga",
+   "phone": "+212523585909",
+   "lat": 32.884782,
+   "lng": -6.919941,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.8844,
-  -6.9212
+  32.8828,
+  -6.9217
  ]
 }

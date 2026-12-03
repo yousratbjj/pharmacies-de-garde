@@ -1,7 +1,7 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
@@ -12,12 +12,12 @@
    "phone": "+212537387810",
    "lat": 34.2517102,
    "lng": -6.5416214,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Fouarat",
-   "address": "Lot Haj Mansour",
+   "address": "439 lotiss. El Menzeh sect. B",
    "phone": "+212537380032",
    "lat": 34.252844,
    "lng": -6.52169,
@@ -26,7 +26,7 @@
   },
   {
    "name": "Pharmacie Sidi Al Boukhari",
-   "address": "hay Al Maghrib Al Arabi bloc C Lot. 66, Kénitra",
+   "address": "hay al maghrib al arabi, bloc c, lot. 66تجزئة المغرب العربي، بلوك س، رقم 66.",
    "phone": "+212537364505",
    "lat": 34.2426789,
    "lng": -6.6110295,
@@ -39,7 +39,7 @@
    "phone": "+212534259002",
    "lat": 34.245184,
    "lng": -6.539582,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212537371583",
    "lat": 34.273112,
    "lng": -6.595644,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

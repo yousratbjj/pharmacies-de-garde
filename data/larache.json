@@ -1,7 +1,7 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212539521122",
    "lat": 35.16487,
    "lng": -6.144708,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

@@ -1,7 +1,7 @@
 {
  "city": "zeghanghane",
  "label": "Zeghanghane",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/zeghanghane",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212536351717",
    "lat": 35.153767,
    "lng": -2.959283,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

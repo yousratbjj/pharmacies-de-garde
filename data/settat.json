@@ -1,20 +1,11 @@
 {
  "city": "settat",
  "label": "Settat",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "med.ma",
  "source_url": "https://www.med.ma/pharmacy/day-time/settat",
  "kind": "directory",
  "pharmacies": [
-  {
-   "name": "Pharmacie des Familles",
-   "address": "229, bd Abdellah Echafchaouni , bloc \"F\", hay Hassani Berrechid Berrechid Settat",
-   "phone": "+212 522 32 58 23",
-   "lat": 33.27426,
-   "lng": -7.571736,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
   {
    "name": "Pharmacie Ryad Ahl Alwifaq",
    "address": "Lot 38 rue elwifak, Deroua Berrechid Berrechid Settat",
@@ -25,11 +16,20 @@
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie El Fath",
-   "address": "460, bd Rahal El Meskini Berrechid Berrechid Settat",
-   "phone": "+212 522 33 71 15",
-   "lat": 33.270499147191,
-   "lng": -7.5719126504654,
+   "name": "Pharmacie des Familles",
+   "address": "229, bd Abdellah Echafchaouni , bloc \"F\", hay Hassani Berrechid Berrechid Settat",
+   "phone": "+212 522 32 58 23",
+   "lat": 33.27426,
+   "lng": -7.571736,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Principale",
+   "address": "bd 2 mars , hay Al Houda, derb Tahri Berrechid Ben Ahmed Ben Ahmed Settat",
+   "phone": "+212 522 32 78 38",
+   "lat": 33.2720963,
+   "lng": -7.589379,
    "shift": "24h",
    "shift_label": "Pharmacies 24h/24"
   },
@@ -43,11 +43,11 @@
    "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie Principale",
-   "address": "bd 2 mars , hay Al Houda, derb Tahri Berrechid Ben Ahmed Ben Ahmed Settat",
-   "phone": "+212 522 32 78 38",
-   "lat": 33.2720963,
-   "lng": -7.589379,
+   "name": "Pharmacie El Fath",
+   "address": "460, bd Rahal El Meskini Berrechid Berrechid Settat",
+   "phone": "+212 522 33 71 15",
+   "lat": 33.270499147191,
+   "lng": -7.5719126504654,
    "shift": "24h",
    "shift_label": "Pharmacies 24h/24"
   }

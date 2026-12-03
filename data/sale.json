@@ -1,7 +1,7 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
@@ -12,6 +12,15 @@
    "phone": "+212537808724",
    "lat": 34.03664,
    "lng": -6.797695,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Hayat",
+   "address": "PHARMACIE LABORATOIRE, AL HAYAT, Av. De L'Atlas Al Kabir N°5 Imm. des enseignants",
+   "phone": "+212537808401",
+   "lat": 34.0428231,
+   "lng": -6.7909556,
    "shift": "jour",
    "shift_label": ""
   },
@@ -30,15 +39,15 @@
    "phone": "+212537845872",
    "lat": 34.039616,
    "lng": -6.821116,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Dar Al Bahr",
    "address": "bd Al Mouhit - Autre ville imm 2 mag. n:c11 résid. dar Al Bahr bloc H, Salé",
    "phone": "+212537888782",
-   "lat": 34.087056,
-   "lng": -6.785639,
+   "lat": 34.044889,
+   "lng": -6.814017,
    "shift": "jour",
    "shift_label": ""
   },
@@ -66,12 +75,21 @@
    "phone": "+212537866063",
    "lat": 34.2520283,
    "lng": -6.6273797,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Serji",
+   "address": "101.Bis Av Allal Ben Abdellah Hay El Farah Sect 4",
+   "phone": "+212537831777",
+   "lat": 34.025147,
+   "lng": -6.7645028,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0764,
-  -6.7663
+  34.0623,
+  -6.772
  ]
 }

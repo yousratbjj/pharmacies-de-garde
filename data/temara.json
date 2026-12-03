@@ -1,7 +1,7 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212537604971",
    "lat": 33.9212571,
    "lng": -6.8998724,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537600006",
    "lat": 33.92631,
    "lng": -6.902563,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,15 +30,6 @@
    "phone": "+212537642712",
    "lat": 33.9169794,
    "lng": -6.9201421,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Cites",
-   "address": "Lotissement Warda",
-   "phone": "+212537560335",
-   "lat": 33.9371887,
-   "lng": -6.8933101,
    "shift": "jour",
    "shift_label": ""
   },
@@ -48,7 +39,7 @@
    "phone": "+212537616641",
    "lat": 33.894643,
    "lng": -6.932029,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +48,7 @@
    "phone": "+212537744787",
    "lat": 33.921791,
    "lng": -6.957506,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,12 +57,12 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9163,
-  -6.9201
+  33.9128,
+  -6.9246
  ]
 }
