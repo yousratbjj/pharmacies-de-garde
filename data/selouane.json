@@ -1,32 +1,32 @@
 {
  "city": "selouane",
  "label": "Selouane",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/selouane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Centrale la Perle",
-   "address": "2 Rte Nationale Al Omrane, Selouane",
-   "phone": "+212520715613",
-   "lat": 35.05945,
-   "lng": -2.91283,
-   "shift": "nuit",
+   "name": "Pharmacie Boulevard 30",
+   "address": "Boulevard 30 quartier Al Omrane, Selouane",
+   "phone": "+212538799914",
+   "lat": 35.07284,
+   "lng": -2.941719,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Taourirt Bousatta",
-   "address": "Taourirt Bousatta, Selouane",
-   "phone": "+212536609735",
-   "lat": 35.088742,
-   "lng": -2.939189,
-   "shift": "nuit",
+   "name": "Pharmacie Manco",
+   "address": "bd Mohammed V, Selouane",
+   "phone": "+212611162101",
+   "lat": 35.07494,
+   "lng": -2.939456,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0741,
-  -2.926
+  35.0739,
+  -2.9406
  ]
 }
