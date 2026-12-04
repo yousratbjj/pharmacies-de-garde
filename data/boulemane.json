@@ -1,59 +1,104 @@
 {
  "city": "boulemane",
  "label": "Boulemane",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "med.ma",
  "source_url": "https://www.med.ma/pharmacy/day-time/boulemane",
  "kind": "directory",
  "pharmacies": [
   {
-   "name": "Pharmacie Nasma",
-   "address": "n°211. lotissement nasma 1. hay tahryeine. sehb al ward Fes Ain Cheggag Fes",
-   "phone": "+212 653 60 72 02",
-   "lat": 33.9958361,
-   "lng": -4.9956438,
+   "name": "Pharmacie Charifi",
+   "address": "av ElIdrissi rue 227 n°97 Habouna Séfrou Bhalil Bhalil Sefrou",
+   "phone": "+212 535 66 06 89",
+   "lat": 33.8305244,
+   "lng": -4.8353154,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Route de Fès",
+   "address": "route de Fès Séfrou - Maroc Bhalil Bhalil Sefrou",
+   "phone": "+212 535 96 95 38",
+   "lat": 33.832746,
+   "lng": -4.838782,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Slaoui Al Jadida",
+   "address": "530 av Yacoub El Mansour SEFROU Ahermoumou Sefrou",
+   "phone": "+212 535 96 92 00",
+   "lat": 33.833714,
+   "lng": -4.835973,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Route de Boulmane",
+   "address": "72, lotiss. Moulay Ismail Sefrou Bhalil Bhalil Sefrou",
+   "phone": "+212 611 26 28 05",
+   "lat": 33.8305244,
+   "lng": -4.8353154,
+   "shift": "nuit",
+   "shift_label": "Pharmacies de nuit"
+  },
+  {
+   "name": "Pharmacie Rachidia 3",
+   "address": "n°33 hay errachidia 3 rte ain chkef Fes Fes",
+   "phone": "+212 535 64 49 18",
+   "lat": 34.0045116,
+   "lng": -5.0090297,
    "shift": "24h",
    "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie Manabie Ain Chkef",
-   "address": "lotiss. Jinane 2 Ain Chkef Fès - Maroc Fes",
-   "phone": "+212 676 76 11 79",
-   "lat": 33.9940014,
-   "lng": -5.0059592,
+   "name": "Pharmacie Mont Fleuri",
+   "address": "pharmacie mont fleuri, bd karama mont fleuri 1 route sefrou Fes Ville Nouvelle ville nouvelle Fes",
+   "phone": "+212 535 64 40 06",
+   "lat": 34.0154048,
+   "lng": -4.9859438,
    "shift": "24h",
    "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie Nour ElHouda",
-   "address": "146 bd Al Israe hay Al Amal rte de Sefrou Fès Ville Nouvelle ville nouvelle Fes",
-   "phone": "+212 535 61 71 52",
-   "lat": 34.0126313,
-   "lng": -4.9656111,
+   "name": "Pharmacie Echadli",
+   "address": "pharmacie echadli, rue 45 s lotissement al anbra, rte ain smen Fes Fes",
+   "phone": "+212 535 96 48 99",
+   "lat": 34.0078597,
+   "lng": -5.0321913,
    "shift": "24h",
    "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie Ait Skatto",
-   "address": "29, rue soulaimane el mouahidi , hay ait skatto. près du café bronto FES Ville Nouvelle ville nouvelle Fes",
-   "phone": "+212 535 74 86 73",
-   "lat": 34.02628333333,
-   "lng": -5.001083333333,
+   "name": "Pharmacie Jerondi",
+   "address": "Jenane Fes Ain Chkef Fès Ville Nouvelle ville nouvelle Fes",
+   "phone": "+212 535 69 16 38",
+   "lat": 34.0181246,
+   "lng": -5.0078451,
    "shift": "24h",
    "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie Avenue Mohamed Vi",
-   "address": "70 lot. el mhamdia, la route menant au quartier lalla soukaina Fes Ville Nouvelle ville nouvelle Fes",
-   "phone": "+212 535 60 41 35",
-   "lat": 34.0310185,
-   "lng": -5.029735,
+   "name": "Pharmacie Agadir",
+   "address": "hay essalam, près du direction provinciale de l'éducation nationale , zouagha, moulay yaakoub Fes Moulay Yacoub Moulay Yacoub Fes",
+   "phone": "+212 535 64 60 70",
+   "lat": 34.0636685,
+   "lng": -5.0099364,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Ibn Al Baytar",
+   "address": "pharmacie ibn al baytar, rue 4 jnane souissisidi boujida Fes Moulay Yacoub Moulay Yacoub Fes",
+   "phone": "+212 535 76 23 02",
+   "lat": 34.0598478,
+   "lng": -5.0395147,
    "shift": "24h",
    "shift_label": "Pharmacies 24h/24"
   }
  ],
  "center": [
-  34.012,
-  -4.9996
+  33.9497,
+  -4.943
  ]
 }

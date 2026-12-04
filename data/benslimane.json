@@ -1,7 +1,7 @@
 {
  "city": "benslimane",
  "label": "Ben Slimane",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "med.ma",
  "source_url": "https://www.med.ma/pharmacy/day-time/benslimane",
  "kind": "directory",
@@ -104,10 +104,19 @@
    "lng": -7.127933333333,
    "shift": "24h",
    "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Oum Kasser",
+   "address": "Pharmacie Oum Kasser BENSLIMANE Ben Slimane Ben Slimane Benslimane",
+   "phone": "+212 523 29 75 32",
+   "lat": 33.6219667,
+   "lng": -7.1249862,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   }
  ],
  "center": [
-  33.6953,
-  -7.3407
+  33.6892,
+  -7.3227
  ]
 }
