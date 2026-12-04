@@ -1,32 +1,23 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Qods",
-   "address": "83 bd Mly Abdellah hay Al Massira, Taourirt",
-   "phone": "+212536694510",
-   "lat": 34.409133,
-   "lng": -2.8935,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Taourirt",
-   "address": "578 rue Smara hay Jdid",
-   "phone": "+212536698018",
-   "lat": 34.4104,
-   "lng": -2.892183,
-   "shift": "nuit",
+   "name": "Pharmacie Baghdadi",
+   "address": "1399 place la Marche Verte hay Ennahda, Taourirt",
+   "phone": "+212536698252",
+   "lat": 34.410317,
+   "lng": -2.890017,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4098,
-  -2.8928
+  34.4103,
+  -2.89
  ]
 }

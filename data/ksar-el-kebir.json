@@ -1,32 +1,23 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Abouab Ksar El Kébir",
-   "address": "ouled Hmaid",
-   "phone": "+212684466730",
-   "lat": 35.003505,
-   "lng": -5.915323,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Azib Rifai",
-   "address": "av Al Bouchra, Ksar El Kébir",
-   "phone": "+212539918970",
-   "lat": 35.019283,
-   "lng": -5.909712,
+   "name": "Pharmacie Azzahra Al Andaoucia",
+   "address": "2 bd Attahrir - Autre ville résid. Azzahra, Ksar El Kébir",
+   "phone": "+212539903710",
+   "lat": 35.00573,
+   "lng": -5.92341,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0114,
-  -5.9125
+  35.0057,
+  -5.9234
  ]
 }

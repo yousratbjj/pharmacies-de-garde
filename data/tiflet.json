@@ -1,18 +1,18 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie du centre",
-   "address": "Rue Ben Smim, Tiflet",
-   "phone": "+212537512359",
-   "lat": 33.8931,
-   "lng": -6.30854,
-   "shift": "nuit",
+   "name": "Pharmacie de l'Hôpital",
+   "address": "rue Errachad - Autre ville, Tiflet",
+   "phone": "+212537513754",
+   "lat": 33.896293,
+   "lng": -6.316419,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -26,7 +26,7 @@
   }
  ],
  "center": [
-  33.8909,
-  -6.3127
+  33.8925,
+  -6.3167
  ]
 }

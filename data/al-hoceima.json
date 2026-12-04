@@ -1,23 +1,23 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Abdelkerim El Khattabi",
-   "address": "61 av Bir Anzarane, Al Hoceima",
-   "phone": "+212539982270",
-   "lat": 35.2442648,
-   "lng": -3.9354457,
+   "name": "Pharmacie le Port (Al Minae)",
+   "address": "24 place 9 Avril, Al Hoceima",
+   "phone": "+212539980606",
+   "lat": 35.244988,
+   "lng": -3.927132,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2443,
-  -3.9354
+  35.245,
+  -3.9271
  ]
 }

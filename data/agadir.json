@@ -1,7 +1,7 @@
 {
  "city": "agadir",
  "label": "Agadir",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/agadir",
  "kind": "roster",
@@ -55,8 +55,8 @@
    "name": "Pharmacie Bayane Al Houda",
    "address": "Adresse : CF29+V7W, Agadir 80000",
    "phone": "+212528326217",
-   "lat": 30.4023154,
-   "lng": -9.5320575,
+   "lat": 30.4022975,
+   "lng": -9.5318852,
    "shift": "jour",
    "shift_label": ""
   },

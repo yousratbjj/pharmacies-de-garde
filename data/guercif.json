@@ -1,32 +1,23 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Idrissi",
-   "address": "Lotissement Omrane, Guercif",
-   "phone": "+212535202442",
-   "lat": 34.21662,
-   "lng": -3.35986,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Labiad",
-   "address": "85 bd Abdelkrim Khattabi - Autre ville hay Annajd, Guercif",
-   "phone": "+212535203897",
-   "lat": 34.234,
-   "lng": -3.35017,
+   "name": "Pharmacie Pôle Ghayta (Qotb)",
+   "address": "5 secteur 3, Guercif",
+   "phone": "+212707159000",
+   "lat": 34.214481,
+   "lng": -3.369208,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2253,
-  -3.355
+  34.2145,
+  -3.3692
  ]
 }

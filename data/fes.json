@@ -1,68 +1,68 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Agadir",
-   "address": "hay Essalam Ain Kaddous lot.2 n°9, Fès",
-   "phone": "+212535646070",
-   "lat": 34.062669,
-   "lng": -5.015125,
+   "name": "Pharmacie Al Farouk",
+   "address": "9 X hay Sidi El Hadi Zouagha, Fès",
+   "phone": "+212535604772",
+   "lat": 34.0205,
+   "lng": -5.038517,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Echadli",
-   "address": "lotiss. Anbra S3 45 fin rte Ain Smen, Fès",
-   "phone": "+212535964899",
-   "lat": 34.007717,
-   "lng": -5.03235,
+   "name": "Pharmacie AlHadika",
+   "address": "lotiss. Al Hadika rte de Meknès Zwagha, Fès",
+   "phone": "+212535703199",
+   "lat": 34.053362,
+   "lng": -5.027841,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Baytar",
-   "address": "4 rue Senhaja Jnane suissi, Fès",
-   "phone": "+212535669035",
-   "lat": 34.067717,
-   "lng": -4.963361,
+   "name": "Pharmacie Al Yousr",
+   "address": "bd Mohamed El Fassi Derb Chraibi rte d'Immouzer, Fès",
+   "phone": "+212535609293",
+   "lat": 34.012283,
+   "lng": -5.002983,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Jerondi",
-   "address": "Jenane Fes Ain Chkef, Fès",
-   "phone": "+212535691638",
-   "lat": 33.988472,
-   "lng": -4.985346,
+   "name": "Pharmacie Hanane",
+   "address": "54 X Jnane Bennis Bab Khokha, Fès",
+   "phone": "+212535649181",
+   "lat": 34.067467,
+   "lng": -4.963617,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mont Fleuri",
-   "address": "103 bd Karama Mont Fleuri 1-rte de Sefrou, Fès",
-   "phone": "+212535644006",
-   "lat": 34.015333,
-   "lng": -4.986083,
+   "name": "Pharmacie Oum Al Mouminine",
+   "address": "11 lotiss. Jinane 1 Ain Chkef, Fès",
+   "phone": "+212535641277",
+   "lat": 34.040467,
+   "lng": -4.987113,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Rachidia 3",
-   "address": "33 lotiss. Rachidia Ain Chkef, Fès",
-   "phone": "+212535644918",
-   "lat": 34.01246,
-   "lng": -5.01433,
+   "name": "Pharmacie Souissi",
+   "address": "K050 rte de Sefrou km 5 Domaine Ben Abdellah, Fès",
+   "phone": "+212535617771",
+   "lat": 33.999891,
+   "lng": -4.963629,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0257,
-  -4.9994
+  34.0323,
+  -4.9973
  ]
 }

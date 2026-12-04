@@ -1,26 +1,17 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Abderrahmane Ben Zaidane",
-   "address": "1149, Douar Jdid , Sidi Baba",
-   "phone": "+212535531638",
-   "lat": 33.9075,
-   "lng": -5.575317,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Chbicheb",
-   "address": "Pharmacie Chbicheb, lotiss. zitouna - autre ville km 6",
-   "phone": "+212535511904",
-   "lat": 33.853781,
-   "lng": -5.5132114,
+   "name": "Pharmacie Jameaa Essoussi",
+   "address": "Hay Naim II , R90",
+   "phone": "+212535539903",
+   "lat": 33.8801,
+   "lng": -5.5769,
    "shift": "jour",
    "shift_label": ""
   },
@@ -28,77 +19,59 @@
    "name": "Pharmacie Layane",
    "address": "Meknès",
    "phone": "+212535400653",
-   "lat": 33.9074599,
-   "lng": -5.5231398,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Touhama",
-   "address": "Meknès",
-   "phone": "+212535466815",
-   "lat": 33.852239,
-   "lng": -5.555987,
+   "lat": 33.8540675,
+   "lng": -5.547342,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Azzahra",
-   "address": "25 hay Toulal - Autre villeرقم 5 شارع 1 تولال",
-   "phone": "+212535558399",
-   "lat": 33.886337,
-   "lng": -5.592579,
+   "name": "Pharmacie Nisrine",
+   "address": "4, rue Abdelaziz 2 , Touarga",
+   "phone": "+212535450243",
+   "lat": 33.876621,
+   "lng": -5.564158,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sidi Amer",
+   "address": "109, derb Souahel , sidi Amer",
+   "phone": "+212535559292",
+   "lat": 33.890983,
+   "lng": -5.557882,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Addoha Dkhissa",
+   "address": "28 douar Zoualeth Dkhissa, Meknès",
+   "phone": "+212535433959",
+   "lat": 33.936894,
+   "lng": -5.465416,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ain Chebbik",
+   "address": "542 rue Sakia El Hamra Ain Chebbik Meknès542زنقة ساقية الحمرة, عين شبيك",
+   "phone": "+212535521559",
+   "lat": 33.910305,
+   "lng": -5.5298429,
    "shift": "24h",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hôpital Militaire",
-   "address": "233 hay Al Bassatine Alem 6, Meknès",
-   "phone": "+212535501219",
-   "lat": 33.8895354,
-   "lng": -5.5130278,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lahboul",
-   "address": "Face Entrée Principale Du Jardin Lahboul Ville Ancienne, Medinaأمام المدخل الرئيسي لحديقة الحبول المدينة القديمة",
-   "phone": "+212535534192",
-   "lat": 33.897266,
-   "lng": -5.563651,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Moderne",
-   "address": "Av. des F.A.R, Meknès",
-   "phone": "+212535520184",
-   "lat": 33.8969424,
-   "lng": -5.5423826,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rabha",
-   "address": "hay Marjane 1 Tranche 1 n°22حي مرجان 1, مقطع 1 رقم 22",
-   "phone": "+212535467798",
-   "lat": 33.8592113,
-   "lng": -5.5520198,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Saada",
-   "address": "78, Bd Abdelkrim Khattabi - Sbata 50000",
-   "phone": "+212535537717",
-   "lat": 33.8820011,
-   "lng": -5.5682182,
-   "shift": "24h",
+   "name": "Pharmacie Azouhour",
+   "address": "2334 hay Al Bassatine 7 Tranche 2 Bougaraa, Meknès",
+   "phone": "+212535503701",
+   "lat": 33.885381,
+   "lng": -5.501882,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8832,
-  -5.55
+  33.8906,
+  -5.5348
  ]
 }

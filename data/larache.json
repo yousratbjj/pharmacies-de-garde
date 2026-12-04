@@ -1,32 +1,23 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie de l'hôpital",
-   "address": "468 bd des far, Larache",
-   "phone": "+212539500306",
-   "lat": 35.186233,
-   "lng": -6.156033,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Cliniques",
-   "address": "Lotiss. Chaabaneتجزئة شعبان 1",
-   "phone": "+212539521122",
-   "lat": 35.16487,
-   "lng": -6.144708,
+   "name": "Pharmacie Alhambra",
+   "address": "969 Lotiss. Chaabane I, Larache",
+   "phone": "+212539520060",
+   "lat": 35.167651,
+   "lng": -6.149048,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1756,
-  -6.1504
+  35.1677,
+  -6.149
  ]
 }

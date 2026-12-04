@@ -1,26 +1,53 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlMaarifa -Ex Adrar",
-   "address": "240 bd. Mohammed V hay Masrour, Témara",
-   "phone": "+212537641237",
-   "lat": 33.915417,
-   "lng": -6.922367,
-   "shift": "nuit",
+   "name": "Pharmacie Annassiha",
+   "address": "Oulad Mtaâ, Témara",
+   "phone": "+212537560866",
+   "lat": 33.9411011,
+   "lng": -6.900486,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nassim Albahr",
-   "address": "Roches Blanches 2 lot 2 n°47, El Harhoura",
-   "phone": "+212537774699",
-   "lat": 33.927288,
-   "lng": -6.949803,
+   "name": "Pharmacie des Cites",
+   "address": "Lotissement Wardaتجزئة واردا",
+   "phone": "+212537560335",
+   "lat": 33.937153,
+   "lng": -6.893545,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Les Roches Blanches",
+   "address": "av. Mly Abdellah Harhoura plage, El Harhoura",
+   "phone": "+212537744707",
+   "lat": 33.930614,
+   "lng": -6.950888,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Maarif",
+   "address": "secteur 1 n°252 hay maghreb arabie (chiga) massira 2قطاع 1 رقم 252 حي ماغريب ارابيي شيگا ماسسيرا 2",
+   "phone": "+212537604310",
+   "lat": 33.9170967,
+   "lng": -6.8904975,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de La Victoire",
+   "address": "av. Ibn Khaldoun imm. A 46 Massira II, Témara",
+   "phone": "+212537602526",
+   "lat": 33.921186,
+   "lng": -6.893189,
    "shift": "jour",
    "shift_label": ""
   },
@@ -30,12 +57,21 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Le Prestige",
+   "address": "hay Wifaq Nemsia 2 lot.1, Témara",
+   "phone": "+212538829936",
+   "lat": 33.920851,
+   "lng": -6.906539,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9129,
-  -6.9359
+  33.9234,
+  -6.9101
  ]
 }

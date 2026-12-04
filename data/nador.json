@@ -1,29 +1,11 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Alikhlass",
-   "address": "route Zghanghan Ihddaden, Nador",
-   "phone": "+212536330508",
-   "lat": 35.159633,
-   "lng": -2.969467,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlKhattabi",
-   "address": "130 bd. Prince Sidi Mohamed, Nador",
-   "phone": "+212536606520",
-   "lat": 35.169465,
-   "lng": -2.924911,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie AlMahatta",
    "address": "254 av Hassan II, Nador",
@@ -34,62 +16,44 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Errazi",
-   "address": "425 Avenue des far, Nador",
-   "phone": "+212536603117",
-   "lat": 35.170683,
-   "lng": -2.930717,
+   "name": "Pharmacie Al Hikma",
+   "address": "294 bd. Mohammed V Jaadar, Nador",
+   "phone": "+212536353338",
+   "lat": 35.15457,
+   "lng": -2.97977,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Kachadiya",
-   "address": "Douar Kachadia, Nador",
-   "phone": "+212536609183",
-   "lat": 35.097187,
-   "lng": -2.940959,
+   "name": "Pharmacie Al Kadaoui",
+   "address": "K050 Rte de Zegangan km 5 Ihdadden, Nador",
+   "phone": "+212536351995",
+   "lat": 35.174677,
+   "lng": -2.923315,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Taha Houssein",
-   "address": "av Prince Héritier Sidi Mohamed, Nador",
-   "phone": "+212536350017",
-   "lat": 35.157033,
-   "lng": -2.985917,
+   "name": "Pharmacie Centrale",
+   "address": "6 rue de Tanger kariat Arekmane, Nador",
+   "phone": "+212536360237",
+   "lat": 35.179653,
+   "lng": -2.926981,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Alfarabi",
-   "address": "5 Bd. Mohamed V",
-   "phone": "+212536606011",
-   "lat": 35.1807,
-   "lng": -2.9237,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bouyzarzar",
-   "address": "commune Ihaddaden",
-   "phone": "+212536601192",
-   "lat": 35.163787,
-   "lng": -2.920697,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Elkendy",
-   "address": "431 av. Mly Hassan 1er",
-   "phone": "+212536603670",
-   "lat": 35.1703,
-   "lng": -2.9299,
+   "name": "Pharmacie Ibn Sina",
+   "address": "242 bd. Youssef Ben Tachfine, Nador",
+   "phone": "+212536603043",
+   "lat": 35.176167,
+   "lng": -2.931233,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1604,
-  -2.9387
+  35.172,
+  -2.9367
  ]
 }

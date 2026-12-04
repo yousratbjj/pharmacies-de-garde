@@ -1,7 +1,7 @@
 {
  "city": "tetouan",
  "label": "Tétouan",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tetouan",
  "kind": "roster",
@@ -17,7 +17,7 @@
   },
   {
    "name": "Pharmacie Ziana",
-   "address": "254 rue Mohamed Ameziane, Tétouan",
+   "address": "254 rue Mohamed Ameziane254 زنقة محمد اميزياني",
    "phone": "+212539990190",
    "lat": 35.57545,
    "lng": -5.3633,

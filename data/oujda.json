@@ -1,7 +1,7 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
@@ -50,10 +50,55 @@
    "lng": -1.912733,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Irfane",
+   "address": "47 rue la Colombe Hay Essaada, Oujda",
+   "phone": "+212536504363",
+   "lat": 34.655517,
+   "lng": -1.886017,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Kasr",
+   "address": "hay Mohammadi résid. AlWahda, Oujda",
+   "phone": "+212536524494",
+   "lat": 34.716583,
+   "lng": -1.925833,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie La Foire صيدلية المعرض",
+   "address": "103 Avenue Abdelkarim Bel Khayer",
+   "phone": "+212536511335",
+   "lat": 34.68215,
+   "lng": -1.927317,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lamsala Sidi Yahya",
+   "address": "route Agdal lot Bensahli, Oujda",
+   "phone": "+212536740915",
+   "lat": 34.675062,
+   "lng": -1.862754,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Riad",
+   "address": "bd Allal El Fassi Bloc 11 n°1, Oujda",
+   "phone": "+212536685102",
+   "lat": 34.679933,
+   "lng": -1.903467,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.6727,
-  -1.8995
+  34.6773,
+  -1.9003
  ]
 }

@@ -1,68 +1,104 @@
 {
  "city": "taounate",
  "label": "Taounate",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "med.ma",
  "source_url": "https://www.med.ma/pharmacy/day-time/taounate",
  "kind": "directory",
  "pharmacies": [
   {
-   "name": "Pharmacie Athènes",
-   "address": "3, bd Abderrahim Bouabid, C4, Sala Al Jadida Sale Sidi Allal El Bahraoui Sale",
-   "phone": "+212 537 53 18 27",
-   "lat": 34.0035496,
-   "lng": -6.7433659,
+   "name": "Pharmacie Slaoui Al Jadida",
+   "address": "530 av Yacoub El Mansour SEFROU Ahermoumou Sefrou",
+   "phone": "+212 535 96 92 00",
+   "lat": 33.833714,
+   "lng": -4.835973,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Assounah",
-   "address": "Harhoura Harhoura Rabat",
-   "phone": "+212 537 76 59 95",
-   "lat": 34.0112734,
-   "lng": -6.8291119,
+   "name": "Pharmacie Route de Fès",
+   "address": "route de Fès Séfrou - Maroc Bhalil Bhalil Sefrou",
+   "phone": "+212 535 96 95 38",
+   "lat": 33.832746,
+   "lng": -4.838782,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Al Yousr",
-   "address": "lot 24 ha sect 5 lot n° 100 massira 1 Temara Harhoura Harhoura Temara",
-   "phone": "+212 537 60 00 06",
-   "lat": 33.9567963,
-   "lng": -6.8676324,
+   "name": "Pharmacie Charifi",
+   "address": "av ElIdrissi rue 227 n°97 Habouna Séfrou Bhalil Bhalil Sefrou",
+   "phone": "+212 535 66 06 89",
+   "lat": 33.8305244,
+   "lng": -4.8353154,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Amwaj",
-   "address": "avenue des far n°1350 hay al manzeh derrière la feray cym Rabat Harhoura Harhoura Rabat",
-   "phone": "+212 537 79 02 20",
-   "lat": 33.9800045,
-   "lng": -6.8914727,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Route de Boulmane",
+   "address": "72, lotiss. Moulay Ismail Sefrou Bhalil Bhalil Sefrou",
+   "phone": "+212 611 26 28 05",
+   "lat": 33.8305244,
+   "lng": -4.8353154,
+   "shift": "nuit",
+   "shift_label": "Pharmacies de nuit"
   },
   {
-   "name": "Pharmacie Bassatine El Menzeh",
-   "address": "N°6, bloc 10, Bassatine El Menzeh - El Menzeh Harhoura Harhoura Rabat",
-   "phone": "+212 537 01 19 66",
-   "lat": 33.8571711,
-   "lng": -6.8536304,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Agadir",
+   "address": "hay essalam, près du direction provinciale de l'éducation nationale , zouagha, moulay yaakoub Fes Moulay Yacoub Moulay Yacoub Fes",
+   "phone": "+212 535 64 60 70",
+   "lat": 34.0636685,
+   "lng": -5.0099364,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   },
   {
-   "name": "Pharmacie Al Ighata",
-   "address": "1,imm 42 cité al mountazah hay el fath c.y.m - Rabat Harhoura Harhoura Rabat",
-   "phone": "+212 537 79 29 86",
-   "lat": 33.9668763,
-   "lng": -6.9059703,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Ibn Al Baytar",
+   "address": "pharmacie ibn al baytar, rue 4 jnane souissisidi boujida Fes Moulay Yacoub Moulay Yacoub Fes",
+   "phone": "+212 535 76 23 02",
+   "lat": 34.0598478,
+   "lng": -5.0395147,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Mont Fleuri",
+   "address": "pharmacie mont fleuri, bd karama mont fleuri 1 route sefrou Fes Ville Nouvelle ville nouvelle Fes",
+   "phone": "+212 535 64 40 06",
+   "lat": 34.0154048,
+   "lng": -4.9859438,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Jerondi",
+   "address": "Jenane Fes Ain Chkef Fès Ville Nouvelle ville nouvelle Fes",
+   "phone": "+212 535 69 16 38",
+   "lat": 34.0181246,
+   "lng": -5.0078451,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Rachidia 3",
+   "address": "n°33 hay errachidia 3 rte ain chkef Fes Fes",
+   "phone": "+212 535 64 49 18",
+   "lat": 34.0045116,
+   "lng": -5.0090297,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
+  },
+  {
+   "name": "Pharmacie Echadli",
+   "address": "pharmacie echadli, rue 45 s lotissement al anbra, rte ain smen Fes Fes",
+   "phone": "+212 535 96 48 99",
+   "lat": 34.0078597,
+   "lng": -5.0321913,
+   "shift": "24h",
+   "shift_label": "Pharmacies 24h/24"
   }
  ],
  "center": [
-  33.9626,
-  -6.8485
+  33.9497,
+  -4.943
  ]
 }

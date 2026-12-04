@@ -1,7 +1,7 @@
 {
  "city": "marrakech",
  "label": "Marrakech",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/marrakech",
  "kind": "roster",
@@ -13,15 +13,6 @@
    "lat": 31.635789,
    "lng": -8.017325,
    "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AL AMANA",
-   "address": "78, Douar Ouled El Garne Rte Ait Ourir Marrakech, Marrakech NAKHIL SUD",
-   "phone": "+212524328328",
-   "lat": 31.6343658,
-   "lng": -7.9205577,
-   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -61,15 +52,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ATLAS TARGA",
-   "address": "Centre Commercial Carrefour TARGA, Marrakech TARGA",
-   "phone": "+212524392839",
-   "lat": 31.6505656,
-   "lng": -8.0589518,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie BAGHDAD",
    "address": "Rue El Oued près du Pont Souk Rbii, Marrakech SIDI YOUSSEF",
    "phone": "+212524406668",
@@ -88,17 +70,35 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie CADI AYYAD",
-   "address": "253, Sidi Abbad en face de la Pâtisserie Ayman, Marrakech DAOUDIAT",
-   "phone": "+212524306719",
-   "lat": 31.657441,
-   "lng": -8.016148,
-   "shift": "nuit",
+   "name": "Pharmacie CHAOUF",
+   "address": "Ront point Souk Laawad Azzouzia, à côté de la Salle Couverte en direction de la Route de Targa à gauche, Marrakech SIDI GHANEM AZZOUZIA",
+   "phone": "+212524356577",
+   "lat": 31.678582,
+   "lng": -8.059622,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie CHATER",
+   "address": "51, Arset Bardii près de Harat Soura, Marrakech MEDINA",
+   "phone": "+212524376444",
+   "lat": 31.63339,
+   "lng": -7.985147,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie DE LA NATION",
+   "address": "Abwab Marrakech Doha, en face du Rond point Bureau d'Hygiène Avenue des Cafés Zone 18, Marrakech HAY HASSANI",
+   "phone": "+212524492789",
+   "lat": 31.6332976,
+   "lng": -8.0759245,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  31.6412,
-  -8.0099
+  31.6415,
+  -8.0224
  ]
 }

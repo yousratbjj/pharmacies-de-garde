@@ -1,18 +1,18 @@
 {
  "city": "souk-el-arba-du-gharb",
  "label": "Souk El Arba du Gharb",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/souk-el-arba-du-gharb",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Tawakoul",
-   "address": "lotiss. Zohour - Autre ville, Souk El Arba du Gharb",
-   "phone": "+212619942496",
-   "lat": 34.683555,
-   "lng": -6.017235,
-   "shift": "",
+   "name": "Pharmacie Arrahma",
+   "address": "33 Hay Hind grp. El Massira, Souk El Arba du Gharb",
+   "phone": "+212524221515",
+   "lat": 34.680895,
+   "lng": -5.993848,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,12 +21,12 @@
    "phone": "+212808521003",
    "lat": 34.674015,
    "lng": -5.994587,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6788,
-  -6.0059
+  34.6775,
+  -5.9942
  ]
 }

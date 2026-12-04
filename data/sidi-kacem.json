@@ -1,7 +1,7 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
@@ -14,19 +14,10 @@
    "lng": -5.7048787,
    "shift": "24h",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Chams",
-   "address": "hay El Yassmine bloc B n°312, Sidi Kacem",
-   "phone": "+212537591919",
-   "lat": 34.227516,
-   "lng": -5.727896,
-   "shift": "nuit",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.2253,
-  -5.7164
+  34.2232,
+  -5.7049
  ]
 }

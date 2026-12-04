@@ -1,104 +1,95 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Maârid",
-   "address": "Avenue My Abdellah, Centre commercial AL MAÂRID Etage I",
-   "phone": "+212537534950",
-   "lat": 33.999806,
-   "lng": -6.7455,
+   "name": "Pharmacie Abdedine",
+   "address": "101, Bd Al Massira AlKhadra, Bettana, (Prés Mosquée Palestine Et Café LA GRUTA)",
+   "phone": "+212537845138",
+   "lat": 34.030947,
+   "lng": -6.812446,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Asseha",
-   "address": "Résidence Annaim (Addoha) Imm 76",
-   "phone": "+212537854243",
-   "lat": 34.044899,
-   "lng": -6.8140202,
+   "name": "Pharmacie Annajah",
+   "address": "2 rte de Mehdia hay Bouchouk, Salé",
+   "phone": "+212700908914",
+   "lat": 34.085055,
+   "lng": -6.78166,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Assabil",
+   "address": "Villa 542, Lotissement des villas",
+   "phone": "+212530002434",
+   "lat": 34.0008065,
+   "lng": -6.729394,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Azzedine",
-   "address": "rte de Mehdia Bouchouk résid. Annajah 2 imm.17 n°1, Salé",
-   "phone": "+212537849195",
+   "address": "Route de mahdia résidence annajah 2, immeuble 17 magasin N° 1 Bouchouk",
+   "phone": "+212537845138",
    "lat": 34.087504,
    "lng": -6.780839,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ghriss",
-   "address": "Bettana, Salé",
-   "phone": "+212537813182",
-   "lat": 34.044899,
-   "lng": -6.8140202,
+   "name": "Pharmacie Dar El Yousr",
+   "address": "hay Sidi Mohamed Ben Abdellah lotiss.1038, Salé",
+   "phone": "+212537870184",
+   "lat": 34.075959,
+   "lng": -6.763553,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Guelzim",
-   "address": "120 Rue Ouargane Hay Cheikh Lamfadel",
-   "phone": "+212537812736",
-   "lat": 34.0528183,
-   "lng": -6.7875938,
+   "name": "Pharmacie Ibtissam",
+   "address": "bd Lalla Amina, Salé",
+   "phone": "+212537862105",
+   "lat": 34.042991,
+   "lng": -6.809681,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lazrak",
-   "address": "Secteur 11 Bloc 22 N°608 Pres de la REDAL deحي السلام قطاع 11 رقم 608",
-   "phone": "+212537809747",
-   "lat": 34.0465846,
-   "lng": -6.7806738,
+   "name": "Pharmacie Al Ahbab",
+   "address": "67 rue Oued Eddahab sect. E hay Rahma, Salé",
+   "phone": "+212537870570",
+   "lat": 34.07032,
+   "lng": -6.787417,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lyazid",
-   "address": "Bloc 1 N° 319 Hay Moulay Ismail",
-   "phone": "+212537808201",
-   "lat": 34.0285,
-   "lng": -6.782778,
+   "name": "Pharmacie AlAyoubi",
+   "address": "277 rue Tazouta av Marmoucha Saniat Ben Daoud Sidi Moussa, Salé",
+   "phone": "+212537880561",
+   "lat": 34.054177,
+   "lng": -6.821143,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mail Central",
-   "address": "Av Al wahda Imb A1 commerce N°1",
-   "phone": "+212537533327",
-   "lat": 33.99575,
-   "lng": -6.738333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rima",
-   "address": "64 X bd Boukraâ hay Cheikh M'fadel, Salé",
-   "phone": "+212537803125",
-   "lat": 34.05057,
-   "lng": -6.787331,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlManara",
-   "address": "501 bd de la Base Aérienne hay inbiaât, Salé",
-   "phone": "+212537802963",
-   "lat": 34.053486,
-   "lng": -6.773362,
+   "name": "Pharmacie Dahab",
+   "address": "47 bd Six Novembre hay Hourya Tabriquet, Salé",
+   "phone": "+212537851291",
+   "lat": 34.048433,
+   "lng": -6.805617,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0405,
-  -6.7804
+  34.0551,
+  -6.788
  ]
 }

@@ -1,56 +1,11 @@
 {
  "city": "mohammedia",
  "label": "Mohammedia",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "med.ma",
  "source_url": "https://www.med.ma/pharmacy/day-time/mohammedia",
  "kind": "directory",
  "pharmacies": [
-  {
-   "name": "Pharmacie Karama",
-   "address": "douar El Haj , n°1 Mohammedia Mohammedia",
-   "phone": "+212 523 32 62 72",
-   "lat": 33.6787093,
-   "lng": -7.4124838,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie Rif",
-   "address": "4, bd Sebta, résid. Nabil imm. B Mohammedia Mohammedia",
-   "phone": "+212 523 28 13 60",
-   "lat": 33.6906178,
-   "lng": -7.366685,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie AlMajd",
-   "address": "34, bd Al Moukaouama, Riad I Mohammedia Mohammedia",
-   "phone": "+212 523 31 29 92",
-   "lat": 33.6858962,
-   "lng": -7.3826697,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie Nasr",
-   "address": "pharmacie nasr, bloc b numéro 2 rachidia 3, complexe zouhour Mohammedia Mohammedia",
-   "phone": "+212 523 28 16 77",
-   "lat": 33.6835086,
-   "lng": -7.3848547,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie Radia",
-   "address": "2 rue de souss Mohammedia Mohammedia",
-   "phone": "+212 523 32 22 77",
-   "lat": 33.700698,
-   "lng": -7.38453,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
   {
    "name": "Pharmacie de l'Avenue",
    "address": "bd Mohammed V ang. rue du Rif Mohammedia Mohammedia",
@@ -61,11 +16,11 @@
    "shift_label": "Pharmacies de jour"
   },
   {
-   "name": "Pharmacie Mesbahiate",
-   "address": "13, bd kadi tazi, hassania 1 Mohammedia",
-   "phone": "+212 523 28 15 61",
-   "lat": 33.6747412,
-   "lng": -7.3962336,
+   "name": "Pharmacie Karama",
+   "address": "douar El Haj , n°1 Mohammedia Mohammedia",
+   "phone": "+212 523 32 62 72",
+   "lat": 33.6787093,
+   "lng": -7.4124838,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },
@@ -79,11 +34,56 @@
    "shift_label": "Pharmacies de jour"
   },
   {
+   "name": "Pharmacie Rif",
+   "address": "4, bd Sebta, résid. Nabil imm. B Mohammedia Mohammedia",
+   "phone": "+212 523 28 13 60",
+   "lat": 33.6906178,
+   "lng": -7.366685,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Mesbahiate",
+   "address": "13, bd kadi tazi, hassania 1 Mohammedia",
+   "phone": "+212 523 28 15 61",
+   "lat": 33.6747412,
+   "lng": -7.3962336,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Radia",
+   "address": "2 rue de souss Mohammedia Mohammedia",
+   "phone": "+212 523 32 22 77",
+   "lat": 33.700698,
+   "lng": -7.38453,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie Nasr",
+   "address": "pharmacie nasr, bloc b numéro 2 rachidia 3, complexe zouhour Mohammedia Mohammedia",
+   "phone": "+212 523 28 16 77",
+   "lat": 33.6835086,
+   "lng": -7.3848547,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
    "name": "Pharmacie Majorelle",
    "address": "bd riad numéro fb20 lot almassira Mohammedia Mohammedia",
    "phone": "+212 523 28 49 94",
    "lat": 33.702852,
    "lng": -7.372212,
+   "shift": "jour",
+   "shift_label": "Pharmacies de jour"
+  },
+  {
+   "name": "Pharmacie AlMajd",
+   "address": "34, bd Al Moukaouama, Riad I Mohammedia Mohammedia",
+   "phone": "+212 523 31 29 92",
+   "lat": 33.6858962,
+   "lng": -7.3826697,
    "shift": "jour",
    "shift_label": "Pharmacies de jour"
   },

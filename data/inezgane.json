@@ -1,23 +1,50 @@
 {
  "city": "inezgane",
  "label": "Inezgane",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/inezgane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Taghzoute",
-   "address": "avenue mohamed v ang. av 3 mars, cité hassaniتاغزوت",
-   "phone": "+212528335556",
-   "lat": 30.360167,
-   "lng": -9.534,
-   "shift": "nuit",
+   "name": "Pharmacie AlMassira",
+   "address": "95 av. Mohammed V, Inezgane",
+   "phone": "+212528834420",
+   "lat": 30.3551,
+   "lng": -9.533467,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlWafa",
+   "address": "rte. principale Tarrast, Inezgane",
+   "phone": "+212528835032",
+   "lat": 30.352183,
+   "lng": -9.550433,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie du Souk",
+   "address": "53 bd Mokhtar Soussi lot. Erac, Inezgane",
+   "phone": "+212528832275",
+   "lat": 30.358517,
+   "lng": -9.531317,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Massira",
+   "address": "N 95, Avenue Mohamed Vرقم 95، شارع محمد الخامس",
+   "phone": "+212528834420",
+   "lat": 30.3551,
+   "lng": -9.5334667,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3602,
-  -9.534
+  30.3552,
+  -9.5372
  ]
 }
