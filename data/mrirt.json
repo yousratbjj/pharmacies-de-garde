@@ -1,32 +1,23 @@
 {
  "city": "mrirt",
  "label": "Mrirt",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mrirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Omar",
-   "address": "233 bd Mohammed V",
-   "phone": "+212535393199",
-   "lat": 33.172906,
-   "lng": -5.572364,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Oum Rabie",
-   "address": "333 bd Mohammed V - Autre ville Boulachfar",
-   "phone": "+212535391478",
-   "lat": 32.9382728,
-   "lng": -5.6746518,
-   "shift": "nuit",
+   "name": "Pharmacie Masjid",
+   "address": "16 rue Arfoud",
+   "phone": "+212615791296",
+   "lat": 33.168739,
+   "lng": -5.57054,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.0556,
-  -5.6235
+  33.1687,
+  -5.5705
  ]
 }
