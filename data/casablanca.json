@@ -43,6 +43,15 @@
    "shift_label": ""
   },
   {
+   "name": "PHARMACIE DAOU",
+   "address": "LOTISSEMENT TISSIR RUE 2 N° 35 - SIDI MOUMEN",
+   "phone": "+212522710405",
+   "lat": 33.5746963,
+   "lng": -7.5109201,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie du Marché Central",
    "address": "152 bd Mohammed V Massira 1B, Casablanca",
    "phone": "+212522221948",
@@ -70,6 +79,15 @@
    "shift_label": ""
   },
   {
+   "name": "PHARMACIE GOURAUD",
+   "address": "142, BOULEVARD . MOULAY HASSAN 1ER - ANGLE BD. RACHIDI (CONSULAT BELGIQUE - FACE LYDEC AGENCE HASSAN 1ER)",
+   "phone": "+212522277145",
+   "lat": 33.5918,
+   "lng": -7.62675,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Hafida",
    "address": "hay El Osra II rue 33 n°19, Casablanca",
    "phone": "+212522218749",
@@ -77,28 +95,10 @@
    "lng": -7.582475,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Tachfine",
-   "address": "278 bd Ibn Tachfine, Casablanca",
-   "phone": "+212522620650",
-   "lat": 33.585175,
-   "lng": -7.574615,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jihane",
-   "address": "Rte des Oulad Ziane C.com. Cité Ouled Ziane n°28, Casablanca",
-   "phone": "+212522605515",
-   "lat": 33.580685,
-   "lng": -7.592841,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.5776,
-  -7.5917
+  33.5777,
+  -7.5888
  ]
 }

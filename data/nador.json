@@ -59,10 +59,37 @@
    "lng": -2.985917,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alfarabi",
+   "address": "5 Bd. Mohamed V",
+   "phone": "+212536606011",
+   "lat": 35.1807,
+   "lng": -2.9237,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bouyzarzar",
+   "address": "commune Ihaddaden",
+   "phone": "+212536601192",
+   "lat": 35.163787,
+   "lng": -2.920697,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elkendy",
+   "address": "431 av. Mly Hassan 1er",
+   "phone": "+212536603670",
+   "lat": 35.1703,
+   "lng": -2.9299,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.1549,
-  -2.9457
+  35.1604,
+  -2.9387
  ]
 }

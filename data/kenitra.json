@@ -12,16 +12,16 @@
    "phone": "+212537380032",
    "lat": 34.252844,
    "lng": -6.52169,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Iskan Chaabi",
-   "address": "Lotissement Dar Salama, Bloc H n 32, Magasin 14000, Kénitra",
+   "address": "lotiss. dar salama, bloc h n°32 mag 14000",
    "phone": "+212537371583",
    "lat": 34.2731122,
    "lng": -6.5956443,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212537364505",
    "lat": 34.2426789,
    "lng": -6.6110295,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212534259002",
    "lat": 34.2452136,
    "lng": -6.5395468,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {

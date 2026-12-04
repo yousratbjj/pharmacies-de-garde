@@ -12,16 +12,7 @@
    "phone": "+212537641237",
    "lat": 33.915417,
    "lng": -6.922367,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Cites",
-   "address": "Lotissement Warda",
-   "phone": "+212537560335",
-   "lat": 33.9371887,
-   "lng": -6.8933101,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,12 +30,12 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.919,
-  -6.9253
+  33.9129,
+  -6.9359
  ]
 }

@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie AlBouchra",
+   "address": "15 bd des F.a.r. lotiss. Tassamit, Beni Mellal",
+   "phone": "+212523488875",
+   "lat": 32.350999,
+   "lng": -6.359352,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie ElMsalla",
    "address": "Hay Aït Kourchi rue 1 n°54 Ouled Ayad, Beni Mellal",
    "phone": "+212523422709",
@@ -34,30 +43,21 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Pasteur",
-   "address": "238 bd Mohammed V, Beni Mellal",
-   "phone": "+212523483372",
-   "lat": 32.3369167,
-   "lng": -6.353,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlBouchra",
-   "address": "15 bd des F.a.r. lotiss. Tassamit, Beni Mellal",
-   "phone": "+212523488875",
-   "lat": 32.350999,
-   "lng": -6.359352,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Kendy Atlas",
    "address": "3 lotiss. Zohour - Autre ville B3 Ourbia, Beni Mellal",
    "phone": "+212523484447",
    "lat": 32.320324,
    "lng": -6.357075,
    "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Pasteur",
+   "address": "238 bd Mohammed V, Beni Mellal",
+   "phone": "+212523483372",
+   "lat": 32.3369167,
+   "lng": -6.353,
+   "shift": "24h",
    "shift_label": ""
   },
   {

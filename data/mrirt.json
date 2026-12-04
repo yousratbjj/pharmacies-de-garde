@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Omar",
+   "address": "233 bd Mohammed V",
+   "phone": "+212535393199",
+   "lat": 33.172906,
+   "lng": -5.572364,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Oum Rabie",
    "address": "333 bd Mohammed V - Autre ville Boulachfar",
    "phone": "+212535391478",
@@ -17,7 +26,7 @@
   }
  ],
  "center": [
-  32.9383,
-  -5.6747
+  33.0556,
+  -5.6235
  ]
 }

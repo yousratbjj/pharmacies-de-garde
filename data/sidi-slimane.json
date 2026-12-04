@@ -12,12 +12,21 @@
    "phone": "+212530091832",
    "lat": 34.25505,
    "lng": -5.92974,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie du Gharb",
+   "address": "28 bd Hassan II, Sidi Slimane",
+   "phone": "+212645512140",
+   "lat": 34.25985,
+   "lng": -5.9261333,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.255,
-  -5.9297
+  34.2574,
+  -5.9279
  ]
 }

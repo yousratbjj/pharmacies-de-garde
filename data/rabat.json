@@ -7,24 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "PHARMACIE AKKARI",
-   "address": "57, rue Sidi Ahmed Akkari",
-   "phone": "+212537691086",
-   "lat": 34.009813,
-   "lng": -6.858583,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AL IGHATA",
-   "address": "1,imm 42 cité al mountazah Hay el fath C.Y.M",
-   "phone": "+212537792986",
-   "lat": 33.966832,
-   "lng": -6.906021,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Alkhawarizmi",
    "address": "1180 bd El Manzah (c.y.m.) hay El Manzah, Rabat",
    "phone": "+212537791179",
@@ -39,15 +21,6 @@
    "phone": "+212537758857",
    "lat": 33.99641,
    "lng": -6.817327,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE ASSOUNAH",
-   "address": "497 Avenue Mohamed V | 0537 | 76 59 95",
-   "phone": "+212537765995",
-   "lat": 34.026325,
-   "lng": -6.840395,
    "shift": "jour",
    "shift_label": ""
   },
@@ -77,10 +50,37 @@
    "lng": -6.849935,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Zohr",
+   "address": "avenue Kifah (c.y.m.) bloc C n°19, Rabat",
+   "phone": "+212537695523",
+   "lat": 33.991333,
+   "lng": -6.868133,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Iswane",
+   "address": "37 rue Jâafar As Sadik, Rabat",
+   "phone": "+212537670777",
+   "lat": 33.994016,
+   "lng": -6.841948,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie SAYARH",
+   "address": "8, Avenue El Kifah Résidence Assabah | (En face Résidence Ennour) - C.Y.M",
+   "phone": "+212537292876",
+   "lat": 34.0166735,
+   "lng": -6.8567883,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.0034,
-  -6.8545
+  34.0033,
+  -6.8497
  ]
 }

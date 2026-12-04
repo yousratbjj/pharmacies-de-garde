@@ -7,6 +7,24 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Al Maârid",
+   "address": "Avenue My Abdellah, Centre commercial AL MAÂRID Etage I",
+   "phone": "+212537534950",
+   "lat": 33.999806,
+   "lng": -6.7455,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Asseha",
+   "address": "Résidence Annaim (Addoha) Imm 76",
+   "phone": "+212537854243",
+   "lat": 34.044899,
+   "lng": -6.8140202,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Azzedine",
    "address": "rte de Mehdia Bouchouk résid. Annajah 2 imm.17 n°1, Salé",
    "phone": "+212537849195",
@@ -16,11 +34,29 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Ghriss",
+   "address": "Bettana, Salé",
+   "phone": "+212537813182",
+   "lat": 34.044899,
+   "lng": -6.8140202,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Guelzim",
+   "address": "120 Rue Ouargane Hay Cheikh Lamfadel",
+   "phone": "+212537812736",
+   "lat": 34.0528183,
+   "lng": -6.7875938,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Lazrak",
    "address": "Secteur 11 Bloc 22 N°608 Pres de la REDAL deحي السلام قطاع 11 رقم 608",
    "phone": "+212537809747",
-   "lat": 34.0465707,
-   "lng": -6.7806908,
+   "lat": 34.0465846,
+   "lng": -6.7806738,
    "shift": "jour",
    "shift_label": ""
   },
@@ -28,8 +64,8 @@
    "name": "Pharmacie Lyazid",
    "address": "Bloc 1 N° 319 Hay Moulay Ismail",
    "phone": "+212537808201",
-   "lat": 34.0285531,
-   "lng": -6.7828377,
+   "lat": 34.0285,
+   "lng": -6.782778,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,8 +73,8 @@
    "name": "Pharmacie Mail Central",
    "address": "Av Al wahda Imb A1 commerce N°1",
    "phone": "+212537533327",
-   "lat": 33.9956835,
-   "lng": -6.7382401,
+   "lat": 33.99575,
+   "lng": -6.738333,
    "shift": "jour",
    "shift_label": ""
   },
@@ -62,7 +98,7 @@
   }
  ],
  "center": [
-  34.0437,
-  -6.7739
+  34.0405,
+  -6.7804
  ]
 }

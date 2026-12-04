@@ -25,30 +25,12 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Urgences",
-   "address": "9 bd Yacoub El Mansour, Meknès",
-   "phone": "+212535523814",
-   "lat": 33.9021,
-   "lng": -5.544517,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Layane",
    "address": "Meknès",
    "phone": "+212535400653",
-   "lat": 33.8540675,
-   "lng": -5.547342,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rabha",
-   "address": "18, Marjane I, T. I",
-   "phone": "+212668347390",
-   "lat": 33.8592,
-   "lng": -5.55205,
-   "shift": "jour",
+   "lat": 33.9074599,
+   "lng": -5.5231398,
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -61,44 +43,62 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ain Chebbik",
-   "address": "542 rue Sakia El Hamra Ain Chebbik, Meknès",
-   "phone": "+212535521559",
-   "lat": 33.907583,
-   "lng": -5.538795,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlMajd",
-   "address": "228 hay Ouislane lot AlYassmine 2, Meknès",
-   "phone": "+212535549469",
-   "lat": 33.91709,
-   "lng": -5.492845,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Mouna",
-   "address": "hay Al Bassatine - Autre ville, Meknès",
-   "phone": "+212535500570",
-   "lat": 33.889881,
-   "lng": -5.516579,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Azzahra",
-   "address": "5 hay Toulal - Autre ville av. n°1, Meknès",
+   "address": "25 hay Toulal - Autre villeرقم 5 شارع 1 تولال",
    "phone": "+212535558399",
    "lat": 33.886337,
    "lng": -5.592579,
-   "shift": "jour",
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hôpital Militaire",
+   "address": "233 hay Al Bassatine Alem 6, Meknès",
+   "phone": "+212535501219",
+   "lat": 33.8895354,
+   "lng": -5.5130278,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lahboul",
+   "address": "Face Entrée Principale Du Jardin Lahboul Ville Ancienne, Medinaأمام المدخل الرئيسي لحديقة الحبول المدينة القديمة",
+   "phone": "+212535534192",
+   "lat": 33.897266,
+   "lng": -5.563651,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Moderne",
+   "address": "Av. des F.A.R, Meknès",
+   "phone": "+212535520184",
+   "lat": 33.8969424,
+   "lng": -5.5423826,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rabha",
+   "address": "hay Marjane 1 Tranche 1 n°22حي مرجان 1, مقطع 1 رقم 22",
+   "phone": "+212535467798",
+   "lat": 33.8592113,
+   "lng": -5.5520198,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Saada",
+   "address": "78, Bd Abdelkrim Khattabi - Sbata 50000",
+   "phone": "+212535537717",
+   "lat": 33.8820011,
+   "lng": -5.5682182,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  33.883,
-  -5.5429
+  33.8832,
+  -5.55
  ]
 }
