@@ -1,23 +1,23 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bab Ennakhil",
-   "address": "33 lotiss. Annakhil - Autre ville, Ben Guerir",
-   "phone": "+212709606220",
-   "lat": 32.23346,
-   "lng": -7.93557,
+   "name": "Pharmacie Al Yassamine",
+   "address": "hay Chaibat Argaz, Ben Guerir",
+   "phone": "+212660404593",
+   "lat": 32.236324,
+   "lng": -7.93897,
    "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2335,
-  -7.9356
+  32.2363,
+  -7.939
  ]
 }
