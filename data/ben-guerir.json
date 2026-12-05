@@ -1,23 +1,23 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Yassamine",
-   "address": "hay Chaibat Argaz, Ben Guerir",
-   "phone": "+212660404593",
-   "lat": 32.236324,
-   "lng": -7.93897,
-   "shift": "nuit",
+   "name": "Pharmacie Zarhoun",
+   "address": "hay chaabiyat, près de terrain de proximité, 10m du magasin si hassanحي شعابييات قرب تيرراين بروكسيميتي 10 م ماگاسين سي حسن",
+   "phone": "+212666980820",
+   "lat": 32.2374268,
+   "lng": -7.9348937,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2363,
-  -7.939
+  32.2374,
+  -7.9349
  ]
 }

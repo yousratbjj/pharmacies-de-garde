@@ -1,7 +1,7 @@
 {
  "city": "tetouan",
  "label": "Tétouan",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tetouan",
  "kind": "roster",
@@ -12,39 +12,21 @@
    "phone": "+212539968910",
    "lat": 35.58571,
    "lng": -5.371373,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Laamrani",
-   "address": "bd Slimane Ben Mahran rte Tanger, Tétouan",
-   "phone": "+212539969058",
-   "lat": 35.562134,
-   "lng": -5.54641,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Tamouda",
-   "address": "rte Chefchaouen 26 B hay Tamouda, Tétouan",
+   "address": "26 hay tamouda route chefchaouneرقم 26 حي تمودة طريق شفشاون",
    "phone": "+212539969533",
    "lat": 35.571098,
    "lng": -5.375053,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ziana",
-   "address": "254 rue Mohamed Ameziane254 زنقة محمد اميزياني",
-   "phone": "+212539990190",
-   "lat": 35.57545,
-   "lng": -5.3633,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.5736,
-  -5.414
+  35.5784,
+  -5.3732
  ]
 }

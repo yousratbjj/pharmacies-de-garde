@@ -1,18 +1,18 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Ibn Khaldoun",
-   "address": "hay Saknia Erac rue 7 n°158, Kénitra",
+   "address": "hay Saknia Erac rue 7 n°158",
    "phone": "+212537382976",
-   "lat": 34.242577,
-   "lng": -6.552809,
-   "shift": "jour",
+   "lat": 34.2425769,
+   "lng": -6.5528095,
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -25,26 +25,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Iskan Chaabi",
-   "address": "lotiss. dar salama, bloc h n°32 mag 14000",
-   "phone": "+212537371583",
-   "lat": 34.2731122,
-   "lng": -6.5956443,
-   "shift": "jour",
+   "name": "Pharmacie les Iris",
+   "address": "hay El Haouzia bloc B n°28",
+   "phone": "+212537351718",
+   "lat": 34.272301,
+   "lng": -6.613748,
+   "shift": "24h",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie les Iris",
-   "address": "hay El Haouzia bloc B n°28, Kénitra",
-   "phone": "+212537351718",
-   "lat": 34.272328,
-   "lng": -6.613739,
+   "name": "Pharmacie Lhaddada",
+   "address": "hay El Haouzia bloc N n°199, Kénitra",
+   "phone": "+212537356854",
+   "lat": 34.268218,
+   "lng": -6.623244,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2674,
-  -6.5746
+  34.2662,
+  -6.5815
  ]
 }

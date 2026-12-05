@@ -1,23 +1,23 @@
 {
  "city": "mechraa-bel-ksiri",
  "label": "Mechraâ Bel Ksiri",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mechraa-bel-ksiri",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Populaire",
-   "address": "av. Mohammed V, Mechraa Bel Ksiri",
-   "phone": "+212537905387",
-   "lat": 34.57541,
-   "lng": -5.955459,
+   "name": "Pharmacie Khadir",
+   "address": "bd Mohammed V route Souk Larbaa, Mechraa Bel Ksiri",
+   "phone": "+212537438142",
+   "lat": 34.57773,
+   "lng": -5.954773,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.5754,
-  -5.9555
+  34.5777,
+  -5.9548
  ]
 }

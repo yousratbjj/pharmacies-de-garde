@@ -1,56 +1,11 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Ajdaini",
-   "address": "18 rte Aouinia rue Bour Said, Oujda",
-   "phone": "+212536746782",
-   "lat": 34.7006,
-   "lng": -1.875311,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Victoire",
-   "address": "24 bd Fayçal Ben Abdelaziz hay Ben Hamou, Oujda",
-   "phone": "+212536516376",
-   "lat": 34.657443,
-   "lng": -1.937569,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Oued Eddahab",
-   "address": "7 bd. Oued Eddahab lot. El Wafa hay Lazaret, Oujda",
-   "phone": "+212536741362",
-   "lat": 34.683717,
-   "lng": -1.8821,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Santé et Nature",
-   "address": "18 hay Andalous - Autre ville rue El Michkat, Oujda",
-   "phone": "+212536501320",
-   "lat": 34.6564,
-   "lng": -1.889619,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Wilaya Pharma",
-   "address": "av Hassan II rte Sidi Yahya, Oujda",
-   "phone": "+212536712424",
-   "lat": 34.66535,
-   "lng": -1.912733,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Al Irfane",
    "address": "47 rue la Colombe Hay Essaada, Oujda",
@@ -95,10 +50,37 @@
    "lng": -1.903467,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ajdaini",
+   "address": "18 rte Aouinia rue Bour Said18 طريق اوينيا زنقة بور سايد",
+   "phone": "+212536746782",
+   "lat": 34.681962,
+   "lng": -1.900155,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Oued Eddahab",
+   "address": "7 bd. Oued Eddahab lot. El Wafa hay Lazaret, Oujda",
+   "phone": "+212808504084",
+   "lat": 34.6838656,
+   "lng": -1.8821863,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Wilaya Pharma",
+   "address": "av Hassan II rte Sidi Yahyaشارع حسن يي طريق سيدي ياهيا",
+   "phone": "+212536712424",
+   "lat": 34.6654986,
+   "lng": -1.9126887,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.6773,
-  -1.9003
+  34.6801,
+  -1.9001
  ]
 }

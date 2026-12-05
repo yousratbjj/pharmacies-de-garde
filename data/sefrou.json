@@ -1,23 +1,50 @@
 {
  "city": "sefrou",
  "label": "Sefrou",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sefrou",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Razi",
-   "address": "220 av Yaâcoub El Mansour, Séfrou",
-   "phone": "+212535969460",
-   "lat": 33.832817,
-   "lng": -4.834467,
-   "shift": "nuit",
+   "name": "Pharmacie Charifi",
+   "address": "av ElIdrissi rue 227 n°97 Habouna, Séfrou",
+   "phone": "+212535660689",
+   "lat": 33.825286,
+   "lng": -4.833772,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hay Sidi Boumediane",
+   "address": "hay Sidi Boumediane lot. Hind n°130, Séfrou",
+   "phone": "+212535969448",
+   "lat": 33.827517,
+   "lng": -4.826367,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Route de Fès",
+   "address": "route de Fès, Séfrou",
+   "phone": "+212535969538",
+   "lat": 33.83395,
+   "lng": -4.84027,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Slaoui Al Jadida",
+   "address": "530 av Yacoub El Mansour, Séfrou",
+   "phone": "+212535969200",
+   "lat": 33.830133,
+   "lng": -4.831583,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8328,
-  -4.8345
+  33.8292,
+  -4.833
  ]
 }

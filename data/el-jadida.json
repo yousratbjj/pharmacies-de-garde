@@ -1,41 +1,95 @@
 {
  "city": "el-jadida",
  "label": "El Jadida",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/el-jadida",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Karim",
-   "address": "18 rue Ahmed Tounsi, El Jadida",
-   "phone": "+212523373867",
-   "lat": 33.2402,
-   "lng": -8.524267,
-   "shift": "nuit",
+   "name": "Pharmacie Afw-Allah",
+   "address": "bd Al Alaouyine lotiss. Asmae 2 imm. Abir II lot. 24, El Jadida",
+   "phone": "+212523392050",
+   "lat": 33.2369,
+   "lng": -8.526233,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hakima",
-   "address": "31 lotiss. Hakima Sidi Moussa, El Jadida",
-   "phone": "+212523355653",
-   "lat": 33.2375,
-   "lng": -8.49145,
-   "shift": "nuit",
+   "name": "Pharmacie Al Adarissa",
+   "address": "Hay Assalam lot El Badr n°50, El Jadida",
+   "phone": "+212523340041",
+   "lat": 33.228208,
+   "lng": -8.503013,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nations Unies",
-   "address": "12 bd Allal Fassi hay Al Matar",
-   "phone": "+212808541448",
-   "lat": 33.2271828,
-   "lng": -8.5316764,
-   "shift": "nuit",
+   "name": "Pharmacie Al Majd",
+   "address": "hay Al Matar - Autre ville lot Alia 7 Imm. 65 mag. n°5, El Jadida",
+   "phone": "+212523374102",
+   "lat": 33.229155,
+   "lng": -8.52526,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Manar",
+   "address": "121 bd Attahrir, El Jadida",
+   "phone": "+212523343977",
+   "lat": 33.251283,
+   "lng": -8.5136,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chateau rouge",
+   "address": "76 bd Moulay Abdelhafid, El Jadida",
+   "phone": "+212523340387",
+   "lat": 33.262,
+   "lng": -8.5086,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Cité Universitaire",
+   "address": "135 bd de la Université lot Al Kawtar, El Jadida",
+   "phone": "+212523342669",
+   "lat": 33.22458,
+   "lng": -8.482751,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie derb ElHajjar",
+   "address": "140 derb El Hajjar, El Jadida",
+   "phone": "+212523340135",
+   "lat": 33.256273,
+   "lng": -8.505046,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie ElMohit",
+   "address": "124 bd Mohammed VI, El Jadida",
+   "phone": "+212523343754",
+   "lat": 33.246167,
+   "lng": -8.496367,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jahidi",
+   "address": "292 bd Bir Anzarane Nahj Rif El Qods, El Jadida",
+   "phone": "+212523352670",
+   "lat": 33.229766,
+   "lng": -8.493776,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.235,
-  -8.5158
+  33.2405,
+  -8.5061
  ]
 }

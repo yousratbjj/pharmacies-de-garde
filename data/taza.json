@@ -1,50 +1,50 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Centrale",
-   "address": "Place de l'Indépendance, Taza",
-   "phone": "+212535673585",
-   "lat": 34.222333,
-   "lng": -4.0079,
-   "shift": "nuit",
+   "name": "Pharmacie Al Mountazah",
+   "address": "311 lotiss. Seddik 1 - Autre ville Rte Oujda hay Al Mountazah, Taza",
+   "phone": "+212601622727",
+   "lat": 34.221479,
+   "lng": -4.00801,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Douar Ayad",
-   "address": "hay Ennahda bloc B n°17",
-   "phone": "+212535674595",
-   "lat": 34.2274335,
-   "lng": -4.0230165,
-   "shift": "nuit",
+   "name": "Pharmacie Assalam",
+   "address": "49 lotiss. Ourida - Autre ville Gh B, Taza",
+   "phone": "+212535674828",
+   "lat": 34.218973,
+   "lng": -4.00569,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Essaâda",
-   "address": "hay Essaâda n°7-8-9, Taza",
-   "phone": "+212535283972",
-   "lat": 34.213933,
-   "lng": -4.000883,
-   "shift": "nuit",
+   "name": "Pharmacie de la Gare",
+   "address": "hay El Adarissa Taza bas, Taza",
+   "phone": "+212535672991",
+   "lat": 34.230783,
+   "lng": -4.00795,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Nouvelle Gare",
-   "address": "361 Rte d'Oujda lot Massoudi Amine Sakane",
-   "phone": "+212535211079",
-   "lat": 34.2258306,
-   "lng": -3.9751054,
-   "shift": "nuit",
+   "name": "Pharmacie Jammaa Lakbir",
+   "address": "5 bd. Abdelkhalek Torrès, Taza",
+   "phone": "+212535270358",
+   "lat": 34.2118,
+   "lng": -4.01765,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2224,
-  -4.0017
+  34.2208,
+  -4.0098
  ]
 }

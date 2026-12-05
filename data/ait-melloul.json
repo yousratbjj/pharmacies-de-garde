@@ -1,32 +1,77 @@
 {
  "city": "ait-melloul",
  "label": "Aït Melloul",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ait-melloul",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ait Oujrar (Al Amal)",
-   "address": "181 hay Al Amal Ait Oujrar, Aït Melloul",
-   "phone": "+212528244545",
-   "lat": 30.352463,
-   "lng": -9.491514,
-   "shift": "nuit",
+   "name": "Pharmacie Aït Melloul",
+   "address": "1 bd AlMassira, Aït Melloul",
+   "phone": "+212528240731",
+   "lat": 30.343867,
+   "lng": -9.5025,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Moderne",
-   "address": "19 av. Mohammed V, Aït Melloul",
-   "phone": "+212528249165",
-   "lat": 30.349,
-   "lng": -9.506,
-   "shift": "nuit",
+   "name": "Pharmacie Alhakim",
+   "address": "Hay Lahrach bloc 4 n°90 rte. de Biougra, Aït Melloul",
+   "phone": "+212528243703",
+   "lat": 30.3391,
+   "lng": -9.495133,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie alhouda",
+   "address": "rte Lkhmaiss koleaa, Aït Melloul",
+   "phone": "+212528310361",
+   "lat": 30.296267,
+   "lng": -9.4676,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Assafa",
+   "address": "197 lotiss. AlHouda, Aït Melloul",
+   "phone": "+212528245276",
+   "lat": 30.331633,
+   "lng": -9.50685,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chifa",
+   "address": "81 Rte Tiznit pont du Souss, Aït Melloul",
+   "phone": "+212528240586",
+   "lat": 30.348267,
+   "lng": -9.503767,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie ElFarah",
+   "address": "lot. ElFarah n°1 Agdal II, Aït Melloul",
+   "phone": "+212528248109",
+   "lat": 30.333583,
+   "lng": -9.499983,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Granada",
+   "address": "av. AlMoukaouma, Aït Melloul",
+   "phone": "+212528240995",
+   "lat": 30.345433,
+   "lng": -9.495667,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3507,
-  -9.4988
+  30.334,
+  -9.4959
  ]
 }

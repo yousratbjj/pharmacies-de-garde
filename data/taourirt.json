@@ -1,23 +1,32 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Baghdadi",
-   "address": "1399 place la Marche Verte hay Ennahda, Taourirt",
+   "address": "1399 place la Marche Verte hay Ennahda",
    "phone": "+212536698252",
    "lat": 34.410317,
    "lng": -2.890017,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Masjid Al Khoulafae",
+   "address": "82 lot des Affaires sociales, Taourirt",
+   "phone": "+212536695685",
+   "lat": 34.392142,
+   "lng": -2.892985,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4103,
-  -2.89
+  34.4012,
+  -2.8915
  ]
 }

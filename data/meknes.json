@@ -1,44 +1,62 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Addoha Dkhissa",
-   "address": "28 douar Zoualeth Dkhissa, Meknès",
-   "phone": "+212535433959",
-   "lat": 33.936894,
-   "lng": -5.465416,
+   "name": "Pharmacie Al Mansouria",
+   "address": "Meknès",
+   "phone": "+212535467579",
+   "lat": 33.877,
+   "lng": -5.587033,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Jameaa Essoussi",
-   "address": "Hay Naim II , R90",
-   "phone": "+212535539903",
-   "lat": 33.8801,
-   "lng": -5.5769,
+   "name": "Pharmacie Annamoudajia",
+   "address": "17, souk Annamoudajia, Oujeh Aarouss",
+   "phone": "+212535460968",
+   "lat": 33.887517,
+   "lng": -5.580867,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nisrine",
-   "address": "4, rue Abdelaziz 2 , Touarga",
-   "phone": "+212535450243",
-   "lat": 33.876621,
-   "lng": -5.564158,
+   "name": "Pharmacie Chrachar",
+   "address": "rue Mly. Slama Ben Zidane , Zitoune",
+   "phone": "+212535539279",
+   "lat": 33.863237,
+   "lng": -5.548731,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Sidi Amer",
-   "address": "109, derb Souahel , sidi Amer",
-   "phone": "+212535559292",
-   "lat": 33.890983,
-   "lng": -5.557882,
+   "name": "Pharmacie du progrès",
+   "address": "3, Derb Zemmouri , Dhar Smen 50000",
+   "phone": "+212535530414",
+   "lat": 33.893833,
+   "lng": -5.563433,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Le Bonheur",
+   "address": "Pharmacie Le Bonheur, 361, lotiss. annaim, riad ismailia, n°2",
+   "phone": "+212535468877",
+   "lat": 33.857349,
+   "lng": -5.578558,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Oussama",
+   "address": "lotiss. Zitouna , rue 3, n°172 bis",
+   "phone": "+212535512669",
+   "lat": 33.8567,
+   "lng": -5.500117,
    "shift": "jour",
    "shift_label": ""
   },
@@ -48,21 +66,21 @@
    "phone": "+212535521559",
    "lat": 33.910305,
    "lng": -5.5298429,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Chbicheb",
-   "address": "Pharmacie Chbicheb, lotiss. zitouna - autre ville km 6",
-   "phone": "+212535511904",
-   "lat": 33.853781,
-   "lng": -5.5132114,
+   "name": "Pharmacie AlMajd",
+   "address": "228 hay Ouislane lot AlYassmine 2, Meknès",
+   "phone": "+212535549469",
+   "lat": 33.91709,
+   "lng": -5.492845,
    "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8914,
-  -5.5346
+  33.8829,
+  -5.5477
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "ouazzane",
  "label": "Ouezzane",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouazzane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ikram",
-   "address": "11 rue Abdellah Guennoun, Ouazzane",
-   "phone": "+212537507778",
-   "lat": 34.798317,
-   "lng": -5.572517,
+   "name": "Pharmacie AlHouda",
+   "address": "av. Al khalifa El Sbihi n°18 quartier Haddadine, Ouazzane",
+   "phone": "+212537460777",
+   "lat": 34.795149,
+   "lng": -5.576607,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.7983,
-  -5.5725
+  34.7951,
+  -5.5766
  ]
 }

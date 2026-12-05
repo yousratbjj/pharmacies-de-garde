@@ -1,7 +1,7 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
@@ -14,10 +14,19 @@
    "lng": -6.149048,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alwafae",
+   "address": "425 Lot. Alwafae, Larache",
+   "phone": "+212539521977",
+   "lat": 35.174617,
+   "lng": -6.147033,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.1677,
-  -6.149
+  35.1711,
+  -6.148
  ]
 }

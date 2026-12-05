@@ -1,23 +1,32 @@
 {
  "city": "zagora",
  "label": "Zagora",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/zagora",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Israe",
-   "address": "hay El Qods, Zagora",
-   "phone": "+212524848819",
-   "lat": 30.349423,
-   "lng": -5.840955,
-   "shift": "nuit",
+   "name": "Pharmacie Assafar",
+   "address": "av Mohammed V, Zagora",
+   "phone": "+212524846271",
+   "lat": 30.3302,
+   "lng": -5.83785,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Mahata",
+   "address": "bd Mohamed V hay Asrir, Zagora",
+   "phone": "+212524838587",
+   "lat": 30.360222,
+   "lng": -5.843292,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3494,
-  -5.841
+  30.3452,
+  -5.8406
  ]
 }

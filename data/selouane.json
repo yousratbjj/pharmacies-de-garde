@@ -1,32 +1,32 @@
 {
  "city": "selouane",
  "label": "Selouane",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/selouane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Boulevard 30",
-   "address": "Boulevard 30 quartier Al Omrane, Selouane",
-   "phone": "+212538799914",
-   "lat": 35.07284,
-   "lng": -2.941719,
-   "shift": "nuit",
+   "name": "Pharmacie Boukraa",
+   "address": "lot Al Omrane 4°tranche, Selouane",
+   "phone": "+212536358344",
+   "lat": 35.069139,
+   "lng": -2.918728,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Manco",
-   "address": "bd Mohammed V, Selouane",
-   "phone": "+212611162101",
-   "lat": 35.07494,
-   "lng": -2.939456,
-   "shift": "nuit",
+   "name": "Pharmacie Selouane",
+   "address": "bd. Mohammed V, Selouane",
+   "phone": "+212536358469",
+   "lat": 35.07085,
+   "lng": -2.94085,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0739,
-  -2.9406
+  35.07,
+  -2.9298
  ]
 }

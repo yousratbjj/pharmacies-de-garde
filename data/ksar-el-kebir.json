@@ -1,23 +1,23 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Azzahra Al Andaoucia",
-   "address": "2 bd Attahrir - Autre ville résid. Azzahra, Ksar El Kébir",
-   "phone": "+212539903710",
-   "lat": 35.00573,
-   "lng": -5.92341,
+   "name": "Pharmacie Addoha",
+   "address": "160 bd 6 Novembre Hay Salam, Ksar El Kébir",
+   "phone": "+212539902505",
+   "lat": 34.993092,
+   "lng": -5.897873,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0057,
-  -5.9234
+  34.9931,
+  -5.8979
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "agadir",
  "label": "Agadir",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/agadir",
  "kind": "roster",
@@ -52,15 +52,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bayane Al Houda",
-   "address": "Adresse : CF29+V7W, Agadir 80000",
-   "phone": "+212528326217",
-   "lat": 30.4023154,
-   "lng": -9.5320575,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Centrale",
    "address": "101 bd Moukaouama, Agadir",
    "phone": "+212528822101",
@@ -88,6 +79,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie le Corail Salam",
+   "address": "hay Essalam rue 914 n°554, Agadir",
+   "phone": "+212528228866",
+   "lat": 30.41645,
+   "lng": -9.552167,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie les Amicales",
    "address": "rue Imam Malik cité les Amicales, Agadir",
    "phone": "+212528228890",
@@ -98,7 +98,7 @@
   }
  ],
  "center": [
-  30.4179,
-  -9.5756
+  30.4193,
+  -9.5776
  ]
 }

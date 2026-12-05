@@ -1,7 +1,7 @@
 {
  "city": "ouarzazate",
  "label": "Ouarzazate",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouarzazate",
  "kind": "roster",
@@ -12,12 +12,39 @@
    "phone": "+212524890967",
    "lat": 30.926,
    "lng": -6.922783,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dadouch",
+   "address": "hay Mohammadi n°329حي المحمدي رقم 329",
+   "phone": "+212524887852",
+   "lat": 30.93389,
+   "lng": -6.923428,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Principale",
+   "address": "129 lotiss. du centre129 تجزئة الوسط",
+   "phone": "+212524888837",
+   "lat": 30.922783,
+   "lng": -6.91915,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sidi Daoud",
+   "address": "bd Mohammed V lotiss. Tichka, Ouarzazate",
+   "phone": "+212524883380",
+   "lat": 30.922967,
+   "lng": -6.896983,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.926,
-  -6.9228
+  30.9264,
+  -6.9156
  ]
 }

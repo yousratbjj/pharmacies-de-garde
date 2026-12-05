@@ -1,7 +1,7 @@
 {
  "city": "dcheira",
  "label": "Dcheira El Jihadia",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/dcheira",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "",
    "lat": 30.3832238,
    "lng": -9.4839112,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

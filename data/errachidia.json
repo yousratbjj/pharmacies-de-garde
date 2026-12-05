@@ -1,32 +1,32 @@
 {
  "city": "errachidia",
  "label": "Errachidia",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/errachidia",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlMoustakbal",
-   "address": "1 X lot Municipalité, Errachidia",
-   "phone": "+212535570195",
-   "lat": 31.91823,
-   "lng": -4.42926,
-   "shift": "nuit",
+   "name": "Pharmacie Ouled Lhaj",
+   "address": "72 oueld Lhaj rue 34, Errachidia",
+   "phone": "+212535571950",
+   "lat": 31.934092,
+   "lng": -4.408725,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Eddakhla",
-   "address": "10 av Dakhla, Errachidia",
-   "phone": "+212535790719",
-   "lat": 31.923824,
-   "lng": -4.435191,
-   "shift": "nuit",
+   "name": "Pharmacie Tetiana",
+   "address": "4 bd Mohammed VI - Autre ville cité El Jadid, Errachidia",
+   "phone": "+212535791846",
+   "lat": 31.934069,
+   "lng": -4.427107,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  31.921,
-  -4.4322
+  31.9341,
+  -4.4179
  ]
 }

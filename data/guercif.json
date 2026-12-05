@@ -1,23 +1,32 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Pôle Ghayta (Qotb)",
-   "address": "5 secteur 3, Guercif",
-   "phone": "+212707159000",
-   "lat": 34.214481,
-   "lng": -3.369208,
+   "name": "Pharmacie Alfassi Senhaji",
+   "address": "lotissement Wiam n°10, Guercif",
+   "phone": "+212535202022",
+   "lat": 34.225576,
+   "lng": -3.352345,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elbazi",
+   "address": "Ghiyata sect. 14, Guercif",
+   "phone": "+212781328191",
+   "lat": 34.418447,
+   "lng": -3.365567,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2145,
-  -3.3692
+  34.322,
+  -3.359
  ]
 }

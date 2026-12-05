@@ -1,23 +1,23 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie le Port (Al Minae)",
-   "address": "24 place 9 Avril, Al Hoceima",
-   "phone": "+212539980606",
-   "lat": 35.244988,
-   "lng": -3.927132,
+   "name": "NOUMIDIA",
+   "address": "Avenue malaka N 3شارع ملاكا رقم3",
+   "phone": "+212539980645",
+   "lat": 35.2390945,
+   "lng": -3.927457,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.245,
-  -3.9271
+  35.2391,
+  -3.9275
  ]
 }

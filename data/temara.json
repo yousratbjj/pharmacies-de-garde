@@ -1,27 +1,90 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Les Roches Blanches",
-   "address": "av. Mly Abdellah Harhoura plage, El Harhoura",
-   "phone": "+212537744707",
-   "lat": 33.930614,
-   "lng": -6.950888,
-   "shift": "nuit",
+   "name": "Pharmacie Al Masjid",
+   "address": "N° 276, Secteur 1 Ouled Mtaâ",
+   "phone": "+212663455044",
+   "lat": 33.941539,
+   "lng": -6.897608,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nassim El Bahr",
-   "address": "47 Lot II Résidence Roches Blanches II",
-   "phone": "+212537744699",
-   "lat": 33.9273248,
-   "lng": -6.9503109,
-   "shift": "24h",
+   "name": "Pharmacie Annaou Rasse",
+   "address": "226 lot AlHachmia II, Témara",
+   "phone": "+212537642975",
+   "lat": 33.906552,
+   "lng": -6.93584,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Anniema",
+   "address": "15 rue Tarik Bnou Ziad résid. Imane bloc D imm.E, Témara",
+   "phone": "+212537613693",
+   "lat": 33.913736,
+   "lng": -6.906899,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bahia",
+   "address": "170 av. My Driss 1er hay Massira I, Témara",
+   "phone": "+212537605210",
+   "lat": 33.930033,
+   "lng": -6.898983,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bensaid",
+   "address": "Fouarat résid Rif III mag.8, Témara",
+   "phone": "+212537641870",
+   "lat": 33.901614,
+   "lng": -6.918921,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Ceinture Verte",
+   "address": "av. Allal Ben Abdellah Cité Alandalous, Témara",
+   "phone": "+212537643584",
+   "lat": 33.935175,
+   "lng": -6.917057,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Santé",
+   "address": "80 av. Tarik Ibn Zyad hay ElMaghreb ElArabi, Témara",
+   "phone": "+212537600414",
+   "lat": 33.928617,
+   "lng": -6.891317,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Miramar",
+   "address": "257 X av. prince Mly Abdellah, El Harhoura",
+   "phone": "+212537747223",
+   "lat": 33.941636,
+   "lng": -6.929386,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rim",
+   "address": "496 Guich Oudayas (En Face BIM et à 150M, de la mosquée belbachir et attijariwafa bank)",
+   "phone": "+212537561813",
+   "lat": 33.940889,
+   "lng": -6.888611,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -32,37 +95,10 @@
    "lng": -6.8904975,
    "shift": "24h",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de La Victoire",
-   "address": "av. Ibn Khaldoun imm. A 46 Massira II, Témara",
-   "phone": "+212537602526",
-   "lat": 33.921186,
-   "lng": -6.893189,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hind",
-   "address": "241 rue Othman Ibn Madhoun, Témara",
-   "phone": "+212537622291",
-   "lat": 33.895935,
-   "lng": -6.935582,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Le Prestige",
-   "address": "hay Wifaq Nemsia 2 lot.1, Témara",
-   "phone": "+212538829936",
-   "lat": 33.920851,
-   "lng": -6.906539,
-   "shift": "nuit",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.9188,
-  -6.9212
+  33.9257,
+  -6.9075
  ]
 }

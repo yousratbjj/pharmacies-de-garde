@@ -1,7 +1,7 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
@@ -14,10 +14,19 @@
    "lng": -5.7048787,
    "shift": "24h",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie L'Madani",
+   "address": "25 hay Slaoui bloc Fadl Allah, Sidi Kacem",
+   "phone": "+212537593434",
+   "lat": 34.2303689,
+   "lng": -5.7271158,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.2232,
-  -5.7049
+  34.2268,
+  -5.716
  ]
 }
