@@ -10,8 +10,8 @@
    "name": "Pharmacie Abdedine",
    "address": "101, Bd Al Massira AlKhadra, Bettana, (Prés Mosquée Palestine Et Café LA GRUTA)",
    "phone": "+212537845138",
-   "lat": 34.030947,
-   "lng": -6.812446,
+   "lat": 34.0309364,
+   "lng": -6.8125491,
    "shift": "jour",
    "shift_label": ""
   },
@@ -30,15 +30,6 @@
    "phone": "+212530002434",
    "lat": 34.0008065,
    "lng": -6.729394,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Azzedine",
-   "address": "Route de mahdia résidence annajah 2, immeuble 17 magasin N° 1 Bouchouk",
-   "phone": "+212537845138",
-   "lat": 34.087504,
-   "lng": -6.780839,
    "shift": "jour",
    "shift_label": ""
   },
@@ -86,10 +77,19 @@
    "lng": -6.805617,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de la Base",
+   "address": "quartier la Base 7/8/9 Bafra 1, Salé",
+   "phone": "+212537805774",
+   "lat": 34.045388,
+   "lng": -6.774515,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.0551,
-  -6.788
+  34.0505,
+  -6.7873
  ]
 }

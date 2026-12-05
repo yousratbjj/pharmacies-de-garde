@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Ibn Khaldoun",
+   "address": "hay Saknia Erac rue 7 n°158, Kénitra",
+   "phone": "+212537382976",
+   "lat": 34.242577,
+   "lng": -6.552809,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Ilyas Assam",
    "address": "2 rte de Tanger résid. City Malak bloc 6 Kénitra - Maroc",
    "phone": "+212537307657",
@@ -21,24 +30,6 @@
    "phone": "+212537371583",
    "lat": 34.2731122,
    "lng": -6.5956443,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ammour",
-   "address": "Hay Al Amal Extension, Ouled Arfaحي الامل إمتداد أولاد عرفة",
-   "phone": "+212534259002",
-   "lat": 34.245207,
-   "lng": -6.539549,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Khaldoun",
-   "address": "hay Saknia Erac rue 7 n°158, Kénitra",
-   "phone": "+212537382976",
-   "lat": 34.242577,
-   "lng": -6.552809,
    "shift": "jour",
    "shift_label": ""
   },
@@ -53,7 +44,7 @@
   }
  ],
  "center": [
-  34.2629,
-  -6.5676
+  34.2674,
+  -6.5746
  ]
 }

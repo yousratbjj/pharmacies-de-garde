@@ -7,39 +7,30 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Annassiha",
-   "address": "Oulad Mtaâ, Témara",
-   "phone": "+212537560866",
-   "lat": 33.9411011,
-   "lng": -6.900486,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Cites",
-   "address": "Lotissement Wardaتجزئة واردا",
-   "phone": "+212537560335",
-   "lat": 33.937153,
-   "lng": -6.893545,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Les Roches Blanches",
    "address": "av. Mly Abdellah Harhoura plage, El Harhoura",
    "phone": "+212537744707",
    "lat": 33.930614,
    "lng": -6.950888,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nassim El Bahr",
+   "address": "47 Lot II Résidence Roches Blanches II",
+   "phone": "+212537744699",
+   "lat": 33.9273248,
+   "lng": -6.9503109,
+   "shift": "24h",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Al Maarif",
    "address": "secteur 1 n°252 hay maghreb arabie (chiga) massira 2قطاع 1 رقم 252 حي ماغريب ارابيي شيگا ماسسيرا 2",
-   "phone": "+212537604310",
+   "phone": "+212537641237",
    "lat": 33.9170967,
    "lng": -6.8904975,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -48,7 +39,7 @@
    "phone": "+212537602526",
    "lat": 33.921186,
    "lng": -6.893189,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +48,7 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,12 +57,12 @@
    "phone": "+212538829936",
    "lat": 33.920851,
    "lng": -6.906539,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9234,
-  -6.9101
+  33.9188,
+  -6.9212
  ]
 }

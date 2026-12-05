@@ -12,7 +12,7 @@
    "phone": "+212535673585",
    "lat": 34.222333,
    "lng": -4.0079,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212535674595",
    "lat": 34.2274335,
    "lng": -4.0230165,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212535283972",
    "lat": 34.213933,
    "lng": -4.000883,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212535211079",
    "lat": 34.2258306,
    "lng": -3.9751054,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

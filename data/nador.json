@@ -7,15 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlMahatta",
-   "address": "254 av Hassan II, Nador",
-   "phone": "+212536604408",
-   "lat": 35.1751,
-   "lng": -2.922383,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Al Hikma",
    "address": "294 bd. Mohammed V Jaadar, Nador",
    "phone": "+212536353338",
@@ -30,6 +21,15 @@
    "phone": "+212536351995",
    "lat": 35.174677,
    "lng": -2.923315,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlMahatta",
+   "address": "254 av Hassan II, Nador",
+   "phone": "+212536604408",
+   "lat": 35.1751,
+   "lng": -2.922383,
    "shift": "jour",
    "shift_label": ""
   },

@@ -7,11 +7,29 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Dar Mourssia",
+   "address": "Bd Ahmed al bakal, Tétouan",
+   "phone": "+212539968910",
+   "lat": 35.58571,
+   "lng": -5.371373,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Laamrani",
    "address": "bd Slimane Ben Mahran rte Tanger, Tétouan",
    "phone": "+212539969058",
    "lat": 35.562134,
    "lng": -5.54641,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Tamouda",
+   "address": "rte Chefchaouen 26 B hay Tamouda, Tétouan",
+   "phone": "+212539969533",
+   "lat": 35.571098,
+   "lng": -5.375053,
    "shift": "nuit",
    "shift_label": ""
   },
@@ -26,7 +44,7 @@
   }
  ],
  "center": [
-  35.5688,
-  -5.4549
+  35.5736,
+  -5.414
  ]
 }

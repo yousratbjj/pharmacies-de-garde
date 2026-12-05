@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Dadouch",
-   "address": "hay Mohammadi n°329, Ouarzazate",
-   "phone": "+212524887852",
-   "lat": 30.93389,
-   "lng": -6.923428,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Principale",
-   "address": "129 lotiss. du centre, Ouarzazate",
-   "phone": "+212524888837",
-   "lat": 30.922783,
-   "lng": -6.91915,
-   "shift": "jour",
+   "name": "Pharmacie AlMasjid",
+   "address": "cité de la résistance bloc 18 n°18 bis, Ouarzazate",
+   "phone": "+212524890967",
+   "lat": 30.926,
+   "lng": -6.922783,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.9283,
-  -6.9213
+  30.926,
+  -6.9228
  ]
 }

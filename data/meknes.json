@@ -7,20 +7,20 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Addoha Dkhissa",
+   "address": "28 douar Zoualeth Dkhissa, Meknès",
+   "phone": "+212535433959",
+   "lat": 33.936894,
+   "lng": -5.465416,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Jameaa Essoussi",
    "address": "Hay Naim II , R90",
    "phone": "+212535539903",
    "lat": 33.8801,
    "lng": -5.5769,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Layane",
-   "address": "Meknès",
-   "phone": "+212535400653",
-   "lat": 33.8540675,
-   "lng": -5.547342,
    "shift": "jour",
    "shift_label": ""
   },
@@ -43,15 +43,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Addoha Dkhissa",
-   "address": "28 douar Zoualeth Dkhissa, Meknès",
-   "phone": "+212535433959",
-   "lat": 33.936894,
-   "lng": -5.465416,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Ain Chebbik",
    "address": "542 rue Sakia El Hamra Ain Chebbik Meknès542زنقة ساقية الحمرة, عين شبيك",
    "phone": "+212535521559",
@@ -61,17 +52,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Azouhour",
-   "address": "2334 hay Al Bassatine 7 Tranche 2 Bougaraa, Meknès",
-   "phone": "+212535503701",
-   "lat": 33.885381,
-   "lng": -5.501882,
-   "shift": "jour",
+   "name": "Pharmacie Chbicheb",
+   "address": "Pharmacie Chbicheb, lotiss. zitouna - autre ville km 6",
+   "phone": "+212535511904",
+   "lat": 33.853781,
+   "lng": -5.5132114,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8906,
-  -5.5348
+  33.8914,
+  -5.5346
  ]
 }
