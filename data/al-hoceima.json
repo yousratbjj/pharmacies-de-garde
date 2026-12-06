@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "NOUMIDIA",
-   "address": "Avenue malaka N 3شارع ملاكا رقم3",
-   "phone": "+212539980645",
-   "lat": 35.2390945,
-   "lng": -3.927457,
-   "shift": "jour",
+   "name": "Pharmacie Le Port Al Minae",
+   "address": "24 place 9 Avril",
+   "phone": "+212539980606",
+   "lat": 35.2482915,
+   "lng": -3.9317913,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2391,
-  -3.9275
+  35.2483,
+  -3.9318
  ]
 }

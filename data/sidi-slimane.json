@@ -12,6 +12,15 @@
    "phone": "+212537503034",
    "lat": 34.251813,
    "lng": -5.927786,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mansouri",
+   "address": "321 av Mohammed V q. Khouribga",
+   "phone": "+212537502012",
+   "lat": 34.2663506,
+   "lng": -5.9254007,
    "shift": "jour",
    "shift_label": ""
   },
@@ -21,7 +30,7 @@
    "phone": "+212537503323",
    "lat": 34.252787,
    "lng": -5.916866,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,12 +39,12 @@
    "phone": "+212537505321",
    "lat": 34.268993,
    "lng": -5.935629,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2579,
-  -5.9268
+  34.26,
+  -5.9264
  ]
 }

@@ -10,8 +10,17 @@
    "name": "Pharmacie Al Masjid",
    "address": "9,Av Sidi Mohamed Ben Abdellah - C.Y.M",
    "phone": "+212537295809",
-   "lat": 34.002694,
-   "lng": -6.868778,
+   "lat": 34.0223999,
+   "lng": -6.8345399,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AL OSRA",
+   "address": "Takadoum & Souissi, Rabat",
+   "phone": "+212537759559",
+   "lat": 33.9838676,
+   "lng": -6.8102196,
    "shift": "jour",
    "shift_label": ""
   },
@@ -34,15 +43,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Muraille",
-   "address": "14, Avenue Ibn Toumart",
-   "phone": "+212537708877",
-   "lat": 34.019583,
-   "lng": -6.840333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Lotus",
    "address": "342 bd des Forces Armées Royales q. El Menzeh C.y.m., Rabat",
    "phone": "+212537281883",
@@ -52,29 +52,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mabella",
-   "address": "56 Avenue Tadla Cité Mabella",
-   "phone": "+212537651468",
-   "lat": 33.9955367,
-   "lng": -6.8199814,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Meskellil Rabat",
    "address": "Hay Ryad résid. Meskellil imm. 3 Sect.23, Rabat",
    "phone": "+212537714624",
    "lat": 33.947488,
    "lng": -6.860877,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Souika",
-   "address": "172, Rue Souika Mag N°5 - Medina",
-   "phone": "+212537703036",
-   "lat": 34.0240345,
-   "lng": -6.834809,
    "shift": "jour",
    "shift_label": ""
   },
@@ -95,10 +77,28 @@
    "lng": -6.835178,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Fadila",
+   "address": "avenue Ennour bloc K n°9 c.y.m, Rabat",
+   "phone": "+212537690742",
+   "lat": 33.993385,
+   "lng": -6.866673,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Cherqi",
+   "address": "100 X bd Laalou, Rabat",
+   "phone": "+212537207474",
+   "lat": 34.026949,
+   "lng": -6.841858,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  33.9973,
-  -6.8542
+  33.9958,
+  -6.8531
  ]
 }

@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Al Maqdisse",
+   "address": "6 bd Al Quods, Khémisset",
+   "phone": "+212537553355",
+   "lat": 33.823517,
+   "lng": -6.09003,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Hay Serghini",
    "address": "62 rue Mokhtar Soussi, Khémisset",
    "phone": "+212537550127",
@@ -17,7 +26,7 @@
   }
  ],
  "center": [
-  33.8343,
-  -6.0766
+  33.8289,
+  -6.0833
  ]
 }

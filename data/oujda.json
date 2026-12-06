@@ -61,15 +61,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Oued Eddahab",
-   "address": "7 bd. Oued Eddahab lot. El Wafa hay Lazaret, Oujda",
-   "phone": "+212808504084",
-   "lat": 34.6838656,
-   "lng": -1.8821863,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Wilaya Pharma",
    "address": "av Hassan II rte Sidi Yahyaشارع حسن يي طريق سيدي ياهيا",
    "phone": "+212536712424",
@@ -80,7 +71,7 @@
   }
  ],
  "center": [
-  34.6801,
-  -1.9001
+  34.6795,
+  -1.9026
  ]
 }

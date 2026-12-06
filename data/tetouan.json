@@ -7,26 +7,98 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Dar Mourssia",
-   "address": "Bd Ahmed al bakal, Tétouan",
-   "phone": "+212539968910",
-   "lat": 35.58571,
-   "lng": -5.371373,
-   "shift": "jour",
+   "name": "Pharmacie Achifaa",
+   "address": "17 av. Mohamed Torres, Tétouan",
+   "phone": "+212539965511",
+   "lat": 35.56955,
+   "lng": -5.37185,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Tamouda",
-   "address": "26 hay tamouda route chefchaouneرقم 26 حي تمودة طريق شفشاون",
-   "phone": "+212539969533",
-   "lat": 35.571098,
-   "lng": -5.375053,
-   "shift": "jour",
+   "name": "Pharmacie Aïn Melloul",
+   "address": "14 rue ElFannous, Tétouan",
+   "phone": "+212539715451",
+   "lat": 35.584019,
+   "lng": -5.341315,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bab Nouader",
+   "address": "13 av. laayoune, Tétouan",
+   "phone": "+212539700195",
+   "lat": 35.573167,
+   "lng": -5.374979,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Birouni",
+   "address": "102 Rue Abdelkhalek Torres, Tétouan",
+   "phone": "+212539973010",
+   "lat": 35.572067,
+   "lng": -5.356183,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dersa principale",
+   "address": "606 av. Otman Ibn Affane Jbel Dersa, Tétouan",
+   "phone": "+212539710585",
+   "lat": 35.5776,
+   "lng": -5.375833,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Haddad",
+   "address": "av des Far rte de Marjane, Tétouan",
+   "phone": "+212539996719",
+   "lat": 35.596229,
+   "lng": -5.339871,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hamza",
+   "address": "394 rue Cheikh Belarbi Alaoui hay Kariane, Tétouan",
+   "phone": "+212539974844",
+   "lat": 35.588521,
+   "lng": -5.361255,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jaber Ibn Hayan",
+   "address": "quartier Slaoui n°3, Tétouan",
+   "phone": "+212539700173",
+   "lat": 35.569547,
+   "lng": -5.384658,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sidi ElMandri",
+   "address": "6 rue Mohamed Daoud, Tétouan",
+   "phone": "+212539974454",
+   "lat": 35.575717,
+   "lng": -5.3428,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ziana",
+   "address": "254 rue Mohamed Ameziane, Tétouan",
+   "phone": "+212539990190",
+   "lat": 35.57545,
+   "lng": -5.3633,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.5784,
-  -5.3732
+  35.5782,
+  -5.3612
  ]
 }

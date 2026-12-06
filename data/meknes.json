@@ -61,26 +61,44 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ain Chebbik",
-   "address": "542 rue Sakia El Hamra Ain Chebbik Meknès542زنقة ساقية الحمرة, عين شبيك",
-   "phone": "+212535521559",
-   "lat": 33.910305,
-   "lng": -5.5298429,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie AlMajd",
    "address": "228 hay Ouislane lot AlYassmine 2, Meknès",
    "phone": "+212535549469",
    "lat": 33.91709,
    "lng": -5.492845,
-   "shift": "24h",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Asrar Assiha",
+   "address": "3 Riad Al Omrane resid Assafaa tranche 1 Ouislane, Meknès",
+   "phone": "+212700730720",
+   "lat": 33.904139,
+   "lng": -5.46983,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie du Croissant",
+   "address": "hay Toulal rue 1 n°103/105, Meknès",
+   "phone": "+212535559473",
+   "lat": 33.883817,
+   "lng": -5.594367,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie l'Hacienda",
+   "address": "rue Dawha douar Jdid grp. 7 n°85 l'Hacienda, Meknès",
+   "phone": "+212535404727",
+   "lat": 33.904656,
+   "lng": -5.517425,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8829,
-  -5.5477
+  33.8845,
+  -5.5433
  ]
 }

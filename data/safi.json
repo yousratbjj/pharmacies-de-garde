@@ -7,44 +7,35 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Massira",
-   "address": "42 lotis. Massira, Safi",
-   "phone": "+212524627224",
-   "lat": 32.31279,
-   "lng": -9.21254,
-   "shift": "jour",
+   "name": "Pharmacie Attae",
+   "address": "Sidi Abdelkerim 1 lot. 173, Safi",
+   "phone": "+212524668353",
+   "lat": 32.318154,
+   "lng": -9.233513,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bensassi",
-   "address": "56 rte dar Caid rue 16, Safi",
-   "phone": "+212524625635",
-   "lat": 32.27472,
-   "lng": -9.231516,
-   "shift": "jour",
+   "name": "Pharmacie la Vallée",
+   "address": "7 bd Hassan II - Autre ville ang. dar Si Aissa imm.A4, Safi",
+   "phone": "+212524621010",
+   "lat": 32.280254,
+   "lng": -9.23999,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lafraidi",
-   "address": "330 Lot. Sidi Abdelkerim, Safi",
-   "phone": "+212524668073",
-   "lat": 32.320883,
-   "lng": -9.2289,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Populaire",
-   "address": "quartier ElQors, Safi",
-   "phone": "+212524652584",
-   "lat": 32.274289,
-   "lng": -9.245422,
-   "shift": "jour",
+   "name": "Pharmacie Tazi",
+   "address": "2 Lot Fnait Manazile Baladia Sidi Ouassel, Safi",
+   "phone": "+212524650221",
+   "lat": 32.265397,
+   "lng": -9.249373,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2957,
-  -9.2296
+  32.2879,
+  -9.241
  ]
 }

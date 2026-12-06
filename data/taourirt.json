@@ -7,21 +7,21 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Baghdadi",
-   "address": "1399 place la Marche Verte hay Ennahda",
-   "phone": "+212536698252",
-   "lat": 34.410317,
-   "lng": -2.890017,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Masjid Al Khoulafae",
    "address": "82 lot des Affaires sociales, Taourirt",
    "phone": "+212536695685",
    "lat": 34.392142,
    "lng": -2.892985,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Baghdadi",
+   "address": "1399 place la Marche Verte hay Ennahda",
+   "phone": "+212536698252",
+   "lat": 34.410317,
+   "lng": -2.890017,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

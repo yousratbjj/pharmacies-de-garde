@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Adlouni",
+   "address": "hay Al Houda bloc K n°370, Agadir",
+   "phone": "+212528321112",
+   "lat": 30.39095,
+   "lng": -9.538817,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Agadir Oufella",
    "address": "6 bd Mohammed V imm. Sabri Rte du Port, Agadir",
    "phone": "+212528828165",
@@ -21,6 +30,42 @@
    "phone": "+212528221015",
    "lat": 30.4234,
    "lng": -9.567833,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ait Souss",
+   "address": "Hay Mohammadi n°2934, Agadir",
+   "phone": "+212528292576",
+   "lat": 30.429133,
+   "lng": -9.553633,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlMansour Eddahbi",
+   "address": "61 bd Mansour Eddahbi cité Dakhla, Agadir",
+   "phone": "+212528220145",
+   "lat": 30.414183,
+   "lng": -9.5512,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlManzah",
+   "address": "bd Cheikh Saadi ang. av des Far, Agadir",
+   "phone": "+212528844443",
+   "lat": 30.4273,
+   "lng": -9.592767,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Annasr",
+   "address": "102 bd Mohamed Belhassan El Ouazzani Khiam II, Agadir",
+   "phone": "+212528220307",
+   "lat": 30.41965,
+   "lng": -9.570817,
    "shift": "jour",
    "shift_label": ""
   },
@@ -50,55 +95,10 @@
    "lng": -9.560533,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Centrale",
-   "address": "101 bd Moukaouama, Agadir",
-   "phone": "+212528822101",
-   "lat": 30.412867,
-   "lng": -9.588717,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElHassania",
-   "address": "56 lotiss. Hassania Bloc B, Agadir",
-   "phone": "+212528205244",
-   "lat": 30.457328,
-   "lng": -9.660423,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jardins de Souss",
-   "address": "hay Mohammadi résid. des Jardins du Souss, Agadir",
-   "phone": "+212528228427",
-   "lat": 30.436264,
-   "lng": -9.569809,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie le Corail Salam",
-   "address": "hay Essalam rue 914 n°554, Agadir",
-   "phone": "+212528228866",
-   "lat": 30.41645,
-   "lng": -9.552167,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie les Amicales",
-   "address": "rue Imam Malik cité les Amicales, Agadir",
-   "phone": "+212528228890",
-   "lat": 30.430917,
-   "lng": -9.58025,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  30.4193,
-  -9.5776
+  30.412,
+  -9.5632
  ]
 }

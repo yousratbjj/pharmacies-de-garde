@@ -7,21 +7,12 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Masjid",
-   "address": "N° 276, Secteur 1 Ouled Mtaâ",
-   "phone": "+212663455044",
-   "lat": 33.941539,
-   "lng": -6.897608,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Annaou Rasse",
    "address": "226 lot AlHachmia II, Témara",
    "phone": "+212537642975",
    "lat": 33.906552,
    "lng": -6.93584,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +21,7 @@
    "phone": "+212537613693",
    "lat": 33.913736,
    "lng": -6.906899,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +30,7 @@
    "phone": "+212537605210",
    "lat": 33.930033,
    "lng": -6.898983,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +39,7 @@
    "phone": "+212537641870",
    "lat": 33.901614,
    "lng": -6.918921,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +48,7 @@
    "phone": "+212537643584",
    "lat": 33.935175,
    "lng": -6.917057,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +57,7 @@
    "phone": "+212537600414",
    "lat": 33.928617,
    "lng": -6.891317,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,16 +66,7 @@
    "phone": "+212537747223",
    "lat": 33.941636,
    "lng": -6.929386,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rim",
-   "address": "496 Guich Oudayas (En Face BIM et à 150M, de la mosquée belbachir et attijariwafa bank)",
-   "phone": "+212537561813",
-   "lat": 33.940889,
-   "lng": -6.888611,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -95,10 +77,19 @@
    "lng": -6.8904975,
    "shift": "24h",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hind",
+   "address": "241 rue Othman Ibn Madhoun, Témara",
+   "phone": "+212537622291",
+   "lat": 33.895935,
+   "lng": -6.935582,
+   "shift": "nuit",
+   "shift_label": ""
   }
  ],
  "center": [
-  33.9257,
-  -6.9075
+  33.9189,
+  -6.9138
  ]
 }

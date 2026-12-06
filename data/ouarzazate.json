@@ -7,44 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlMasjid",
-   "address": "cité de la résistance bloc 18 n°18 bis, Ouarzazate",
-   "phone": "+212524890967",
-   "lat": 30.926,
-   "lng": -6.922783,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dadouch",
-   "address": "hay Mohammadi n°329حي المحمدي رقم 329",
-   "phone": "+212524887852",
-   "lat": 30.93389,
-   "lng": -6.923428,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Principale",
-   "address": "129 lotiss. du centre129 تجزئة الوسط",
-   "phone": "+212524888837",
-   "lat": 30.922783,
-   "lng": -6.91915,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Sidi Daoud",
-   "address": "bd Mohammed V lotiss. Tichka, Ouarzazate",
-   "phone": "+212524883380",
-   "lat": 30.922967,
-   "lng": -6.896983,
-   "shift": "jour",
+   "name": "Pharmacie Tassoumaate",
+   "address": "10 bd Mohammed V, Ouarzazate",
+   "phone": "+212524887499",
+   "lat": 30.92381,
+   "lng": -6.929843,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.9264,
-  -6.9156
+  30.9238,
+  -6.9298
  ]
 }

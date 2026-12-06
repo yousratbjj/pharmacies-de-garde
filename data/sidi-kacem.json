@@ -10,8 +10,8 @@
    "name": "Pharmacie Alkhawarizmi",
    "address": "Nouveau Quartier rue 20 n°2",
    "phone": "+212690875123",
-   "lat": 34.2231728,
-   "lng": -5.7048787,
+   "lat": 34.2231898,
+   "lng": -5.7048807,
    "shift": "24h",
    "shift_label": ""
   },
@@ -21,7 +21,7 @@
    "phone": "+212537593434",
    "lat": 34.2303689,
    "lng": -5.7271158,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

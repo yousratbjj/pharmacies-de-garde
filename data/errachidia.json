@@ -7,26 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ouled Lhaj",
-   "address": "72 oueld Lhaj rue 34, Errachidia",
-   "phone": "+212535571950",
-   "lat": 31.934092,
-   "lng": -4.408725,
-   "shift": "jour",
+   "name": "Pharmacie Al Aati",
+   "address": "70 lot Ain Al Aati 2, Errachidia",
+   "phone": "+212535791918",
+   "lat": 31.934678,
+   "lng": -4.456376,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Tetiana",
-   "address": "4 bd Mohammed VI - Autre ville cité El Jadid, Errachidia",
-   "phone": "+212535791846",
-   "lat": 31.934069,
-   "lng": -4.427107,
-   "shift": "jour",
+   "name": "Pharmacie des Vallées",
+   "address": "Place de la mosquée, Errachidia",
+   "phone": "+212535572464",
+   "lat": 31.931511,
+   "lng": -4.4255,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  31.9341,
-  -4.4179
+  31.9331,
+  -4.4409
  ]
 }
