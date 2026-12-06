@@ -1,7 +1,7 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
@@ -12,30 +12,12 @@
    "phone": "+212537510355",
    "lat": 33.88878,
    "lng": -6.32374,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de l'Hôpital",
-   "address": "rue Errachad - Autre ville, Tiflet",
-   "phone": "+212537513754",
-   "lat": 33.896293,
-   "lng": -6.316419,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Etoile Verte",
-   "address": "6 av Egypte",
-   "phone": "+212537512254",
-   "lat": 33.88871,
-   "lng": -6.31691,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8913,
-  -6.319
+  33.8888,
+  -6.3237
  ]
 }

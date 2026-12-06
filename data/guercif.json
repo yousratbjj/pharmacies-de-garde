@@ -1,17 +1,26 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Alfassi Senhaji",
-   "address": "lotissement Wiam n°10, Guercif",
-   "phone": "+212535202022",
-   "lat": 34.225576,
-   "lng": -3.352345,
+   "name": "Pharmacie Al Filali",
+   "address": "hay Ennajd, Guercif",
+   "phone": "+212535200958",
+   "lat": 34.23472,
+   "lng": -3.34811,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Annarjis",
+   "address": "4 bd Tafilelt - Autre ville, Guercif",
+   "phone": "+212535200459",
+   "lat": 34.224328,
+   "lng": -3.343142,
    "shift": "jour",
    "shift_label": ""
   },
@@ -26,7 +35,7 @@
   }
  ],
  "center": [
-  34.322,
-  -3.359
+  34.2925,
+  -3.3523
  ]
 }

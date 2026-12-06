@@ -1,7 +1,7 @@
 {
  "city": "agadir",
  "label": "Agadir",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/agadir",
  "kind": "roster",
@@ -12,24 +12,6 @@
    "phone": "+212528321112",
    "lat": 30.39095,
    "lng": -9.538817,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Agadir Oufella",
-   "address": "6 bd Mohammed V imm. Sabri Rte du Port, Agadir",
-   "phone": "+212528828165",
-   "lat": 30.424467,
-   "lng": -9.611617,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Agharass",
-   "address": "95 bd Allal El Fassi Bouargane, Agadir",
-   "phone": "+212528221015",
-   "lat": 30.4234,
-   "lng": -9.567833,
    "shift": "jour",
    "shift_label": ""
   },
@@ -70,15 +52,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Attadamoun",
-   "address": "Hay Bensergao résid. Attadamoun 2 imm. Bicha mag. 22, Agadir",
-   "phone": "+212528320335",
-   "lat": 30.390221,
-   "lng": -9.547248,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Attawhid",
    "address": "348 X hay Al Houda sect. E, Agadir",
    "phone": "+212528320002",
@@ -88,17 +61,35 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bachouch",
-   "address": "445 Extention Dakhla, Agadir",
-   "phone": "+212528238207",
-   "lat": 30.405933,
-   "lng": -9.560533,
+   "name": "Pharmacie Bayane Al Houda",
+   "address": "Adresse : CF29+V7W, Agadir 80000",
+   "phone": "+212528326217",
+   "lat": 30.4023154,
+   "lng": -9.5320575,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bensergao",
+   "address": "50 Hay Bensergao bloc 1 rte Principale, Agadir",
+   "phone": "+212528280677",
+   "lat": 30.385583,
+   "lng": -9.572067,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Centrale",
+   "address": "101 bd Moukaouama, Agadir",
+   "phone": "+212528822101",
+   "lat": 30.412867,
+   "lng": -9.588717,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.412,
-  -9.5632
+  30.4085,
+  -9.5598
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
@@ -16,15 +16,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlQods",
-   "address": "113 rue la Ligue Arabe, Nador",
-   "phone": "+212536603790",
-   "lat": 35.17835,
-   "lng": -2.924067,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie ElOum",
    "address": "bd. Mohammed V Jaadar, Nador",
    "phone": "+212536353864",
@@ -34,26 +25,44 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mariam",
-   "address": "Ihaddaden, Nador",
-   "phone": "+212536351403",
-   "lat": 35.162974,
-   "lng": -2.975704,
+   "name": "Pharmacie Al Kadaoui",
+   "address": "K050 Rte de Zegangan km 5 Ihdadden, Nador",
+   "phone": "+212536351995",
+   "lat": 35.174677,
+   "lng": -2.923315,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Méditérranée",
-   "address": "av des Far ang. rue Marche verte imm. Rahmouni, Nador",
+   "address": "av des Far ang. rue Marche verte imm. Rahmouni",
    "phone": "+212536607080",
-   "lat": 35.171864,
-   "lng": -2.92853,
+   "lat": 35.1717653,
+   "lng": -2.928422,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nouvelle",
+   "address": "35 rue Sakya El Hamra, Nador",
+   "phone": "+212536605867",
+   "lat": 35.173667,
+   "lng": -2.9207,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ouled Boutayeb",
+   "address": "46 rte de Zeghanghan, Nador",
+   "phone": "+212536606063",
+   "lat": 35.167483,
+   "lng": -2.929233,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1684,
-  -2.9479
+  35.1694,
+  -2.9355
  ]
 }

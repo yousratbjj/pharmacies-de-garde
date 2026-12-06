@@ -1,7 +1,7 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
@@ -50,28 +50,10 @@
    "lng": -1.903467,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ajdaini",
-   "address": "18 rte Aouinia rue Bour Said18 طريق اوينيا زنقة بور سايد",
-   "phone": "+212536746782",
-   "lat": 34.681962,
-   "lng": -1.900155,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Wilaya Pharma",
-   "address": "av Hassan II rte Sidi Yahyaشارع حسن يي طريق سيدي ياهيا",
-   "phone": "+212536712424",
-   "lat": 34.6654986,
-   "lng": -1.9126887,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.6795,
-  -1.9026
+  34.6818,
+  -1.9011
  ]
 }

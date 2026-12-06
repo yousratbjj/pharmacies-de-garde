@@ -1,17 +1,17 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Masjid",
-   "address": "9,Av Sidi Mohamed Ben Abdellah - C.Y.M",
+   "name": "Pharmacie AL MASJID",
+   "address": "Yacoub El Mansour, Rabat",
    "phone": "+212537295809",
-   "lat": 34.0223999,
-   "lng": -6.8345399,
+   "lat": 34.002694,
+   "lng": -6.868778,
    "shift": "jour",
    "shift_label": ""
   },
@@ -43,11 +43,29 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie la Muraille",
+   "address": "14, Avenue Ibn Toumart14 شارع يبن تومارت",
+   "phone": "+212537708877",
+   "lat": 34.019583,
+   "lng": -6.840333,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Lotus",
    "address": "342 bd des Forces Armées Royales q. El Menzeh C.y.m., Rabat",
    "phone": "+212537281883",
    "lat": 33.979424,
    "lng": -6.895427,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mabella",
+   "address": "56 Avenue Tadla Cité Mabella56 شارع تادلا حي مابيللا",
+   "phone": "+212537651468",
+   "lat": 33.9955367,
+   "lng": -6.8199814,
    "shift": "jour",
    "shift_label": ""
   },
@@ -68,37 +86,10 @@
    "lng": -6.885423,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zahra",
-   "address": "12 av. Amir Moulay Abdallah, Rabat",
-   "phone": "+212537708103",
-   "lat": 34.016995,
-   "lng": -6.835178,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Fadila",
-   "address": "avenue Ennour bloc K n°9 c.y.m, Rabat",
-   "phone": "+212537690742",
-   "lat": 33.993385,
-   "lng": -6.866673,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Cherqi",
-   "address": "100 X bd Laalou, Rabat",
-   "phone": "+212537207474",
-   "lat": 34.026949,
-   "lng": -6.841858,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.9958,
-  -6.8531
+  33.9906,
+  -6.8536
  ]
 }

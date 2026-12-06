@@ -1,20 +1,11 @@
 {
  "city": "khemisset",
  "label": "Khémisset",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khemisset",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Al Maqdisse",
-   "address": "6 bd Al Quods, Khémisset",
-   "phone": "+212537553355",
-   "lat": 33.823517,
-   "lng": -6.09003,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Hay Serghini",
    "address": "62 rue Mokhtar Soussi, Khémisset",
@@ -26,7 +17,7 @@
   }
  ],
  "center": [
-  33.8289,
-  -6.0833
+  33.8343,
+  -6.0766
  ]
 }

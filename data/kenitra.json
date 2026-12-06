@@ -1,7 +1,7 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
@@ -13,15 +13,6 @@
    "lat": 34.2425769,
    "lng": -6.5528095,
    "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ilyas Assam",
-   "address": "2 rte de Tanger résid. City Malak bloc 6 Kénitra - Maroc",
-   "phone": "+212537307657",
-   "lat": 34.28151,
-   "lng": -6.53636,
-   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,12 +30,48 @@
    "phone": "+212537356854",
    "lat": 34.268218,
    "lng": -6.623244,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlOssra",
+   "address": "Pharmacie AlOssra, 276, hay Bir Rami Ouest",
+   "phone": "+212 537 370329",
+   "lat": 34.2580885,
+   "lng": -6.6030945,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Arzak",
+   "address": "1208 lotiss. Amal ouled Arafa Saknia",
+   "phone": "+212537391416",
+   "lat": 34.2385183,
+   "lng": -6.5422017,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Loudy",
+   "address": "35 hay el wafa bouchtieen 2 (mobile: 06 5018 93 43 )",
+   "phone": "+212537391413",
+   "lat": 34.2505799,
+   "lng": -6.5948725,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sirine",
+   "address": "Bir Rami Sud",
+   "phone": "+212537373964",
+   "lat": 34.2318395,
+   "lng": -6.6093291,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2662,
-  -6.5815
+  34.2517,
+  -6.5913
  ]
 }

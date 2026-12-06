@@ -1,23 +1,23 @@
 {
  "city": "tikiouine",
  "label": "Tikiouine",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tikiouine",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie des Quartiers",
-   "address": "hay Alaarab bloc n°7 rue 30 n°190, Tikiouine",
-   "phone": "+212528284951",
-   "lat": 30.377117,
-   "lng": -9.497883,
-   "shift": "nuit",
+   "name": "Pharmacie Bir Anzarane",
+   "address": "bloc 12, n° 10 quartier bir anzarane",
+   "phone": "",
+   "lat": 30.3759548,
+   "lng": -9.5081874,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3771,
-  -9.4979
+  30.376,
+  -9.5082
  ]
 }

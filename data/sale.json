@@ -1,7 +1,7 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212537803172",
    "lat": 34.047541,
    "lng": -6.77709,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212667797431",
    "lat": 34.057373,
    "lng": -6.816556,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212537781317",
    "lat": 34.030627,
    "lng": -6.80923,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,7 +39,16 @@
    "phone": "+212537871069",
    "lat": 34.058667,
    "lng": -6.788983,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie GUISSI",
+   "address": "Sala El Jadida, Salé",
+   "phone": "+212537530345",
+   "lat": 33.9910836,
+   "lng": -6.7351757,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -48,7 +57,7 @@
    "phone": "+212537846070",
    "lat": 34.081509,
    "lng": -6.78246,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -57,7 +66,7 @@
    "phone": "+212537814970",
    "lat": 34.040883,
    "lng": -6.792805,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -66,30 +75,12 @@
    "phone": "+212537781877",
    "lat": 34.034883,
    "lng": -6.821717,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Osra",
-   "address": "lotiss. Rommane rue 3 n° 50 Sidi Moussa, Salé",
-   "phone": "+212537880242",
-   "lat": 34.046841,
-   "lng": -6.820284,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Yasmine",
-   "address": "530 bd Moulay Ismail Sidi Moussa, Salé",
-   "phone": "+212537780411",
-   "lat": 34.051575,
-   "lng": -6.817951,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.05,
-  -6.803
+  34.0428,
+  -6.7905
  ]
 }

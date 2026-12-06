@@ -1,7 +1,7 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212535645391",
    "lat": 34.069312,
    "lng": -4.990886,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212535733109",
    "lat": 34.031283,
    "lng": -4.992433,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212535611814",
    "lat": 34.027158,
    "lng": -5.009887,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212535944857",
    "lat": 34.039699,
    "lng": -5.027686,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212535648703",
    "lat": 34.066933,
    "lng": -4.966817,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212535614204",
    "lat": 33.997932,
    "lng": -4.984757,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -66,6 +66,15 @@
    "phone": "+212535732336",
    "lat": 34.022241,
    "lng": -4.985983,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Daif",
+   "address": "rte Ain Chkef - Autre ville lot. Aziza n°586, Fès",
+   "phone": "+212535607397",
+   "lat": 33.9975855,
+   "lng": -5.0371962,
    "shift": "jour",
    "shift_label": ""
   },
@@ -89,7 +98,7 @@
   }
  ],
  "center": [
-  34.0282,
-  -5.003
+  34.0252,
+  -5.0064
  ]
 }

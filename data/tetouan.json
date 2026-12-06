@@ -1,11 +1,38 @@
 {
  "city": "tetouan",
  "label": "Tétouan",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tetouan",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Bab Nouader",
+   "address": "13 av. laayoune, Tétouan",
+   "phone": "+212539700195",
+   "lat": 35.573167,
+   "lng": -5.374979,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sidi ElMandri",
+   "address": "6 rue Mohamed Daoud, Tétouan",
+   "phone": "+212539974454",
+   "lat": 35.575717,
+   "lng": -5.3428,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Tamouda",
+   "address": "rte Chefchaouen 26 B hay Tamoudaرقم 26 حي تمودة طريق شفشاون",
+   "phone": "+212539969533",
+   "lat": 35.5710982,
+   "lng": -5.375053,
+   "shift": "nuit",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Achifaa",
    "address": "17 av. Mohamed Torres, Tétouan",
@@ -21,15 +48,6 @@
    "phone": "+212539715451",
    "lat": 35.584019,
    "lng": -5.341315,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bab Nouader",
-   "address": "13 av. laayoune, Tétouan",
-   "phone": "+212539700195",
-   "lat": 35.573167,
-   "lng": -5.374979,
    "shift": "nuit",
    "shift_label": ""
   },
@@ -77,28 +95,10 @@
    "lng": -5.384658,
    "shift": "nuit",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Sidi ElMandri",
-   "address": "6 rue Mohamed Daoud, Tétouan",
-   "phone": "+212539974454",
-   "lat": 35.575717,
-   "lng": -5.3428,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ziana",
-   "address": "254 rue Mohamed Ameziane, Tétouan",
-   "phone": "+212539990190",
-   "lat": 35.57545,
-   "lng": -5.3633,
-   "shift": "nuit",
-   "shift_label": ""
   }
  ],
  "center": [
-  35.5782,
-  -5.3612
+  35.5778,
+  -5.3624
  ]
 }
