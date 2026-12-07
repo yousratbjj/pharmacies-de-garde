@@ -7,24 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bab Nouader",
-   "address": "13 av. laayoune, Tétouan",
-   "phone": "+212539700195",
-   "lat": 35.573167,
-   "lng": -5.374979,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Sidi ElMandri",
-   "address": "6 rue Mohamed Daoud, Tétouan",
-   "phone": "+212539974454",
-   "lat": 35.575717,
-   "lng": -5.3428,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Tamouda",
    "address": "rte Chefchaouen 26 B hay Tamoudaرقم 26 حي تمودة طريق شفشاون",
    "phone": "+212539969533",
@@ -95,10 +77,28 @@
    "lng": -5.384658,
    "shift": "nuit",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jamaa Afailal",
+   "address": "107 av Sidi Mohamed ElKharraz, Tétouan",
+   "phone": "+212539973704",
+   "lat": 35.578967,
+   "lng": -5.359933,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Touebla",
+   "address": "10 Rue Nahr Souss Touebla, Tétouan",
+   "phone": "+212539712288",
+   "lat": 35.564883,
+   "lng": -5.398433,
+   "shift": "nuit",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.5778,
-  -5.3624
+  35.5772,
+  -5.3664
  ]
 }

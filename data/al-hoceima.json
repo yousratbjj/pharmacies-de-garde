@@ -7,15 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "NOUMIDIA",
-   "address": "Avenue malaka N 3شارع ملاكا رقم3",
-   "phone": "+212539980645",
-   "lat": 35.2391706,
-   "lng": -3.9274335,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Al Hilal",
    "address": "105 av Sidi Abid, Al Hoceima",
    "phone": "+212539980033",
@@ -26,7 +17,7 @@
   }
  ],
  "center": [
-  35.2456,
-  -3.9308
+  35.252,
+  -3.9342
  ]
 }

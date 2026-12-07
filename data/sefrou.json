@@ -7,44 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Charifi",
-   "address": "av ElIdrissi rue 227 n°97 Habouna, Séfrou",
-   "phone": "+212535660689",
-   "lat": 33.825286,
-   "lng": -4.833772,
-   "shift": "jour",
+   "name": "Pharmacie la Famille",
+   "address": "lotissement Bir Anzarane Ben Seffar n°19, Séfrou",
+   "phone": "+212535662264",
+   "lat": 33.8333,
+   "lng": -4.828833,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hay Sidi Boumediane",
-   "address": "hay Sidi Boumediane lot. Hind n°130, Séfrou",
-   "phone": "+212535969448",
-   "lat": 33.827517,
-   "lng": -4.826367,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Route de Fès",
-   "address": "route de Fès, Séfrou",
-   "phone": "+212535969538",
-   "lat": 33.83395,
-   "lng": -4.84027,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Slaoui Al Jadida",
-   "address": "530 av Yacoub El Mansour, Séfrou",
-   "phone": "+212535969200",
-   "lat": 33.830133,
-   "lng": -4.831583,
-   "shift": "jour",
+   "name": "Pharmacie la Province",
+   "address": "q. chram v.n., Séfrou",
+   "phone": "+212535682139",
+   "lat": 33.828709,
+   "lng": -4.833836,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8292,
-  -4.833
+  33.831,
+  -4.8313
  ]
 }

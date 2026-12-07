@@ -16,6 +16,24 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Agadir Oufella",
+   "address": "6 bd Mohammed V imm. Sabri Rte du Port6 شارع محمد ف عمارة سابري طريق بورت",
+   "phone": "+212528828165",
+   "lat": 30.4291875,
+   "lng": -9.6241875,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Agharass",
+   "address": "95 bd Allal El Fassi",
+   "phone": "+212528221015",
+   "lat": 30.4233494,
+   "lng": -9.5678355,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Ait Souss",
    "address": "Hay Mohammadi n°2934, Agadir",
    "phone": "+212528292576",
@@ -52,6 +70,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Attadamoun",
+   "address": "Hay Bensergao résid. Attadamoun 2 imm. Bicha mag. 22",
+   "phone": "+212528320335",
+   "lat": 30.3898492,
+   "lng": -9.5488835,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Attawhid",
    "address": "348 X hay Al Houda sect. E, Agadir",
    "phone": "+212528320002",
@@ -59,37 +86,10 @@
    "lng": -9.5379,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bayane Al Houda",
-   "address": "Adresse : CF29+V7W, Agadir 80000",
-   "phone": "+212528326217",
-   "lat": 30.4023154,
-   "lng": -9.5320575,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bensergao",
-   "address": "50 Hay Bensergao bloc 1 rte Principale, Agadir",
-   "phone": "+212528280677",
-   "lat": 30.385583,
-   "lng": -9.572067,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Centrale",
-   "address": "101 bd Moukaouama, Agadir",
-   "phone": "+212528822101",
-   "lat": 30.412867,
-   "lng": -9.588717,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  30.4085,
-  -9.5598
+  30.4132,
+  -9.5651
  ]
 }

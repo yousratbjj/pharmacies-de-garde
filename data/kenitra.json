@@ -7,12 +7,21 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Arzak",
+   "address": "1208 lotiss. Amal ouled Arafa Saknia",
+   "phone": "+212537391416",
+   "lat": 34.2478736,
+   "lng": -6.5419331,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Ibn Khaldoun",
    "address": "hay Saknia Erac rue 7 n°158",
    "phone": "+212537382976",
    "lat": 34.2425769,
    "lng": -6.5528095,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,16 +30,7 @@
    "phone": "+212537351718",
    "lat": 34.272301,
    "lng": -6.613748,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lhaddada",
-   "address": "hay El Haouzia bloc N n°199, Kénitra",
-   "phone": "+212537356854",
-   "lat": 34.268218,
-   "lng": -6.623244,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -43,12 +43,12 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Arzak",
-   "address": "1208 lotiss. Amal ouled Arafa Saknia",
-   "phone": "+212537391416",
-   "lat": 34.2385183,
-   "lng": -6.5422017,
-   "shift": "jour",
+   "name": "Pharmacie Lhaddada",
+   "address": "hay El Haouzia bloc N n°199, Kénitra",
+   "phone": "+212537356854",
+   "lat": 34.268218,
+   "lng": -6.623244,
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -71,7 +71,7 @@
   }
  ],
  "center": [
-  34.2517,
+  34.2531,
   -6.5913
  ]
 }

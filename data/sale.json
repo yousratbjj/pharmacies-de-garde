@@ -12,7 +12,16 @@
    "phone": "+212537803172",
    "lat": 34.047541,
    "lng": -6.77709,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AMINA",
+   "address": "My Ismail, Salé",
+   "phone": "+212537805559",
+   "lat": 34.044899,
+   "lng": -6.8140202,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +30,7 @@
    "phone": "+212667797431",
    "lat": 34.057373,
    "lng": -6.816556,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +39,7 @@
    "phone": "+212537781317",
    "lat": 34.030627,
    "lng": -6.80923,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +48,7 @@
    "phone": "+212537871069",
    "lat": 34.058667,
    "lng": -6.788983,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +57,7 @@
    "phone": "+212537530345",
    "lat": 33.9910836,
    "lng": -6.7351757,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +66,7 @@
    "phone": "+212537846070",
    "lat": 34.081509,
    "lng": -6.78246,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +75,7 @@
    "phone": "+212537814970",
    "lat": 34.040883,
    "lng": -6.792805,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,12 +84,12 @@
    "phone": "+212537781877",
    "lat": 34.034883,
    "lng": -6.821717,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0428,
-  -6.7905
+  34.0431,
+  -6.7931
  ]
 }

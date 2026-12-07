@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Al Kadaoui",
+   "address": "K050 Rte de Zegangan km 5 Ihdadden, Nador",
+   "phone": "+212536351995",
+   "lat": 35.174677,
+   "lng": -2.923315,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie AlMahatta",
    "address": "254 av Hassan II, Nador",
    "phone": "+212536604408",
@@ -21,24 +30,6 @@
    "phone": "+212536353864",
    "lat": 35.1538,
    "lng": -2.98865,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Kadaoui",
-   "address": "K050 Rte de Zegangan km 5 Ihdadden, Nador",
-   "phone": "+212536351995",
-   "lat": 35.174677,
-   "lng": -2.923315,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Méditérranée",
-   "address": "av des Far ang. rue Marche verte imm. Rahmouni",
-   "phone": "+212536607080",
-   "lat": 35.1717653,
-   "lng": -2.928422,
    "shift": "jour",
    "shift_label": ""
   },
@@ -59,10 +50,28 @@
    "lng": -2.929233,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alqods",
+   "address": "113 rue la Ligue Arabe",
+   "phone": "+212536603790",
+   "lat": 35.1785388,
+   "lng": -2.9240485,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Méditérranée",
+   "address": "av des Far ang. rue Marche verte imm. Rahmouni",
+   "phone": "+212536607080",
+   "lat": 35.1717653,
+   "lng": -2.928422,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.1694,
-  -2.9355
+  35.1707,
+  -2.9338
  ]
 }

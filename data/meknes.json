@@ -12,52 +12,7 @@
    "phone": "+212648760642",
    "lat": 33.849885,
    "lng": -5.562779,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE AL INJAD",
-   "address": "lotiss dakhla n° 297 sidi said à coté des huileries de meknès et 6ème arrondissement - hay essalam",
-   "phone": "+212535530092",
-   "lat": 33.895997,
-   "lng": -5.587531,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bab Kbich",
-   "address": "23, rue Zair , sidi Mbarek",
-   "phone": "+212535439584",
-   "lat": 33.863094,
-   "lng": -5.550935,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Faris",
-   "address": "30, Lot. Faris , Sidi Said",
-   "phone": "+212535451168",
-   "lat": 33.893807,
-   "lng": -5.577896,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Layane",
-   "address": "Meknès",
-   "phone": "+212535550958",
-   "lat": 33.872043,
-   "lng": -5.561063,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zitouna",
-   "address": "Al Mansouria 1 imm. B4",
-   "phone": "+212661352429",
-   "lat": 33.86775,
-   "lng": -5.581183,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -66,7 +21,7 @@
    "phone": "+212535520843",
    "lat": 33.898,
    "lng": -5.535567,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -75,7 +30,7 @@
    "phone": "+212535500570",
    "lat": 33.889881,
    "lng": -5.516579,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -84,21 +39,66 @@
    "phone": "+212535549442",
    "lat": 33.920017,
    "lng": -5.492417,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Urgences",
-   "address": "9 bd Yacoub El Mansour, Meknès",
-   "phone": "+212535523814",
-   "lat": 33.9021,
-   "lng": -5.544517,
-   "shift": "jour",
+   "name": "Pharmacie Bab Kbich",
+   "address": "23, rue Zair , sidi Mbarek",
+   "phone": "+212535439584",
+   "lat": 33.863094,
+   "lng": -5.550935,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Boustane",
+   "address": "hay Ouislane imm. A1 n°3 El Boustane, Meknès",
+   "phone": "+212535548497",
+   "lat": 33.902633,
+   "lng": -5.487633,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Faris",
+   "address": "30, Lot. Faris , Sidi Said",
+   "phone": "+212535451168",
+   "lat": 33.893807,
+   "lng": -5.577896,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Injad",
+   "address": "297, Lotissement Dakhla , hay Salam",
+   "phone": "+212535530092",
+   "lat": 33.895997,
+   "lng": -5.587531,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Layane",
+   "address": "Meknès",
+   "phone": "+212535550958",
+   "lat": 33.872043,
+   "lng": -5.561063,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rawnak",
+   "address": "45 rue Jamaleddine El Afghani résid. Al Andalous place d'armes, Meknès",
+   "phone": "+212535511342",
+   "lat": 33.894683,
+   "lng": -5.536417,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8853,
-  -5.551
+  33.888,
+  -5.5409
  ]
 }

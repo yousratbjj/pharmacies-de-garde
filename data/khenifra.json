@@ -7,20 +7,20 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Nouvelle",
-   "address": "237 bd. Mohamed V, Khénifra",
-   "phone": "+212535586521",
-   "lat": 32.94005,
-   "lng": -5.6756,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Ghrissi",
    "address": "66 bd Mohammed V cité Hassan II, Khénifra",
    "phone": "+212535587857",
    "lat": 32.942807,
    "lng": -5.677274,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nouvelle",
+   "address": "237 bd. Mohamed V, Khénifra",
+   "phone": "+212535586521",
+   "lat": 32.94005,
+   "lng": -5.6756,
    "shift": "jour",
    "shift_label": ""
   }
