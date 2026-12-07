@@ -1,23 +1,32 @@
 {
  "city": "tiznit",
  "label": "Tiznit",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiznit",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Route Goulmim",
-   "address": "bd bir Anzarane Rte Goulmim, Tiznit",
-   "phone": "+212528866778",
-   "lat": 29.69055,
-   "lng": -9.724533,
-   "shift": "nuit",
+   "name": "Pharmacie Abouzaid",
+   "address": "av Abdellatif Sbihi rte. d'Aglou, Tiznit",
+   "phone": "+212528864590",
+   "lat": 29.704267,
+   "lng": -9.739817,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mokhtar Soussi",
+   "address": "10 rue de l'hôpital Tiznit, Tiznit",
+   "phone": "+212528863565",
+   "lat": 29.6958,
+   "lng": -9.729367,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  29.6906,
-  -9.7245
+  29.7,
+  -9.7346
  ]
 }

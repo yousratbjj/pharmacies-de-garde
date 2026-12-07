@@ -1,41 +1,23 @@
 {
  "city": "youssoufia",
  "label": "Youssoufia",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/youssoufia",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ahmar",
-   "address": "24 Rue Oued Eddahab, Youssoufia",
-   "phone": "+212524649112",
-   "lat": 32.243183,
-   "lng": -8.536683,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kachkat",
-   "address": "9 Rue Imam Malik, Youssoufia",
-   "phone": "+212524649270",
-   "lat": 32.2457,
-   "lng": -8.533333,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Iksir",
-   "address": "25 rue El Hanaa - Autre ville q. Dakhla, Youssoufia",
-   "phone": "+212524646350",
-   "lat": 32.23386,
-   "lng": -8.5415,
+   "name": "Pharmacie Nejmi",
+   "address": "Rue Walili quart.Takadoum, Youssoufia",
+   "phone": "+212524649089",
+   "lat": 32.253,
+   "lng": -8.53435,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2409,
-  -8.5372
+  32.253,
+  -8.5343
  ]
 }

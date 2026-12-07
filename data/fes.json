@@ -1,104 +1,68 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Arrahma",
-   "address": "hay Dhar Lakhmis bloc 3 n°48 l'habitat, Fès",
-   "phone": "+212535645391",
-   "lat": 34.069312,
-   "lng": -4.990886,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie bvd du Golan",
-   "address": "3 rue M'diq bd Al Joulane, Fès",
-   "phone": "+212535733109",
-   "lat": 34.031283,
-   "lng": -4.992433,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Pasteur",
-   "address": "hay Essalam lot. C1 Bourkaiz, Fès",
-   "phone": "+212535611814",
-   "lat": 34.027158,
-   "lng": -5.009887,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Route Meknès",
-   "address": "hay Dokkarat lotiss. Karim Amrani rue 1 n°13, Fès",
-   "phone": "+212535944857",
-   "lat": 34.039699,
-   "lng": -5.027686,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Sidi Boujida",
-   "address": "11 Arsat Bennani, Fès",
-   "phone": "+212535648703",
-   "lat": 34.066933,
-   "lng": -4.966817,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Slaoui",
-   "address": "rue Sinae bled Ghiati Mont Fleuri 2, Fès",
-   "phone": "+212535614204",
-   "lat": 33.997932,
-   "lng": -4.984757,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Boughafer",
-   "address": "29 rue Boughafer Narjiss A, Fès",
-   "phone": "+212535732336",
-   "lat": 34.022241,
-   "lng": -4.985983,
+   "name": "Pharmacie Benkirane",
+   "address": "83 lotiss. Dayaa 2 hay Tghat, Fès",
+   "phone": "+212535701097",
+   "lat": 34.059722,
+   "lng": -5.016986,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Daif",
-   "address": "rte Ain Chkef - Autre ville lot. Aziza n°586, Fès",
-   "phone": "+212535607397",
-   "lat": 33.9975855,
-   "lng": -5.0371962,
+   "name": "Pharmacie Erriad",
+   "address": "161 hay Raha lotiss. Bennis, Fès",
+   "phone": "+212535607337",
+   "lat": 34.024,
+   "lng": -5.011333,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Haj Bensalem",
-   "address": "hay Mikou rue 3 n°6, Fès",
-   "phone": "+212535655187",
-   "lat": 34.035978,
-   "lng": -5.040507,
+   "name": "Pharmacie Ghizlane",
+   "address": "rte de Sefrou lotiss. Ouafae lot. n°342, Fès",
+   "phone": "+212535619354",
+   "lat": 34.005717,
+   "lng": -4.968633,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Oulad Maaref",
-   "address": "douar Oulad Maaref Sejaa, Fès",
-   "phone": "+212535603262",
-   "lat": 33.963674,
-   "lng": -5.027707,
+   "name": "Pharmacie Le Khawarizmi",
+   "address": "410 X hay Jdid Bensouda, Fès",
+   "phone": "+212535655773",
+   "lat": 34.01573,
+   "lng": -5.061226,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rcif",
+   "address": "pl. Rahbat Tben Bab Jdid R'cif, Fès",
+   "phone": "+212535633323",
+   "lat": 34.060867,
+   "lng": -4.973167,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Zahrat Al Jabal",
+   "address": "hay Ain Chkef - Autre ville douar Tlalsa Sejaa, Fès",
+   "phone": "+212535963492",
+   "lat": 33.957803,
+   "lng": -5.021556,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0252,
-  -5.0064
+  34.0206,
+  -5.0088
  ]
 }

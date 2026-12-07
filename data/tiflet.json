@@ -1,23 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Abdelkrim Khattabi",
-   "address": "152 rue Bir Anzarane - Autre ville wIDADIYAT eLaYACHI, Tiflet",
-   "phone": "+212537510355",
-   "lat": 33.88878,
-   "lng": -6.32374,
-   "shift": "nuit",
+   "name": "Pharmacie Nicolas",
+   "address": "10 lotiss. Annakhil, Tiflet",
+   "phone": "+212537515463",
+   "lat": 33.88763,
+   "lng": -6.31827,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8888,
-  -6.3237
+  33.8876,
+  -6.3183
  ]
 }

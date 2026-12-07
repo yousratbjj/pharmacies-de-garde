@@ -1,7 +1,7 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
@@ -25,6 +25,42 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie AlMaksam",
+   "address": "31 bd. Yacoub ElMansour Hay ElMaksam, Oujda",
+   "phone": "+212536501734",
+   "lat": 34.650333,
+   "lng": -1.897333,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie C.h.u Oujda",
+   "address": "3 bd Errazi - Autre ville hay Al Irfane, Oujda",
+   "phone": "+212536534534",
+   "lat": 34.690775,
+   "lng": -1.922572,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dounia",
+   "address": "hay Nahda II rue F 15 n°411, Oujda",
+   "phone": "+212536548307",
+   "lat": 34.681079,
+   "lng": -1.955576,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Kabbaj du Rif",
+   "address": "53 rue Zaïr Dhar Lamhalla Lazaret, Oujda",
+   "phone": "+212536748632",
+   "lat": 34.67695,
+   "lng": -1.882433,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie La Foire صيدلية المعرض",
    "address": "103 Avenue Abdelkarim Bel Khayer",
    "phone": "+212536511335",
@@ -43,6 +79,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Mourad",
+   "address": "1 hay Mohamed Ben Lakhdar rue Al Fahd, Oujda",
+   "phone": "+212536684504",
+   "lat": 34.673111,
+   "lng": -1.916561,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Riad",
    "address": "bd Allal El Fassi Bloc 11 n°1, Oujda",
    "phone": "+212536685102",
@@ -53,7 +98,7 @@
   }
  ],
  "center": [
-  34.6818,
-  -1.9011
+  34.6781,
+  -1.908
  ]
 }

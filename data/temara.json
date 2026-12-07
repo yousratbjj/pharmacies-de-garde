@@ -1,80 +1,35 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Annaou Rasse",
-   "address": "226 lot AlHachmia II, Témara",
-   "phone": "+212537642975",
-   "lat": 33.906552,
-   "lng": -6.93584,
-   "shift": "nuit",
+   "name": "Pharmacie Al Masjid",
+   "address": "N° 276, Secteur 1 Ouled Mtaâ",
+   "phone": "+212663455044",
+   "lat": 33.941539,
+   "lng": -6.897608,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Anniema",
-   "address": "15 rue Tarik Bnou Ziad résid. Imane bloc D imm.E, Témara",
-   "phone": "+212537613693",
-   "lat": 33.913736,
-   "lng": -6.906899,
-   "shift": "nuit",
+   "name": "Pharmacie BOUAROUS",
+   "address": "El Massira, Témara",
+   "phone": "+212537602082",
+   "lat": 33.9312222,
+   "lng": -6.9015,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bahia",
-   "address": "170 av. My Driss 1er hay Massira I, Témara",
-   "phone": "+212537605210",
-   "lat": 33.930033,
-   "lng": -6.898983,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bensaid",
-   "address": "Fouarat résid Rif III mag.8, Témara",
-   "phone": "+212537641870",
-   "lat": 33.901614,
-   "lng": -6.918921,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Ceinture Verte",
-   "address": "av. Allal Ben Abdellah Cité Alandalous, Témara",
-   "phone": "+212537643584",
-   "lat": 33.935175,
-   "lng": -6.917057,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Santé",
-   "address": "80 av. Tarik Ibn Zyad hay ElMaghreb ElArabi, Témara",
-   "phone": "+212537600414",
-   "lat": 33.928617,
-   "lng": -6.891317,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Miramar",
-   "address": "257 X av. prince Mly Abdellah, El Harhoura",
-   "phone": "+212537747223",
-   "lat": 33.941636,
-   "lng": -6.929386,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Maarif",
-   "address": "secteur 1 n°252 hay maghreb arabie (chiga) massira 2قطاع 1 رقم 252 حي ماغريب ارابيي شيگا ماسسيرا 2",
-   "phone": "+212537604310",
-   "lat": 33.9170967,
-   "lng": -6.8904975,
+   "name": "Pharmacie Riad Fès -Ex Fatima",
+   "address": "10 bd Tarik Bnou Ziad résid. Riad Fès imm.12, Témara",
+   "phone": "+212537606038",
+   "lat": 33.920306,
+   "lng": -6.900393,
    "shift": "jour",
    "shift_label": ""
   },
@@ -88,17 +43,35 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Annaourasse",
+   "address": "lotissement al hachimia ii, n°226تجزئة ال هاشيميا يي رقم 226",
+   "phone": "+212537642975",
+   "lat": 33.9039311,
+   "lng": -6.9319935,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Anniema",
+   "address": "15 rue Tarik Bnou Ziad résid. Imane bloc D imm.E, Témara",
+   "phone": "+212537613693",
+   "lat": 33.913744,
+   "lng": -6.906729,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Hind",
    "address": "241 rue Othman Ibn Madhoun, Témara",
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9186,
-  -6.9147
+  33.9174,
+  -6.9137
  ]
 }

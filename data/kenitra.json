@@ -1,54 +1,27 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Arzak",
-   "address": "1208 lotiss. Amal ouled Arafa Saknia",
-   "phone": "+212537391416",
-   "lat": 34.2478736,
-   "lng": -6.5419331,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Khaldoun",
-   "address": "hay Saknia Erac rue 7 n°158",
-   "phone": "+212537382976",
-   "lat": 34.2425769,
-   "lng": -6.5528095,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie les Iris",
-   "address": "hay El Haouzia bloc B n°28",
-   "phone": "+212537351718",
-   "lat": 34.272301,
-   "lng": -6.613748,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlOssra",
-   "address": "Pharmacie AlOssra, 276, hay Bir Rami Ouest",
-   "phone": "+212 537 370329",
-   "lat": 34.2580885,
-   "lng": -6.6030945,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Lhaddada",
-   "address": "hay El Haouzia bloc N n°199, Kénitra",
+   "address": "Hay El Haouzia Bloc N N°199",
    "phone": "+212537356854",
    "lat": 34.268218,
-   "lng": -6.623244,
-   "shift": "24h",
+   "lng": -6.6232443,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lafouissi",
+   "address": "hay Bir Rami 172 rue 15 lot Jnane 5, Kénitra",
+   "phone": "+212766806921",
+   "lat": 34.229033,
+   "lng": -6.610661,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -57,21 +30,21 @@
    "phone": "+212537391413",
    "lat": 34.2505799,
    "lng": -6.5948725,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Sirine",
-   "address": "Bir Rami Sud",
-   "phone": "+212537373964",
-   "lat": 34.2318395,
-   "lng": -6.6093291,
+   "name": "Pharmacie Principale Al Bassatine",
+   "address": "lotiss. El Bassatine n° 2 Al Fouarat, Kénitra",
+   "phone": "+212660915475",
+   "lat": 34.255411,
+   "lng": -6.520026,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2531,
-  -6.5913
+  34.2508,
+  -6.5872
  ]
 }

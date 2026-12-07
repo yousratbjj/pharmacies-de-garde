@@ -1,77 +1,41 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlBouchra",
-   "address": "15 bd des F.a.r. lotiss. Tassamit, Beni Mellal",
-   "phone": "+212523488875",
-   "lat": 32.350999,
-   "lng": -6.359352,
+   "name": "Pharmacie Balsam",
+   "address": "bd. Mohammed V rte de Tadla, Beni Mellal",
+   "phone": "+212523420202",
+   "lat": 32.341817,
+   "lng": -6.343383,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ElMsalla",
-   "address": "Hay Aït Kourchi rue 1 n°54 Ouled Ayad, Beni Mellal",
-   "phone": "+212523422709",
-   "lat": 32.3296445,
-   "lng": -6.378777,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ennajat",
-   "address": "av. Laayoune n°151 bloc 15 hay El Houda, Beni Mellal",
-   "phone": "+212523485982",
-   "lat": 32.3409167,
-   "lng": -6.3485,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Rochd",
-   "address": "hay ElFath n°65حي الفتح رقم 65",
-   "phone": "+212523483663",
-   "lat": 32.3441167,
-   "lng": -6.36055,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kendy Atlas",
-   "address": "3 lotiss. Zohour - Autre ville B3 Ourbia, Beni Mellal",
-   "phone": "+212523484447",
-   "lat": 32.320324,
-   "lng": -6.357075,
+   "name": "Pharmacie des Cliniques",
+   "address": "bd. Abdelkrim ElKhattabi, Beni Mellal",
+   "phone": "+212523423277",
+   "lat": 32.33075,
+   "lng": -6.3592,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Pasteur",
-   "address": "238 bd Mohammed V, Beni Mellal",
-   "phone": "+212523483372",
-   "lat": 32.3369167,
-   "lng": -6.353,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Quartier Administratif",
-   "address": "hay Darkoum bloc 7 n°14, Beni Mellal",
-   "phone": "+212523429997",
-   "lat": 32.33025,
-   "lng": -6.363717,
+   "name": "Pharmacie ElAmal",
+   "address": "hay ElAmal bloc 12 n°43, Beni Mellal",
+   "phone": "+212523484914",
+   "lat": 32.338767,
+   "lng": -6.362317,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.3362,
-  -6.3601
+  32.3371,
+  -6.355
  ]
 }

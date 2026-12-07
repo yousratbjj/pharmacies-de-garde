@@ -1,23 +1,23 @@
 {
  "city": "mechraa-bel-ksiri",
  "label": "Mechraâ Bel Ksiri",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mechraa-bel-ksiri",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Khadir",
-   "address": "bd Mohammed V route Souk Larbaa, Mechraa Bel Ksiri",
-   "phone": "+212537438142",
-   "lat": 34.57773,
-   "lng": -5.954773,
+   "name": "Pharmacie Nouvelle",
+   "address": "225 Avenue Mohammed V, Mechraa Bel Ksiri",
+   "phone": "+212537906024",
+   "lat": 34.585434,
+   "lng": -5.957454,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.5777,
-  -5.9548
+  34.5854,
+  -5.9575
  ]
 }

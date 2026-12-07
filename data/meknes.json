@@ -1,104 +1,77 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Al Aaraf Anaim",
-   "address": "7 hay Ennaim - Autre ville El Wafa 3 tranche A",
-   "phone": "+212648760642",
-   "lat": 33.849885,
-   "lng": -5.562779,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlMasjid",
-   "address": "132 bd des F.a.r., Meknès",
-   "phone": "+212535520843",
-   "lat": 33.898,
-   "lng": -5.535567,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Mouna",
-   "address": "hay Al Bassatine - Autre ville, Meknès",
-   "phone": "+212535500570",
-   "lat": 33.889881,
-   "lng": -5.516579,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Wahda",
-   "address": "hay Ouislane lot El Wahda n°692, Meknès",
-   "phone": "+212535549442",
-   "lat": 33.920017,
-   "lng": -5.492417,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bab Kbich",
-   "address": "23, rue Zair , sidi Mbarek",
-   "phone": "+212535439584",
-   "lat": 33.863094,
-   "lng": -5.550935,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Boustane",
-   "address": "hay Ouislane imm. A1 n°3 El Boustane, Meknès",
-   "phone": "+212535548497",
-   "lat": 33.902633,
-   "lng": -5.487633,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Faris",
-   "address": "30, Lot. Faris , Sidi Said",
-   "phone": "+212535451168",
-   "lat": 33.893807,
-   "lng": -5.577896,
-   "shift": "24h",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Injad",
    "address": "297, Lotissement Dakhla , hay Salam",
    "phone": "+212535530092",
    "lat": 33.895997,
    "lng": -5.587531,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Layane",
-   "address": "Meknès",
-   "phone": "+212535550958",
-   "lat": 33.872043,
-   "lng": -5.561063,
-   "shift": "24h",
+   "name": "Pharmacie Oufquir",
+   "address": "52 Ait Ouallal - Autre villeرقم 52 ايت اولال",
+   "phone": "+212674228382",
+   "lat": 33.852921,
+   "lng": -5.584962,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Rawnak",
-   "address": "45 rue Jamaleddine El Afghani résid. Al Andalous place d'armes, Meknès",
-   "phone": "+212535511342",
-   "lat": 33.894683,
-   "lng": -5.536417,
-   "shift": "24h",
+   "name": "Pharmacie Oussama",
+   "address": "lotiss. Zitouna , rue 3, n°172 bis",
+   "phone": "+212535512669",
+   "lat": 33.8567,
+   "lng": -5.500117,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sidi Said",
+   "address": "161 lotiss. Moulay Messoud",
+   "phone": "+212535533468",
+   "lat": 33.893377,
+   "lng": -5.582981,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Zitouna",
+   "address": "Al Mansouria 1 imm. B4",
+   "phone": "+212661352429",
+   "lat": 33.86775,
+   "lng": -5.581183,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Zitoune",
+   "address": "20 lot Saoud , rue Jmaa Zitoune",
+   "phone": "+212535537628",
+   "lat": 33.8665647,
+   "lng": -5.5524892,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Almasjid",
+   "address": "132 bd des F.a.r., Meknès",
+   "phone": "+212535520843",
+   "lat": 33.693455,
+   "lng": -5.3682214,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.888,
-  -5.5409
+  33.8467,
+  -5.5368
  ]
 }

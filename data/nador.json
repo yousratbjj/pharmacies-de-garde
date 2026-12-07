@@ -1,26 +1,44 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Al Kadaoui",
-   "address": "K050 Rte de Zegangan km 5 Ihdadden, Nador",
-   "phone": "+212536351995",
-   "lat": 35.174677,
-   "lng": -2.923315,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie AlMahatta",
    "address": "254 av Hassan II, Nador",
    "phone": "+212536604408",
    "lat": 35.1751,
    "lng": -2.922383,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlMasjid",
+   "address": "Place de la Marche Verte, Nador",
+   "phone": "+212536602088",
+   "lat": 35.176983,
+   "lng": -2.925817,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dar El Makhzen",
+   "address": "Douar Bouyzarzaren, Nador",
+   "phone": "+212536330361",
+   "lat": 35.162917,
+   "lng": -2.969766,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de l'hôpital",
+   "address": "35 rue de l'hôpital Hassani, Nador",
+   "phone": "",
+   "lat": 35.17555,
+   "lng": -2.934233,
    "shift": "jour",
    "shift_label": ""
   },
@@ -32,46 +50,10 @@
    "lng": -2.98865,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Nouvelle",
-   "address": "35 rue Sakya El Hamra, Nador",
-   "phone": "+212536605867",
-   "lat": 35.173667,
-   "lng": -2.9207,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ouled Boutayeb",
-   "address": "46 rte de Zeghanghan, Nador",
-   "phone": "+212536606063",
-   "lat": 35.167483,
-   "lng": -2.929233,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Alqods",
-   "address": "113 rue la Ligue Arabe",
-   "phone": "+212536603790",
-   "lat": 35.1785388,
-   "lng": -2.9240485,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Méditérranée",
-   "address": "av des Far ang. rue Marche verte imm. Rahmouni",
-   "phone": "+212536607080",
-   "lat": 35.1717653,
-   "lng": -2.928422,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  35.1707,
-  -2.9338
+  35.1689,
+  -2.9482
  ]
 }

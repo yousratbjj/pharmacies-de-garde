@@ -1,41 +1,23 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chifaa",
-   "address": "hay Laymoune bloc 27 n°7, Sidi Slimane",
-   "phone": "+212537503034",
-   "lat": 34.251813,
-   "lng": -5.927786,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Menara",
-   "address": "36 Menara III, Sidi Slimane",
-   "phone": "+212537503323",
-   "lat": 34.252787,
-   "lng": -5.916866,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ouled Malek",
-   "address": "hay Ouled Zid, Sidi Slimane",
-   "phone": "+212537505321",
-   "lat": 34.268993,
-   "lng": -5.935629,
-   "shift": "nuit",
+   "name": "Pharmacie Assafaa",
+   "address": "Hay Essalam bloc 40 n°8, Sidi Slimane",
+   "phone": "+212537501046",
+   "lat": 34.254147,
+   "lng": -5.921311,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2579,
-  -5.9268
+  34.2541,
+  -5.9213
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "azrou",
  "label": "Azrou",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/azrou",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Adam",
-   "address": "lotiss. Adam, Azrou",
-   "phone": "+212771855060",
-   "lat": 33.442942,
-   "lng": -5.224725,
+   "name": "Pharmacie Al Ihssane",
+   "address": "lot El Fath n°106, Azrou",
+   "phone": "+212664187395",
+   "lat": 33.437723,
+   "lng": -5.22247,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.4429,
-  -5.2247
+  33.4377,
+  -5.2225
  ]
 }

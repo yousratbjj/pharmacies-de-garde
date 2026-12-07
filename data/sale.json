@@ -1,95 +1,95 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlAnwar",
-   "address": "215 rue Sidi Allal El Bahraoui Hay Inbiat, Salé",
-   "phone": "+212537803172",
-   "lat": 34.047541,
-   "lng": -6.77709,
-   "shift": "nuit",
+   "name": "Pharmacie AlHikma",
+   "address": "29 rue Ejjdiria hay Inbiat, Salé",
+   "phone": "+212537813287",
+   "lat": 34.049617,
+   "lng": -6.779552,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AMINA",
-   "address": "My Ismail, Salé",
-   "phone": "+212537805559",
-   "lat": 34.044899,
-   "lng": -6.8140202,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Assahra Al Maghribia",
-   "address": "Résidence Annour, magasin 7, Sidi Moussa, Salé",
-   "phone": "+212667797431",
-   "lat": 34.057373,
-   "lng": -6.816556,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du plateau",
-   "address": "6 bd Sakia El Hamra Bettana, Salé",
-   "phone": "+212537781317",
-   "lat": 34.030627,
-   "lng": -6.80923,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Du Quartier Industriel",
-   "address": "581 bd Ibn El Khatib ang. Ouarkziz dar Hamra, Salé",
-   "phone": "+212537871069",
-   "lat": 34.058667,
-   "lng": -6.788983,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie GUISSI",
+   "name": "Pharmacie DU BOUREGREG",
    "address": "Sala El Jadida, Salé",
-   "phone": "+212537530345",
-   "lat": 33.9910836,
-   "lng": -6.7351757,
-   "shift": "nuit",
+   "phone": "+212537534524",
+   "lat": 33.9945484,
+   "lng": -6.7306209,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Sakani",
-   "address": "rte de Kénitra quartier Bouchouk résidence sakani 2, Salé",
-   "phone": "+212537846070",
-   "lat": 34.081509,
-   "lng": -6.78246,
-   "shift": "nuit",
+   "name": "Pharmacie El Menzeh",
+   "address": "51 bd Massira El Khadra Blad Ben Daoud Bettana, Salé",
+   "phone": "+212537803768",
+   "lat": 34.02792,
+   "lng": -6.80719,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Sidi El Ghaouti",
-   "address": "hay Essalam sect. 4 n°711, Salé",
-   "phone": "+212537814970",
-   "lat": 34.040883,
-   "lng": -6.792805,
-   "shift": "nuit",
+   "name": "Pharmacie l'Opéra",
+   "address": "hay Tabriquet résid. Sania II entré A n°1, Salé",
+   "phone": "+212537864800",
+   "lat": 34.045913,
+   "lng": -6.809855,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Amal",
-   "address": "24 X bd Ahmed Ben Aboud, Salé",
-   "phone": "+212537781877",
-   "lat": 34.034883,
-   "lng": -6.821717,
-   "shift": "nuit",
+   "name": "Pharmacie MEHDIA",
+   "address": "EL Karia & My Ismail, Salé",
+   "phone": "+212538761420",
+   "lat": 34.2648909,
+   "lng": -6.6520185,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Taiba",
+   "address": "1157 lotiss. Said Hajji rte. de Kénitra, Salé",
+   "phone": "+212537817368",
+   "lat": 34.081357,
+   "lng": -6.790035,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Aicha",
+   "address": "lotiss. Said Hajji hay Chmaou n°1817, Salé",
+   "phone": "+212537878079",
+   "lat": 34.074079,
+   "lng": -6.786371,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlAdarissa",
+   "address": "hay Errahma sect. A n°1052, Salé",
+   "phone": "+212537870026",
+   "lat": 34.066921,
+   "lng": -6.780928,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Assanouber",
+   "address": "87 rue Toufah hay Oued Adahab, Salé",
+   "phone": "+212537874413",
+   "lat": 34.066531,
+   "lng": -6.766537,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0431,
-  -6.7931
+  34.0746,
+  -6.767
  ]
 }

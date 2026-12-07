@@ -1,11 +1,20 @@
 {
  "city": "biougra",
  "label": "Biougra",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/biougra",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Al Falah",
+   "address": "49 bd Sid Haj Lahbib lotiss. Al Falah, Biougra",
+   "phone": "+212528818109",
+   "lat": 30.2183,
+   "lng": -9.37926,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Bairouk",
    "address": "1 Quartier les Chalets 2, Biougra",
@@ -17,7 +26,7 @@
   }
  ],
  "center": [
-  30.2232,
+  30.2207,
   -9.3793
  ]
 }

@@ -1,104 +1,86 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Fadila",
-   "address": "avenue Ennour bloc K n°9 c.y.m, Rabat",
-   "phone": "+212537690742",
-   "lat": 33.993385,
-   "lng": -6.866673,
+   "name": "Pharmacie Bayt Al Maarifa",
+   "address": "1 avenue Allal El Fassi résid. Bayt Al Maarifa, Rabat",
+   "phone": "+212537770738",
+   "lat": 33.984429,
+   "lng": -6.862945,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AL MASJID",
-   "address": "Yacoub El Mansour, Rabat",
-   "phone": "+212537295809",
-   "lat": 34.0223999,
-   "lng": -6.8345399,
+   "name": "Pharmacie Gharnata",
+   "address": "812 quartier Amal 1 (c.y.m.) sect J5, Rabat",
+   "phone": "+212537281207",
+   "lat": 33.983917,
+   "lng": -6.883517,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AL OSRA",
-   "address": "Takadoum & Souissi, Rabat",
-   "phone": "+212537759559",
-   "lat": 33.9838676,
-   "lng": -6.8102196,
+   "name": "Pharmacie Ibn Nafis",
+   "address": "12 rue Jazirat Al Arab, Rabat",
+   "phone": "+212537720657",
+   "lat": 34.024295,
+   "lng": -6.843979,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du 16 novembre",
-   "address": "16 avenue de Seize Novembre Agdal, Rabat",
-   "phone": "+212537670024",
-   "lat": 33.991331,
-   "lng": -6.848962,
+   "name": "Pharmacie les Almohades",
+   "address": "5 rue de Zagora, Rabat",
+   "phone": "+212537707001",
+   "lat": 34.021231,
+   "lng": -6.824786,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Haytham",
-   "address": "119 avenue Al Moukaouama - ex Résistance, Rabat",
-   "phone": "+212537734603",
-   "lat": 34.017616,
-   "lng": -6.852286,
+   "name": "Pharmacie Louka Pharma",
+   "address": "23 avenue Mohammed V Rte des Zaers, Rabat",
+   "phone": "+212537634912",
+   "lat": 34.002864,
+   "lng": -6.827065,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lotus",
-   "address": "342 bd des Forces Armées Royales q. El Menzeh C.y.m., Rabat",
-   "phone": "+212537281883",
-   "lat": 33.979424,
-   "lng": -6.895427,
+   "name": "Pharmacie Riad Assalam",
+   "address": "avenue Alaraar hay Riad sect 13 bloc R, Rabat",
+   "phone": "+212537563582",
+   "lat": 33.950572,
+   "lng": -6.868944,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Meskellil Rabat",
-   "address": "Hay Ryad résid. Meskellil imm. 3 Sect.23, Rabat",
-   "phone": "+212537714624",
-   "lat": 33.947488,
-   "lng": -6.860877,
+   "name": "Pharmacie Azhar",
+   "address": "44 av Al Amir Fal Ould Oumeir Agdal, Rabat",
+   "phone": "+212537680817",
+   "lat": 33.97317,
+   "lng": -6.89721,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Tarik El Mehdi",
-   "address": "avenue Al Massira (C.y.m) Amal 4 n°16, Rabat",
-   "phone": "+212537798347",
-   "lat": 33.978054,
-   "lng": -6.885423,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zahra",
-   "address": "12 av. Amir Moulay Abdallah, Rabat",
-   "phone": "+212537708103",
-   "lat": 34.016995,
-   "lng": -6.835178,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Cherqi",
-   "address": "100 X bd Laalou, Rabat",
-   "phone": "+212537207474",
-   "lat": 34.026949,
-   "lng": -6.841858,
+   "name": "Pharmacie Nadia",
+   "address": "36 X rue Nada hay El Ahbass c.y.m., Rabat",
+   "phone": "+212537692923",
+   "lat": 34.001067,
+   "lng": -6.871297,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9958,
-  -6.8531
+  33.9927,
+  -6.86
  ]
 }

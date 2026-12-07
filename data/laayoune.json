@@ -1,50 +1,50 @@
 {
  "city": "laayoune",
  "label": "Laâyoune",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/laayoune",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie 25 Mars",
-   "address": "Hay 25 Mars, Avenue 30 Près De La Mosquée El Adarissa",
-   "phone": "+212525136777",
-   "lat": 27.126862,
-   "lng": -13.151315,
+   "name": "Pharmacie Deredik",
+   "address": "av Hassan 1 Deredik, Laâyoune",
+   "phone": "+212528893811",
+   "lat": 27.148833,
+   "lng": -13.20765,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Amghagh",
-   "address": "1 hay Khrsitou, Laâyoune",
-   "phone": "+212528890846",
-   "lat": 27.157653,
-   "lng": -13.199514,
+   "name": "Pharmacie Macha Allah",
+   "address": "570 hay Amal lotiss. Oum Hani bent Abi Taleb, Laâyoune",
+   "phone": "+212528991997",
+   "lat": 27.130417,
+   "lng": -13.169239,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Aubege",
-   "address": "1752 hay El Qods - Autre ville Al Wifaq bloc G, Laâyoune",
-   "phone": "+212668776910",
-   "lat": 27.131332,
-   "lng": -13.17709,
+   "name": "Pharmacie Marj Al Zohour",
+   "address": "lotiss. Al Moustakbal - Autre ville résid. Addoha Imm.3 rdc. n°7, Laâyoune",
+   "phone": "+212668445626",
+   "lat": 27.141084,
+   "lng": -13.15277,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Grenade صيدلية غرناطة",
-   "address": "Boulevard Mezouar شارع مزوار",
-   "phone": "+212528990766",
-   "lat": 27.140817,
-   "lng": -13.192533,
+   "name": "Pharmacie Moulay Rachid",
+   "address": "hay Moulay Rachid - Autre ville Lirac, Laâyoune",
+   "phone": "+212528890378",
+   "lat": 27.148811,
+   "lng": -13.186976,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  27.1392,
-  -13.1801
+  27.1423,
+  -13.1792
  ]
 }

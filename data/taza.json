@@ -1,50 +1,32 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Mountazah",
-   "address": "311 lotiss. Seddik 1 - Autre ville Rte Oujda hay Al Mountazah, Taza",
-   "phone": "+212601622727",
-   "lat": 34.221479,
-   "lng": -4.00801,
-   "shift": "nuit",
+   "name": "Pharmacie Al Baladia",
+   "address": "24 lotiss. Annahda II Oued Amlil, Taza",
+   "phone": "+212535275659",
+   "lat": 34.217343,
+   "lng": -4.008602,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Assalam",
-   "address": "49 lotiss. Ourida - Autre ville Gh B, Taza",
-   "phone": "+212535674828",
-   "lat": 34.218973,
-   "lng": -4.00569,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de la Gare",
-   "address": "hay El Adarissa Taza bas, Taza",
-   "phone": "+212535672991",
-   "lat": 34.230783,
-   "lng": -4.00795,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jammaa Lakbir",
-   "address": "5 bd. Abdelkhalek Torrès, Taza",
-   "phone": "+212535270358",
-   "lat": 34.2118,
-   "lng": -4.01765,
-   "shift": "nuit",
+   "name": "Pharmacie Bani Marine",
+   "address": "El Qods II N1 bloc II Taza Aljadida, Taza",
+   "phone": "+212535212949",
+   "lat": 34.233197,
+   "lng": -3.98409,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2208,
-  -4.0098
+  34.2253,
+  -3.9963
  ]
 }

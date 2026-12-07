@@ -1,32 +1,23 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Alhambra",
-   "address": "969 Lotiss. Chaabane I, Larache",
-   "phone": "+212539520060",
-   "lat": 35.167651,
-   "lng": -6.149048,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Alwafae",
-   "address": "425 Lot. Alwafae, Larache",
-   "phone": "+212539521977",
-   "lat": 35.174617,
-   "lng": -6.147033,
+   "name": "Pharmacie Rihab",
+   "address": "19 place de la Mecque, Larache",
+   "phone": "+212539913091",
+   "lat": 35.1881,
+   "lng": -6.15525,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1711,
-  -6.148
+  35.1881,
+  -6.1552
  ]
 }

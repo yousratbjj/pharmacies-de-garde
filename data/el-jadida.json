@@ -1,32 +1,95 @@
 {
  "city": "el-jadida",
  "label": "El Jadida",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/el-jadida",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Karim",
-   "address": "18 rue Ahmed Tounsi, El Jadida",
-   "phone": "+212523373867",
-   "lat": 33.2402,
-   "lng": -8.524267,
-   "shift": "nuit",
+   "name": "Pharmacie Afw Allah",
+   "address": "bd Al Alaouyine lotiss. Asmae 2 imm. Abir II lot. 24, El Jadida",
+   "phone": "+212660098354",
+   "lat": 33.2369,
+   "lng": -8.5262333,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hakima",
-   "address": "31 lotiss. Hakima Sidi Moussa, El Jadida",
-   "phone": "+212523355653",
-   "lat": 33.2375,
-   "lng": -8.49145,
-   "shift": "nuit",
+   "name": "Pharmacie Al Adarissa",
+   "address": "jour Hay Assalam lot El Badr n°50حي اسسالام تجزئة ال بادر رقم 50",
+   "phone": "+212523340041",
+   "lat": 33.2465224,
+   "lng": -8.4974804,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Majd",
+   "address": "hay Al Matar - Autre ville lot Alia 7 Imm. 65 mag. n°5, El Jadida",
+   "phone": "+212523374102",
+   "lat": 33.229155,
+   "lng": -8.52526,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chateau Rouge",
+   "address": "jour 76 bd Moulay Abdelhafid76 شارع مولاي ابديلهافيد",
+   "phone": "+212523340387",
+   "lat": 33.2621749,
+   "lng": -8.5086048,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Cité Universitaire",
+   "address": "jour 135 bd de la Université lot Al Kawtar135 شارع ونيفيرسيتي تجزئة ال كاوتار",
+   "phone": "+212523342669",
+   "lat": 33.2245112,
+   "lng": -8.4828482,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Derb Elhajjar",
+   "address": "jour 140 derb El Hajjar140 درب ال هاججار",
+   "phone": "+212523340135",
+   "lat": 33.2562177,
+   "lng": -8.5049484,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elmohit",
+   "address": "jour 124 bd Mohammed VI124 شارع محمد في",
+   "phone": "+212523343754",
+   "lat": 33.244304,
+   "lng": -8.463988,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Fadwa",
+   "address": "jour 8 bd Khalil Jabrane lotiss. Annakhil rue 348 شارع خاليل جابراني لوتيسس انناخيل زنقة 34",
+   "phone": "+212523390253",
+   "lat": 33.2264312,
+   "lng": -8.5219255,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jahidi",
+   "address": "jour 292 bd Bir Anzarane Nahj Rif El Qods292 شارع بير انزاراني ناهج ريف ال قودس",
+   "phone": "+212523352670",
+   "lat": 33.229709,
+   "lng": -8.4937888,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.2388,
-  -8.5079
+  33.2395,
+  -8.5028
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "ouazzane",
  "label": "Ouezzane",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouazzane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlHouda",
-   "address": "av. Al khalifa El Sbihi n°18 quartier Haddadine, Ouazzane",
-   "phone": "+212537460777",
-   "lat": 34.795149,
-   "lng": -5.576607,
+   "name": "Pharmacie Alice",
+   "address": "2 lotiss. Baalach résid. Ayoub, Ouazzane",
+   "phone": "+212636695570",
+   "lat": 34.79764,
+   "lng": -5.59114,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.7951,
-  -5.5766
+  34.7976,
+  -5.5911
  ]
 }
