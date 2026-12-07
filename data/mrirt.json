@@ -1,23 +1,23 @@
 {
  "city": "mrirt",
  "label": "Mrirt",
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mrirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Masjid",
-   "address": "16 rue Arfoud",
-   "phone": "+212615791296",
-   "lat": 33.168739,
-   "lng": -5.57054,
-   "shift": "jour",
+   "name": "Pharmacie Belfil",
+   "address": "34 av Mly Rchid M'rirt",
+   "phone": "+212535390199",
+   "lat": 33.175618,
+   "lng": -5.561635,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.1687,
-  -5.5705
+  33.1756,
+  -5.5616
  ]
 }
