@@ -1,23 +1,23 @@
 {
  "city": "tamesna",
  "label": "Tamesna",
- "date": "2026-11-12",
+ "date": "2026-12-07",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tamesna",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "SOUSSAN",
-   "address": "Bd Abdallah Ben Yacine, Résid. Al Omran La Vigne, Tranche 3, Imm. 16 Mag. C1شارع عبد الله بن ياسين إقامة العمران فين شطر 3 عمارة 16 مكازة س1",
+   "name": "alward",
+   "address": "Résidence Al Ward, Av. Mohamed Vإقامة الورد. شارع محمد الخامس",
    "phone": "",
-   "lat": 33.8335635,
-   "lng": -6.9238843,
+   "lat": 33.8369218,
+   "lng": -6.9220432,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8336,
-  -6.9239
+  33.8369,
+  -6.922
  ]
 }
