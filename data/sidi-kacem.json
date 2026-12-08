@@ -1,32 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Allaymoune",
-   "address": "hay Yasmine bloc C n°471, Sidi Kacem",
-   "phone": "+212537590334",
-   "lat": 34.227418,
-   "lng": -5.728199,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Alkhawarizmi",
-   "address": "Nouveau Quartier rue 20 n°2",
-   "phone": "+212690875123",
-   "lat": 34.2231898,
-   "lng": -5.7048807,
+   "name": "Pharmacie Jaouhara",
+   "address": "535 lotiss. Jaouhara, Sidi Kacem",
+   "phone": "+212537596928",
+   "lat": 34.233523,
+   "lng": -5.730717,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2253,
-  -5.7165
+  34.2335,
+  -5.7307
  ]
 }

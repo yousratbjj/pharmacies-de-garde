@@ -1,7 +1,7 @@
 {
  "city": "biougra",
  "label": "Biougra",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/biougra",
  "kind": "roster",
@@ -14,19 +14,10 @@
    "lng": -9.37926,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bairouk",
-   "address": "1 Quartier les Chalets 2, Biougra",
-   "phone": "+212808614553",
-   "lat": 30.2231967,
-   "lng": -9.3793468,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  30.2207,
+  30.2183,
   -9.3793
  ]
 }

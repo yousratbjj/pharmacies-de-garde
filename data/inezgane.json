@@ -1,23 +1,41 @@
 {
  "city": "inezgane",
  "label": "Inezgane",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/inezgane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Moggar",
-   "address": "45 av Mokhtar Soussi, Inezgane",
-   "phone": "+212528834848",
-   "lat": 30.356567,
-   "lng": -9.531883,
-   "shift": "nuit",
+   "name": "Pharmacie Argana",
+   "address": "193 bd. My Abdellah, Inezgane",
+   "phone": "+212528336830",
+   "lat": 30.357817,
+   "lng": -9.538033,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Manar",
+   "address": "59 place Ali Ouahmane, Inezgane",
+   "phone": "+212528836634",
+   "lat": 30.347267,
+   "lng": -9.550717,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nass Jorf",
+   "address": "18 Jorf Inezgane rue 442, Inezgane",
+   "phone": "+212528337474",
+   "lat": 30.344283,
+   "lng": -9.53932,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3566,
-  -9.5319
+  30.3498,
+  -9.5427
  ]
 }

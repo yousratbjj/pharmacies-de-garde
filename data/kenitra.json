@@ -1,27 +1,27 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Lafouissi",
+   "address": "hay Bir Rami 172 rue 15 lot Jnane 5, Kénitra",
+   "phone": "+212766806921",
+   "lat": 34.2290326,
+   "lng": -6.6106607,
+   "shift": "24h",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Lhaddada",
    "address": "Hay El Haouzia Bloc N N°199",
    "phone": "+212537356854",
    "lat": 34.268218,
    "lng": -6.6232443,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lafouissi",
-   "address": "hay Bir Rami 172 rue 15 lot Jnane 5, Kénitra",
-   "phone": "+212766806921",
-   "lat": 34.229033,
-   "lng": -6.610661,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,12 +30,39 @@
    "phone": "+212660915475",
    "lat": 34.255411,
    "lng": -6.520026,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alhamdolilah",
+   "address": "lotiss. Haj Mansour lot 12 sect. C Saknia, Kénitra",
+   "phone": "+212537391877",
+   "lat": 34.252858,
+   "lng": -6.545538,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chifaa",
+   "address": "hay Ouled Oujih résid. Ikbal imm. n°10 n°44, Kénitra",
+   "phone": "+212537352870",
+   "lat": 34.256423,
+   "lng": -6.619291,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Loudy",
+   "address": "35 hay el wafa bouchtieen 2 (mobile: 06 5018 93 43 )",
+   "phone": "+212530505066",
+   "lat": 34.2613482,
+   "lng": -6.5502391,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2509,
-  -6.5846
+  34.2539,
+  -6.5782
  ]
 }

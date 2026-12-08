@@ -1,18 +1,27 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Riad Fès -Ex Fatima",
-   "address": "10 bd Tarik Bnou Ziad résid. Riad Fès imm.12, Témara",
-   "phone": "+212537606038",
-   "lat": 33.920306,
-   "lng": -6.900393,
-   "shift": "nuit",
+   "name": "Pharmacie Miramar",
+   "address": "257. avenue moulay abdellah257 شارع مولاي ابديللاه",
+   "phone": "+212537744445",
+   "lat": 33.9438848,
+   "lng": -6.9337189,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nassim El Bahr",
+   "address": "47 Lot II Résidence Roches Blanches II",
+   "phone": "+212537744699",
+   "lat": 33.9273248,
+   "lng": -6.9503109,
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -25,26 +34,62 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Bensaid",
+   "address": "Résidence rif 3 bloc 1 av tarik ibn zyadإقامة ريف 3 بلوك 1 شارع تاريك يبن زياد",
+   "phone": "+212537641870",
+   "lat": 33.9016401,
+   "lng": -6.9189103,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Hind",
    "address": "241 rue Othman Ibn Madhoun, Témara",
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie le Littoral",
-   "address": "2 bd Ibn Sina - Autre ville Lamnaceur II villa n°1, El Harhoura",
-   "phone": "+212537626425",
-   "lat": 33.929911,
-   "lng": -6.946577,
-   "shift": "nuit",
+   "name": "Pharmacie Ibn Khaldoun",
+   "address": "109 hay ElFirdaous, Témara",
+   "phone": "+212537605143",
+   "lat": 33.925481,
+   "lng": -6.896717,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jnane Belfquih",
+   "address": "80 lotiss. belfquik, Témara",
+   "phone": "+212537405232",
+   "lat": 33.911645,
+   "lng": -6.907245,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Sante",
+   "address": "80, Avenue Tariq Ibn Ziad Massira 2 , Hay Al Maghrib Al Arabi80 شارع تاريق يبن زياد ماسسيرا 2 حي ال ماغريب ال ارابي",
+   "phone": "+212537600414",
+   "lat": 33.9166985,
+   "lng": -6.9000001,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Le Rivage",
+   "address": "avenue moulay Abdellah bloc 37 n°272, El Harhoura",
+   "phone": "+212537626645",
+   "lat": 33.918907,
+   "lng": -6.950365,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9154,
-  -6.9262
+  33.9174,
+  -6.9239
  ]
 }

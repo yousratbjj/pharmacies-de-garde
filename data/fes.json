@@ -1,68 +1,68 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Benkirane",
-   "address": "83 lotiss. Dayaa 2 hay Tghat, Fès",
-   "phone": "+212535701097",
-   "lat": 34.059722,
-   "lng": -5.016986,
+   "name": "Pharmacie Ain Kadouss",
+   "address": "hay Ain Kadouss rue 204 ang. rue 251, Fès",
+   "phone": "+212535646094",
+   "lat": 34.059904,
+   "lng": -5.008232,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Erriad",
-   "address": "161 hay Raha lotiss. Bennis, Fès",
-   "phone": "+212535607337",
-   "lat": 34.024,
-   "lng": -5.011333,
+   "name": "Pharmacie Arrayhane",
+   "address": "rte de Sefrou lot. Arrayhane 2 imm. 7 n°16, Fès",
+   "phone": "+212535765506",
+   "lat": 33.994553,
+   "lng": -4.970545,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ghizlane",
-   "address": "rte de Sefrou lotiss. Ouafae lot. n°342, Fès",
-   "phone": "+212535619354",
-   "lat": 34.005717,
-   "lng": -4.968633,
+   "name": "Pharmacie El Boutahri",
+   "address": "lotiss. Bel Air Masjid 1 rte Ras Lma, Fès",
+   "phone": "+212535729847",
+   "lat": 34.01815,
+   "lng": -5.0575,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Le Khawarizmi",
-   "address": "410 X hay Jdid Bensouda, Fès",
-   "phone": "+212535655773",
-   "lat": 34.01573,
-   "lng": -5.061226,
+   "name": "Pharmacie Fôret Ain Chkef",
+   "address": "rte Ain Chkef - Autre ville Mag. N°1. Mosquée Aïcha Oum Al Mouminine, Fès",
+   "phone": "+212535610586",
+   "lat": 33.990357,
+   "lng": -5.016597,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Rcif",
-   "address": "pl. Rahbat Tben Bab Jdid R'cif, Fès",
-   "phone": "+212535633323",
-   "lat": 34.060867,
-   "lng": -4.973167,
+   "name": "Pharmacie Nationale",
+   "address": "42 rue Talaa Séghira, Fès",
+   "phone": "+212535634313",
+   "lat": 34.061957,
+   "lng": -4.98275,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Zahrat Al Jabal",
-   "address": "hay Ain Chkef - Autre ville douar Tlalsa Sejaa, Fès",
-   "phone": "+212535963492",
-   "lat": 33.957803,
-   "lng": -5.021556,
+   "name": "PHARMACIE EL MSAADI",
+   "address": "Pharmacie El Msaadi, hay alwifaq rue ain smen. pres de la mosquée",
+   "phone": "+212535749824",
+   "lat": 34.004645,
+   "lng": -5.013803,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0206,
-  -5.0088
+  34.0216,
+  -5.0082
  ]
 }

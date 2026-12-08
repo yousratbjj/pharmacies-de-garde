@@ -1,7 +1,7 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
@@ -16,29 +16,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlMasjid",
-   "address": "Place de la Marche Verte, Nador",
-   "phone": "+212536602088",
-   "lat": 35.176983,
-   "lng": -2.925817,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dar El Makhzen",
-   "address": "Douar Bouyzarzaren, Nador",
-   "phone": "+212536330361",
-   "lat": 35.162917,
-   "lng": -2.969766,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElOum",
-   "address": "bd. Mohammed V Jaadar, Nador",
-   "phone": "+212536353864",
-   "lat": 35.1538,
-   "lng": -2.98865,
+   "name": "Pharmacie Al Majd",
+   "address": "hay Rouissi, Nador",
+   "phone": "+212536350706",
+   "lat": 35.178145,
+   "lng": -2.924224,
    "shift": "jour",
    "shift_label": ""
   },
@@ -52,26 +34,44 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie de l'Hopital",
-   "address": "35 rue de l'hôpital Hassani",
-   "phone": "+212536603854",
-   "lat": 35.17555,
-   "lng": -2.9342333,
+   "name": "Pharmacie Dar El Makhzen",
+   "address": "Douar Bouyzarzarenدوار بويزارزارين",
+   "phone": "+212536330361",
+   "lat": 35.1628783,
+   "lng": -2.9698406,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie de l'hôpital",
-   "address": "35 rue de l'hôpital Hassani, Nador",
-   "phone": "",
-   "lat": 35.17555,
-   "lng": -2.934233,
+   "name": "Pharmacie Laboratoire Pasteur",
+   "address": "103 Rte Principale taouima, Nador",
+   "phone": "+212536604272",
+   "lat": 35.1683,
+   "lng": -2.9328,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Fontaine",
+   "address": "167 av. 3 Mars, Nador",
+   "phone": "+212536336654",
+   "lat": 35.1753,
+   "lng": -2.9325,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mariam",
+   "address": "Ihaddaden, Nador",
+   "phone": "+212536351403",
+   "lat": 35.162974,
+   "lng": -2.975704,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1677,
-  -2.9512
+  35.1681,
+  -2.9487
  ]
 }

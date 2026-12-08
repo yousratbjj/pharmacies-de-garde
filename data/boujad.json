@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibtissam",
-   "address": "lotiss. Badr 2, Boujad",
-   "phone": "+212523525555",
-   "lat": 32.783618,
-   "lng": -6.398612,
+   "name": "Pharmacie Laktater",
+   "address": "140 bd Chahid Med ElMeskini, Boujad",
+   "phone": "+212523412627",
+   "lat": 32.775086,
+   "lng": -6.397742,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7836,
-  -6.3986
+  32.7751,
+  -6.3977
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
@@ -12,12 +12,21 @@
    "phone": "+212536698507",
    "lat": 34.411283,
    "lng": -2.896033,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Route Dabdou",
+   "address": "153 X hay Chouhada, Taourirt",
+   "phone": "+212536695982",
+   "lat": 34.40389,
+   "lng": -2.89479,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4113,
-  -2.896
+  34.4076,
+  -2.8954
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "mechraa-bel-ksiri",
  "label": "Mechraâ Bel Ksiri",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mechraa-bel-ksiri",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Nouvelle",
-   "address": "225 Avenue Mohammed V, Mechraa Bel Ksiri",
-   "phone": "+212537906024",
-   "lat": 34.585434,
-   "lng": -5.957454,
+   "name": "Pharmacie Orangers",
+   "address": "146 av des F.a.r. cité Pam, Mechraa Bel Ksiri",
+   "phone": "+212537906211",
+   "lat": 34.576655,
+   "lng": -5.967731,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.5854,
-  -5.9575
+  34.5767,
+  -5.9677
  ]
 }

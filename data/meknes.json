@@ -1,86 +1,68 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Anasse",
-   "address": "hay Al Bassatine rue 21 n°480 Olm, Meknès",
-   "phone": "+212535501854",
-   "lat": 33.8934,
-   "lng": -5.503917,
+   "name": "Pharmacie Al Aaraf Naim",
+   "address": "7 hay Ennaim - Autre ville El Wafa 3 tranche A",
+   "phone": "+212648760642",
+   "lat": 33.849885,
+   "lng": -5.562779,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Inaya",
+   "address": "Oujeh Arouss , rue 16 n°333",
+   "phone": "+212535555035",
+   "lat": 33.903717,
+   "lng": -5.573917,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Arrahmane",
-   "address": "hay Borj Moulay Omar Lahmidiyine n°222, Meknès",
-   "phone": "+212535404594",
-   "lat": 33.908112,
-   "lng": -5.528967,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Urgences",
-   "address": "9 bd Yacoub El Mansour, Meknès",
-   "phone": "+212535523814",
-   "lat": 33.9021,
-   "lng": -5.544517,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Elbayrouni",
-   "address": "21 X bd Ibn Sina, Meknès",
-   "phone": "+212535524604",
-   "lat": 33.9061,
-   "lng": -5.532333,
+   "name": "Pharmacie Bab Kbich",
+   "address": "23, rue Zair , sidi Mbarek",
+   "phone": "+212535439584",
+   "lat": 33.8633928,
+   "lng": -5.5516018,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Oufquir",
-   "address": "52 Ait Ouallal - Autre villeرقم 52 ايت اولال",
-   "phone": "+212674228382",
-   "lat": 33.852921,
-   "lng": -5.584962,
+   "name": "Pharmacie Loubaba",
+   "address": "Meknès",
+   "phone": "+212666246430",
+   "lat": 33.86892,
+   "lng": -5.529251,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Oussama",
-   "address": "lotiss. Zitouna , rue 3, n°172 bis",
-   "phone": "+212535512669",
-   "lat": 33.8567,
-   "lng": -5.500117,
+   "name": "Pharmacie Zitoune",
+   "address": "20 lot Saoud , rue Jmaa Zitoune",
+   "phone": "+212535537628",
+   "lat": 33.8665647,
+   "lng": -5.5524892,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Rhazzali",
-   "address": "104 rue Sebta q. Qods Ouislane, Meknès",
-   "phone": "+212535548146",
-   "lat": 33.899422,
-   "lng": -5.545811,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Sidi Said",
-   "address": "161 lotiss. Moulay Messoud",
-   "phone": "+212535533468",
-   "lat": 33.893377,
-   "lng": -5.582981,
+   "name": "Pharmacie Almasjid",
+   "address": "132 bd des F.a.r., Meknès",
+   "phone": "+212535520843",
+   "lat": 33.693455,
+   "lng": -5.3682214,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.889,
-  -5.5405
+  33.841,
+  -5.523
  ]
 }

@@ -1,32 +1,104 @@
 {
  "city": "el-jadida",
  "label": "El Jadida",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/el-jadida",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie AlBoustane",
+   "address": "14 bd Khalil Jabrane résid. AlBoustane 9, El Jadida",
+   "phone": "+212523351723",
+   "lat": 33.224908,
+   "lng": -8.506819,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlMoutanabi",
+   "address": "68 lotiss. Chams Saâda 3, El Jadida",
+   "phone": "+212523394078",
+   "lat": 33.245533,
+   "lng": -8.530481,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Annakhil",
+   "address": "1 X rue Baghdad, El Jadida",
+   "phone": "+212523351203",
+   "lat": 33.243567,
+   "lng": -8.492733,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Cherif",
+   "address": "570 hay Essalam, El Jadida",
+   "phone": "+212523371150",
+   "lat": 33.2259,
+   "lng": -8.501733,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de l'Union",
+   "address": "160 bd Mohammed V, El Jadida",
+   "phone": "+212523343364",
+   "lat": 33.246417,
+   "lng": -8.500133,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Ennour",
    "address": "77 X bd Jamaleddine El Afghani Lotiss. Essaâda, El Jadida",
    "phone": "+212523391240",
    "lat": 33.242283,
    "lng": -8.52755,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie derb ElHajjar",
-   "address": "140 derb El Hajjar, El Jadida",
-   "phone": "+212523340135",
-   "lat": 33.256273,
-   "lng": -8.505046,
-   "shift": "nuit",
+   "name": "Pharmacie Ibnou Sina",
+   "address": "76 rue Ibn Sina, El Jadida",
+   "phone": "+212523344492",
+   "lat": 33.259033,
+   "lng": -8.511467,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lalla Zahra",
+   "address": "44 X bd Chouhada hay Lalla Zahra, El Jadida",
+   "phone": "+212523343794",
+   "lat": 33.2535,
+   "lng": -8.514817,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie l'Océan",
+   "address": "rte Sidi Bouzid c. com. l'Océan, El Jadida",
+   "phone": "+212523393884",
+   "lat": 33.243917,
+   "lng": -8.522767,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Marjana",
+   "address": "bd Khalil Jabrane, El Jadida",
+   "phone": "+212523373778",
+   "lat": 33.227436,
+   "lng": -8.527818,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.2493,
-  -8.5163
+  33.2412,
+  -8.5136
  ]
 }

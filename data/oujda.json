@@ -1,29 +1,11 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Al Irfane",
-   "address": "47 rue la Colombe Hay Essaada, Oujda",
-   "phone": "+212536504363",
-   "lat": 34.655517,
-   "lng": -1.886017,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Kasr",
-   "address": "hay Mohammadi résid. AlWahda, Oujda",
-   "phone": "+212536524494",
-   "lat": 34.716583,
-   "lng": -1.925833,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie AlMaksam",
    "address": "31 bd. Yacoub ElMansour Hay ElMaksam, Oujda",
@@ -43,29 +25,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie La Foire صيدلية المعرض",
-   "address": "103 Avenue Abdelkarim Bel Khayer",
-   "phone": "+212536511335",
-   "lat": 34.68215,
-   "lng": -1.927317,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lamsala Sidi Yahya",
-   "address": "route Agdal lot Bensahli, Oujda",
-   "phone": "+212536740915",
-   "lat": 34.675062,
-   "lng": -1.862754,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Riad",
-   "address": "bd Allal El Fassi Bloc 11 n°1, Oujda",
-   "phone": "+212536685102",
-   "lat": 34.679933,
-   "lng": -1.903467,
+   "name": "Pharmacie Kabbaj du Rif",
+   "address": "53 rue Zaïr Dhar Lamhalla Lazaret, Oujda",
+   "phone": "+212536748632",
+   "lat": 34.67695,
+   "lng": -1.882433,
    "shift": "jour",
    "shift_label": ""
   },
@@ -79,15 +43,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Kabbaj du Rif",
-   "address": "53 rue Zaïr Dhar Lamhalla Lazaret, Oujda",
-   "phone": "+212536748632",
-   "lat": 34.67695,
-   "lng": -1.882433,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Mourad",
    "address": "1 hay Mohamed Ben Lakhdar rue Al Fahd, Oujda",
    "phone": "+212536684504",
@@ -95,10 +50,19 @@
    "lng": -1.916561,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Urgence CHU",
+   "address": "route Aouinat Serrak, lot Iris, 760 bis",
+   "phone": "+212536500550",
+   "lat": 34.6576142,
+   "lng": -1.9143986,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.6781,
-  -1.908
+  34.6716,
+  -1.9148
  ]
 }

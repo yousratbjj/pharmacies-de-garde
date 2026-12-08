@@ -1,23 +1,32 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie la Gare",
+   "address": "38 rue Bir Anzarane, Tiflet",
+   "phone": "+212537528344",
+   "lat": 33.892286,
+   "lng": -6.313746,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Nicolas",
-   "address": "10 lotiss. Annakhil, Tiflet",
+   "address": "10 lotiss. Annakhil",
    "phone": "+212537515463",
-   "lat": 33.88763,
-   "lng": -6.31827,
-   "shift": "nuit",
+   "lat": 33.8876056,
+   "lng": -6.3183354,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8876,
-  -6.3183
+  33.8899,
+  -6.316
  ]
 }

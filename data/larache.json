@@ -1,23 +1,23 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Rihab",
-   "address": "19 place de la Mecque, Larache",
-   "phone": "+212539913091",
-   "lat": 35.1881,
-   "lng": -6.15525,
+   "name": "Pharmacie Al Rayan",
+   "address": "581 Lotissement Al Maghrib El Jadid, Larache",
+   "phone": "+212539521777",
+   "lat": 35.1695,
+   "lng": -6.139717,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1881,
-  -6.1552
+  35.1695,
+  -6.1397
  ]
 }
