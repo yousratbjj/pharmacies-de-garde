@@ -1,23 +1,23 @@
 {
  "city": "al-arrui",
  "label": "Al Arrui",
- "date": "2026-12-06",
+ "date": "2026-12-08",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-arrui",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Moulay Ismaïl",
-   "address": "64 av. My Ismaïl, Al Arrui",
-   "phone": "+212536361749",
-   "lat": 35.01005,
-   "lng": -3.000233,
+   "name": "Pharmacie Sinouh",
+   "address": "561 bd Hassan II, Al Arrui",
+   "phone": "+212536361092",
+   "lat": 35.008533,
+   "lng": -3.011817,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.01,
-  -3.0002
+  35.0085,
+  -3.0118
  ]
 }
