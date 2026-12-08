@@ -34,15 +34,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie de l'hôpital",
-   "address": "35 rue de l'hôpital Hassani, Nador",
-   "phone": "",
-   "lat": 35.17555,
-   "lng": -2.934233,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie ElOum",
    "address": "bd. Mohammed V Jaadar, Nador",
    "phone": "+212536353864",
@@ -50,10 +41,37 @@
    "lng": -2.98865,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jaadar",
+   "address": "Rte de Zghanghan, Nador",
+   "phone": "+212536352755",
+   "lat": 35.154267,
+   "lng": -2.983483,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de l'Hopital",
+   "address": "35 rue de l'hôpital Hassani",
+   "phone": "+212536603854",
+   "lat": 35.17555,
+   "lng": -2.9342333,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de l'hôpital",
+   "address": "35 rue de l'hôpital Hassani, Nador",
+   "phone": "",
+   "lat": 35.17555,
+   "lng": -2.934233,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.1689,
-  -2.9482
+  35.1677,
+  -2.9512
  ]
 }

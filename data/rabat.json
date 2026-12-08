@@ -34,6 +34,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie LAYACHI",
+   "address": "Yacoub El Mansour, Rabat",
+   "phone": "+212537693015",
+   "lat": 33.9965291,
+   "lng": -6.8709525,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie les Almohades",
    "address": "5 rue de Zagora, Rabat",
    "phone": "+212537707001",
@@ -80,7 +89,7 @@
   }
  ],
  "center": [
-  33.9927,
-  -6.86
+  33.9931,
+  -6.8612
  ]
 }

@@ -16,15 +16,6 @@
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE JABBOUR",
-   "address": "17 bd Massira Khadra",
-   "phone": "+212535588847",
-   "lat": 32.9378553,
-   "lng": -5.6632577,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Tazart Iaradan",
    "address": "q. Al Omrane brek aqua park, Khénifra",
    "phone": "+212602728105",
@@ -35,7 +26,7 @@
   }
  ],
  "center": [
-  32.9452,
-  -5.6603
+  32.9489,
+  -5.6589
  ]
 }

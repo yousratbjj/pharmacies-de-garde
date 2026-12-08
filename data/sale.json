@@ -52,6 +52,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Shems",
+   "address": "Avenue Zarbia, N°4 Hssain",
+   "phone": "+212537835289",
+   "lat": 34.2530477,
+   "lng": -6.6194913,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Taiba",
    "address": "1157 lotiss. Said Hajji rte. de Kénitra, Salé",
    "phone": "+212537817368",
@@ -89,7 +98,7 @@
   }
  ],
  "center": [
-  34.0746,
-  -6.767
+  34.0925,
+  -6.7523
  ]
 }

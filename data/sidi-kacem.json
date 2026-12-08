@@ -7,20 +7,20 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Alkhawarizmi",
-   "address": "Nouveau Quartier rue 20 n°2",
-   "phone": "+212690875123",
-   "lat": 34.2231898,
-   "lng": -5.7048807,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Allaymoune",
    "address": "hay Yasmine bloc C n°471, Sidi Kacem",
    "phone": "+212537590334",
    "lat": 34.227418,
    "lng": -5.728199,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alkhawarizmi",
+   "address": "Nouveau Quartier rue 20 n°2",
+   "phone": "+212690875123",
+   "lat": 34.2231898,
+   "lng": -5.7048807,
    "shift": "jour",
    "shift_label": ""
   }

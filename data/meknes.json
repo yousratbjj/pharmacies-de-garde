@@ -7,11 +7,38 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Injad",
-   "address": "297, Lotissement Dakhla , hay Salam",
-   "phone": "+212535530092",
-   "lat": 33.895997,
-   "lng": -5.587531,
+   "name": "Pharmacie Anasse",
+   "address": "hay Al Bassatine rue 21 n°480 Olm, Meknès",
+   "phone": "+212535501854",
+   "lat": 33.8934,
+   "lng": -5.503917,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Arrahmane",
+   "address": "hay Borj Moulay Omar Lahmidiyine n°222, Meknès",
+   "phone": "+212535404594",
+   "lat": 33.908112,
+   "lng": -5.528967,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie des Urgences",
+   "address": "9 bd Yacoub El Mansour, Meknès",
+   "phone": "+212535523814",
+   "lat": 33.9021,
+   "lng": -5.544517,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elbayrouni",
+   "address": "21 X bd Ibn Sina, Meknès",
+   "phone": "+212535524604",
+   "lat": 33.9061,
+   "lng": -5.532333,
    "shift": "jour",
    "shift_label": ""
   },
@@ -34,6 +61,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Rhazzali",
+   "address": "104 rue Sebta q. Qods Ouislane, Meknès",
+   "phone": "+212535548146",
+   "lat": 33.899422,
+   "lng": -5.545811,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Sidi Said",
    "address": "161 lotiss. Moulay Messoud",
    "phone": "+212535533468",
@@ -41,37 +77,10 @@
    "lng": -5.582981,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zitouna",
-   "address": "Al Mansouria 1 imm. B4",
-   "phone": "+212661352429",
-   "lat": 33.86775,
-   "lng": -5.581183,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zitoune",
-   "address": "20 lot Saoud , rue Jmaa Zitoune",
-   "phone": "+212535537628",
-   "lat": 33.8665647,
-   "lng": -5.5524892,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Almasjid",
-   "address": "132 bd des F.a.r., Meknès",
-   "phone": "+212535520843",
-   "lat": 33.693455,
-   "lng": -5.3682214,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.8467,
-  -5.5368
+  33.889,
+  -5.5405
  ]
 }

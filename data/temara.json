@@ -7,30 +7,12 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Masjid",
-   "address": "N° 276, Secteur 1 Ouled Mtaâ",
-   "phone": "+212663455044",
-   "lat": 33.941539,
-   "lng": -6.897608,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie BOUAROUS",
-   "address": "El Massira, Témara",
-   "phone": "+212537602082",
-   "lat": 33.9312222,
-   "lng": -6.9015,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Riad Fès -Ex Fatima",
    "address": "10 bd Tarik Bnou Ziad résid. Riad Fès imm.12, Témara",
    "phone": "+212537606038",
    "lat": 33.920306,
    "lng": -6.900393,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -43,35 +25,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Annaourasse",
-   "address": "lotissement al hachimia ii, n°226تجزئة ال هاشيميا يي رقم 226",
-   "phone": "+212537642975",
-   "lat": 33.9039311,
-   "lng": -6.9319935,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Anniema",
-   "address": "15 rue Tarik Bnou Ziad résid. Imane bloc D imm.E, Témara",
-   "phone": "+212537613693",
-   "lat": 33.913744,
-   "lng": -6.906729,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Hind",
    "address": "241 rue Othman Ibn Madhoun, Témara",
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie le Littoral",
+   "address": "2 bd Ibn Sina - Autre ville Lamnaceur II villa n°1, El Harhoura",
+   "phone": "+212537626425",
+   "lat": 33.929911,
+   "lng": -6.946577,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9174,
-  -6.9137
+  33.9154,
+  -6.9262
  ]
 }

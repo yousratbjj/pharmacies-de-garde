@@ -34,29 +34,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie C.h.u Oujda",
-   "address": "3 bd Errazi - Autre ville hay Al Irfane, Oujda",
-   "phone": "+212536534534",
-   "lat": 34.690775,
-   "lng": -1.922572,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Dounia",
    "address": "hay Nahda II rue F 15 n°411, Oujda",
    "phone": "+212536548307",
    "lat": 34.681079,
    "lng": -1.955576,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kabbaj du Rif",
-   "address": "53 rue Zaïr Dhar Lamhalla Lazaret, Oujda",
-   "phone": "+212536748632",
-   "lat": 34.67695,
-   "lng": -1.882433,
    "shift": "jour",
    "shift_label": ""
   },
@@ -79,20 +61,38 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mourad",
-   "address": "1 hay Mohamed Ben Lakhdar rue Al Fahd, Oujda",
-   "phone": "+212536684504",
-   "lat": 34.673111,
-   "lng": -1.916561,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Riad",
    "address": "bd Allal El Fassi Bloc 11 n°1, Oujda",
    "phone": "+212536685102",
    "lat": 34.679933,
    "lng": -1.903467,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie C.h.u Oujda",
+   "address": "3 bd Errazi - Autre ville hay Al Irfane, Oujda",
+   "phone": "+212536534534",
+   "lat": 34.690775,
+   "lng": -1.922572,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Kabbaj du Rif",
+   "address": "53 rue Zaïr Dhar Lamhalla Lazaret, Oujda",
+   "phone": "+212536748632",
+   "lat": 34.67695,
+   "lng": -1.882433,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mourad",
+   "address": "1 hay Mohamed Ben Lakhdar rue Al Fahd, Oujda",
+   "phone": "+212536684504",
+   "lat": 34.673111,
+   "lng": -1.916561,
    "shift": "jour",
    "shift_label": ""
   }

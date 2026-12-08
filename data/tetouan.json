@@ -7,17 +7,8 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Tamouda",
-   "address": "rte Chefchaouen 26 B hay Tamoudaرقم 26 حي تمودة طريق شفشاون",
-   "phone": "+212539969533",
-   "lat": 35.5710982,
-   "lng": -5.375053,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Aïn Melloul",
-   "address": "14 rue ElFannous",
+   "address": "14 rue ElFannous14 زنقة يلفاننوس",
    "phone": "+212539715451",
    "lat": 35.5841913,
    "lng": -5.341259,
@@ -25,8 +16,17 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Al Aqsa",
+   "address": "71 av Casablanca résid. Al Amal M'Hannech II n°3, Tétouan",
+   "phone": "+212539990952",
+   "lat": 35.56485,
+   "lng": -5.3556,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Birouni",
-   "address": "102 Rue Abdelkhalek Torres",
+   "address": "102 Rue Abdelkhalek Torres102 زنقة ابديلخاليك تورريس",
    "phone": "+212539973010",
    "lat": 35.572067,
    "lng": -5.356183,
@@ -34,7 +34,16 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Dersa principale",
+   "name": "Pharmacie Dar Mourssia",
+   "address": "Bd Ahmed al bakal, Tétouan",
+   "phone": "+212539968910",
+   "lat": 35.58571,
+   "lng": -5.371373,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dersa Principale",
    "address": "606 av. Otman Ibn Affane Jbel Dersa",
    "phone": "+212539710585",
    "lat": 35.5783285,
@@ -44,7 +53,7 @@
   },
   {
    "name": "Pharmacie El Haddad",
-   "address": "av des Far rte de Marjane",
+   "address": "av des Far rte de Marjaneشارع فار طريق مارجاني",
    "phone": "+212539996719",
    "lat": 35.596363,
    "lng": -5.3399282,
@@ -53,7 +62,7 @@
   },
   {
    "name": "Pharmacie Jaber Ibn Hayan",
-   "address": "quartier Slaoui n°3",
+   "address": "quartier Slaoui n°3حي سلاوي رقم 3",
    "phone": "+212539700173",
    "lat": 35.5769053,
    "lng": -5.3732221,
@@ -62,25 +71,16 @@
   },
   {
    "name": "Pharmacie Jamaa Afailal",
-   "address": "107 av Sidi Mohamed ElKharraz",
+   "address": "107 av Sidi Mohamed ElKharraz107 شارع سيدي محمد يلخارراز",
    "phone": "+212539973704",
    "lat": 35.5791129,
    "lng": -5.3597901,
    "shift": "nuit",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Touebla",
-   "address": "10 Rue Nahr Souss Touebla",
-   "phone": "+212539712288",
-   "lat": 35.5647365,
-   "lng": -5.3988156,
-   "shift": "nuit",
-   "shift_label": ""
   }
  ],
  "center": [
-  35.5779,
-  -5.3652
+  35.5797,
+  -5.3594
  ]
 }

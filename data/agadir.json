@@ -79,17 +79,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie le Corail Salam",
-   "address": "hay Essalam rue 914 n°554, Agadir",
-   "phone": "+212528228866",
-   "lat": 30.41645,
-   "lng": -9.552167,
+   "name": "Pharmacie la Santé",
+   "address": "6 z.i Anza hay ElAmal, Agadir",
+   "phone": "+212528204060",
+   "lat": 30.443633,
+   "lng": -9.652683,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.4118,
-  -9.5657
+  30.4149,
+  -9.5769
  ]
 }
