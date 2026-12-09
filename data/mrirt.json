@@ -1,23 +1,23 @@
 {
  "city": "mrirt",
  "label": "Mrirt",
- "date": "2026-12-07",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mrirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Belfil",
-   "address": "34 av Mly Rchid M'rirt",
-   "phone": "+212535390199",
-   "lat": 33.175618,
-   "lng": -5.561635,
+   "name": "Pharmacie Souk Lakhmiss",
+   "address": "8 Rte Azrou P24 Ait Hajjou",
+   "phone": "+212535390097",
+   "lat": 33.1744899,
+   "lng": -5.5642326,
    "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.1756,
-  -5.5616
+  33.1745,
+  -5.5642
  ]
 }
