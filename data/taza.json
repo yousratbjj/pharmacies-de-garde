@@ -1,32 +1,23 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-07",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Baladia",
-   "address": "24 lotiss. Annahda II Oued Amlil, Taza",
-   "phone": "+212535275659",
-   "lat": 34.217343,
-   "lng": -4.008602,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bani Marine",
-   "address": "El Qods II N1 bloc II Taza Aljadida, Taza",
-   "phone": "+212535212949",
-   "lat": 34.233197,
-   "lng": -3.98409,
-   "shift": "nuit",
+   "name": "Pharmacie Mabrouka",
+   "address": "66 lotiss. Mabrouka - Autre ville propreté Dar Safou, Taza",
+   "phone": "+212538980624",
+   "lat": 34.21574,
+   "lng": -4.0165,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2253,
-  -3.9963
+  34.2157,
+  -4.0165
  ]
 }
