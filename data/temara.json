@@ -1,11 +1,20 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie AL MASJID",
+   "address": "Oulad Mtaâ, Témara",
+   "phone": "+212663455044",
+   "lat": 33.941539,
+   "lng": -6.897608,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Bensaid",
    "address": "Résidence rif 3 bloc 1 av tarik ibn zyadإقامة ريف 3 بلوك 1 شارع تاريك يبن زياد",
@@ -22,6 +31,15 @@
    "lat": 33.9166985,
    "lng": -6.9000001,
    "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Source",
+   "address": "97 lot. des Sapeurs Pompiers, Témara",
+   "phone": "+212537604778",
+   "lat": 33.934,
+   "lng": -6.892238,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -43,6 +61,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Al Fath",
+   "address": "30 hay El Fath - Autre ville, El Harhoura",
+   "phone": "+212530302120",
+   "lat": 33.964848,
+   "lng": -6.903909,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Al Maarifa",
    "address": "(ex adrar)240 avenue mohamed 5سابقا ادرار 240 شارع محمد 5",
    "phone": "+212537641237",
@@ -52,44 +79,26 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Bakali",
+   "address": "av Allal Ben Abdellah n°8 hay Nahda II, Témara",
+   "phone": "+212537609117",
+   "lat": 33.9264,
+   "lng": -6.905717,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Hind",
    "address": "241 rue Othman Ibn Madhoun, Témara",
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Khaldoun",
-   "address": "109 hay ElFirdaous, Témara",
-   "phone": "+212537605143",
-   "lat": 33.925481,
-   "lng": -6.896717,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jnane Belfquih",
-   "address": "80 lotiss. belfquik, Témara",
-   "phone": "+212537405232",
-   "lat": 33.911645,
-   "lng": -6.907245,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Le Rivage",
-   "address": "avenue moulay Abdellah bloc 37 n°272, El Harhoura",
-   "phone": "+212537626645",
-   "lat": 33.918907,
-   "lng": -6.950365,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9174,
-  -6.9239
+  33.9268,
+  -6.916
  ]
 }

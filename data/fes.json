@@ -1,68 +1,68 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ain Kadouss",
-   "address": "hay Ain Kadouss rue 204 ang. rue 251, Fès",
-   "phone": "+212535646094",
-   "lat": 34.059904,
-   "lng": -5.008232,
+   "name": "Pharmacie AlAkhawayn",
+   "address": "3 rue Ismailia Mont Fleuri II, Fès",
+   "phone": "+212535767788",
+   "lat": 34.007367,
+   "lng": -4.98075,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Arrayhane",
-   "address": "rte de Sefrou lot. Arrayhane 2 imm. 7 n°16, Fès",
-   "phone": "+212535765506",
-   "lat": 33.994553,
-   "lng": -4.970545,
+   "name": "Pharmacie Derb Lamty",
+   "address": "1 derb Lamti Fouah, Fès",
+   "phone": "+212535761583",
+   "lat": 34.064083,
+   "lng": -4.970083,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Boutahri",
-   "address": "lotiss. Bel Air Masjid 1 rte Ras Lma, Fès",
-   "phone": "+212535729847",
-   "lat": 34.01815,
-   "lng": -5.0575,
+   "name": "Pharmacie El Mernissi",
+   "address": "lotiss. Bel Air Champs de Course rtede Meknès, Fès",
+   "phone": "+212535626767",
+   "lat": 34.039468,
+   "lng": -5.012993,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Fôret Ain Chkef",
-   "address": "rte Ain Chkef - Autre ville Mag. N°1. Mosquée Aïcha Oum Al Mouminine, Fès",
-   "phone": "+212535610586",
-   "lat": 33.990357,
-   "lng": -5.016597,
+   "name": "Pharmacie Le Coin",
+   "address": "46 hay Al Jadid Zouagha, Fès",
+   "phone": "+212535609854",
+   "lat": 34.01305,
+   "lng": -5.03286,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nationale",
-   "address": "42 rue Talaa Séghira, Fès",
-   "phone": "+212535634313",
-   "lat": 34.061957,
-   "lng": -4.98275,
+   "name": "Pharmacie L'humanité",
+   "address": "2 route de California - Autre ville mosqueé Attadamoune, Fès",
+   "phone": "+212679475071",
+   "lat": 33.978081,
+   "lng": -5.026707,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE EL MSAADI",
-   "address": "Pharmacie El Msaadi, hay alwifaq rue ain smen. pres de la mosquée",
-   "phone": "+212535749824",
-   "lat": 34.004645,
-   "lng": -5.013803,
+   "name": "Pharmacie Maalal",
+   "address": "64 lotiss. Hiba n°1 Oued Fès, Fès",
+   "phone": "+212535645521",
+   "lat": 34.053278,
+   "lng": -5.037417,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0216,
-  -5.0082
+  34.0259,
+  -5.0101
  ]
 }

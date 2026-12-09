@@ -1,23 +1,23 @@
 {
  "city": "zeghanghane",
  "label": "Zeghanghane",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/zeghanghane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Le Prince",
-   "address": "bd Mohammed V Jouhara Soufla, Zghanghan",
-   "phone": "+212536351717",
-   "lat": 35.153767,
-   "lng": -2.959283,
-   "shift": "nuit",
+   "name": "Pharmacie Nia",
+   "address": "bd Al Wahda - Autre ville q. Imachroubane, Zghanghan",
+   "phone": "+212536352475",
+   "lat": 35.165936,
+   "lng": -2.657074,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1538,
-  -2.9593
+  35.1659,
+  -2.6571
  ]
 }

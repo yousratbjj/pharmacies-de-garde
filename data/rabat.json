@@ -1,68 +1,86 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Abi Hourayra",
-   "address": "73 lotissement Haj Slimane J3 C.y.m., Rabat",
-   "phone": "+212537795072",
-   "lat": 33.988238,
-   "lng": -6.882603,
+   "name": "Pharmacie AlImam Malik",
+   "address": "douar Haj Kacem bloc Ai n°36 C.y.m., Rabat",
+   "phone": "+212537295428",
+   "lat": 33.992237,
+   "lng": -6.874647,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie de La Capitale",
-   "address": "15 rue Moulay Abd Al Aziz, Rabat",
-   "phone": "+212530427737",
-   "lat": 34.014102,
-   "lng": -6.83172,
+   "name": "Pharmacie Carrousel",
+   "address": "avenue Yacoub El Mansour - Rabat, Rabat",
+   "phone": "+212537799364",
+   "lat": 33.9827194,
+   "lng": -6.895597,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Universités",
-   "address": "79 av Ibn Sina, Rabat",
-   "phone": "+212537670404",
-   "lat": 34.006303,
-   "lng": -6.852874,
+   "name": "Pharmacie de la Mosquée hay Ryad",
+   "address": "Hay Riyad n°5 sect. 17 allée Safsaf résid. Amal, Rabat",
+   "phone": "+212537715085",
+   "lat": 33.957157,
+   "lng": -6.873172,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ksar Bhar",
-   "address": "quartier Akkari marché Ksar ElBhar bloc \"B\" n°6, Rabat",
-   "phone": "+212537297208",
-   "lat": 34.010906,
-   "lng": -6.864804,
+   "name": "Pharmacie du Croissant",
+   "address": "200 avenue Sidi Mohamed Ben Abdallah, Rabat",
+   "phone": "+212537690423",
+   "lat": 34.012941,
+   "lng": -6.857298,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Misk",
-   "address": "bd Abderrahim Bouabid hay Riad sect. 21 bloc B n°12, Rabat",
-   "phone": "+212537712520",
-   "lat": 33.963257,
-   "lng": -6.873046,
+   "name": "Pharmacie Ibn Hajar",
+   "address": "4 rue Ibn Hajjar Agdal, Rabat",
+   "phone": "+212537680687",
+   "lat": 34.008615,
+   "lng": -6.851597,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Yacoub El Mansour",
-   "address": "6 avenue Al Majd Massira V imm.2 mag.4, Rabat",
-   "phone": "+212537294841",
-   "lat": 33.99072,
-   "lng": -6.870218,
+   "name": "Pharmacie Mazhar",
+   "address": "127 avenue Al Majd Amal 3 cym., Rabat",
+   "phone": "+212537794666",
+   "lat": 33.975317,
+   "lng": -6.882433,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nahda",
+   "address": "27 bd Houmane Al Fétouaki Grp. ElWard, Rabat",
+   "phone": "+212537750641",
+   "lat": 33.980521,
+   "lng": -6.824798,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Renaissance",
+   "address": "356 avenue Mohammed V, Rabat",
+   "phone": "+212537722422",
+   "lat": 34.026325,
+   "lng": -6.840395,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9956,
+  33.992,
   -6.8625
  ]
 }

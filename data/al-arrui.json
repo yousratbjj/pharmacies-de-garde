@@ -1,23 +1,23 @@
 {
  "city": "al-arrui",
  "label": "Al Arrui",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-arrui",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Sinouh",
-   "address": "561 bd Hassan II, Al Arrui",
-   "phone": "+212536361092",
-   "lat": 35.008533,
-   "lng": -3.011817,
+   "name": "Pharmacie Badr",
+   "address": "423 bd. Hassan II, Al Arrui",
+   "phone": "+212536363888",
+   "lat": 35.012167,
+   "lng": -3.004,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0085,
-  -3.0118
+  35.0122,
+  -3.004
  ]
 }

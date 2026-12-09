@@ -1,23 +1,23 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Filali",
-   "address": "hay Ennajd, Guercif",
-   "phone": "+212535200958",
-   "lat": 34.23472,
-   "lng": -3.34811,
+   "name": "Pharmacie Allal Ben Abdellah",
+   "address": "147 bd Allal Ben Abdallah - Autre ville, Guercif",
+   "phone": "+212535200771",
+   "lat": 34.22464,
+   "lng": -3.350548,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2347,
-  -3.3481
+  34.2246,
+  -3.3505
  ]
 }

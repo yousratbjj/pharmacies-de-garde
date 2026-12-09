@@ -1,32 +1,23 @@
 {
  "city": "selouane",
  "label": "Selouane",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/selouane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie El Krakri",
-   "address": "hay Al Wifaq - Autre ville, Selouane",
-   "phone": "+212536359471",
-   "lat": 35.077489,
-   "lng": -2.940661,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Essaada",
-   "address": "hay Essaada n°110 B3, Selouane",
-   "phone": "+212536609214",
-   "lat": 35.06785,
-   "lng": -2.93145,
-   "shift": "nuit",
+   "name": "Pharmacie Al Jamiaa",
+   "address": "lotiss. Al Omrane lot. n°3079, Selouane",
+   "phone": "+212536358625",
+   "lat": 35.064614,
+   "lng": -2.91082,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0727,
-  -2.9361
+  35.0646,
+  -2.9108
  ]
 }

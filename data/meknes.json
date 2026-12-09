@@ -1,95 +1,68 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Aaraf Naim",
-   "address": "7 hay Ennaim - Autre ville El Wafa 3 tranche A",
-   "phone": "+212648760642",
-   "lat": 33.849885,
-   "lng": -5.562779,
+   "name": "Pharmacie Rouamzine",
+   "address": "79, rue Rouamzine",
+   "phone": "+212535530221",
+   "lat": 33.894467,
+   "lng": -5.560533,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Inaya",
-   "address": "Oujeh Arouss , rue 16 n°333",
-   "phone": "+212535555035",
-   "lat": 33.903717,
-   "lng": -5.573917,
+   "name": "Pharmacie Soraya 1",
+   "address": "No 675 lotissment soraya1",
+   "phone": "+212550004020",
+   "lat": 33.86211,
+   "lng": -5.520738,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hayati",
-   "address": "hay Al Bassatine 18 Olm Ext. Sud, Meknès",
-   "phone": "+212535500128",
-   "lat": 33.889207,
-   "lng": -5.507735,
+   "name": "Pharmacie AlAmane",
+   "address": "hay Al Bassatine Sect C rue 6, Meknès",
+   "phone": "+212535503087",
+   "lat": 33.894843,
+   "lng": -5.502528,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Jibraltar",
-   "address": "138 rue Casablanca hay Al Izdihar Ouislane, Meknès",
-   "phone": "+212535548697",
-   "lat": 33.909809,
-   "lng": -5.488329,
+   "name": "Pharmacie AlKhassa",
+   "address": "24 rue Safi résid. El Houssaini v.n, Meknès",
+   "phone": "+212535403598",
+   "lat": 33.89735,
+   "lng": -5.552667,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie La Farge",
-   "address": "76 lotiss. la Farge, Meknès",
-   "phone": "+212535509100",
-   "lat": 33.909587,
-   "lng": -5.491321,
+   "name": "Pharmacie Anasse",
+   "address": "hay Al Bassatine rue 21 n°480 Olm",
+   "phone": "+212535501854",
+   "lat": 33.8875944,
+   "lng": -5.503027,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Loubaba",
-   "address": "Meknès",
-   "phone": "+212666246430",
-   "lat": 33.86892,
-   "lng": -5.529251,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Moulay Ismail",
-   "address": "25 bd Hassan 1er, Meknès",
-   "phone": "+212535522183",
-   "lat": 33.901417,
-   "lng": -5.53845,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Orangers",
-   "address": "20 lotiss. Nahda l'Hacienda, Meknès",
-   "phone": "+212535401487",
-   "lat": 33.903867,
-   "lng": -5.516767,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ryad Toulal",
-   "address": "122 lotiss. Riad Toulal 1 - Autre ville, Meknès",
-   "phone": "+212535461366",
-   "lat": 33.897029,
-   "lng": -5.597047,
+   "name": "Pharmacie Asrar Assiha",
+   "address": "3 Riad Al Omrane resid Assafaa tranche 1 Ouislane, Meknès",
+   "phone": "+212700730720",
+   "lat": 33.904139,
+   "lng": -5.46983,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8926,
-  -5.534
+  33.8901,
+  -5.5182
  ]
 }

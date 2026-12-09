@@ -1,11 +1,20 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Afra",
+   "address": "96 av Mly. Rachid Jaadar, Nador",
+   "phone": "+212536350808",
+   "lat": 35.178594,
+   "lng": -2.925437,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie AlMahatta",
    "address": "254 av Hassan II, Nador",
@@ -16,11 +25,20 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Majd",
-   "address": "hay Rouissi, Nador",
-   "phone": "+212536350706",
-   "lat": 35.178145,
-   "lng": -2.924224,
+   "name": "Pharmacie Baraka",
+   "address": "rue Baraka ouled Mimoun, Nador",
+   "phone": "+212536605990",
+   "lat": 35.172735,
+   "lng": -2.934898,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hamama",
+   "address": "K050 rte de Zghanghan km 5 Ehaddaden, Nador",
+   "phone": "+212536330425",
+   "lat": 35.161953,
+   "lng": -2.964738,
    "shift": "jour",
    "shift_label": ""
   },
@@ -34,44 +52,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Laboratoire Pasteur",
-   "address": "103 Rte Principale taouima, Nador",
-   "phone": "+212536604272",
-   "lat": 35.1683,
-   "lng": -2.9328,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Fontaine",
-   "address": "167 av. 3 Mars, Nador",
-   "phone": "+212536336654",
-   "lat": 35.1753,
-   "lng": -2.9325,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mariam",
-   "address": "Ihaddaden, Nador",
-   "phone": "+212536351403",
-   "lat": 35.162974,
-   "lng": -2.975704,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dar El Makhzen",
-   "address": "Douar Bouyzarzarenدوار بويزارزارين",
-   "phone": "+212536330361",
-   "lat": 35.1628783,
-   "lng": -2.9698406,
+   "name": "Pharmacie Lamalmi",
+   "address": "594 bd. AlMassira, Nador",
+   "phone": "+212536334815",
+   "lat": 35.1659,
+   "lng": -2.928617,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
   35.1681,
-  -2.9487
+  -2.9433
  ]
 }

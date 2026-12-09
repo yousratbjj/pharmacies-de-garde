@@ -1,32 +1,23 @@
 {
  "city": "souk-el-arba-du-gharb",
  "label": "Souk El Arba du Gharb",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/souk-el-arba-du-gharb",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Badr",
-   "address": "26 av Mansour Dahbi, Souk El Arba du Gharb",
-   "phone": "+212537900556",
-   "lat": 34.676009,
-   "lng": -5.994476,
-   "shift": "",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Bismillah",
    "address": "245 bd Mohamed Diouri grpe Saada Hay Salam, Souk El Arba du Gharb",
    "phone": "+212808521003",
    "lat": 34.674015,
    "lng": -5.994587,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.675,
-  -5.9945
+  34.674,
+  -5.9946
  ]
 }

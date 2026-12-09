@@ -1,23 +1,41 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hida",
-   "address": "Hay El Farah n°179, Ben Guerir",
-   "phone": "+212524317720",
-   "lat": 32.236833,
-   "lng": -7.954467,
-   "shift": "nuit",
+   "name": "Pharmacie Benguerir",
+   "address": "10 lot. Communal hay Salam, Ben Guerir",
+   "phone": "+212524318131",
+   "lat": 32.2387,
+   "lng": -7.955633,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chater",
+   "address": "28 A bd Mohamed V Hay Raid, Ben Guerir",
+   "phone": "+212524318816",
+   "lat": 32.231417,
+   "lng": -7.93335,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hanoune",
+   "address": "bd Al Majd - Autre ville, Ben Guerir",
+   "phone": "+212706556203",
+   "lat": 32.2509223,
+   "lng": -7.9438473,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2368,
-  -7.9545
+  32.2403,
+  -7.9443
  ]
 }

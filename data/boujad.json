@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Laktater",
-   "address": "140 bd Chahid Med ElMeskini, Boujad",
-   "phone": "+212523412627",
-   "lat": 32.775086,
-   "lng": -6.397742,
+   "name": "Pharmacie Bd Hassan II",
+   "address": "37 X bd Hassan II, Boujad",
+   "phone": "+212523414141",
+   "lat": 32.770864,
+   "lng": -6.384475,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7751,
-  -6.3977
+  32.7709,
+  -6.3845
  ]
 }

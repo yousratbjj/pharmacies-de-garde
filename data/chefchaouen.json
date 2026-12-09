@@ -1,23 +1,23 @@
 {
  "city": "chefchaouen",
  "label": "Chefchaouen",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/chefchaouen",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie La Province",
-   "address": "av La Marche Verte Quartier Administratif, Chefchaouen",
-   "phone": "+212539883250",
-   "lat": 35.170517,
-   "lng": -5.272983,
-   "shift": "nuit",
+   "name": "Pharmacie Ras El Ma",
+   "address": "22 av Melilia q. Sidi Boujemaa, Chefchaouen",
+   "phone": "+212539988586",
+   "lat": 35.15797,
+   "lng": -5.261768,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1705,
-  -5.273
+  35.158,
+  -5.2618
  ]
 }

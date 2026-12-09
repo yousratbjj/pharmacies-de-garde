@@ -1,23 +1,23 @@
 {
  "city": "mechraa-bel-ksiri",
  "label": "Mechraâ Bel Ksiri",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mechraa-bel-ksiri",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Orangers",
-   "address": "146 av des F.a.r. cité Pam, Mechraa Bel Ksiri",
-   "phone": "+212537906211",
-   "lat": 34.576655,
-   "lng": -5.967731,
+   "name": "Pharmacie Mechraa Bel Ksiri",
+   "address": "2 Avenue Mohammed V, Mechraa Bel Ksiri",
+   "phone": "+212537906086",
+   "lat": 34.575398,
+   "lng": -5.955381,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.5767,
-  -5.9677
+  34.5754,
+  -5.9554
  ]
 }

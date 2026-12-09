@@ -1,7 +1,7 @@
 {
  "city": "agadir",
  "label": "Agadir",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/agadir",
  "kind": "roster",
@@ -79,17 +79,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Santé",
-   "address": "6 z.i Anza hay ElAmal, Agadir",
-   "phone": "+212528204060",
-   "lat": 30.443633,
-   "lng": -9.652683,
+   "name": "Pharmacie le Corail Salam",
+   "address": "hay Essalam rue 914 n°554, Agadir",
+   "phone": "+212528228866",
+   "lat": 30.41645,
+   "lng": -9.552167,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.4149,
-  -9.5769
+  30.4118,
+  -9.5657
  ]
 }

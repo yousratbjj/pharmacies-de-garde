@@ -1,7 +1,7 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
@@ -25,20 +25,20 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie C.h.u Oujda",
-   "address": "3 bd Errazi - Autre ville hay Al Irfane, Oujda",
-   "phone": "+212536534534",
-   "lat": 34.690775,
-   "lng": -1.922572,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Kabbaj du Rif",
    "address": "53 rue Zaïr Dhar Lamhalla Lazaret, Oujda",
    "phone": "+212536748632",
    "lat": 34.67695,
    "lng": -1.882433,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie C.h.u Oujda",
+   "address": "3 bd Errazi - Autre ville hay Al Irfane, Oujda",
+   "phone": "+212536534534",
+   "lat": 34.690775,
+   "lng": -1.922572,
    "shift": "jour",
    "shift_label": ""
   },
