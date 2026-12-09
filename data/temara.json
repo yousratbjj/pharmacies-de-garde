@@ -7,6 +7,24 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Bensaid",
+   "address": "Résidence rif 3 bloc 1 av tarik ibn zyadإقامة ريف 3 بلوك 1 شارع تاريك يبن زياد",
+   "phone": "+212537641870",
+   "lat": 33.9016401,
+   "lng": -6.9189103,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Sante",
+   "address": "80, Avenue Tariq Ibn Ziad Massira 2 , Hay Al Maghrib Al Arabi80 شارع تاريق يبن زياد ماسسيرا 2 حي ال ماغريب ال ارابي",
+   "phone": "+212537600414",
+   "lat": 33.9166985,
+   "lng": -6.9000001,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Miramar",
    "address": "257. avenue moulay abdellah257 شارع مولاي ابديللاه",
    "phone": "+212537744445",
@@ -34,21 +52,12 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bensaid",
-   "address": "Résidence rif 3 bloc 1 av tarik ibn zyadإقامة ريف 3 بلوك 1 شارع تاريك يبن زياد",
-   "phone": "+212537641870",
-   "lat": 33.9016401,
-   "lng": -6.9189103,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Hind",
    "address": "241 rue Othman Ibn Madhoun, Témara",
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +66,7 @@
    "phone": "+212537605143",
    "lat": 33.925481,
    "lng": -6.896717,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,16 +75,7 @@
    "phone": "+212537405232",
    "lat": 33.911645,
    "lng": -6.907245,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Sante",
-   "address": "80, Avenue Tariq Ibn Ziad Massira 2 , Hay Al Maghrib Al Arabi80 شارع تاريق يبن زياد ماسسيرا 2 حي ال ماغريب ال ارابي",
-   "phone": "+212537600414",
-   "lat": 33.9166985,
-   "lng": -6.9000001,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -84,7 +84,7 @@
    "phone": "+212537626645",
    "lat": 33.918907,
    "lng": -6.950365,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

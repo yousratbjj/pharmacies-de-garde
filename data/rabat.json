@@ -41,10 +41,28 @@
    "lng": -6.864804,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Misk",
+   "address": "bd Abderrahim Bouabid hay Riad sect. 21 bloc B n°12, Rabat",
+   "phone": "+212537712520",
+   "lat": 33.963257,
+   "lng": -6.873046,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Yacoub El Mansour",
+   "address": "6 avenue Al Majd Massira V imm.2 mag.4, Rabat",
+   "phone": "+212537294841",
+   "lat": 33.99072,
+   "lng": -6.870218,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.0049,
-  -6.858
+  33.9956,
+  -6.8625
  ]
 }

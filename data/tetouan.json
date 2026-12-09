@@ -12,7 +12,7 @@
    "phone": "+212539965511",
    "lat": 35.56955,
    "lng": -5.37185,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,16 @@
    "phone": "+212539715451",
    "lat": 35.584019,
    "lng": -5.341315,
-   "shift": "24h",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Qods",
+   "address": "1 rue Moritania, Tétouan",
+   "phone": "+212539700309",
+   "lat": 35.57295,
+   "lng": -5.379367,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +39,7 @@
    "phone": "+212539973010",
    "lat": 35.5720667,
    "lng": -5.3561833,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +48,7 @@
    "phone": "+212539710585",
    "lat": 35.5776,
    "lng": -5.3758333,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +57,7 @@
    "phone": "+212539996719",
    "lat": 35.596229,
    "lng": -5.339871,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +66,7 @@
    "phone": "+212539974844",
    "lat": 35.588521,
    "lng": -5.361255,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +75,7 @@
    "phone": "+212539700173",
    "lat": 35.569547,
    "lng": -5.384658,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,30 +84,21 @@
    "phone": "+212539973704",
    "lat": 35.5789667,
    "lng": -5.3599333,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Touebla",
-   "address": "10 Rue Nahr Souss Touebla10 زنقة ناهر سوسس تويبلا",
-   "phone": "+212539712288",
-   "lat": 35.5648833,
-   "lng": -5.3984333,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ziana",
-   "address": "254 rue Mohamed Ameziane254 زنقة محمد اميزياني",
-   "phone": "+212539990190",
-   "lat": 35.57545,
-   "lng": -5.3633,
-   "shift": "24h",
+   "name": "Pharmacie Rif",
+   "address": "244 av. des f.a.r., Tétouan",
+   "phone": "+212539993331",
+   "lat": 35.587017,
+   "lng": -5.346967,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.5777,
-  -5.3653
+  35.5796,
+  -5.3617
  ]
 }

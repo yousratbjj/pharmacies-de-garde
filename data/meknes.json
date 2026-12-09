@@ -12,7 +12,7 @@
    "phone": "+212648760642",
    "lat": 33.849885,
    "lng": -5.562779,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -25,11 +25,29 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bab Kbich",
-   "address": "23, rue Zair , sidi Mbarek",
-   "phone": "+212535439584",
-   "lat": 33.8633928,
-   "lng": -5.5516018,
+   "name": "Pharmacie Hayati",
+   "address": "hay Al Bassatine 18 Olm Ext. Sud, Meknès",
+   "phone": "+212535500128",
+   "lat": 33.889207,
+   "lng": -5.507735,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jibraltar",
+   "address": "138 rue Casablanca hay Al Izdihar Ouislane, Meknès",
+   "phone": "+212535548697",
+   "lat": 33.909809,
+   "lng": -5.488329,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie La Farge",
+   "address": "76 lotiss. la Farge, Meknès",
+   "phone": "+212535509100",
+   "lat": 33.909587,
+   "lng": -5.491321,
    "shift": "jour",
    "shift_label": ""
   },
@@ -43,26 +61,35 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Zitoune",
-   "address": "20 lot Saoud , rue Jmaa Zitoune",
-   "phone": "+212535537628",
-   "lat": 33.8665647,
-   "lng": -5.5524892,
+   "name": "Pharmacie Moulay Ismail",
+   "address": "25 bd Hassan 1er, Meknès",
+   "phone": "+212535522183",
+   "lat": 33.901417,
+   "lng": -5.53845,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Almasjid",
-   "address": "132 bd des F.a.r., Meknès",
-   "phone": "+212535520843",
-   "lat": 33.693455,
-   "lng": -5.3682214,
+   "name": "Pharmacie Orangers",
+   "address": "20 lotiss. Nahda l'Hacienda, Meknès",
+   "phone": "+212535401487",
+   "lat": 33.903867,
+   "lng": -5.516767,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ryad Toulal",
+   "address": "122 lotiss. Riad Toulal 1 - Autre ville, Meknès",
+   "phone": "+212535461366",
+   "lat": 33.897029,
+   "lng": -5.597047,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.841,
-  -5.523
+  33.8926,
+  -5.534
  ]
 }

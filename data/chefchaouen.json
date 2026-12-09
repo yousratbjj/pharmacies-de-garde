@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ras El Ma",
-   "address": "22 av Melilia q. Sidi Boujemaa, Chefchaouen",
-   "phone": "+212539988586",
-   "lat": 35.15797,
-   "lng": -5.261768,
-   "shift": "jour",
+   "name": "Pharmacie La Province",
+   "address": "av La Marche Verte Quartier Administratif, Chefchaouen",
+   "phone": "+212539883250",
+   "lat": 35.170517,
+   "lng": -5.272983,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.158,
-  -5.2618
+  35.1705,
+  -5.273
  ]
 }

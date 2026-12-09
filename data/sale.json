@@ -19,8 +19,17 @@
    "name": "Pharmacie du Plateau",
    "address": "Bettana, Salé",
    "phone": "+212537781317",
-   "lat": 34.030639,
-   "lng": -6.809444,
+   "lat": 34.044899,
+   "lng": -6.8140202,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie EL OUEDGHIRI DE SALE",
+   "address": "Hay Essalam, Salé",
+   "phone": "+212537801479",
+   "lat": 34.0444132,
+   "lng": -6.7811508,
    "shift": "jour",
    "shift_label": ""
   },
@@ -86,19 +95,10 @@
    "lng": -6.812446,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Badr",
-   "address": "2 X bd Ibn El Haytem cité Ouad Eddahab, Salé",
-   "phone": "+212537875112",
-   "lat": 34.061371,
-   "lng": -6.773234,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.0526,
-  -6.7845
+  34.0523,
+  -6.7858
  ]
 }

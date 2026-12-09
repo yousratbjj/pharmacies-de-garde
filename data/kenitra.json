@@ -7,33 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Lafouissi",
-   "address": "hay Bir Rami 172 rue 15 lot Jnane 5, Kénitra",
-   "phone": "+212766806921",
-   "lat": 34.2290326,
-   "lng": -6.6106607,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lhaddada",
-   "address": "Hay El Haouzia Bloc N N°199",
-   "phone": "+212537356854",
-   "lat": 34.268218,
-   "lng": -6.6232443,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Principale Al Bassatine",
-   "address": "lotiss. El Bassatine n° 2 Al Fouarat, Kénitra",
-   "phone": "+212660915475",
-   "lat": 34.255411,
-   "lng": -6.520026,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Alhamdolilah",
    "address": "lotiss. Haj Mansour lot 12 sect. C Saknia, Kénitra",
    "phone": "+212537391877",
@@ -52,17 +25,35 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Loudy",
-   "address": "35 hay el wafa bouchtieen 2 (mobile: 06 5018 93 43 )",
-   "phone": "+212530505066",
-   "lat": 34.2613482,
-   "lng": -6.5502391,
+   "name": "Pharmacie Lafouissi",
+   "address": "hay Bir Rami 172 rue 15 lot Jnane 5, Kénitra",
+   "phone": "+212766806921",
+   "lat": 34.2290326,
+   "lng": -6.6106607,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lhaddada",
+   "address": "Hay El Haouzia Bloc N N°199",
+   "phone": "+212537356854",
+   "lat": 34.268218,
+   "lng": -6.6232443,
    "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Principale Al Bassatine",
+   "address": "lotiss. El Bassatine n° 2 Al Fouaratتجزئة البساتين رقم 2، الفوارات",
+   "phone": "+212660915475",
+   "lat": 34.255411,
+   "lng": -6.520026,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2539,
-  -6.5782
+  34.2524,
+  -6.5838
  ]
 }
