@@ -7,24 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Rouamzine",
-   "address": "79, rue Rouamzine",
-   "phone": "+212535530221",
-   "lat": 33.894467,
-   "lng": -5.560533,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Soraya 1",
-   "address": "No 675 lotissment soraya1",
-   "phone": "+212550004020",
-   "lat": 33.86211,
-   "lng": -5.520738,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie AlAmane",
    "address": "hay Al Bassatine Sect C rue 6, Meknès",
    "phone": "+212535503087",
@@ -43,15 +25,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Anasse",
-   "address": "hay Al Bassatine rue 21 n°480 Olm",
-   "phone": "+212535501854",
-   "lat": 33.8875944,
-   "lng": -5.503027,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Asrar Assiha",
    "address": "3 Riad Al Omrane resid Assafaa tranche 1 Ouislane, Meknès",
    "phone": "+212700730720",
@@ -59,10 +32,46 @@
    "lng": -5.46983,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lycée My Ismail",
+   "address": "1 rue Ali Wahbi résid. Hiba, Meknès",
+   "phone": "+212535525873",
+   "lat": 33.906128,
+   "lng": -5.546317,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Riad Assiha",
+   "address": "322 bd Massira El Khadra hay Riad Ouislane, Meknès",
+   "phone": "+212535548137",
+   "lat": 33.915817,
+   "lng": -5.48215,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rouamzine",
+   "address": "79, rue Rouamzine",
+   "phone": "+212535530221",
+   "lat": 33.894467,
+   "lng": -5.560533,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Soraya 1",
+   "address": "No 675 lotissment soraya1",
+   "phone": "+212550004020",
+   "lat": 33.86211,
+   "lng": -5.520738,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  33.8901,
-  -5.5182
+  33.8964,
+  -5.5193
  ]
 }

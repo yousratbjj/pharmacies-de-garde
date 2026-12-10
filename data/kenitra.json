@@ -7,47 +7,11 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Alhamdolilah",
-   "address": "lotiss. Haj Mansour lot 12 sect. C Saknia",
-   "phone": "+212537391877",
-   "lat": 34.25286,
-   "lng": -6.5455781,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Chifaa",
-   "address": "hay ouled oujih, résid. ikbal, imm. n°10 n°44",
-   "phone": "+212537352870",
-   "lat": 34.2563288,
-   "lng": -6.6192947,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie De L'Hopital",
    "address": "4 bd Massira El Khadra",
    "phone": "+212537381037",
    "lat": 34.253858,
    "lng": -6.55882,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lafouissi",
-   "address": "hay Bir Rami 172 rue 15 lot Jnane 5, Kénitra",
-   "phone": "+212766806921",
-   "lat": 34.2505799,
-   "lng": -6.5948725,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Principale Al Bassatine",
-   "address": "lotiss. El Bassatine n° 2 Al Fouaratتجزئة البساتين رقم 2، الفوارات",
-   "phone": "+212660915475",
-   "lat": 34.264052,
-   "lng": -6.5681422,
    "shift": "jour",
    "shift_label": ""
   },
@@ -62,7 +26,7 @@
   }
  ],
  "center": [
-  34.2555,
-  -6.5827
+  34.2546,
+  -6.5842
  ]
 }

@@ -7,15 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AL MASJID",
-   "address": "Oulad Mtaâ, Témara",
-   "phone": "+212663455044",
-   "lat": 33.941539,
-   "lng": -6.897608,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Bensaid",
    "address": "Résidence rif 3 bloc 1 av tarik ibn zyadإقامة ريف 3 بلوك 1 شارع تاريك يبن زياد",
    "phone": "+212537641870",
@@ -39,7 +30,7 @@
    "phone": "+212537604778",
    "lat": 33.934,
    "lng": -6.892238,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +57,7 @@
    "phone": "+212530302120",
    "lat": 33.964848,
    "lng": -6.903909,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,7 +66,7 @@
    "phone": "+212537641237",
    "lat": 33.915417,
    "lng": -6.922367,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -84,7 +75,7 @@
    "phone": "+212537609117",
    "lat": 33.9264,
    "lng": -6.905717,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -93,12 +84,12 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9268,
-  -6.916
+  33.9251,
+  -6.9181
  ]
 }

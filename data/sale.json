@@ -7,11 +7,11 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Amzar",
-   "address": "1 rue Guezzara hay Bouchouk, Salé",
-   "phone": "+212537822542",
-   "lat": 34.081519,
-   "lng": -6.776555,
+   "name": "Pharmacie Atlas Al Kabir",
+   "address": "Av Atlas Al Kabir N°449 Sect 2, (A côté mosquée Ben Said)",
+   "phone": "+212537806666",
+   "lat": 34.0393672,
+   "lng": -6.7941109,
    "shift": "jour",
    "shift_label": ""
   },
@@ -46,8 +46,8 @@
    "name": "Pharmacie Sakani",
    "address": "Quartier BOUCHOUK Résidence SAKANI 2, à côté de l’école de Police Route de Kenitraحي بوشوك إقامة ساكاني 2 جانب مدرسة بوليكي طريق كينيترا",
    "phone": "+212537846070",
-   "lat": 34.081509,
-   "lng": -6.78246,
+   "lat": 34.044899,
+   "lng": -6.8140202,
    "shift": "jour",
    "shift_label": ""
   },
@@ -57,6 +57,15 @@
    "phone": "+212537875174",
    "lat": 34.068663,
    "lng": -6.763703,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Amzar",
+   "address": "1 rue Guezzara hay Bouchouk, Salé",
+   "phone": "+212537822542",
+   "lat": 34.081519,
+   "lng": -6.776555,
    "shift": "jour",
    "shift_label": ""
   },
@@ -89,7 +98,7 @@
   }
  ],
  "center": [
-  34.0593,
-  -6.7879
+  34.0537,
+  -6.7917
  ]
 }

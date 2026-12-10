@@ -25,20 +25,20 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Kabbaj du Rif",
-   "address": "53 rue Zaïr Dhar Lamhalla Lazaret, Oujda",
-   "phone": "+212536748632",
-   "lat": 34.67695,
-   "lng": -1.882433,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie C.h.u Oujda",
    "address": "3 bd Errazi - Autre ville hay Al Irfane, Oujda",
    "phone": "+212536534534",
    "lat": 34.690775,
    "lng": -1.922572,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Kabbaj du Rif",
+   "address": "53 rue Zaïr Dhar Lamhalla Lazaret, Oujda",
+   "phone": "+212536748632",
+   "lat": 34.67695,
+   "lng": -1.882433,
    "shift": "jour",
    "shift_label": ""
   },
@@ -50,19 +50,10 @@
    "lng": -1.916561,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Urgence CHU",
-   "address": "route Aouinat Serrak, lot Iris, 760 bis",
-   "phone": "+212536500550",
-   "lat": 34.6576142,
-   "lng": -1.9143986,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.6716,
-  -1.9148
+  34.6744,
+  -1.9149
  ]
 }
