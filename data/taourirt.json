@@ -1,7 +1,7 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
@@ -12,21 +12,21 @@
    "phone": "+212536698507",
    "lat": 34.411283,
    "lng": -2.896033,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Takaddoum",
-   "address": "534 X rue Sidi Chafi ang. bd Mly Abdellah hay Takaddoum, Taourirt",
-   "phone": "+212536695300",
-   "lat": 34.402367,
-   "lng": -2.8968,
-   "shift": "nuit",
+   "name": "Pharmacie Moustaoussaf Al Halfa",
+   "address": "1376 rue Al Fallah cité Attakaddoum, Taourirt",
+   "phone": "+212536679242",
+   "lat": 34.4067,
+   "lng": -2.8966,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4068,
-  -2.8964
+  34.409,
+  -2.8963
  ]
 }

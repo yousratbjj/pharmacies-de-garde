@@ -1,27 +1,18 @@
 {
  "city": "tetouan",
  "label": "Tétouan",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tetouan",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Dersa principale",
-   "address": "606 av. Otman Ibn Affane Jbel Dersa, Tétouan",
-   "phone": "+212539710585",
-   "lat": 35.5776,
-   "lng": -5.375833,
-   "shift": "nuit",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Achifaa",
    "address": "17 av. Mohamed Torres17 شارع محمد تورريس",
    "phone": "+212539965511",
    "lat": 35.56955,
    "lng": -5.37185,
-   "shift": "nuit",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,7 +21,7 @@
    "phone": "+212539715451",
    "lat": 35.584019,
    "lng": -5.341315,
-   "shift": "nuit",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -39,7 +30,16 @@
    "phone": "+212539973010",
    "lat": 35.5720667,
    "lng": -5.3561833,
-   "shift": "nuit",
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dersa Principale",
+   "address": "606 av. Otman Ibn Affane Jbel Dersa, Tétouan",
+   "phone": "+212539710585",
+   "lat": 35.5776,
+   "lng": -5.3758333,
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -48,16 +48,7 @@
    "phone": "+212539996719",
    "lat": 35.596229,
    "lng": -5.339871,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Fadil",
-   "address": "K050 rue de Sebta km 5 n°13 Mallalienne Hajrat Laâroussa, Tétouan",
-   "phone": "+212539994311",
-   "lat": 35.6049,
-   "lng": -5.3355,
-   "shift": "nuit",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -66,7 +57,7 @@
    "phone": "+212539974844",
    "lat": 35.588521,
    "lng": -5.361255,
-   "shift": "nuit",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -75,7 +66,7 @@
    "phone": "+212539700173",
    "lat": 35.569547,
    "lng": -5.384658,
-   "shift": "nuit",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -84,7 +75,7 @@
    "phone": "+212539973704",
    "lat": 35.5789667,
    "lng": -5.3599333,
-   "shift": "nuit",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -93,12 +84,21 @@
    "phone": "+212539712288",
    "lat": 35.5648833,
    "lng": -5.3984333,
-   "shift": "nuit",
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ziana",
+   "address": "254 rue Mohamed Ameziane254 زنقة محمد اميزياني",
+   "phone": "+212539990190",
+   "lat": 35.57545,
+   "lng": -5.3633,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  35.5806,
-  -5.3625
+  35.5777,
+  -5.3653
  ]
 }

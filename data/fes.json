@@ -1,68 +1,68 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlAkhawayn",
-   "address": "3 rue Ismailia Mont Fleuri II, Fès",
-   "phone": "+212535767788",
-   "lat": 34.007367,
-   "lng": -4.98075,
+   "name": "Pharmacie Boughafer",
+   "address": "29 rue Boughafer Narjiss A, Fès",
+   "phone": "+212535732336",
+   "lat": 34.022241,
+   "lng": -4.985983,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Derb Lamty",
-   "address": "1 derb Lamti Fouah, Fès",
-   "phone": "+212535761583",
-   "lat": 34.064083,
-   "lng": -4.970083,
+   "name": "Pharmacie Demnati",
+   "address": "9 hay Griou Zouara, Fès",
+   "phone": "+212535600784",
+   "lat": 34.020869,
+   "lng": -5.030491,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Mernissi",
-   "address": "lotiss. Bel Air Champs de Course rtede Meknès, Fès",
-   "phone": "+212535626767",
-   "lat": 34.039468,
-   "lng": -5.012993,
+   "name": "Pharmacie Jbel Taghat",
+   "address": "1 lotiss. Tghat 2 Masjid Arrahma, Fès",
+   "phone": "+212535750788",
+   "lat": 34.057704,
+   "lng": -5.021608,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Le Coin",
-   "address": "46 hay Al Jadid Zouagha, Fès",
-   "phone": "+212535609854",
-   "lat": 34.01305,
-   "lng": -5.03286,
+   "name": "Pharmacie Oulad Maaref",
+   "address": "douar Oulad Maaref Sejaa, Fès",
+   "phone": "+212535603262",
+   "lat": 33.963674,
+   "lng": -5.027707,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie L'humanité",
-   "address": "2 route de California - Autre ville mosqueé Attadamoune, Fès",
-   "phone": "+212679475071",
-   "lat": 33.978081,
-   "lng": -5.026707,
+   "name": "Pharmacie Oum AlBanine",
+   "address": "10 rue Haj Ahmed Mekouar Batha, Fès",
+   "phone": "+212535635562",
+   "lat": 34.05845,
+   "lng": -4.979817,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Maalal",
-   "address": "64 lotiss. Hiba n°1 Oued Fès, Fès",
-   "phone": "+212535645521",
-   "lat": 34.053278,
-   "lng": -5.037417,
+   "name": "Pharmacie Zineb",
+   "address": "3 hay Zohour 1 - Autre ville lotiss. 2, Fès",
+   "phone": "+212535644836",
+   "lat": 33.994651,
+   "lng": -5.017598,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0259,
-  -5.0101
+  34.0196,
+  -5.0105
  ]
 }

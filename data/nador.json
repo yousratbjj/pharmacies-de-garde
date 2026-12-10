@@ -1,44 +1,17 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Afra",
-   "address": "96 av Mly. Rachid Jaadar, Nador",
-   "phone": "+212536350808",
-   "lat": 35.178594,
-   "lng": -2.925437,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie AlMahatta",
    "address": "254 av Hassan II, Nador",
    "phone": "+212536604408",
    "lat": 35.1751,
    "lng": -2.922383,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Baraka",
-   "address": "rue Baraka ouled Mimoun, Nador",
-   "phone": "+212536605990",
-   "lat": 35.172735,
-   "lng": -2.934898,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hamama",
-   "address": "K050 rte de Zghanghan km 5 Ehaddaden, Nador",
-   "phone": "+212536330425",
-   "lat": 35.161953,
-   "lng": -2.964738,
    "shift": "jour",
    "shift_label": ""
   },
@@ -52,17 +25,62 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Afra",
+   "address": "96 av Mly. Rachid Jaadar",
+   "phone": "+212536350808",
+   "lat": 35.1783432,
+   "lng": -2.9248347,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlMatar",
+   "address": "466 rte de Taouima, Nador",
+   "phone": "+212536630063",
+   "lat": 35.156304,
+   "lng": -2.929881,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bouyzarzar",
+   "address": "commune Ihaddaden, Nador",
+   "phone": "+212536601192",
+   "lat": 35.163787,
+   "lng": -2.920697,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie ElFid",
+   "address": "241 hay Bouchaouaf, Nador",
+   "phone": "+212536605646",
+   "lat": 35.172533,
+   "lng": -2.93669,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Lamalmi",
-   "address": "594 bd. AlMassira, Nador",
+   "address": "594 bd. AlMassira",
    "phone": "+212536334815",
-   "lat": 35.1659,
-   "lng": -2.928617,
+   "lat": 35.1642969,
+   "lng": -2.9286665,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Taha Houssein",
+   "address": "av Prince Héritier Sidi Mohamed, Nador",
+   "phone": "+212536350017",
+   "lat": 35.157033,
+   "lng": -2.985917,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1681,
-  -2.9433
+  35.1652,
+  -2.9416
  ]
 }

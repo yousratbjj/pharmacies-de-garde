@@ -1,23 +1,23 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Arrahma",
-   "address": "1 bd. Oqba Bnou Nafia loti. Arrahma, Larache",
-   "phone": "+212539521123",
-   "lat": 35.177483,
-   "lng": -6.152467,
+   "name": "Pharmacie Charkaoui",
+   "address": "lotiss. Assalam, Larache",
+   "phone": "+212539913960",
+   "lat": 35.179255,
+   "lng": -6.141921,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1775,
-  -6.1525
+  35.1793,
+  -6.1419
  ]
 }

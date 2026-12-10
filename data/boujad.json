@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bd Hassan II",
-   "address": "37 X bd Hassan II, Boujad",
-   "phone": "+212523414141",
-   "lat": 32.770864,
-   "lng": -6.384475,
+   "name": "Pharmacie Ibn Sina (Avicenne)",
+   "address": "68 av. Mohammed ElMeskini, Boujad",
+   "phone": "+212523413104",
+   "lat": 32.772808,
+   "lng": -6.396081,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7709,
-  -6.3845
+  32.7728,
+  -6.3961
  ]
 }

@@ -1,44 +1,26 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bensaid",
-   "address": "Résidence rif 3 bloc 1 av tarik ibn zyadإقامة ريف 3 بلوك 1 شارع تاريك يبن زياد",
-   "phone": "+212537641870",
-   "lat": 33.9016401,
-   "lng": -6.9189103,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Sante",
-   "address": "80, Avenue Tariq Ibn Ziad Massira 2 , Hay Al Maghrib Al Arabi80 شارع تاريق يبن زياد ماسسيرا 2 حي ال ماغريب ال ارابي",
-   "phone": "+212537600414",
-   "lat": 33.9166985,
-   "lng": -6.9000001,
-   "shift": "24h",
+   "name": "Pharmacie Assalam",
+   "address": "417 Massira II sect. 1, Témara",
+   "phone": "+212537606740",
+   "lat": 33.914517,
+   "lng": -6.888933,
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie la Source",
-   "address": "97 lot. des Sapeurs Pompiers, Témara",
+   "address": "1 lotissement sapeur pompier masjid elikhaa massira 1",
    "phone": "+212537604778",
-   "lat": 33.934,
-   "lng": -6.892238,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Miramar",
-   "address": "257. avenue moulay abdellah257 شارع مولاي ابديللاه",
-   "phone": "+212537744445",
-   "lat": 33.9438848,
-   "lng": -6.9337189,
+   "lat": 33.9344541,
+   "lng": -6.8919581,
    "shift": "24h",
    "shift_label": ""
   },
@@ -52,30 +34,30 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Fath",
-   "address": "30 hay El Fath - Autre ville, El Harhoura",
-   "phone": "+212530302120",
-   "lat": 33.964848,
-   "lng": -6.903909,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Maarifa",
-   "address": "(ex adrar)240 avenue mohamed 5سابقا ادرار 240 شارع محمد 5",
-   "phone": "+212537641237",
-   "lat": 33.915417,
-   "lng": -6.922367,
+   "name": "Pharmacie Principale -Ex Guyville",
+   "address": "222 bd Moulay Abdallah résid. Monique Guy Ville, El Harhoura",
+   "phone": "+212537627568",
+   "lat": 33.936857,
+   "lng": -6.945715,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bakali",
-   "address": "av Allal Ben Abdellah n°8 hay Nahda II, Témara",
-   "phone": "+212537609117",
-   "lat": 33.9264,
-   "lng": -6.905717,
-   "shift": "nuit",
+   "name": "Pharmacie Arredouane",
+   "address": "Pharmacie Arredouane",
+   "phone": "+212537644759",
+   "lat": 33.91905,
+   "lng": -6.908883,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bensaid",
+   "address": "Résidence rif 3 bloc 1 av tarik ibn zyadإقامة ريف 3 بلوك 1 شارع تاريك يبن زياد",
+   "phone": "+212537641870",
+   "lat": 33.9016216,
+   "lng": -6.9187741,
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -84,12 +66,21 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Miramar",
+   "address": "257. avenue moulay abdellah257 شارع مولاي ابديللاه",
+   "phone": "+212537744445",
+   "lat": 33.9436808,
+   "lng": -6.9340169,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9251,
-  -6.9181
+  33.9217,
+  -6.9218
  ]
 }

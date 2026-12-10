@@ -1,23 +1,23 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElMoustachfa",
-   "address": "89 av. AlIskandaria, Al Hoceima",
-   "phone": "+212539981131",
-   "lat": 35.240833,
-   "lng": -3.9382,
+   "name": "Pharmacie Azir",
+   "address": "161 rue Sidi Abid, Al Hoceima",
+   "phone": "+212539985388",
+   "lat": 35.2539,
+   "lng": -3.934717,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2408,
-  -3.9382
+  35.2539,
+  -3.9347
  ]
 }

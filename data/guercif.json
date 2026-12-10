@@ -1,23 +1,23 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Allal Ben Abdellah",
-   "address": "147 bd Allal Ben Abdallah - Autre ville, Guercif",
-   "phone": "+212535200771",
-   "lat": 34.22464,
-   "lng": -3.350548,
+   "name": "Pharmacie Harchat Gambir",
+   "address": "hay Al Arass, Guercif",
+   "phone": "+212535200293",
+   "lat": 34.25236,
+   "lng": -3.34633,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2246,
-  -3.3505
+  34.2524,
+  -3.3463
  ]
 }
