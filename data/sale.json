@@ -1,63 +1,81 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ar-Razi",
-   "address": "Rond point plateau Lot Zanfari N°1, Route de Meknes",
+   "name": "Pharmacie AlHamd",
+   "address": "hay Errahma sect. A n°366 rue Yasmine, Salé",
+   "phone": "+212537871067",
+   "lat": 34.064152,
+   "lng": -6.786371,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alwassat",
+   "address": "33 bd Hassan II Tabriquet, Salé",
+   "phone": "+212537865188",
+   "lat": 34.035123,
+   "lng": -6.808587,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Arrazi",
+   "address": "lotiss. Zenfari rd.pt. Plateau rte Meknès, Salé",
    "phone": "+212537801750",
-   "lat": 34.044889,
-   "lng": -6.814017,
-   "shift": "nuit",
+   "lat": 34.034735,
+   "lng": -6.805554,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bayti",
-   "address": "Av Mohamed V G28 Mag N°1.28 Bayti 2",
-   "phone": "+212537533359",
-   "lat": 33.9879668,
-   "lng": -6.7343864,
-   "shift": "nuit",
+   "name": "Pharmacie Atrassi",
+   "address": "2553 lotiss. Sidi Abdallah - Autre ville El Mazza Laayayda n°2, Salé",
+   "phone": "+212530503909",
+   "lat": 34.07532,
+   "lng": -6.78021,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nassiha",
-   "address": "hay Errahma sect. E n°1217 rue Afourar, Salé",
-   "phone": "+212537874694",
-   "lat": 34.069204,
-   "lng": -6.782253,
-   "shift": "nuit",
+   "name": "Pharmacie Baassine",
+   "address": "3 lotiss zahrat Attakwa Gh 4 Mag C4-18, Salé",
+   "phone": "+212537823731",
+   "lat": 34.056108,
+   "lng": -6.77489,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nouvelle",
-   "address": "58 bd Lalla Asmaa Tabriquet, Salé",
-   "phone": "+212537863825",
-   "lat": 34.037758,
-   "lng": -6.806184,
-   "shift": "nuit",
+   "name": "Pharmacie Kamil",
+   "address": "Sala El Jadida, Salé",
+   "phone": "+212537828056",
+   "lat": 34.017893,
+   "lng": -6.7409602,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Sidi Abdellah Ben Hassoun",
-   "address": "141 rue Imouzzer hay Inbiât, Salé",
-   "phone": "+212537800608",
-   "lat": 34.055728,
-   "lng": -6.778501,
-   "shift": "nuit",
+   "name": "Pharmacie Touti",
+   "address": "7 rue Badr Bettana, Salé",
+   "phone": "+212537843798",
+   "lat": 34.033035,
+   "lng": -6.810081,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Foundoukia",
-   "address": "235 bd Ibn El Haytem hay Inbiat, Salé",
-   "phone": "+212537814391",
-   "lat": 34.052353,
-   "lng": -6.781661,
-   "shift": "nuit",
+   "name": "Pharmacie Cherkaoui",
+   "address": "25 X bd Lalla Hasna Saniat Boualou, Salé",
+   "phone": "+212537845233",
+   "lat": 34.043148,
+   "lng": -6.82346,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -66,16 +84,7 @@
    "phone": "+212537851291",
    "lat": 34.048433,
    "lng": -6.805617,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Essalmani",
-   "address": "2 bd Ibn El Haytem cité Ouad Eddahab, Salé",
-   "phone": "+212537872536",
-   "lat": 34.060513,
-   "lng": -6.774302,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -84,12 +93,12 @@
    "phone": "+212537784633",
    "lat": 34.062873,
    "lng": -6.807902,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0466,
-  -6.7872
+  34.0471,
+  -6.7944
  ]
 }

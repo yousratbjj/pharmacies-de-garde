@@ -1,45 +1,45 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Alikhlass",
+   "address": "route Zghanghan Ihddaden, Nador",
+   "phone": "+212536330508",
+   "lat": 35.159633,
+   "lng": -2.969467,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie AlMahatta",
    "address": "254 av Hassan II, Nador",
    "phone": "+212536604408",
    "lat": 35.1751,
    "lng": -2.922383,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlMatar",
-   "address": "466 rte de Taouima, Nador",
-   "phone": "+212536630063",
-   "lat": 35.156304,
-   "lng": -2.929881,
-   "shift": "nuit",
+   "name": "Pharmacie de la Côte",
+   "address": "62000",
+   "phone": "+212536603696",
+   "lat": 35.190891,
+   "lng": -2.930362,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bouyzarzar",
-   "address": "commune Ihaddaden, Nador",
-   "phone": "+212536601192",
-   "lat": 35.163787,
-   "lng": -2.920697,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElFid",
-   "address": "241 hay Bouchaouaf, Nador",
-   "phone": "+212536605646",
-   "lat": 35.172533,
-   "lng": -2.93669,
-   "shift": "nuit",
+   "name": "Pharmacie ElMorabit",
+   "address": "rte ElFetouaki, Nador",
+   "phone": "+212536336276",
+   "lat": 35.168883,
+   "lng": -2.919883,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -48,39 +48,39 @@
    "phone": "+212536352755",
    "lat": 35.154267,
    "lng": -2.983483,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Taha Houssein",
-   "address": "av Prince Héritier Sidi Mohamed, Nador",
-   "phone": "+212536350017",
-   "lat": 35.157033,
-   "lng": -2.985917,
-   "shift": "nuit",
+   "name": "Pharmacie Nouvelle",
+   "address": "Bd SAKIA EL HAMRA",
+   "phone": "+212536605867",
+   "lat": 35.173667,
+   "lng": -2.9207,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Afra",
-   "address": "96 av Mly. Rachid Jaadar",
-   "phone": "+212536350808",
-   "lat": 35.1783432,
-   "lng": -2.9248347,
-   "shift": "nuit",
+   "name": "Pharmacie Tanouti",
+   "address": "rte principale nouvelle quartier Ouled Mimoun, Nador",
+   "phone": "+212536601895",
+   "lat": 35.168267,
+   "lng": -2.936533,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lamalmi",
-   "address": "594 bd. AlMassira",
-   "phone": "+212536334815",
-   "lat": 35.1642969,
-   "lng": -2.9286665,
-   "shift": "nuit",
+   "name": "Pharmacie Taouima",
+   "address": "43MC+5M6, Unnamed Road",
+   "phone": "+212536336105",
+   "lat": 35.1331685,
+   "lng": -2.9283763,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1652,
-  -2.9416
+  35.1655,
+  -2.9389
  ]
 }

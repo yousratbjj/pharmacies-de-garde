@@ -1,95 +1,77 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Abderrahmane Ben Zaidane",
-   "address": "hay Sidi Baba douar Jdid n°1149, Meknès",
-   "phone": "+212535531638",
-   "lat": 33.9075,
-   "lng": -5.575317,
+   "name": "Pharmacie Elamal",
+   "address": "1, Rue Driba Sidi Amar, Rouamzine 50000",
+   "phone": "+212535530786",
+   "lat": 33.892633,
+   "lng": -5.5591,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Massira",
-   "address": "5 bd Khalid Bnou Loualid hay Al Massira, Meknès",
-   "phone": "+212535517474",
-   "lat": 33.900583,
-   "lng": -5.515317,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlWataniya",
-   "address": "65, rue Elmers Bab Bouaamair 50000",
-   "phone": "+212535532007",
-   "lat": 33.893183,
-   "lng": -5.556067,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bismillah",
-   "address": "135 bd Essaadiyine Bassatine, Meknès",
-   "phone": "+212535501579",
-   "lat": 33.892317,
-   "lng": -5.510717,
+   "name": "Pharmacie Saramito",
+   "address": "35, Saramito 5 Touarga",
+   "phone": "+212535536581",
+   "lat": 33.875401,
+   "lng": -5.566089,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Katani",
-   "address": "Meknès",
-   "phone": "+212535464355",
-   "lat": 33.863963,
-   "lng": -5.5617,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Radi",
-   "address": "180, av AlQods , Ryad Meknès",
-   "phone": "+212535468404",
-   "lat": 33.881677,
-   "lng": -5.584677,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zahir",
-   "address": "Meknès",
-   "phone": "+212535557985",
-   "lat": 33.8966302,
-   "lng": -5.58734,
+   "name": "Pharmacie Arz de l’Atlas",
+   "address": "12 rue Taza - Autre ville, Meknès",
+   "phone": "+212535548090",
+   "lat": 33.920816,
+   "lng": -5.488178,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Alkhassa",
-   "address": "24 rue Safi résid. El Houssaini v.n, Meknès",
-   "phone": "+212535403598",
-   "lat": 33.8975448,
-   "lng": -5.5516694,
+   "name": "Pharmacie Assakina 5",
+   "address": "2 hay Toulal - Autre ville imm E mag.20, Meknès",
+   "phone": "+212648569943",
+   "lat": 33.9015538,
+   "lng": -5.5968389,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Belle Vue",
+   "address": "1 X rue Mansour Eddahbi, Meknès",
+   "phone": "+212664116149",
+   "lat": 33.90115,
+   "lng": -5.554533,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Asrar Assiha",
-   "address": "3 Riad Al Omrane resid Assafaa tranche 1 Ouislane",
-   "phone": "+212700730720",
-   "lat": 33.9035319,
-   "lng": -5.4701466,
+   "name": "Pharmacie ben Bouziane",
+   "address": "24 lotiss. Boujidi Toulal, Meknès",
+   "phone": "+212690820168",
+   "lat": 33.908397,
+   "lng": -5.55147,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie des Urgences",
+   "address": "9 bd Yacoub El Mansour, Meknès",
+   "phone": "+212535523814",
+   "lat": 33.9021,
+   "lng": -5.544517,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.893,
-  -5.5459
+  33.9003,
+  -5.5515
  ]
 }

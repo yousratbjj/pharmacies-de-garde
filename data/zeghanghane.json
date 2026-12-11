@@ -1,23 +1,23 @@
 {
  "city": "zeghanghane",
  "label": "Zeghanghane",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/zeghanghane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Anoual",
-   "address": "Av. Mohamed V, Zghanghan",
-   "phone": "+212536352900",
-   "lat": 35.177267,
-   "lng": -2.9303,
-   "shift": "nuit",
+   "name": "Pharmacie Essalam",
+   "address": "313 bd Mohammed V, Zghanghan",
+   "phone": "+212536350190",
+   "lat": 35.153,
+   "lng": -3.005967,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1773,
-  -2.9303
+  35.153,
+  -3.006
  ]
 }

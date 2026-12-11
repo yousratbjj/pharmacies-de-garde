@@ -1,45 +1,27 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assalam",
-   "address": "417 Massira II sect. 1, Témara",
-   "phone": "+212537606740",
-   "lat": 33.914517,
-   "lng": -6.888933,
-   "shift": "nuit",
+   "name": "Pharmacie Bencheikh",
+   "address": "116 sect. 5 lot. 50 Ha Massira 2, Témara",
+   "phone": "+212537606999",
+   "lat": 33.92405,
+   "lng": -6.887217,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nassim El Bahr",
-   "address": "47 Lot II Résidence Roches Blanches II",
-   "phone": "+212537744699",
-   "lat": 33.9273248,
-   "lng": -6.9503109,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Principale -Ex Guyville",
-   "address": "222 bd Moulay Abdallah résid. Monique Guy Ville, El Harhoura",
-   "phone": "+212537627568",
-   "lat": 33.936857,
-   "lng": -6.945715,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Arredouane",
-   "address": "Pharmacie Arredouane",
-   "phone": "+212537644759",
-   "lat": 33.91905,
-   "lng": -6.908883,
-   "shift": "nuit",
+   "name": "Pharmacie Essaada",
+   "address": "lotiss. Laayoune C. Com.Avenue Mohamed VI, El Harhoura",
+   "phone": "+212537640764",
+   "lat": 33.92819,
+   "lng": -6.939505,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -57,7 +39,7 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -68,10 +50,19 @@
    "lng": -6.9340169,
    "shift": "24h",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mosquée Zahra",
+   "address": "21 av. Hassan I, Témara",
+   "phone": "+212537644775",
+   "lat": 33.91125,
+   "lng": -6.9221,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  33.9199,
-  -6.926
+  33.9175,
+  -6.9229
  ]
 }

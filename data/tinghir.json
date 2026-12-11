@@ -1,7 +1,7 @@
 {
  "city": "tinghir",
  "label": "Tinghir",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tinghir",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212524835721",
    "lat": 31.510321,
    "lng": -5.533495,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

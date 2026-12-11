@@ -1,32 +1,77 @@
 {
  "city": "khouribga",
  "label": "Khouribga",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khouribga",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Anssam",
-   "address": "64 Lotiss. Anssam, Khouribga",
-   "phone": "+212619230082",
-   "lat": 32.870126,
-   "lng": -6.930656,
-   "shift": "nuit",
+   "name": "Pharmacie Al Manal",
+   "address": "rue Zaitouna 3 n° 923, Khouribga",
+   "phone": "+212523494263",
+   "lat": 32.869087,
+   "lng": -6.906183,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Essaten",
-   "address": "29 rue Allal ElFassi bloc U q. Ennahda, Khouribga",
-   "phone": "+212523566833",
-   "lat": 32.893864,
-   "lng": -6.900969,
-   "shift": "nuit",
+   "name": "Pharmacie Errahmane",
+   "address": "104 Amical des fonctionnaires hay El Fath, Khouribga",
+   "phone": "+212523566746",
+   "lat": 32.899756,
+   "lng": -6.930725,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Grand Maghreb",
+   "address": "814 Boulevard du Maghreb Arabe",
+   "phone": "+212523567895",
+   "lat": 32.8873925,
+   "lng": -6.9279442,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jazi",
+   "address": "PONT ALINBIAAT LERAC, N490 Bd Abderrahim Bouabid",
+   "phone": "+212523495708",
+   "lat": 32.879224,
+   "lng": -6.930236,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Marhaba",
+   "address": "88 lotiss. Yasmina II, Khouribga",
+   "phone": "+212523580970",
+   "lat": 32.888293,
+   "lng": -6.890834,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Roudani",
+   "address": "214 Rue Brahim Roudani, Khouribga",
+   "phone": "+212523562511",
+   "lat": 32.882819,
+   "lng": -6.9201,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Saphir",
+   "address": "N°42 Rue Des Cerises",
+   "phone": "+212523563381",
+   "lat": 32.895718,
+   "lng": -6.908079,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.882,
-  -6.9158
+  32.886,
+  -6.9163
  ]
 }

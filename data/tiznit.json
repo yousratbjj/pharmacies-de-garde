@@ -1,23 +1,50 @@
 {
  "city": "tiznit",
  "label": "Tiznit",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiznit",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Route d'Ifni",
-   "address": "Rte d'Ifni",
-   "phone": "+212528601296",
-   "lat": 29.69069,
-   "lng": -9.746528,
-   "shift": "nuit",
+   "name": "Pharmacie Abouzaid",
+   "address": "av Abdellatif Sbihi rte. d'Aglou, Tiznit",
+   "phone": "+212528864590",
+   "lat": 29.704267,
+   "lng": -9.739817,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mokhtar Soussi",
+   "address": "10 rue de l'hôpital Tiznit, Tiznit",
+   "phone": "+212528863565",
+   "lat": 29.6958,
+   "lng": -9.729367,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Charif Idrissi",
+   "address": "P737+Xfc",
+   "phone": "+212528602525",
+   "lat": 29.704933,
+   "lng": -9.736467,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de l'Hôpital",
+   "address": "hôpital Hassan 1",
+   "phone": "+212528863285",
+   "lat": 29.70495,
+   "lng": -9.742183,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  29.6907,
-  -9.7465
+  29.7025,
+  -9.737
  ]
 }

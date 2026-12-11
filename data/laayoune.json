@@ -1,7 +1,7 @@
 {
  "city": "laayoune",
  "label": "Laâyoune",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/laayoune",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212528893811",
    "lat": 27.148833,
    "lng": -13.20765,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212528991997",
    "lat": 27.130417,
    "lng": -13.169239,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212668445626",
    "lat": 27.141084,
    "lng": -13.15277,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212528890378",
    "lat": 27.148811,
    "lng": -13.186976,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

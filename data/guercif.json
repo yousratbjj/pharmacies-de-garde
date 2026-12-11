@@ -1,23 +1,23 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Harchat Gambir",
-   "address": "hay Al Arass, Guercif",
-   "phone": "+212535200293",
-   "lat": 34.25236,
-   "lng": -3.34633,
+   "name": "Pharmacie Ibn Rochd",
+   "address": "7 rue Caire - Autre ville, Guercif",
+   "phone": "+212535675904",
+   "lat": 34.229939,
+   "lng": -3.348967,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2524,
-  -3.3463
+  34.2299,
+  -3.349
  ]
 }

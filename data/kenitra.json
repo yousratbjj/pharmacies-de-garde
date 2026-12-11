@@ -1,7 +1,7 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
@@ -16,26 +16,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Cherkaoui",
-   "address": "hay Al Irchad rue 13 n°29 Maamora, Kénitra",
-   "phone": "+212537392444",
-   "lat": 34.241424,
-   "lng": -6.55113,
+   "name": "Pharmacie Al Ghofrane",
+   "address": "568 hay Saknia Wafaa3, Kénitra",
+   "phone": "+212630734370",
+   "lat": 34.233317,
+   "lng": -6.54632,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Domitienne",
-   "address": "48 bd Mohamed El Qorri imm. Maha n°5, Kénitra",
-   "phone": "+212537373253",
-   "lat": 34.2542,
-   "lng": -6.592067,
+   "name": "Pharmacie Laila صيدلية ليلى",
+   "address": "Pharmacie Laila صيدلية ليلى",
+   "phone": "+212537353713",
+   "lat": 34.250563,
+   "lng": -6.623169,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2503,
-  -6.5842
+  34.2464,
+  -6.593
  ]
 }

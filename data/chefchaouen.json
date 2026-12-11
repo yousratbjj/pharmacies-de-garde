@@ -1,7 +1,7 @@
 {
  "city": "chefchaouen",
  "label": "Chefchaouen",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/chefchaouen",
  "kind": "roster",
@@ -12,12 +12,39 @@
    "phone": "+212539883250",
    "lat": 35.170517,
    "lng": -5.272983,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ras El Ma",
+   "address": "22 av Melilia q. Sidi Boujemaa, Chefchaouen",
+   "phone": "+212539988586",
+   "lat": 35.15797,
+   "lng": -5.261768,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Assalam",
+   "address": "77 Rue Sayeda Al Horra",
+   "phone": "+212539988195",
+   "lat": 35.1686287,
+   "lng": -5.2632947,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dhar Ben Ayad",
+   "address": "SECTEUR, Dhar Ben Ayyad",
+   "phone": "+212539987720",
+   "lat": 35.1540634,
+   "lng": -5.2700768,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1705,
-  -5.273
+  35.1628,
+  -5.267
  ]
 }

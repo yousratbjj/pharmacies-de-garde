@@ -1,32 +1,32 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Friouato",
-   "address": "hay ElMassoudia villa n°3 mosquée Badr, Taza",
-   "phone": "+212535285766",
-   "lat": 34.211117,
-   "lng": -4.007617,
-   "shift": "nuit",
+   "name": "Pharmacie AlMourabitine",
+   "address": "50 rue Bin Kifane, Taza",
+   "phone": "+212535674061",
+   "lat": 34.2299,
+   "lng": -4.016883,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Rochd",
-   "address": "85 rue Sultan Abou Elhassan, Taza",
-   "phone": "+212535672133",
-   "lat": 34.224,
-   "lng": -4.007133,
-   "shift": "nuit",
+   "name": "Pharmacie Friouato",
+   "address": "hay ElMassoudia villa n°3 mosquée Badr",
+   "phone": "+212535285766",
+   "lat": 34.2109737,
+   "lng": -4.0075349,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2176,
-  -4.0074
+  34.2204,
+  -4.0122
  ]
 }

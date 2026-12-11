@@ -1,18 +1,36 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Al Irchad",
+   "address": "Hay Al Hikma Bouarfa rue Abderahim Maarouf N°1حي الحكمة بوعرفة زنقة عبد الرحيم معروف رقم1",
+   "phone": "+212536502459",
+   "lat": 34.65665,
+   "lng": -1.9037,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie AlMaksam",
    "address": "31 bd. Yacoub ElMansour Hay ElMaksam, Oujda",
    "phone": "+212536501734",
    "lat": 34.650333,
    "lng": -1.897333,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Manar صيدلية المنار",
+   "address": "Route de Taza",
+   "phone": "+212536518585",
+   "lat": 34.681967,
+   "lng": -1.94115,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +39,7 @@
    "phone": "+212536534534",
    "lat": 34.690775,
    "lng": -1.922572,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,30 +48,39 @@
    "phone": "+212536548307",
    "lat": 34.681079,
    "lng": -1.955576,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Kabbaj du Rif",
-   "address": "53 rue Zaïr Dhar Lamhalla Lazaret, Oujda",
-   "phone": "+212536748632",
-   "lat": 34.67695,
-   "lng": -1.882433,
-   "shift": "nuit",
+   "name": "Pharmacie du Parc",
+   "address": "Pharmacie Du Parc, masjid al oumma ex melhaoui N 15 Place",
+   "phone": "+212536707170",
+   "lat": 34.670705,
+   "lng": -1.908386,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mourad",
-   "address": "1 hay Mohamed Ben Lakhdar rue Al Fahd, Oujda",
-   "phone": "+212536684504",
-   "lat": 34.673111,
-   "lng": -1.916561,
-   "shift": "nuit",
+   "name": "Pharmacie Elachouri Stade d'Honneur",
+   "address": "Rue Ibn El Baraa",
+   "phone": "+212 536512980",
+   "lat": 34.664806,
+   "lng": -1.9328012,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Essaada",
+   "address": "3 Rue Abdelmalek Saadi, Oujda",
+   "phone": "+212536683404",
+   "lat": 34.6924,
+   "lng": -1.918017,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6744,
-  -1.9149
+  34.6736,
+  -1.9224
  ]
 }
