@@ -1,23 +1,32 @@
 {
  "city": "tamesna",
  "label": "Tamesna",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tamesna",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "alward",
-   "address": "Résidence Al Ward, Av. Mohamed Vإقامة الورد. شارع محمد الخامس",
+   "name": "Pharmacie Mers El Kheir",
+   "address": "Km 6, Temara",
    "phone": "",
-   "lat": 33.8369218,
-   "lng": -6.9220432,
+   "lat": 33.8708641,
+   "lng": -6.9186411,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sonia",
+   "address": "Route Sidi Yahia Zaers, Km 3, 12010, Témara",
+   "phone": "",
+   "lat": 33.8906682,
+   "lng": -6.9211785,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8369,
-  -6.922
+  33.8808,
+  -6.9199
  ]
 }
