@@ -7,12 +7,21 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Ar-Razi",
+   "address": "Rond point plateau Lot Zanfari N°1, Route de Meknes",
+   "phone": "+212537801750",
+   "lat": 34.044889,
+   "lng": -6.814017,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Bayti",
    "address": "Av Mohamed V G28 Mag N°1.28 Bayti 2",
    "phone": "+212537533359",
    "lat": 33.9879668,
    "lng": -6.7343864,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +30,7 @@
    "phone": "+212537874694",
    "lat": 34.069204,
    "lng": -6.782253,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +39,7 @@
    "phone": "+212537863825",
    "lat": 34.037758,
    "lng": -6.806184,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +48,7 @@
    "phone": "+212537800608",
    "lat": 34.055728,
    "lng": -6.778501,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +57,7 @@
    "phone": "+212537814391",
    "lat": 34.052353,
    "lng": -6.781661,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +66,7 @@
    "phone": "+212537851291",
    "lat": 34.048433,
    "lng": -6.805617,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +75,7 @@
    "phone": "+212537872536",
    "lat": 34.060513,
    "lng": -6.774302,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,12 +84,12 @@
    "phone": "+212537784633",
    "lat": 34.062873,
    "lng": -6.807902,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0469,
-  -6.7839
+  34.0466,
+  -6.7872
  ]
 }

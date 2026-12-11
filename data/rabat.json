@@ -12,7 +12,7 @@
    "phone": "+212537794344",
    "lat": 33.979113,
    "lng": -6.879453,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537636684",
    "lat": 33.956919,
    "lng": -6.817448,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,16 +30,7 @@
    "phone": "+212537693388",
    "lat": 34.016347,
    "lng": -6.857204,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hay El Fath",
-   "address": "Yacoub El Mansour",
-   "phone": "+212703010203",
-   "lat": 33.9648165,
-   "lng": -6.9037249,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +39,7 @@
    "phone": "+212537701663",
    "lat": 34.019047,
    "lng": -6.816678,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +48,7 @@
    "phone": "+212537672687",
    "lat": 33.99491,
    "lng": -6.850756,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +57,7 @@
    "phone": "+212537564688",
    "lat": 33.952223,
    "lng": -6.873795,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,12 +66,12 @@
    "phone": "+212537799690",
    "lat": 33.968772,
    "lng": -6.893334,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9815,
-  -6.8615
+  33.9839,
+  -6.8555
  ]
 }

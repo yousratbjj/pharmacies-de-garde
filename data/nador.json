@@ -12,25 +12,7 @@
    "phone": "+212536604408",
    "lat": 35.1751,
    "lng": -2.922383,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jaadar",
-   "address": "Rte de Zghanghan, Nador",
-   "phone": "+212536352755",
-   "lat": 35.154267,
-   "lng": -2.983483,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Afra",
-   "address": "96 av Mly. Rachid Jaadar",
-   "phone": "+212536350808",
-   "lat": 35.1783432,
-   "lng": -2.9248347,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +21,7 @@
    "phone": "+212536630063",
    "lat": 35.156304,
    "lng": -2.929881,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +30,7 @@
    "phone": "+212536601192",
    "lat": 35.163787,
    "lng": -2.920697,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,16 +39,16 @@
    "phone": "+212536605646",
    "lat": 35.172533,
    "lng": -2.93669,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lamalmi",
-   "address": "594 bd. AlMassira",
-   "phone": "+212536334815",
-   "lat": 35.1642969,
-   "lng": -2.9286665,
-   "shift": "jour",
+   "name": "Pharmacie Jaadar",
+   "address": "Rte de Zghanghan, Nador",
+   "phone": "+212536352755",
+   "lat": 35.154267,
+   "lng": -2.983483,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,7 +57,25 @@
    "phone": "+212536350017",
    "lat": 35.157033,
    "lng": -2.985917,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Afra",
+   "address": "96 av Mly. Rachid Jaadar",
+   "phone": "+212536350808",
+   "lat": 35.1783432,
+   "lng": -2.9248347,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lamalmi",
+   "address": "594 bd. AlMassira",
+   "phone": "+212536334815",
+   "lat": 35.1642969,
+   "lng": -2.9286665,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

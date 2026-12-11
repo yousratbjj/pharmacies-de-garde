@@ -7,42 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlWataniya",
-   "address": "65, rue Elmers Bab Bouaamair 50000",
-   "phone": "+212535532007",
-   "lat": 33.893183,
-   "lng": -5.556067,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Katani",
-   "address": "Meknès",
-   "phone": "+212535464355",
-   "lat": 33.863963,
-   "lng": -5.5617,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Radi",
-   "address": "180, av AlQods , Ryad Meknès",
-   "phone": "+212535468404",
-   "lat": 33.881677,
-   "lng": -5.584677,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zahir",
-   "address": "Meknès",
-   "phone": "+212535557985",
-   "lat": 33.8966302,
-   "lng": -5.58734,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Abderrahmane Ben Zaidane",
    "address": "hay Sidi Baba douar Jdid n°1149, Meknès",
    "phone": "+212535531638",
@@ -52,17 +16,80 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Al Massira",
+   "address": "5 bd Khalid Bnou Loualid hay Al Massira, Meknès",
+   "phone": "+212535517474",
+   "lat": 33.900583,
+   "lng": -5.515317,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlWataniya",
+   "address": "65, rue Elmers Bab Bouaamair 50000",
+   "phone": "+212535532007",
+   "lat": 33.893183,
+   "lng": -5.556067,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bismillah",
+   "address": "135 bd Essaadiyine Bassatine, Meknès",
+   "phone": "+212535501579",
+   "lat": 33.892317,
+   "lng": -5.510717,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Katani",
+   "address": "Meknès",
+   "phone": "+212535464355",
+   "lat": 33.863963,
+   "lng": -5.5617,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Radi",
+   "address": "180, av AlQods , Ryad Meknès",
+   "phone": "+212535468404",
+   "lat": 33.881677,
+   "lng": -5.584677,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Zahir",
+   "address": "Meknès",
+   "phone": "+212535557985",
+   "lat": 33.8966302,
+   "lng": -5.58734,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Alkhassa",
    "address": "24 rue Safi résid. El Houssaini v.n, Meknès",
    "phone": "+212535403598",
    "lat": 33.8975448,
    "lng": -5.5516694,
-   "shift": "24h",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Asrar Assiha",
+   "address": "3 Riad Al Omrane resid Assafaa tranche 1 Ouislane",
+   "phone": "+212700730720",
+   "lat": 33.9035319,
+   "lng": -5.4701466,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8901,
-  -5.5695
+  33.893,
+  -5.5459
  ]
 }

@@ -12,16 +12,7 @@
    "phone": "+212536501734",
    "lat": 34.650333,
    "lng": -1.897333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dounia",
-   "address": "hay Nahda II rue F 15 n°411, Oujda",
-   "phone": "+212536548307",
-   "lat": 34.681079,
-   "lng": -1.955576,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +21,16 @@
    "phone": "+212536534534",
    "lat": 34.690775,
    "lng": -1.922572,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dounia",
+   "address": "hay Nahda II rue F 15 n°411, Oujda",
+   "phone": "+212536548307",
+   "lat": 34.681079,
+   "lng": -1.955576,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212536748632",
    "lat": 34.67695,
    "lng": -1.882433,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212536684504",
    "lat": 34.673111,
    "lng": -1.916561,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

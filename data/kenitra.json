@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Tariq",
+   "address": "hay Al Maghrib Al Arabi bloc D n°553",
+   "phone": "+212537365575",
+   "lat": 34.255374,
+   "lng": -6.6095503,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Cherkaoui",
    "address": "hay Al Irchad rue 13 n°29 Maamora, Kénitra",
    "phone": "+212537392444",
@@ -26,7 +35,7 @@
   }
  ],
  "center": [
-  34.2478,
-  -6.5716
+  34.2503,
+  -6.5842
  ]
 }

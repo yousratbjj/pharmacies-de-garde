@@ -12,16 +12,7 @@
    "phone": "+212537606740",
    "lat": 33.914517,
    "lng": -6.888933,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Source",
-   "address": "1 lotissement sapeur pompier masjid elikhaa massira 1",
-   "phone": "+212537604778",
-   "lat": 33.9344541,
-   "lng": -6.8919581,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +21,7 @@
    "phone": "+212537744699",
    "lat": 33.9273248,
    "lng": -6.9503109,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +30,7 @@
    "phone": "+212537627568",
    "lat": 33.936857,
    "lng": -6.945715,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +39,7 @@
    "phone": "+212537644759",
    "lat": 33.91905,
    "lng": -6.908883,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +57,7 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -80,7 +71,7 @@
   }
  ],
  "center": [
-  33.9217,
-  -6.9218
+  33.9199,
+  -6.926
  ]
 }
