@@ -1,23 +1,23 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-06",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Addoha",
-   "address": "160 bd 6 Novembre Hay Salam, Ksar El Kébir",
-   "phone": "+212539902505",
-   "lat": 34.993092,
-   "lng": -5.897873,
+   "name": "Pharmacie Imane",
+   "address": "bd Annakhil Chaabi, Ksar El Kébir",
+   "phone": "+212539907176",
+   "lat": 35.002783,
+   "lng": -5.911467,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.9931,
-  -5.8979
+  35.0028,
+  -5.9115
  ]
 }

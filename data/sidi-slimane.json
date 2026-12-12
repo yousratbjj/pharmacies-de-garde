@@ -1,23 +1,32 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-12-10",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Azhar",
-   "address": "286 bd Mohammed V, Sidi Slimane",
-   "phone": "+212537502984",
-   "lat": 34.264083,
-   "lng": -5.92635,
+   "name": "Pharmacie Amine",
+   "address": "12 Av. Mohammed V rte Dar Belamri, Sidi Slimane",
+   "phone": "+212537502078",
+   "lat": 34.259166,
+   "lng": -5.929592,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jalal",
+   "address": "hay Essalam bloc G n°9, Sidi Slimane",
+   "phone": "+212537500442",
+   "lat": 34.259117,
+   "lng": -5.91805,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2641,
-  -5.9264
+  34.2591,
+  -5.9238
  ]
 }

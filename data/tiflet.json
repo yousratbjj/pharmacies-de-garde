@@ -1,23 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-10",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Dalia",
-   "address": "61 hay Dalia, Tiflet",
-   "phone": "+212537515951",
-   "lat": 33.90007,
-   "lng": -6.336324,
-   "shift": "nuit",
+   "name": "Pharmacie Chaab",
+   "address": "41 rue de Kénitra hay ElFarah, Tiflet",
+   "phone": "+212537512449",
+   "lat": 33.89911,
+   "lng": -6.31536,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9001,
-  -6.3363
+  33.8991,
+  -6.3154
  ]
 }
