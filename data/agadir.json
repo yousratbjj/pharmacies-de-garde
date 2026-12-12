@@ -1,7 +1,7 @@
 {
  "city": "agadir",
  "label": "Agadir",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/agadir",
  "kind": "roster",
@@ -86,10 +86,19 @@
    "lng": -9.652683,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie le Corail Salam",
+   "address": "hay Essalam rue 914 n°554, Agadir",
+   "phone": "+212528228866",
+   "lat": 30.41645,
+   "lng": -9.552167,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  30.4149,
-  -9.5769
+  30.415,
+  -9.5744
  ]
 }

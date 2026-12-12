@@ -1,23 +1,32 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Nabih El Ouadi",
-   "address": "14 rue Ghazouani hay Zaouia Azouzia, Ben Guerir",
-   "phone": "+212524317339",
-   "lat": 32.229519,
-   "lng": -7.955292,
-   "shift": "nuit",
+   "name": "Pharmacie Chater",
+   "address": "28 a bd mohamed v, hay raid",
+   "phone": "+212524318816",
+   "lat": 32.2310257,
+   "lng": -7.9494958,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hannoun",
+   "address": "1 الرقم 207, ben guerir, près de hammam drijat",
+   "phone": "+212706556203",
+   "lat": 32.2509223,
+   "lng": -7.9438473,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2295,
-  -7.9553
+  32.241,
+  -7.9467
  ]
 }

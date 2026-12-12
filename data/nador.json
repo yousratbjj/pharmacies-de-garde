@@ -1,20 +1,11 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Alikhlass",
-   "address": "route Zghanghan Ihddaden, Nador",
-   "phone": "+212536330508",
-   "lat": 35.159633,
-   "lng": -2.969467,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie AlMahatta",
    "address": "254 av Hassan II, Nador",
@@ -25,20 +16,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie de la Côte",
-   "address": "62000",
-   "phone": "+212536603696",
-   "lat": 35.190891,
-   "lng": -2.930362,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElMorabit",
-   "address": "rte ElFetouaki, Nador",
-   "phone": "+212536336276",
-   "lat": 35.168883,
-   "lng": -2.919883,
+   "name": "Pharmacie Bouyzarzar",
+   "address": "commune Ihaddaden, Nador",
+   "phone": "+212536601192",
+   "lat": 35.163787,
+   "lng": -2.920697,
    "shift": "jour",
    "shift_label": ""
   },
@@ -52,35 +34,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nouvelle",
-   "address": "Bd SAKIA EL HAMRA",
-   "phone": "+212536605867",
-   "lat": 35.1737151,
-   "lng": -2.9203442,
+   "name": "Pharmacie Ouled Brahim",
+   "address": "633 av. Hassan 1er, Nador",
+   "phone": "+212536336181",
+   "lat": 35.166317,
+   "lng": -2.947967,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Tanouti",
-   "address": "rte principale nouvelle quartier Ouled Mimoun, Nador",
-   "phone": "+212536601895",
-   "lat": 35.168267,
-   "lng": -2.936533,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Taouima",
-   "address": "43MC+5M6, Unnamed Road",
-   "phone": "+212536336105",
-   "lat": 35.1330333,
-   "lng": -2.9282,
+   "name": "Pharmacie Outmani",
+   "address": "66 rue de l'Hôpital, Nador",
+   "phone": "+212536335700",
+   "lat": 35.1767,
+   "lng": -2.93195,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1655,
-  -2.9388
+  35.1672,
+  -2.9413
  ]
 }

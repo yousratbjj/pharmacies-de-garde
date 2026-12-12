@@ -1,7 +1,7 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
@@ -12,21 +12,12 @@
    "phone": "+212536698507",
    "lat": 34.411283,
    "lng": -2.896033,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Santé",
-   "address": "2 av Lycée Al Fath lotiss. El Massira, Taourirt",
-   "phone": "+212536679426",
-   "lat": 34.402568,
-   "lng": -2.888755,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4069,
-  -2.8924
+  34.4113,
+  -2.896
  ]
 }

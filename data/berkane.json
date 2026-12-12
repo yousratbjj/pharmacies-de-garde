@@ -1,11 +1,20 @@
 {
  "city": "berkane",
  "label": "Berkane",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/berkane",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Chourak",
+   "address": "6 bd oued Draa hay Errachad, Berkane",
+   "phone": "+212536618008",
+   "lat": 34.93715,
+   "lng": -2.33445,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Elmassira",
    "address": "67 bd Chouhada hay ElMassira, Berkane",
@@ -13,6 +22,15 @@
    "lat": 34.9279333,
    "lng": -2.3337,
    "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ennour",
+   "address": "207 rue Laayoune hay Moukawama, Berkane",
+   "phone": "+212536614590",
+   "lat": 34.9147,
+   "lng": -2.312867,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -32,28 +50,10 @@
    "lng": -2.3276833,
    "shift": "24h",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Andalous",
-   "address": "rue Zerhoun ang. rue Béni Znassen, Berkane",
-   "phone": "+212536613547",
-   "lat": 34.9198,
-   "lng": -2.323617,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie les Orangers",
-   "address": "Rte principale d'Oujda Marbouha, Berkane",
-   "phone": "+212536616661",
-   "lat": 34.9288,
-   "lng": -2.322167,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.9226,
-  -2.325
+  34.9232,
+  -2.3253
  ]
 }

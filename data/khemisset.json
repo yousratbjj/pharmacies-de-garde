@@ -1,23 +1,32 @@
 {
  "city": "khemisset",
  "label": "Khémisset",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khemisset",
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Jnane Zemmour",
+   "address": "Lot Jnane Zemmour 01, Khémisset",
+   "phone": "+212537558816",
+   "lat": 33.8260867,
+   "lng": -6.0714923,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Sidi Ghrib",
-   "address": "56 Rue AlWardinyene, Khémisset",
+   "address": "56 Rue AlWardinyene",
    "phone": "+212537559222",
-   "lat": 33.834299,
-   "lng": -6.064738,
+   "lat": 33.8342588,
+   "lng": -6.0647357,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8343,
-  -6.0647
+  33.8302,
+  -6.0681
  ]
 }

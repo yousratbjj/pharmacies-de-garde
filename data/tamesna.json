@@ -1,7 +1,7 @@
 {
  "city": "tamesna",
  "label": "Tamesna",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tamesna",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "",
    "lat": 33.8708641,
    "lng": -6.9186411,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "",
    "lat": 33.8906682,
    "lng": -6.9211785,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

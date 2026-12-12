@@ -1,35 +1,17 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlMaksam",
-   "address": "31 bd. Yacoub ElMansour Hay ElMaksam, Oujda",
-   "phone": "+212536501734",
-   "lat": 34.650333,
-   "lng": -1.897333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Manar صيدلية المنار",
-   "address": "Route de Taza",
+   "name": "Pharmacie Al Manar",
+   "address": "Route Taza Hay Al Manar (lot El Amri)",
    "phone": "+212536518585",
    "lat": 34.681967,
    "lng": -1.94115,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dounia",
-   "address": "hay Nahda II rue F 15 n°411, Oujda",
-   "phone": "+212536548307",
-   "lat": 34.681079,
-   "lng": -1.955576,
    "shift": "jour",
    "shift_label": ""
   },
@@ -70,17 +52,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie C.h.u Oujda",
+   "name": "Pharmacie Almaksam",
+   "address": "31 bd. Yacoub ElMansour Hay ElMaksam31 شارع ياكوب يلمانسور حي يلماكسام",
+   "phone": "+212536501734",
+   "lat": 34.6675893,
+   "lng": -1.8980169,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie C H U Oujda",
    "address": "3 bd Errazi - Autre ville hay Al Irfane, Oujda",
    "phone": "+212536534534",
-   "lat": 34.690775,
-   "lng": -1.922572,
+   "lat": 34.6838515,
+   "lng": -1.9098647,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.674,
-  -1.9168
+  34.6744,
+  -1.9096
  ]
 }

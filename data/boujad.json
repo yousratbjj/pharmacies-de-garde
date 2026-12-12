@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ard AlKhair",
-   "address": "lotiss. Ard AlKhair, Boujad",
-   "phone": "+212523413655",
-   "lat": 32.767562,
-   "lng": -6.391713,
+   "name": "Pharmacie Place Mohammed V",
+   "address": "3 place Mohammed V, Boujad",
+   "phone": "+212523414928",
+   "lat": 32.769058,
+   "lng": -6.39655,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7676,
-  -6.3917
+  32.7691,
+  -6.3966
  ]
 }

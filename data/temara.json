@@ -1,27 +1,45 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bencheikh",
-   "address": "116 sect. 5 lot. 50 Ha Massira 2, Témara",
-   "phone": "+212537606999",
-   "lat": 33.92405,
-   "lng": -6.887217,
-   "shift": "nuit",
+   "name": "Pharmacie AlWifak",
+   "address": "13 lot. Salahddine, Témara",
+   "phone": "+212537747462",
+   "lat": 33.92022,
+   "lng": -6.926151,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Essaada",
-   "address": "lotiss. Laayoune C. Com.Avenue Mohamed VI, El Harhoura",
-   "phone": "+212537640764",
-   "lat": 33.92819,
-   "lng": -6.939505,
-   "shift": "nuit",
+   "name": "Pharmacie AlYousr",
+   "address": "lotiss. 24 H sect. 5 lot n°100 Massira I, Témara",
+   "phone": "+212537600006",
+   "lat": 33.92631,
+   "lng": -6.902563,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie ElMoumen",
+   "address": "28 av. Med. Zerktouni hay Nahda 1, Témara",
+   "phone": "+212537604411",
+   "lat": 33.92435,
+   "lng": -6.908467,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Paix",
+   "address": "20 route El Fouarate projet El Kora Mers ElKheir 2 n°6, Témara",
+   "phone": "+212537642705",
+   "lat": 33.914893,
+   "lng": -6.888794,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -34,6 +52,24 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Zamzam",
+   "address": "15 hay AlWifak, Témara",
+   "phone": "+212537642744",
+   "lat": 33.922325,
+   "lng": -6.930668,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Badr",
+   "address": "2266 av. Ibnou Sinaa hay AlMaghreb Arabi, Témara",
+   "phone": "+212537606126",
+   "lat": 33.92287,
+   "lng": -6.894984,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Bensaid",
    "address": "Résidence rif 3 bloc 1 av tarik ibn zyadإقامة ريف 3 بلوك 1 شارع تاريك يبن زياد",
    "phone": "+212537641870",
@@ -43,35 +79,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hind",
-   "address": "241 rue Othman Ibn Madhoun, Témara",
-   "phone": "+212537622291",
-   "lat": 33.895935,
-   "lng": -6.935582,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Miramar",
-   "address": "257. avenue moulay abdellah257 شارع مولاي ابديللاه",
-   "phone": "+212537744445",
-   "lat": 33.9436808,
-   "lng": -6.9340169,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mosquée Zahra",
-   "address": "21 av. Hassan I, Témara",
-   "phone": "+212537644775",
-   "lat": 33.91125,
-   "lng": -6.9221,
-   "shift": "nuit",
+   "name": "Pharmacie El Guich",
+   "address": "N°38 Centre Commercial El Guich Oudayas",
+   "phone": "+212537561821",
+   "lat": 33.9389333,
+   "lng": -6.8866628,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9199,
-  -6.9185
+  33.9229,
+  -6.9054
  ]
 }

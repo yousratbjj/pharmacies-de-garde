@@ -1,23 +1,23 @@
 {
  "city": "tinghir",
  "label": "Tinghir",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tinghir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assiha",
-   "address": "350 bd Bir Anzarane, Tinghir",
-   "phone": "+212524835721",
-   "lat": 31.510321,
-   "lng": -5.533495,
-   "shift": "nuit",
+   "name": "Pharmacie les Gorges",
+   "address": "22 place prince Héritier Sidi Mohamed, Tinghir",
+   "phone": "+212524833582",
+   "lat": 31.519633,
+   "lng": -5.531833,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  31.5103,
-  -5.5335
+  31.5196,
+  -5.5318
  ]
 }

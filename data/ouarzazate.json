@@ -1,23 +1,41 @@
 {
  "city": "ouarzazate",
  "label": "Ouarzazate",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouarzazate",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Tassoumaate",
-   "address": "10 bd Mohammed V, Ouarzazate",
-   "phone": "+212524887499",
-   "lat": 30.92381,
-   "lng": -6.929843,
-   "shift": "nuit",
+   "name": "Pharmacie Atlas",
+   "address": "av. Maghreb Al Arabi Lot. El Wahda n°1714, Ouarzazate",
+   "phone": "+212524887877",
+   "lat": 30.927,
+   "lng": -6.896333,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sidi Daoud",
+   "address": "bd Mohammed V lotiss. Tichka",
+   "phone": "+212524883380",
+   "lat": 30.9230924,
+   "lng": -6.8973362,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sidi Hsein",
+   "address": "1 hay Sidi Hsein Ben Nacer, Ouarzazate",
+   "phone": "+212524882588",
+   "lat": 30.91619,
+   "lng": -6.91671,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.9238,
-  -6.9298
+  30.9221,
+  -6.9035
  ]
 }

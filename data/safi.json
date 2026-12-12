@@ -1,27 +1,45 @@
 {
  "city": "safi",
  "label": "Safi",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/safi",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Abc",
-   "address": "161 av Mohammed V, Safi",
-   "phone": "+212524629831",
-   "lat": 32.29835,
-   "lng": -9.227883,
-   "shift": "nuit",
+   "name": "Pharmacie Driouchat",
+   "address": "douar Driouchat Oqba Ibn Nafii, Safi",
+   "phone": "+212525055170",
+   "lat": 32.246833,
+   "lng": -9.242406,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Corse",
-   "address": "9 rue Omar Bnou Abdelaziz Q. Corse, Safi",
-   "phone": "+212524651209",
-   "lat": 32.27185,
-   "lng": -9.24565,
-   "shift": "nuit",
+   "name": "Pharmacie Internationale",
+   "address": "2 lotiss. Marjana - Autre ville rte souk sebt, Safi",
+   "phone": "+212663465897",
+   "lat": 32.261323,
+   "lng": -9.244155,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Marine",
+   "address": "83 bd Chakib Arssalane oued ElBacha, Safi",
+   "phone": "+212524630608",
+   "lat": 32.307223,
+   "lng": -9.237903,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rouamcha",
+   "address": "Rte sidi Abderrahmane, Safi",
+   "phone": "+212674105417",
+   "lat": 32.314482,
+   "lng": -9.197337,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,12 +48,12 @@
    "phone": "",
    "lat": 32.2880593,
    "lng": -9.207114,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2861,
-  -9.2269
+  32.2836,
+  -9.2258
  ]
 }

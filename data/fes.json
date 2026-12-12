@@ -1,68 +1,95 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlFadila",
-   "address": "317 bd Karama Mont fleuri 1, Fès",
-   "phone": "+212535644231",
-   "lat": 34.011333,
-   "lng": -4.988783,
+   "name": "PHARMACIE AL NAJOUA",
+   "address": "hay Mikou rue 9 n°1, Fès",
+   "phone": "+212535655648",
+   "lat": 34.036494,
+   "lng": -5.040517,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bouziane",
-   "address": "40 Jnane Benkirane rue 1 Sidi Boujida, Fès",
-   "phone": "+212535764887",
-   "lat": 34.06705,
-   "lng": -4.960223,
+   "name": "Pharmacie Arrabie",
+   "address": "4 lotiss. El Farah q. Bensouda, Fès",
+   "phone": "+212535726340",
+   "lat": 34.000783,
+   "lng": -5.050609,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Chifae",
-   "address": "53 bd des F.a.r. rte de Meknès, Fès",
-   "phone": "+212535650544",
-   "lat": 34.040317,
-   "lng": -5.0092,
+   "name": "Pharmacie Boutouil",
+   "address": "46 derb Btatha Boutouil, Fès",
+   "phone": "+212535652845",
+   "lat": 34.054873,
+   "lng": -4.986868,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Haj Bensalem",
-   "address": "hay Mikou rue 3 n°6, Fès",
-   "phone": "+212535655187",
-   "lat": 34.035978,
-   "lng": -5.040507,
+   "name": "PHARMACIE EL MSAADI",
+   "address": "Pharmacie El Msaadi, hay alwifaq rue ain smen. pres de la mosquée",
+   "phone": "+212535749824",
+   "lat": 34.004645,
+   "lng": -5.013803,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Nafis",
-   "address": "hay Ain Chkef - Autre ville dommaine Ain Chkef douar Tlalsa, Fès",
-   "phone": "+212614414474",
-   "lat": 33.960694,
-   "lng": -5.024584,
+   "name": "Pharmacie Faiza",
+   "address": "99 lotiss. Oued Fès, Fès",
+   "phone": "+212535753171",
+   "lat": 34.0569,
+   "lng": -5.03095,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mounia",
-   "address": "100 lotiss. Moulay Driss 2 Oued Fes, Fès",
-   "phone": "+212535703078",
-   "lat": 34.059357,
-   "lng": -5.039677,
+   "name": "Pharmacie Ibn Khaldoun صيدلية ابن خلدون",
+   "address": "155 Avenue Karouyine شارع القرويين",
+   "phone": "+212535730123",
+   "lat": 34.014396,
+   "lng": -4.97157,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie La Lavande",
+   "address": "hay Rajae rue 2 n°13 Champ de Cours, Fès",
+   "phone": "+212535607879",
+   "lat": 34.033392,
+   "lng": -5.022147,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie L'humanité",
+   "address": "2 route de California - Autre ville mosqueé Attadamoune, Fès",
+   "phone": "+212679475071",
+   "lat": 33.978081,
+   "lng": -5.026707,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mil Roses",
+   "address": "K020 bd Prince Moulay Abdallah km 2 route d'Imouzzer, Fès",
+   "phone": "+212535604308",
+   "lat": 34.0149,
+   "lng": -4.99695,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0291,
-  -5.0105
+  34.0216,
+  -5.0156
  ]
 }

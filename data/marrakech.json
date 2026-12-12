@@ -1,104 +1,104 @@
 {
  "city": "marrakech",
  "label": "Marrakech",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/marrakech",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ABWAB ADDOHA",
-   "address": "Les Portes de Marrakech II, zone 16 Targa Fit en direction de Al Afak le 1er feu rouge à gauche, à côté du Hammam Zerktouni et Fitness Oxygen, Marrakech HAY HASSANI",
-   "phone": "+212524012944",
-   "lat": 31.6363423,
-   "lng": -8.0724638,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AL AMANA",
-   "address": "78, Douar Ouled El Garne Rte Ait Ourir Marrakech, Marrakech NAKHIL SUD",
-   "phone": "+212524328328",
-   "lat": 31.6343658,
-   "lng": -7.9205577,
+   "name": "Pharmacie AL IZDIHAR",
+   "address": "Maison Suzuki devant Hamam Dalila et Mosquée Izdihar 1 près du pont Hay Sinai, Marrakech HAY AL IZDIHAR",
+   "phone": "+212524335456",
+   "lat": 31.666263,
+   "lng": -8.032437,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AL FAJR",
-   "address": "Magasin n°8 Résidence Bab Tansift tranche 1 en face de la Mosquée Al Amira et à côté du jardin public, Marrakech SIDI GHANEM AZZOUZIA",
-   "phone": "+212680185282",
-   "lat": 31.689726,
-   "lng": -8.071031,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AL HAMD",
-   "address": "251, Lot. Zerktouni Bouakkaz devant nouvelle entrée de l’Aéroport «Rond Point» à côté de Hamam Ali Ben Fellah, Marrakech LAMHAMID",
-   "phone": "+212524361040",
-   "lat": 31.594738,
-   "lng": -8.026473,
+   "name": "Pharmacie ANOUAL",
+   "address": "182, Av. Abdelkrim Khattabi après la gare des trains et théâtre royal, 1ère phcie à votre droite vers casablanca, Marrakech GRAND GUELIZ",
+   "phone": "+212524448351",
+   "lat": 31.632771,
+   "lng": -8.016629,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AL IKHLASSE",
-   "address": "773, Lot. Azli Sud près Mosquée Azli Sud et terminus du Bus n°14 et du parking de nuit des Voitures, Marrakech HAY HASSANI",
-   "phone": "+212524345634",
-   "lat": 31.616689,
-   "lng": -8.054193,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AL MAHATTA",
-   "address": "9, Av. My Abdellah Bab Doukkla à côté de Aswak Salam Bab Doukkala, Marrakech GRAND GUELIZ",
-   "phone": "+212524430406",
-   "lat": 31.636221,
-   "lng": -8.000871,
+   "name": "Pharmacie ARSET IHIRI",
+   "address": "67, Arset Ben Brahim Médina Arset Ihiri (près de Restaurant Yacout), Marrakech MEDINA",
+   "phone": "+212524382344",
+   "lat": 31.637495,
+   "lng": -7.995384,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ASSIF",
-   "address": "219, Bd. Allal El Fassi Unité IV Daoudiat, Marrakech DAOUDIAT",
-   "phone": "+212524303035",
-   "lat": 31.655456,
-   "lng": -8.003291,
+   "name": "Pharmacie BAB ASSALAM",
+   "address": "Mhamid 9 N°323 près Izdihar 2, Marrakech LAMHAMID",
+   "phone": "+212631323269",
+   "lat": 31.574528,
+   "lng": -8.0622593,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie BENNOUNA",
-   "address": "283, Belbekkar 2 près du Marché Municipal Daoudiate et Jet sakane derrière la Mosquée Belbekkar, Marrakech DAOUDIAT",
-   "phone": "+212524302582",
-   "lat": 31.659383,
-   "lng": -7.988694,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie CARREFOUR",
-   "address": "Centre Commercial Al Mazar, route d'Ourika zone touristique Agdal, Marrakech MEDINA",
-   "phone": "+212625545253",
-   "lat": 31.593041,
-   "lng": -7.985733,
+   "name": "Pharmacie BEN YOUSSEF",
+   "address": "Centre Commercial Riad Salam près de l’école El Iraki II et l’Hôtel Ibis, route de Casa, Marrakech DAOUDIAT",
+   "phone": "+212524291111",
+   "lat": 31.680667,
+   "lng": -8.001597,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie CHAMA",
-   "address": "Résidence Caricia Imm. D n°1 Hay Andalouss Lakssour près de l'école supérieure des Arts Visuels, Marrakech DAOUDIAT",
-   "phone": "+212524309003",
-   "lat": 31.6676332,
-   "lng": -8.0026519,
-   "shift": "nuit",
+   "name": "Pharmacie BILAL",
+   "address": "Massira I C entre Marjane Market et école Manar face Patisserie OURTAN et Lot. Gharb1 Im. D, à 100m de Hamam Raha, Marrakech HAY HASSANI",
+   "phone": "+212524345530",
+   "lat": 31.637354,
+   "lng": -8.062283,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie BORJ ENNAKHIL",
+   "address": "Route de Fès \" Nakhla al 3ouja \" Entrée Tamsna en face du Jnane Lkbir, Marrakech AÏN ITTI",
+   "phone": "+212524329789",
+   "lat": 31.648396,
+   "lng": -7.963016,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie BOUAKKAZ",
+   "address": "Lot. Bouakkaz, route M’hamid en face de l’Aéroport et près de l’ancienne Mosquée, Marrakech LAMHAMID",
+   "phone": "+212524371329",
+   "lat": 31.595633,
+   "lng": -8.023122,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie CHAHRAZADE",
+   "address": "212, derrière le Stade de Foot Hay Mohammadi Unité III (Diour L’massakine), Marrakech DAOUDIAT",
+   "phone": "+212524305757",
+   "lat": 31.656299,
+   "lng": -7.996954,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie CHAMS NAKHIL",
+   "address": "Lakhili Arset El Mellakh n°43, Marrakech Sud près du Centre de Santé Annakhil Route de Tallaght, Marrakech NAKHIL SUD",
+   "phone": "+212529805083",
+   "lat": 31.6117637,
+   "lng": -8.0161719,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  31.6384,
-  -8.0126
+  31.6341,
+  -8.017
  ]
 }

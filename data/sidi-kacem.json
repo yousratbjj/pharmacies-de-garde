@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Saad",
-   "address": "route Haj Larbi, Sidi Kacem",
-   "phone": "+212537592620",
-   "lat": 34.233005,
-   "lng": -5.706447,
-   "shift": "nuit",
+   "name": "Pharmacie Sara",
+   "address": "977 Hay Riad lot Charaf, Sidi Kacem",
+   "phone": "+212537555368",
+   "lat": 34.234065,
+   "lng": -5.726314,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.233,
-  -5.7064
+  34.2341,
+  -5.7263
  ]
 }

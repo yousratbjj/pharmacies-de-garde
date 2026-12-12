@@ -1,32 +1,32 @@
 {
  "city": "errachidia",
  "label": "Errachidia",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/errachidia",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Aati",
-   "address": "70 lot Ain Al Aati 2, Errachidia",
-   "phone": "+212535791918",
-   "lat": 31.934678,
-   "lng": -4.456376,
-   "shift": "nuit",
+   "name": "Pharmacie Hay Riad",
+   "address": "1819 Lotissement Riyad rue 59, Errachidia",
+   "phone": "+212633821622",
+   "lat": 31.929089,
+   "lng": -4.4340807,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Vallées",
-   "address": "Place de la mosquée, Errachidia",
-   "phone": "+212535572464",
-   "lat": 31.931511,
-   "lng": -4.4255,
-   "shift": "nuit",
+   "name": "Pharmacie Populaire",
+   "address": "lot Mly Ali Chérif, Errachidia",
+   "phone": "+212535790685",
+   "lat": 31.939742,
+   "lng": -4.45141,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  31.9331,
-  -4.4409
+  31.9344,
+  -4.4427
  ]
 }

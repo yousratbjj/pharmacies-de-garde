@@ -1,23 +1,32 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Marssa",
-   "address": "1 rue Dora, Larache",
-   "phone": "+212539500039",
-   "lat": 35.197978,
-   "lng": -6.148147,
+   "name": "Pharmacie Al Rayan",
+   "address": "581 Lotissement Al Maghrib El Jadid, Larache",
+   "phone": "+212539521777",
+   "lat": 35.1695,
+   "lng": -6.139717,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Larache",
+   "address": "5 bd Omar Ben Abdelaziz, Larache",
+   "phone": "+212539914543",
+   "lat": 35.189217,
+   "lng": -6.1479,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.198,
-  -6.1481
+  35.1794,
+  -6.1438
  ]
 }

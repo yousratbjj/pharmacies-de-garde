@@ -1,14 +1,50 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Abderrahmane Ben Zaidane",
+   "address": "hay Sidi Baba douar Jdid n°1149, Meknès",
+   "phone": "+212535531638",
+   "lat": 33.9075,
+   "lng": -5.575317,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Academie",
+   "address": "135, Diour Tazi , Jamaa Rouaa",
+   "phone": "+212535551936",
+   "lat": 33.874083,
+   "lng": -5.558917,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ancienne Médina",
+   "address": "13, souikat Jbala , ancienne Médina",
+   "phone": "+212535559272",
+   "lat": 33.896799,
+   "lng": -5.565746,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chbicheb",
+   "address": "Pharmacie Chbicheb, lotiss. zitouna - autre ville km 6",
+   "phone": "+212535511904",
+   "lat": 33.853781,
+   "lng": -5.5132114,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Elamal",
-   "address": "1, Rue Driba Sidi Amar, Rouamzine 50000",
+   "address": "1 bd Driba Bab Lahjer Sidi Amer, Meknès",
    "phone": "+212535530786",
    "lat": 33.892633,
    "lng": -5.5591,
@@ -16,35 +52,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Saramito",
-   "address": "35, Saramito 5 Touarga",
-   "phone": "+212535536581",
-   "lat": 33.875401,
-   "lng": -5.566089,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Assakina 5",
-   "address": "2 hay Toulal - Autre ville imm E mag.20, Meknès",
-   "phone": "+212648569943",
-   "lat": 33.9015538,
-   "lng": -5.5968389,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bounoua",
-   "address": "3 rue Bir Anzarane Rte ElHajeb, Meknès",
-   "phone": "+212 5 35 60 47 74",
-   "lat": 33.8923247,
-   "lng": -5.547768,
+   "name": "Pharmacie Zahir",
+   "address": "Meknès",
+   "phone": "+212535557985",
+   "lat": 33.893722,
+   "lng": -5.581362,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8905,
-  -5.5674
+  33.8864,
+  -5.5589
  ]
 }

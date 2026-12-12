@@ -1,7 +1,7 @@
 {
  "city": "khouribga",
  "label": "Khouribga",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khouribga",
  "kind": "roster",
@@ -34,21 +34,12 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Anssam",
-   "address": "64 Lotiss. Anssam, Khouribga",
-   "phone": "+212619230082",
-   "lat": 32.870126,
-   "lng": -6.930656,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Essaten",
-   "address": "29 rue Allal ElFassi bloc U q. Ennahda, Khouribga",
-   "phone": "+212523566833",
-   "lat": 32.893864,
-   "lng": -6.900969,
-   "shift": "nuit",
+   "name": "Pharmacie Errahmane",
+   "address": "104 Amical des fonctionnaires hay El Fath, Khouribga",
+   "phone": "+212523566746",
+   "lat": 32.899756,
+   "lng": -6.930725,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -59,10 +50,28 @@
    "lng": -6.9303157,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Marhaba",
+   "address": "88 lotiss. Yasmina II, Khouribga",
+   "phone": "+212523580970",
+   "lat": 32.888293,
+   "lng": -6.890834,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Roudani",
+   "address": "214 Rue Brahim Roudani, Khouribga",
+   "phone": "+212523562511",
+   "lat": 32.882819,
+   "lng": -6.9201,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  32.8825,
-  -6.9174
+  32.886,
+  -6.9163
  ]
 }
