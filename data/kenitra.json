@@ -7,6 +7,24 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Cherkaoui",
+   "address": "Rue13 Vrl29 . Hay Maamora",
+   "phone": "+212537392444",
+   "lat": 34.2414239,
+   "lng": -6.5511304,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Domitienne",
+   "address": "48, bd mohamed el qorri, imm. maha, n°548 شارع محمد القري إقامة مها رقم 5",
+   "phone": "+212537373253",
+   "lat": 34.2539419,
+   "lng": -6.5921018,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Tariq",
    "address": "hay Al Maghrib Al Arabi bloc D n°553",
    "phone": "+212537365575",
@@ -35,7 +53,7 @@
   }
  ],
  "center": [
-  34.2464,
-  -6.593
+  34.2469,
+  -6.5845
  ]
 }

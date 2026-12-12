@@ -12,7 +12,7 @@
    "phone": "+212528321112",
    "lat": 30.39095,
    "lng": -9.538817,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212528292576",
    "lat": 30.429133,
    "lng": -9.553633,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212528220145",
    "lat": 30.414183,
    "lng": -9.5512,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212528220307",
    "lat": 30.41965,
    "lng": -9.570817,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212528280677",
    "lat": 30.385583,
    "lng": -9.572067,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212528820552",
    "lat": 30.410983,
    "lng": -9.589083,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -75,7 +75,7 @@
    "phone": "+212528236273",
    "lat": 30.41235,
    "lng": -9.570933,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -84,7 +84,7 @@
    "phone": "+212528204060",
    "lat": 30.443633,
    "lng": -9.652683,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

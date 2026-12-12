@@ -16,47 +16,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Errahmane",
-   "address": "104 Amical des fonctionnaires hay El Fath, Khouribga",
-   "phone": "+212523566746",
-   "lat": 32.899756,
-   "lng": -6.930725,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Grand Maghreb",
    "address": "814 Boulevard du Maghreb Arabe",
    "phone": "+212523567895",
-   "lat": 32.8873925,
-   "lng": -6.9279442,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jazi",
-   "address": "PONT ALINBIAAT LERAC, N490 Bd Abderrahim Bouabid",
-   "phone": "+212523495708",
-   "lat": 32.879224,
-   "lng": -6.930236,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Marhaba",
-   "address": "88 lotiss. Yasmina II, Khouribga",
-   "phone": "+212523580970",
-   "lat": 32.888293,
-   "lng": -6.890834,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Roudani",
-   "address": "214 Rue Brahim Roudani, Khouribga",
-   "phone": "+212523562511",
-   "lat": 32.882819,
-   "lng": -6.9201,
+   "lat": 32.887155,
+   "lng": -6.927992,
    "shift": "jour",
    "shift_label": ""
   },
@@ -68,10 +32,37 @@
    "lng": -6.908079,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Anssam",
+   "address": "64 Lotiss. Anssam, Khouribga",
+   "phone": "+212619230082",
+   "lat": 32.870126,
+   "lng": -6.930656,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Essaten",
+   "address": "29 rue Allal ElFassi bloc U q. Ennahda, Khouribga",
+   "phone": "+212523566833",
+   "lat": 32.893864,
+   "lng": -6.900969,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jazi",
+   "address": "PONT ALINBIAAT LERAC, N490 Bd Abderrahim Bouabid",
+   "phone": "+212523495708",
+   "lat": 32.8792736,
+   "lng": -6.9303157,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  32.886,
-  -6.9163
+  32.8825,
+  -6.9174
  ]
 }

@@ -12,7 +12,7 @@
    "phone": "+212537871067",
    "lat": 34.064152,
    "lng": -6.786371,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,16 +21,7 @@
    "phone": "+212537865188",
    "lat": 34.035123,
    "lng": -6.808587,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Arrazi",
-   "address": "lotiss. Zenfari rd.pt. Plateau rte Meknès, Salé",
-   "phone": "+212537801750",
-   "lat": 34.034735,
-   "lng": -6.805554,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +30,7 @@
    "phone": "+212530503909",
    "lat": 34.07532,
    "lng": -6.78021,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,16 +39,7 @@
    "phone": "+212537823731",
    "lat": 34.056108,
    "lng": -6.77489,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kamil",
-   "address": "Sala El Jadida, Salé",
-   "phone": "+212537828056",
-   "lat": 34.017893,
-   "lng": -6.7409602,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +48,16 @@
    "phone": "+212537843798",
    "lat": 34.033035,
    "lng": -6.810081,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Arrazi",
+   "address": "lotiss. Zenfari rd.pt. Plateau rte Meknès, Salé",
+   "phone": "+212537801750",
+   "lat": 34.034735,
+   "lng": -6.805554,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,7 +66,7 @@
    "phone": "+212537845233",
    "lat": 34.043148,
    "lng": -6.82346,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -84,7 +75,7 @@
    "phone": "+212537851291",
    "lat": 34.048433,
    "lng": -6.805617,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -93,12 +84,21 @@
    "phone": "+212537784633",
    "lat": 34.062873,
    "lng": -6.807902,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Laayayda Addoha",
+   "address": "ptojet le Jardin lot.2 n°19 Laayayda, Salé",
+   "phone": "+212537859940",
+   "lat": 34.067026,
+   "lng": -6.770676,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0471,
-  -6.7944
+  34.052,
+  -6.7973
  ]
 }

@@ -7,15 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Irchad",
-   "address": "Hay Al Hikma Bouarfa rue Abderahim Maarouf N°1حي الحكمة بوعرفة زنقة عبد الرحيم معروف رقم1",
-   "phone": "+212536502459",
-   "lat": 34.65665,
-   "lng": -1.9037,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie AlMaksam",
    "address": "31 bd. Yacoub ElMansour Hay ElMaksam, Oujda",
    "phone": "+212536501734",
@@ -34,38 +25,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie C.h.u Oujda",
-   "address": "3 bd Errazi - Autre ville hay Al Irfane, Oujda",
-   "phone": "+212536534534",
-   "lat": 34.690775,
-   "lng": -1.922572,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Dounia",
    "address": "hay Nahda II rue F 15 n°411, Oujda",
    "phone": "+212536548307",
    "lat": 34.681079,
    "lng": -1.955576,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Parc",
-   "address": "Pharmacie Du Parc, masjid al oumma ex melhaoui N 15 Place",
-   "phone": "+212536707170",
-   "lat": 34.670705,
-   "lng": -1.908386,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Elachouri Stade d'Honneur",
-   "address": "Rue Ibn El Baraa",
-   "phone": "+212 536512980",
-   "lat": 34.664806,
-   "lng": -1.9328012,
    "shift": "jour",
    "shift_label": ""
   },
@@ -77,10 +41,46 @@
    "lng": -1.918017,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nil",
+   "address": "75 rue AlFourat hay Najd Sidi Yahya, Oujda",
+   "phone": "+212536540062",
+   "lat": 34.662433,
+   "lng": -1.873317,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie principale",
+   "address": "37 bd. Bir Anzarane, Oujda",
+   "phone": "+212536682698",
+   "lat": 34.6763,
+   "lng": -1.92245,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Irchad",
+   "address": "Hay Al Hikma Bouarfa rue Abderahim Maarouf N°1حي الحكمة بوعرفة زنقة عبد الرحيم معروف رقم1",
+   "phone": "+212 536502459",
+   "lat": 34.6565776,
+   "lng": -1.9042065,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie C.h.u Oujda",
+   "address": "3 bd Errazi - Autre ville hay Al Irfane, Oujda",
+   "phone": "+212536534534",
+   "lat": 34.690775,
+   "lng": -1.922572,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.6736,
-  -1.9224
+  34.674,
+  -1.9168
  ]
 }

@@ -55,8 +55,8 @@
    "name": "Pharmacie Nouvelle",
    "address": "Bd SAKIA EL HAMRA",
    "phone": "+212536605867",
-   "lat": 35.173667,
-   "lng": -2.9207,
+   "lat": 35.1737151,
+   "lng": -2.9203442,
    "shift": "jour",
    "shift_label": ""
   },
@@ -73,14 +73,14 @@
    "name": "Pharmacie Taouima",
    "address": "43MC+5M6, Unnamed Road",
    "phone": "+212536336105",
-   "lat": 35.1331685,
-   "lng": -2.9283763,
+   "lat": 35.1330333,
+   "lng": -2.9282,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
   35.1655,
-  -2.9389
+  -2.9388
  ]
 }

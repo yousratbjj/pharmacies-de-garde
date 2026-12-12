@@ -7,44 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie du Stade",
-   "address": "72 Lotissement Ben Hamza Massy, Séfrou",
-   "phone": "+212535662572",
-   "lat": 33.822533,
-   "lng": -4.833017,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Route de Boulmane",
-   "address": "72 lotiss. Moulay Ismail, Séfrou",
-   "phone": "+212611262805",
-   "lat": 33.807883,
-   "lng": -4.830683,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Sidi Ahmed Tadli",
-   "address": "318 bd Abdelkrim Khattabi, Séfrou",
-   "phone": "+212535660348",
-   "lat": 33.832311,
-   "lng": -4.843041,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zalagh",
-   "address": "31 lotiss. Amina hay Saâda, Séfrou",
-   "phone": "+212535660375",
-   "lat": 33.82817,
-   "lng": -4.82045,
-   "shift": "jour",
+   "name": "Pharmacie El Masjid",
+   "address": "lot Massay n°118, Séfrou",
+   "phone": "+212661355153",
+   "lat": 33.820266,
+   "lng": -4.831989,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8227,
-  -4.8318
+  33.8203,
+  -4.832
  ]
 }

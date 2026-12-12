@@ -25,53 +25,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Arz de l’Atlas",
-   "address": "12 rue Taza - Autre ville, Meknès",
-   "phone": "+212535548090",
-   "lat": 33.920816,
-   "lng": -5.488178,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Assakina 5",
    "address": "2 hay Toulal - Autre ville imm E mag.20, Meknès",
    "phone": "+212648569943",
    "lat": 33.9015538,
    "lng": -5.5968389,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Belle Vue",
-   "address": "1 X rue Mansour Eddahbi, Meknès",
-   "phone": "+212664116149",
-   "lat": 33.90115,
-   "lng": -5.554533,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ben Bouziane",
-   "address": "24 lotiss. Boujidi Toulal, Meknès",
-   "phone": "+212690820168",
-   "lat": 33.908397,
-   "lng": -5.55147,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Urgences",
-   "address": "9 bd Yacoub El Mansour, Meknès",
-   "phone": "+212535523814",
-   "lat": 33.9021,
-   "lng": -5.544517,
+   "name": "Pharmacie Bounoua",
+   "address": "3 rue Bir Anzarane Rte ElHajeb, Meknès",
+   "phone": "+212 5 35 60 47 74",
+   "lat": 33.8923247,
+   "lng": -5.547768,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9003,
-  -5.5515
+  33.8905,
+  -5.5674
  ]
 }
