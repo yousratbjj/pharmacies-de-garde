@@ -7,9 +7,18 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Fadoua",
+   "address": "RWVG+2PC, Khémisset",
+   "phone": "+212622169074",
+   "lat": 33.830287,
+   "lng": -6.072605,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Jnane Zemmour",
    "address": "Lot Jnane Zemmour 01, Khémisset",
-   "phone": "+212537558816",
+   "phone": "+212537558342",
    "lat": 33.8260867,
    "lng": -6.0714923,
    "shift": "jour",
@@ -27,6 +36,6 @@
  ],
  "center": [
   33.8302,
-  -6.0681
+  -6.0696
  ]
 }

@@ -12,7 +12,7 @@
    "phone": "+212537747462",
    "lat": 33.92022,
    "lng": -6.926151,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537600006",
    "lat": 33.92631,
    "lng": -6.902563,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212537604411",
    "lat": 33.92435,
    "lng": -6.908467,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212537642705",
    "lat": 33.914893,
    "lng": -6.888794,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212537642744",
    "lat": 33.922325,
    "lng": -6.930668,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212537606126",
    "lat": 33.92287,
    "lng": -6.894984,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -79,17 +79,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Guich",
-   "address": "N°38 Centre Commercial El Guich Oudayas",
-   "phone": "+212537561821",
-   "lat": 33.9389333,
-   "lng": -6.8866628,
-   "shift": "jour",
+   "name": "Pharmacie Hind",
+   "address": "241 rue Othman Ibn Madhoun, Témara",
+   "phone": "+212537622291",
+   "lat": 33.895935,
+   "lng": -6.935582,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9229,
-  -6.9054
+  33.9181,
+  -6.9109
  ]
 }

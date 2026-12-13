@@ -12,16 +12,7 @@
    "phone": "+212535275659",
    "lat": 34.217343,
    "lng": -4.008602,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Almourabitine",
-   "address": "50 rue Bin Kifane",
-   "phone": "+212535674061",
-   "lat": 34.2297256,
-   "lng": -4.016927,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +21,7 @@
    "phone": "+212535673128",
    "lat": 34.224667,
    "lng": -4.0023,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +30,16 @@
    "phone": "+212656851775",
    "lat": 34.21271,
    "lng": -4.008001,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Almourabitine",
+   "address": "50 rue Bin Kifane",
+   "phone": "+212535674061",
+   "lat": 34.2297256,
+   "lng": -4.016927,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

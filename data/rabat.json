@@ -16,6 +16,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Al Khair",
+   "address": "Bd Sidi Med Ben Abdellah N°49 (En face Ecole, Dakhla & à côté Credit Agricole) - C.Y.M",
+   "phone": "+212537695243",
+   "lat": 33.9961815,
+   "lng": -6.8752038,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie AlManal",
    "address": "hay Nahda (Takadoum) rue Sadrata n°240, Rabat",
    "phone": "+212537655554",
@@ -64,8 +73,8 @@
    "name": "Pharmacie Hay El Fath",
    "address": "Yacoub El Mansour",
    "phone": "+212703010203",
-   "lat": 33.9648165,
-   "lng": -6.9037249,
+   "lat": 33.9647906,
+   "lng": -6.9037928,
    "shift": "jour",
    "shift_label": ""
   },
@@ -89,7 +98,7 @@
   }
  ],
  "center": [
-  33.9917,
-  -6.8475
+  33.9921,
+  -6.8503
  ]
 }

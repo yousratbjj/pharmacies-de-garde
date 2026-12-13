@@ -12,7 +12,7 @@
    "phone": "+212537871525",
    "lat": 34.063301,
    "lng": -6.794881,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537803768",
    "lat": 34.02792,
    "lng": -6.80719,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212641027703",
    "lat": 34.071336,
    "lng": -6.744381,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212537811363",
    "lat": 34.045666,
    "lng": -6.780666,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212537877385",
    "lat": 34.070691,
    "lng": -6.79446,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212537870026",
    "lat": 34.066921,
    "lng": -6.780928,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212537870303",
    "lat": 34.068939,
    "lng": -6.760507,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,7 +75,7 @@
    "phone": "+212537880212",
    "lat": 34.071685,
    "lng": -6.765981,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -84,12 +84,21 @@
    "phone": "+212537800517",
    "lat": 34.055086,
    "lng": -6.779145,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Cherkaoui",
+   "address": "25 X bd Lalla Hasna Saniat Boualou, Salé",
+   "phone": "+212537845233",
+   "lat": 34.043148,
+   "lng": -6.82346,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0602,
-  -6.7787
+  34.0585,
+  -6.7832
  ]
 }

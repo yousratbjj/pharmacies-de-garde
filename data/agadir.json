@@ -16,11 +16,29 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Adouz",
+   "address": "Hay Essalam imm. Bicha cplxe Azrou, Agadir",
+   "phone": "+212528211874",
+   "lat": 30.396537,
+   "lng": -9.54973,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Ait Souss",
    "address": "Hay Mohammadi n°2934, Agadir",
    "phone": "+212528292576",
    "lat": 30.429133,
    "lng": -9.553633,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Akhawayne",
+   "address": "quartier Adrar n° parcelle 2034 Tikiouine, Agadir",
+   "phone": "+212528262177",
+   "lat": 30.389796,
+   "lng": -9.50058,
    "shift": "jour",
    "shift_label": ""
   },
@@ -61,6 +79,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Cadi Ben Driss",
+   "address": "hay Dakhla AL Fiddia I, Agadir",
+   "phone": "+212528233939",
+   "lat": 30.414633,
+   "lng": -9.563717,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Chellaoui",
    "address": "Pl. des Taxis q.i., Agadir",
    "phone": "+212528820552",
@@ -68,37 +95,10 @@
    "lng": -9.589083,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Erraji",
-   "address": "12 bd Aboujihad cité AlMassira, Agadir",
-   "phone": "+212528236273",
-   "lat": 30.41235,
-   "lng": -9.570933,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Santé",
-   "address": "6 z.i Anza hay ElAmal, Agadir",
-   "phone": "+212528204060",
-   "lat": 30.443633,
-   "lng": -9.652683,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie le Corail Salam",
-   "address": "hay Essalam rue 914 n°554, Agadir",
-   "phone": "+212528228866",
-   "lat": 30.41645,
-   "lng": -9.552167,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  30.415,
-  -9.5744
+  30.4079,
+  -9.5582
  ]
 }

@@ -26,10 +26,28 @@
   },
   {
    "name": "Pharmacie Laila",
-   "address": "Lotissement Al Maghrib Al Arabi, Bloc B3, n 407",
+   "address": "hay Al Maghrib Al Arabi B3 n°407",
    "phone": "+212537353713",
    "lat": 34.2505631,
    "lng": -6.6231692,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lourak",
+   "address": "lotiss. Ourida rue 164 n°25, Kénitra",
+   "phone": "+212537381144",
+   "lat": 34.259945,
+   "lng": -6.557299,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Route Mehdia",
+   "address": "134 lotiss. Azharoune n°1, Kénitra",
+   "phone": "+212537355407",
+   "lat": 34.271202,
+   "lng": -6.602838,
    "shift": "jour",
    "shift_label": ""
   },
@@ -52,29 +70,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lourak",
-   "address": "lotiss. Ourida rue 164 n°25, Kénitra",
-   "phone": "+212537381144",
-   "lat": 34.259945,
-   "lng": -6.557299,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Mosquée Al Abrar",
    "address": "hay Bir Rami Sud - Autre ville Jnane 2, Kénitra",
    "phone": "+212537307531",
    "lat": 34.2515851,
    "lng": -6.5467166,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Route Mehdia",
-   "address": "134 lotiss. Azharoune n°1, Kénitra",
-   "phone": "+212537355407",
-   "lat": 34.271202,
-   "lng": -6.602838,
    "shift": "jour",
    "shift_label": ""
   }

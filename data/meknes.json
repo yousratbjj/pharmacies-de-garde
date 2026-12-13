@@ -25,6 +25,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Addoha Dkhissa",
+   "address": "28 douar Zoualeth Dkhissa, Meknès",
+   "phone": "+212535433959",
+   "lat": 33.936894,
+   "lng": -5.465416,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Ancienne Médina",
    "address": "13, souikat Jbala , ancienne Médina",
    "phone": "+212535559272",
@@ -52,17 +61,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Zahir",
-   "address": "Meknès",
-   "phone": "+212535557985",
-   "lat": 33.893722,
-   "lng": -5.581362,
+   "name": "Pharmacie In Yansorkom Allah",
+   "address": "35 lotiss. Al Bassatine, Meknès",
+   "phone": "+212535502246",
+   "lat": 33.893433,
+   "lng": -5.503917,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8864,
-  -5.5589
+  33.8936,
+  -5.5345
  ]
 }

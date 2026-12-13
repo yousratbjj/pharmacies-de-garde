@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chater",
-   "address": "28 a bd mohamed v, hay raid",
-   "phone": "+212524318816",
-   "lat": 32.2310257,
-   "lng": -7.9494958,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hannoun",
-   "address": "1 الرقم 207, ben guerir, près de hammam drijat",
-   "phone": "+212706556203",
-   "lat": 32.2509223,
-   "lng": -7.9438473,
-   "shift": "jour",
+   "name": "Pharmacie Nabih El Ouadi",
+   "address": "14 rue ghazouani hay zaouia azouzia",
+   "phone": "+212524317339",
+   "lat": 32.2295812,
+   "lng": -7.9552431,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.241,
-  -7.9467
+  32.2296,
+  -7.9552
  ]
 }
