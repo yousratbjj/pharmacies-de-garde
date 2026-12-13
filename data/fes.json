@@ -1,7 +1,7 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212535655648",
    "lat": 34.036494,
    "lng": -5.040517,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212535726340",
    "lat": 34.000783,
    "lng": -5.050609,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212535652845",
    "lat": 34.054873,
    "lng": -4.986868,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212535749824",
    "lat": 34.004645,
    "lng": -5.013803,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -48,7 +48,16 @@
    "phone": "+212535753171",
    "lat": 34.0569,
    "lng": -5.03095,
-   "shift": "jour",
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Khaldoun",
+   "address": "155 bd Al Karaouiyine Narjiss C, Fès",
+   "phone": "+212535730123",
+   "lat": 34.014396,
+   "lng": -4.97157,
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -57,7 +66,7 @@
    "phone": "+212535730123",
    "lat": 34.014396,
    "lng": -4.97157,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -66,7 +75,7 @@
    "phone": "+212535607879",
    "lat": 34.033392,
    "lng": -5.022147,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -75,7 +84,7 @@
    "phone": "+212679475071",
    "lat": 33.978081,
    "lng": -5.026707,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -84,12 +93,12 @@
    "phone": "+212535604308",
    "lat": 34.0149,
    "lng": -4.99695,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0216,
-  -5.0156
+  34.0209,
+  -5.0112
  ]
 }

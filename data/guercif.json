@@ -1,23 +1,23 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie La Clinique",
-   "address": "3 X av. Abdelkrim El Khattabi hay Nougd, Guercif",
-   "phone": "+212535675144",
-   "lat": 34.236438,
-   "lng": -3.348546,
+   "name": "Pharmacie Allal Ben Abdellah",
+   "address": "147 bd Allal Ben Abdallah - Autre ville, Guercif",
+   "phone": "+212535200771",
+   "lat": 34.22464,
+   "lng": -3.350548,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2364,
-  -3.3485
+  34.2246,
+  -3.3505
  ]
 }

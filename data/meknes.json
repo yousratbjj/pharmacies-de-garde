@@ -1,77 +1,68 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Abderrahmane Ben Zaidane",
-   "address": "hay Sidi Baba douar Jdid n°1149, Meknès",
-   "phone": "+212535531638",
-   "lat": 33.9075,
-   "lng": -5.575317,
+   "name": "Pharmacie Granada",
+   "address": "rte. Agourai , marjane II n° 1314",
+   "phone": "+212535467556",
+   "lat": 33.862667,
+   "lng": -5.576783,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Academie",
-   "address": "135, Diour Tazi , Jamaa Rouaa",
-   "phone": "+212535551936",
-   "lat": 33.874083,
-   "lng": -5.558917,
+   "name": "Pharmacie Mechouar",
+   "address": "1, derb Sakka , kasbat Hadrache",
+   "phone": "+212535460391",
+   "lat": 33.882353,
+   "lng": -5.568911,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Addoha Dkhissa",
-   "address": "28 douar Zoualeth Dkhissa, Meknès",
-   "phone": "+212535433959",
-   "lat": 33.936894,
-   "lng": -5.465416,
+   "name": "Pharmacie Oued Dahab",
+   "address": "Sidi Bouzekri , rue 1 n° 26",
+   "phone": "+212535537319",
+   "lat": 33.863235,
+   "lng": -5.535701,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ancienne Médina",
-   "address": "13, souikat Jbala , ancienne Médina",
-   "phone": "+212535559272",
-   "lat": 33.896799,
-   "lng": -5.565746,
+   "name": "Pharmacie Zahir",
+   "address": "Meknès",
+   "phone": "+212535557985",
+   "lat": 33.893722,
+   "lng": -5.581362,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Chbicheb",
-   "address": "Pharmacie Chbicheb, lotiss. zitouna - autre ville km 6",
-   "phone": "+212535511904",
-   "lat": 33.853781,
-   "lng": -5.5132114,
+   "name": "Pharmacie Zerhounia",
+   "address": "7 Bis, lot. Sfia Zerhounia",
+   "phone": "+212535534560",
+   "lat": 33.899683,
+   "lng": -5.578583,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Elamal",
-   "address": "1 bd Driba Bab Lahjer Sidi Amer, Meknès",
-   "phone": "+212535530786",
-   "lat": 33.892633,
-   "lng": -5.5591,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie In Yansorkom Allah",
-   "address": "35 lotiss. Al Bassatine, Meknès",
-   "phone": "+212535502246",
-   "lat": 33.893433,
-   "lng": -5.503917,
+   "name": "Pharmacie Zitoune",
+   "address": "20 lot Saoud , rue Jmaa Zitoune",
+   "phone": "+212535537628",
+   "lat": 33.867967,
+   "lng": -5.546954,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8936,
-  -5.5345
+  33.8783,
+  -5.5647
  ]
 }

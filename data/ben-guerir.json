@@ -1,23 +1,23 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Nabih El Ouadi",
-   "address": "14 rue ghazouani hay zaouia azouzia",
-   "phone": "+212524317339",
-   "lat": 32.2295812,
-   "lng": -7.9552431,
-   "shift": "nuit",
+   "name": "Pharmacie Jaafar",
+   "address": "Avenue Hassan II (Chaib Ainou)شارع الحسن الثاني (شايب عينو)",
+   "phone": "+212524323300",
+   "lat": 32.2389984,
+   "lng": -7.9581299,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2296,
-  -7.9552
+  32.239,
+  -7.9581
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
@@ -12,15 +12,6 @@
    "phone": "+212537794344",
    "lat": 33.979113,
    "lng": -6.879453,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Khair",
-   "address": "Bd Sidi Med Ben Abdellah N°49 (En face Ecole, Dakhla & à côté Credit Agricole) - C.Y.M",
-   "phone": "+212537695243",
-   "lat": 33.9961815,
-   "lng": -6.8752038,
    "shift": "jour",
    "shift_label": ""
   },
@@ -70,11 +61,20 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie des Oudayas",
+   "address": "17.Place Des Oudayas",
+   "phone": "+212537734410",
+   "lat": 34.0303,
+   "lng": -6.836675,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Hay El Fath",
    "address": "Yacoub El Mansour",
    "phone": "+212703010203",
-   "lat": 33.9647906,
-   "lng": -6.9037928,
+   "lat": 33.9648165,
+   "lng": -6.9037249,
    "shift": "jour",
    "shift_label": ""
   },
@@ -86,19 +86,10 @@
    "lng": -6.836863,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlAdarissa",
-   "address": "hay Errachade rue 22 Takadoum, Rabat",
-   "phone": "+212537755186",
-   "lat": 33.983875,
-   "lng": -6.816596,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.9921,
-  -6.8503
+  33.9969,
+  -6.8498
  ]
 }

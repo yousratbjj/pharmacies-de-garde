@@ -1,7 +1,7 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
@@ -16,20 +16,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bouyzarzar",
-   "address": "commune Ihaddaden, Nador",
-   "phone": "+212536601192",
-   "lat": 35.163787,
-   "lng": -2.920697,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de la Côte",
-   "address": "62000",
-   "phone": "+212536603696",
-   "lat": 35.190891,
-   "lng": -2.930362,
+   "name": "Pharmacie Dar El Makhzen",
+   "address": "Douar Bouyzarzaren, Nador",
+   "phone": "+212536330361",
+   "lat": 35.162917,
+   "lng": -2.969766,
    "shift": "jour",
    "shift_label": ""
   },
@@ -43,44 +34,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nouvelle",
-   "address": "Bd SAKIA EL HAMRA",
-   "phone": "+212536605867",
-   "lat": 35.1737151,
-   "lng": -2.9203442,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ouled Brahim",
-   "address": "633 av. Hassan 1er, Nador",
-   "phone": "+212536336181",
-   "lat": 35.166317,
-   "lng": -2.947967,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Outmani",
-   "address": "66 rue de l'Hôpital, Nador",
-   "phone": "+212536335700",
-   "lat": 35.1767,
-   "lng": -2.93195,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Taouima",
-   "address": "43MC+5M6, Unnamed Road",
-   "phone": "+212536336105",
-   "lat": 35.1330333,
-   "lng": -2.9282,
+   "name": "Pharmacie La Santé",
+   "address": "156 av des F.a.r., Nador",
+   "phone": "+212536606070",
+   "lat": 35.172583,
+   "lng": -2.926183,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1667,
-  -2.9357
+  35.1662,
+  -2.9505
  ]
 }

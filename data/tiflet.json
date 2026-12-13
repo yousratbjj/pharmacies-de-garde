@@ -1,7 +1,7 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212537512449",
    "lat": 33.89911,
    "lng": -6.31536,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

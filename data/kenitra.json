@@ -1,26 +1,26 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Cherkaoui",
-   "address": "Rue13 Vrl29 . Hay Maamora",
-   "phone": "+212537392444",
-   "lat": 34.2414239,
-   "lng": -6.5511304,
+   "name": "Pharmacie Ammour",
+   "address": "hay Al Amal extenssion ouled arfa, Kénitra",
+   "phone": "+212537393032",
+   "lat": 34.245184,
+   "lng": -6.539582,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Domitienne",
-   "address": "48, bd mohamed el qorri, imm. maha, n°548 شارع محمد القري إقامة مها رقم 5",
-   "phone": "+212537373253",
-   "lat": 34.2539419,
-   "lng": -6.5921018,
+   "name": "Pharmacie de la Ville Haute",
+   "address": "15 rue Jamil Sidki Zouhaoui, Kénitra",
+   "phone": "+212537370453",
+   "lat": 34.2622,
+   "lng": -6.588933,
    "shift": "jour",
    "shift_label": ""
   },
@@ -43,6 +43,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Mosquée Al Abrar",
+   "address": "hay Bir Rami Sud - Autre ville Jnane 2, Kénitra",
+   "phone": "+212537307531",
+   "lat": 34.2173009,
+   "lng": -6.6223083,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Route Mehdia",
    "address": "134 lotiss. Azharoune n°1, Kénitra",
    "phone": "+212537355407",
@@ -50,37 +59,10 @@
    "lng": -6.602838,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ammour",
-   "address": "hay Al Amal extenssion ouled arfa, Kénitra",
-   "phone": "+212534259002",
-   "lat": 34.245184,
-   "lng": -6.539582,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de la Ville Haute",
-   "address": "15 rue Jamil Sidki Zouhaoui, Kénitra",
-   "phone": "+212537370453",
-   "lat": 34.2622,
-   "lng": -6.588933,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mosquée Al Abrar",
-   "address": "hay Bir Rami Sud - Autre ville Jnane 2, Kénitra",
-   "phone": "+212537307531",
-   "lat": 34.2515851,
-   "lng": -6.5467166,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.2545,
-  -6.5752
+  34.2511,
+  -6.589
  ]
 }

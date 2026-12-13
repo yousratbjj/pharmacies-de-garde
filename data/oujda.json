@@ -1,53 +1,17 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Almaksam",
-   "address": "31 bd. Yacoub ElMansour Hay ElMaksam31 شارع ياكوب يلمانسور حي يلماكسام",
-   "phone": "+212536501734",
-   "lat": 34.6503333,
-   "lng": -1.8973333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Al Manar",
-   "address": "Route Taza Hay Al Manar (lot El Amri)",
+   "address": "Hay AlManar lotiss. AlAmri n°17 Rte de Taza, Oujda",
    "phone": "+212536518585",
    "lat": 34.681967,
    "lng": -1.94115,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie C H U Oujda",
-   "address": "3 bd Errazi - Autre ville hay Al Irfane, Oujda",
-   "phone": "+212536534534",
-   "lat": 34.690775,
-   "lng": -1.922572,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dounia",
-   "address": "hay Nahda II rue F 15 n°411حي الهضة اا زنقة f15 رقم 411",
-   "phone": "+212536548307",
-   "lat": 34.681079,
-   "lng": -1.955576,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Parc",
-   "address": "Pharmacie Du Parc, masjid al oumma ex melhaoui N 15 Place",
-   "phone": "+212536707170",
-   "lat": 34.670705,
-   "lng": -1.908386,
    "shift": "jour",
    "shift_label": ""
   },
@@ -61,33 +25,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Baja",
-   "address": "Pharmacie Ibn Baja, hay Andalous, résid. Kenzi 2 bloc S imm.33",
-   "phone": "+212536505639",
-   "lat": 34.6532939,
-   "lng": -1.8792348,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kabbaj du Rif",
-   "address": "53 rue Zaïr Dhar Lamhalla Lazaret, Oujda",
-   "phone": "+212536748632",
-   "lat": 34.67695,
-   "lng": -1.8824333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mourad",
-   "address": "1 hay Mohamed Ben Lakhdar rue Al Fahd1 حي محمد بين لاخدار زنقة ال فاهد",
-   "phone": "+212536684504",
-   "lat": 34.673111,
-   "lng": -1.916561,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Nil",
    "address": "75 rue AlFourat hay Najd Sidi Yahya, Oujda",
    "phone": "+212536540062",
@@ -95,10 +32,19 @@
    "lng": -1.873317,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie principale",
+   "address": "37 bd. Bir Anzarane, Oujda",
+   "phone": "+212536682698",
+   "lat": 34.6763,
+   "lng": -1.92245,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.6733,
-  -1.9095
+  34.6783,
+  -1.9137
  ]
 }
