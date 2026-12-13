@@ -1,23 +1,23 @@
 {
  "city": "al-arrui",
  "label": "Al Arrui",
- "date": "2026-12-11",
+ "date": "2026-12-13",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-arrui",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Achifae",
-   "address": "275 av. Hassan II, Al Arrui",
-   "phone": "+212536362672",
-   "lat": 35.011433,
-   "lng": -3.00695,
+   "name": "Pharmacie Belkheir",
+   "address": "17 bd. Badr ang. bd. Mly Youssef, Al Arrui",
+   "phone": "+212536361622",
+   "lat": 35.0097,
+   "lng": -3.005467,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0114,
-  -3.0069
+  35.0097,
+  -3.0055
  ]
 }
