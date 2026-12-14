@@ -1,23 +1,32 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Allal Ben Abdellah",
-   "address": "147 bd Allal Ben Abdallah - Autre ville, Guercif",
-   "phone": "+212535200771",
-   "lat": 34.22464,
-   "lng": -3.350548,
+   "name": "Pharmacie Al Farabi",
+   "address": "rte de Taza - Autre ville, Guercif",
+   "phone": "+212535676089",
+   "lat": 34.22333,
+   "lng": -3.36399,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie L'Oriental",
+   "address": "Rte Saka, Guercif",
+   "phone": "+212535676194",
+   "lat": 34.23785,
+   "lng": -3.34126,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2246,
-  -3.3505
+  34.2306,
+  -3.3526
  ]
 }
