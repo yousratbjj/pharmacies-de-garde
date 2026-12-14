@@ -1,7 +1,7 @@
 {
  "city": "el-jadida",
  "label": "El Jadida",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/el-jadida",
  "kind": "roster",
@@ -23,28 +23,10 @@
    "lng": -8.5035478,
    "shift": "24h",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie derb ElHajjar",
-   "address": "140 derb El Hajjar, El Jadida",
-   "phone": "+212523340135",
-   "lat": 33.256273,
-   "lng": -8.505046,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ennour",
-   "address": "77 X bd Jamaleddine El Afghani Lotiss. Essaâda, El Jadida",
-   "phone": "+212523391240",
-   "lat": 33.242283,
-   "lng": -8.52755,
-   "shift": "nuit",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.2411,
-  -8.5114
+  33.233,
+  -8.5065
  ]
 }

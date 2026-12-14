@@ -1,23 +1,23 @@
 {
  "city": "oued-zem",
  "label": "Oued Zem",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oued-zem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Kheir",
-   "address": "49 rue du Moulin, Oued Zem",
-   "phone": "+212523521220",
-   "lat": 32.870424,
-   "lng": -6.572198,
+   "name": "Pharmacie El Maghrib",
+   "address": "279 X bd Mohammed V, Oued Zem",
+   "phone": "+212523521218",
+   "lat": 32.862325,
+   "lng": -6.566439,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.8704,
-  -6.5722
+  32.8623,
+  -6.5664
  ]
 }

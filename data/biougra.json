@@ -1,11 +1,20 @@
 {
  "city": "biougra",
  "label": "Biougra",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/biougra",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Achkid",
+   "address": "6 Bd. Mohamed V, Biougra",
+   "phone": "+212528810693",
+   "lat": 30.214683,
+   "lng": -9.368667,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Al Falah",
    "address": "49 bd Sid Haj Lahbib lotiss. Al Falah, Biougra",
@@ -14,10 +23,19 @@
    "lng": -9.37926,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Aloussra",
+   "address": "70 rue du tribunal, Biougra",
+   "phone": "+212528818439",
+   "lat": 30.216217,
+   "lng": -9.367917,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  30.2183,
-  -9.3793
+  30.2164,
+  -9.3719
  ]
 }

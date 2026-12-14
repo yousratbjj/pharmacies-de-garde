@@ -1,26 +1,17 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlBouchra",
-   "address": "avenue Al Majd Amal 2 (c.y.m.) bloc B n°511, Rabat",
-   "phone": "+212537794344",
-   "lat": 33.979113,
-   "lng": -6.879453,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Khair",
-   "address": "Bd Sidi Med Ben Abdellah N°49 (En face Ecole, Dakhla & à côté Credit Agricole) - C.Y.M",
-   "phone": "+212537695243",
-   "lat": 33.9961815,
-   "lng": -6.8752038,
+   "name": "Pharmacie Alkifah",
+   "address": "avenue Kifah (c.y.m.) bloc \"DA\" n°26, Rabat",
+   "phone": "+212537796856",
+   "lat": 33.990909,
+   "lng": -6.872155,
    "shift": "jour",
    "shift_label": ""
   },
@@ -34,71 +25,53 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Attannoub",
-   "address": "av. Attanoub hay Ryad secteur 5 bloc D porte 11, Rabat",
-   "phone": "+212537713885",
-   "lat": 33.956766,
-   "lng": -6.854767,
+   "name": "Pharmacie de l'Aviation",
+   "address": "115 bd Houmane Al Fétouaki, Rabat",
+   "phone": "+212537631224",
+   "lat": 33.987275,
+   "lng": -6.818552,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Berbich",
-   "address": "12 X rue Al Ghazzali (derb Frej), Rabat",
-   "phone": "+212537260772",
-   "lat": 34.022305,
-   "lng": -6.826224,
+   "name": "Pharmacie ElHanae",
+   "address": "16 rue Omar Jdidi, Rabat",
+   "phone": "+212537761695",
+   "lat": 34.010921,
+   "lng": -6.854084,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie C.h.u.",
-   "address": "16 bd Ibn Rochd, Rabat",
-   "phone": "+212537672532",
-   "lat": 33.987854,
-   "lng": -6.853347,
+   "name": "Pharmacie Kounouz",
+   "address": "av Al Arz (h. Riyad) résid. Al Arz imm.D, Rabat",
+   "phone": "+212537711516",
+   "lat": 33.96309,
+   "lng": -6.866607,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie de l'Océan",
-   "address": "54 avenue Abdelkrim Al Khattabi, Rabat",
-   "phone": "+212537202176",
-   "lat": 34.026473,
-   "lng": -6.843316,
+   "name": "Pharmacie Mourad",
+   "address": "douar Rjafellah bloc TZ n°1 Cym, Rabat",
+   "phone": "+212537695390",
+   "lat": 34.001866,
+   "lng": -6.861918,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Oudayas",
-   "address": "17.Place Des Oudayas",
-   "phone": "+212537734410",
-   "lat": 34.029522,
-   "lng": -6.8358024,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hay El Fath",
-   "address": "Yacoub El Mansour",
-   "phone": "+212703010203",
-   "lat": 33.9647906,
-   "lng": -6.9037928,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Normale",
-   "address": "21 avenue Allal Ben Abdellah, Rabat",
-   "phone": "+212537707765",
-   "lat": 34.02227,
-   "lng": -6.836863,
+   "name": "Pharmacie Universelle",
+   "address": "1 avenue Allal Ben Abdellah, Rabat",
+   "phone": "+212808508679",
+   "lat": 34.021741,
+   "lng": -6.836299,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9967,
-  -6.8522
+  33.994,
+  -6.8461
  ]
 }

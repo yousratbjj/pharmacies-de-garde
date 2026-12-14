@@ -1,17 +1,17 @@
 {
  "city": "berkane",
  "label": "Berkane",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/berkane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chourak",
-   "address": "6 bd oued Draa hay Errachad, Berkane",
-   "phone": "+212536618008",
-   "lat": 34.93715,
-   "lng": -2.33445,
+   "name": "Pharmacie Al Hambra",
+   "address": "28 X bd El Ahram hay El Massira, Berkane",
+   "phone": "+212536619125",
+   "lat": 34.931111,
+   "lng": -2.331087,
    "shift": "jour",
    "shift_label": ""
   },
@@ -22,15 +22,6 @@
    "lat": 34.9279333,
    "lng": -2.3337,
    "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ennour",
-   "address": "207 rue Laayoune hay Moukawama, Berkane",
-   "phone": "+212536614590",
-   "lat": 34.9147,
-   "lng": -2.312867,
-   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -50,10 +41,19 @@
    "lng": -2.3276833,
    "shift": "24h",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ouarch",
+   "address": "rue souk Larbaa hay El Andalous, Berkane",
+   "phone": "+212536230815",
+   "lat": 34.91815,
+   "lng": -2.321367,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.9232,
-  -2.3253
+  34.9227,
+  -2.3263
  ]
 }

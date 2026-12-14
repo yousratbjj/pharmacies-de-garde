@@ -1,23 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chaab",
-   "address": "41 rue de Kénitra hay ElFarah, Tiflet",
-   "phone": "+212537512449",
-   "lat": 33.89911,
-   "lng": -6.31536,
-   "shift": "nuit",
+   "name": "Pharmacie AlAnouar",
+   "address": "234 av Bir Anzarane, Tiflet",
+   "phone": "+212537512640",
+   "lat": 33.890207,
+   "lng": -6.318391,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8991,
-  -6.3154
+  33.8902,
+  -6.3184
  ]
 }

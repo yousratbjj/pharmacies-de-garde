@@ -1,45 +1,18 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlWifak",
-   "address": "13 lot. Salahddine, Témara",
-   "phone": "+212537747462",
-   "lat": 33.92022,
-   "lng": -6.926151,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlYousr",
-   "address": "lotiss. 24 H sect. 5 lot n°100 Massira I, Témara",
-   "phone": "+212537600006",
-   "lat": 33.92631,
-   "lng": -6.902563,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElMoumen",
-   "address": "28 av. Med. Zerktouni hay Nahda 1, Témara",
-   "phone": "+212537604411",
-   "lat": 33.92435,
-   "lng": -6.908467,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Paix",
-   "address": "20 route El Fouarate projet El Kora Mers ElKheir 2 n°6, Témara",
-   "phone": "+212537642705",
-   "lat": 33.914893,
-   "lng": -6.888794,
-   "shift": "nuit",
+   "name": "Pharmacie AlMouhafada",
+   "address": "1105 Massira I, Témara",
+   "phone": "+212537604590",
+   "lat": 33.933516,
+   "lng": -6.894899,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -49,24 +22,6 @@
    "lat": 33.9344541,
    "lng": -6.8919581,
    "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zamzam",
-   "address": "15 hay AlWifak, Témara",
-   "phone": "+212537642744",
-   "lat": 33.922325,
-   "lng": -6.930668,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Badr",
-   "address": "2266 av. Ibnou Sinaa hay AlMaghreb Arabi, Témara",
-   "phone": "+212537606126",
-   "lat": 33.92287,
-   "lng": -6.894984,
-   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -84,12 +39,39 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Miramar",
+   "address": "257. avenue moulay abdellah257 شارع مولاي ابديللاه",
+   "phone": "+212537744445",
+   "lat": 33.9436808,
+   "lng": -6.9340169,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie MOSQUEE ZAHRA",
+   "address": "Centre, Témara",
+   "phone": "+212537644775",
+   "lat": 33.9112587,
+   "lng": -6.9219571,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Socrate",
+   "address": "1 lot. Ittissalat AlMaghreb, Témara",
+   "phone": "+212537740559",
+   "lat": 33.903422,
+   "lng": -6.935823,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9181,
-  -6.9109
+  33.9177,
+  -6.919
  ]
 }

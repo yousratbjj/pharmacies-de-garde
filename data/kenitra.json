@@ -1,68 +1,23 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Ammour",
-   "address": "hay Al Amal extenssion ouled arfa, Kénitra",
+   "address": "Hay Al Amal Extension, Ouled Arfaحي الامل إمتداد أولاد عرفة",
    "phone": "+212537393032",
-   "lat": 34.245184,
-   "lng": -6.539582,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de la Ville Haute",
-   "address": "15 rue Jamil Sidki Zouhaoui, Kénitra",
-   "phone": "+212537370453",
-   "lat": 34.2622,
-   "lng": -6.588933,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Laila",
-   "address": "hay Al Maghrib Al Arabi B3 n°407",
-   "phone": "+212537353713",
-   "lat": 34.2505631,
-   "lng": -6.6231692,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mosquée Al Abrar",
-   "address": "hay Bir Rami Sud - Autre ville Jnane 2, Kénitra",
-   "phone": "+212537307531",
-   "lat": 34.2173009,
-   "lng": -6.6223083,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lourak",
-   "address": "lotiss. Ourida rue 164 n°25, Kénitra",
-   "phone": "+212537381144",
-   "lat": 34.259945,
-   "lng": -6.557299,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Route Mehdia",
-   "address": "134 lotiss. Azharoune n°1, Kénitra",
-   "phone": "+212537355407",
-   "lat": 34.271202,
-   "lng": -6.602838,
+   "lat": 34.245207,
+   "lng": -6.539549,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2511,
-  -6.589
+  34.2452,
+  -6.5395
  ]
 }

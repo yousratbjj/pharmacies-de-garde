@@ -1,41 +1,41 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Balsam",
-   "address": "bd. Mohammed V rte de Tadla, Beni Mellal",
-   "phone": "+212523420202",
-   "lat": 32.341817,
-   "lng": -6.343383,
+   "name": "Pharmacie Bismi Allah",
+   "address": "53 bd Hassan II hay ElMassira II bloc n°10, Beni Mellal",
+   "phone": "+212523483022",
+   "lat": 32.352416,
+   "lng": -6.359784,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Cliniques",
-   "address": "bd. Abdelkrim ElKhattabi, Beni Mellal",
-   "phone": "+212523423277",
-   "lat": 32.33075,
-   "lng": -6.3592,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElAmal",
-   "address": "hay ElAmal bloc 12 n°43, Beni Mellal",
+   "name": "Pharmacie Elamal",
+   "address": "hay ElAmal bloc 12 n°43رقم43 حي الأمل . بلوك12",
    "phone": "+212523484914",
-   "lat": 32.338767,
-   "lng": -6.362317,
+   "lat": 32.3386935,
+   "lng": -6.3623713,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Raed",
+   "address": "1 lotiss. Essalam - Autre ville, Beni Mellal",
+   "phone": "+212523421400",
+   "lat": 32.323444,
+   "lng": -6.367501,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.3371,
-  -6.355
+  32.3382,
+  -6.3632
  ]
 }

@@ -1,23 +1,32 @@
 {
  "city": "youssoufia",
  "label": "Youssoufia",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/youssoufia",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Nejmi",
-   "address": "Rue Walili quart.Takadoum, Youssoufia",
-   "phone": "+212524649089",
-   "lat": 32.253,
-   "lng": -8.53435,
-   "shift": "nuit",
+   "name": "Pharmacie Moderne",
+   "address": "9 rue Laâyoune q. Hassani, Youssoufia",
+   "phone": "+212524649669",
+   "lat": 32.2415,
+   "lng": -8.53705,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Youssoufia",
+   "address": "8 place des Far, Youssoufia",
+   "phone": "+212524649548",
+   "lat": 32.247583,
+   "lng": -8.533083,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.253,
-  -8.5343
+  32.2445,
+  -8.5351
  ]
 }

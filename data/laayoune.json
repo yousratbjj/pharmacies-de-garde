@@ -1,50 +1,41 @@
 {
  "city": "laayoune",
  "label": "Laâyoune",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/laayoune",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Deredik",
-   "address": "av Hassan 1 Deredik, Laâyoune",
-   "phone": "+212528893811",
-   "lat": 27.148833,
-   "lng": -13.20765,
+   "name": "Pharmacie Erraha",
+   "address": "707 av de la Mécque rte de Smara, Laâyoune",
+   "phone": "+212528892126",
+   "lat": 27.134733,
+   "lng": -13.17835,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Macha Allah",
-   "address": "570 hay Amal lotiss. Oum Hani bent Abi Taleb, Laâyoune",
-   "phone": "+212528991997",
-   "lat": 27.130417,
-   "lng": -13.169239,
+   "name": "Pharmacie Nizar",
+   "address": "81 av Oum Saad, Laâyoune",
+   "phone": "+212528982225",
+   "lat": 27.151167,
+   "lng": -13.202133,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Marj Al Zohour",
-   "address": "lotiss. Al Moustakbal - Autre ville résid. Addoha Imm.3 rdc. n°7, Laâyoune",
-   "phone": "+212668445626",
-   "lat": 27.141084,
-   "lng": -13.15277,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Moulay Rachid",
-   "address": "hay Moulay Rachid - Autre ville Lirac, Laâyoune",
-   "phone": "+212528890378",
-   "lat": 27.148811,
-   "lng": -13.186976,
+   "name": "Pharmacie Soukayna",
+   "address": "88 lotiss. Al Wahda - Autre ville bloc F, Laâyoune",
+   "phone": "+212528984984",
+   "lat": 27.136012,
+   "lng": -13.15809,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  27.1423,
-  -13.1792
+  27.1406,
+  -13.1795
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
@@ -41,10 +41,46 @@
    "lng": -1.92245,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlHikma",
+   "address": "10 rue Bouknadel lotiss. Hila Lazaret, Oujda",
+   "phone": "+212536743284",
+   "lat": 34.675217,
+   "lng": -1.891933,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Irchad",
+   "address": "Hay Al Hikma Bouarfa rue Abderahim Maarouf N°1حي الحكمة بوعرفة زنقة عبد الرحيم معروف رقم1",
+   "phone": "+212 536502459",
+   "lat": 34.6565776,
+   "lng": -1.9042065,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Maghreb Al Arabi",
+   "address": "Bd Sidi Yahya ang. bd. Sidi Maâfa, Oujda",
+   "phone": "+212536503830",
+   "lat": 34.6648,
+   "lng": -1.8962,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Annahar",
+   "address": "175 Masjid Annahar Ahfir n°3 & 4, Oujda",
+   "phone": "+212536521331",
+   "lat": 34.7201303,
+   "lng": -1.9372318,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.6783,
-  -1.9137
+  34.6787,
+  -1.9106
  ]
 }

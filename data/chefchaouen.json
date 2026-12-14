@@ -1,17 +1,17 @@
 {
  "city": "chefchaouen",
  "label": "Chefchaouen",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/chefchaouen",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Assalam",
-   "address": "77 Rue Sayeda Al Horra",
+   "address": "av Essayeda AlHorra, Chefchaouen",
    "phone": "+212539988195",
-   "lat": 35.1684333,
-   "lng": -5.2633333,
+   "lat": 35.168433,
+   "lng": -5.263333,
    "shift": "jour",
    "shift_label": ""
   },
@@ -23,19 +23,10 @@
    "lng": -5.269391,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie La Province",
-   "address": "av La Marche Verte Quartier Administratif, Chefchaouen",
-   "phone": "+212539883250",
-   "lat": 35.170517,
-   "lng": -5.272983,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  35.1644,
-  -5.2686
+  35.1613,
+  -5.2664
  ]
 }

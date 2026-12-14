@@ -1,32 +1,23 @@
 {
  "city": "khemisset",
  "label": "Khémisset",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khemisset",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Fadoua",
-   "address": "RWVG+2PC, Khémisset",
-   "phone": "+212622169074",
-   "lat": 33.830287,
-   "lng": -6.072605,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jnane Zemmour",
-   "address": "Lot Jnane Zemmour 01, Khémisset",
-   "phone": "+212537558342",
-   "lat": 33.8260867,
-   "lng": -6.0714923,
+   "name": "Pharmacie ElMouna",
+   "address": "227 lot ElMouna, Khémisset",
+   "phone": "+212537559169",
+   "lat": 33.82765,
+   "lng": -6.08065,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8282,
-  -6.072
+  33.8276,
+  -6.0807
  ]
 }

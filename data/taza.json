@@ -1,41 +1,41 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Baladia",
-   "address": "24 lotiss. Annahda II Oued Amlil, Taza",
-   "phone": "+212535275659",
-   "lat": 34.217343,
-   "lng": -4.008602,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bit Ghoulam",
-   "address": "12 bd Beni Merine Bit Ghoulam, Taza",
-   "phone": "+212535673128",
-   "lat": 34.224667,
-   "lng": -4.0023,
-   "shift": "nuit",
+   "name": "Pharmacie Jiyarine",
+   "address": "hay Jiyarine, Taza",
+   "phone": "+212535283703",
+   "lat": 34.208033,
+   "lng": -3.999967,
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Oued Dahab",
-   "address": "91 hay Oued Eddahab - Autre ville douar Jdid, Taza",
+   "address": "91 hay Oued Eddahab - Autre ville douar Jdid",
    "phone": "+212656851775",
    "lat": 34.21271,
    "lng": -4.008001,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ourida",
+   "address": "111 Avenue Allal Ben Abdallah, Taza",
+   "phone": "+212535673819",
+   "lat": 34.218717,
+   "lng": -4.005133,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2182,
-  -4.0063
+  34.2132,
+  -4.0044
  ]
 }

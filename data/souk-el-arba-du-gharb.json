@@ -1,23 +1,23 @@
 {
  "city": "souk-el-arba-du-gharb",
  "label": "Souk El Arba du Gharb",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/souk-el-arba-du-gharb",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElMajd",
-   "address": "lot. AlWahda grp. 8 Bloc A, Souk El Arba du Gharb",
-   "phone": "+212531014982",
-   "lat": 34.683001,
-   "lng": -5.984708,
-   "shift": "nuit",
+   "name": "Pharmacie AlMasjid",
+   "address": "26 av Moukaouama, Souk El Arba du Gharb",
+   "phone": "+212537902519",
+   "lat": 34.688861,
+   "lng": -6.000042,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.683,
-  -5.9847
+  34.6889,
+  -6.0
  ]
 }

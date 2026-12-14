@@ -1,68 +1,41 @@
 {
  "city": "khouribga",
  "label": "Khouribga",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khouribga",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Manal",
-   "address": "rue Zaitouna 3 n° 923, Khouribga",
-   "phone": "+212523494263",
-   "lat": 32.869087,
-   "lng": -6.906183,
+   "name": "Pharmacie Chahbounia",
+   "address": "lotiss. Al Moustakbal Hamro 15 chemins 4, Khouribga",
+   "phone": "+212523497058",
+   "lat": 32.866603,
+   "lng": -6.9009,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Grand Maghreb",
-   "address": "814 Boulevard du Maghreb Arabe",
-   "phone": "+212523567895",
-   "lat": 32.887155,
-   "lng": -6.927992,
+   "name": "Pharmacie du Croissant",
+   "address": "73 rue Cadi Ayad, Khouribga",
+   "phone": "+212523580794",
+   "lat": 32.893367,
+   "lng": -6.893134,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Saphir",
-   "address": "N°42 Rue Des Cerises",
-   "phone": "+212523563381",
-   "lat": 32.895718,
-   "lng": -6.908079,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Anssam",
-   "address": "64 Lotiss. Anssam, Khouribga",
-   "phone": "+212619230082",
-   "lat": 32.870126,
-   "lng": -6.930656,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Essaten",
-   "address": "29 rue Allal ElFassi bloc U q. Ennahda, Khouribga",
-   "phone": "+212523566833",
-   "lat": 32.893864,
-   "lng": -6.900969,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jazi",
-   "address": "PONT ALINBIAAT LERAC, N490 Bd Abderrahim Bouabid",
-   "phone": "+212523495708",
-   "lat": 32.8792736,
-   "lng": -6.9303157,
+   "name": "Pharmacie Essamlali",
+   "address": "165 bd Mohamed Sidqi, Khouribga",
+   "phone": "+212523563538",
+   "lat": 32.886167,
+   "lng": -6.921874,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.8825,
-  -6.9174
+  32.882,
+  -6.9053
  ]
 }
