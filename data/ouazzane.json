@@ -1,23 +1,23 @@
 {
  "city": "ouazzane",
  "label": "Ouezzane",
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouazzane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Alice",
-   "address": "2 lotiss. Baalach résid. Ayoub, Ouazzane",
-   "phone": "+212636695570",
-   "lat": 34.79764,
-   "lng": -5.59114,
+   "name": "Pharmacie Qods",
+   "address": "Derb Ahmed Bouhdane q. Kachrayene n°6, Ouazzane",
+   "phone": "+212537907007",
+   "lat": 34.796467,
+   "lng": -5.580317,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.7976,
-  -5.5911
+  34.7965,
+  -5.5803
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "tahla",
  "label": "Tahla",
- "date": "2026-12-12",
+ "date": "2026-12-14",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tahla",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Tahla",
-   "address": "Centre Tahla, Tahla",
-   "phone": "+212535678045",
-   "lat": 34.042117,
-   "lng": -4.421883,
-   "shift": "nuit",
+   "name": "Pharmacie Yahyaoui",
+   "address": "106 av la Belle Vue, Tahla",
+   "phone": "+212535678650",
+   "lat": 34.053778,
+   "lng": -4.432961,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0421,
-  -4.4219
+  34.0538,
+  -4.433
  ]
 }
