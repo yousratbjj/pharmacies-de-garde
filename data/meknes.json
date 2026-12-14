@@ -7,11 +7,29 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Bahajji",
+   "address": "655 X hay Riad Toulal, Meknès",
+   "phone": "+212535460194",
+   "lat": 33.8905,
+   "lng": -5.594667,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Granada",
    "address": "rte. Agourai , marjane II n° 1314",
    "phone": "+212535467556",
    "lat": 33.862667,
    "lng": -5.576783,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Khalid",
+   "address": "hay Ouislane imm 6 El Majd 5, Meknès",
+   "phone": "+212535548900",
+   "lat": 33.903667,
+   "lng": -5.534918,
    "shift": "jour",
    "shift_label": ""
   },
@@ -50,19 +68,10 @@
    "lng": -5.578583,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zitoune",
-   "address": "20 lot Saoud , rue Jmaa Zitoune",
-   "phone": "+212535537628",
-   "lat": 33.867967,
-   "lng": -5.546954,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.8783,
-  -5.5647
+  33.8851,
+  -5.5673
  ]
 }

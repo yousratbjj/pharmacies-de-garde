@@ -43,6 +43,24 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Almansour Eddahbi",
+   "address": "61 bd Mansour Eddahbi cité Dakhla, Agadir",
+   "phone": "+212528220145",
+   "lat": 30.4143704,
+   "lng": -9.5511032,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Almanzah",
+   "address": "bd Cheikh Saadi ang. av des Far",
+   "phone": "+212528844443",
+   "lat": 30.4272087,
+   "lng": -9.5928347,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Annasr",
    "address": "102 bd Mohamed Belhassan El Ouazzani Khiam II102 ك خييم يي جانب جامعا لاخيام",
    "phone": "+212528220307",
@@ -77,28 +95,10 @@
    "lng": -9.5890907,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Quartier Militaire",
-   "address": "Hay Bensergao n°8 cité Al Anwar (Wifaq), Agadir",
-   "phone": "+212528283946",
-   "lat": 30.38875,
-   "lng": -9.55705,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Wafa",
-   "address": "25 X bd Abderrahim Bouabid cité El Wafa, Agadir",
-   "phone": "+212528225946",
-   "lat": 30.422567,
-   "lng": -9.557867,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  30.4049,
-  -9.5555
+  30.408,
+  -9.5584
  ]
 }

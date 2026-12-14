@@ -7,35 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bouzgar",
-   "address": "Bouzgar rue 640 n°4, Inezgane",
-   "phone": "+212528838225",
-   "lat": 30.347496,
-   "lng": -9.545282,
-   "shift": "jour",
+   "name": "Pharmacie Jorf",
+   "address": "route pl de Jorf Derb Aliouat, Inezgane",
+   "phone": "+212528836313",
+   "lat": 30.349083,
+   "lng": -9.537817,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Conseil",
-   "address": "Hay Nour rue 6 n°4, Inezgane",
-   "phone": "+212528834797",
-   "lat": 30.35409,
-   "lng": -9.55957,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hagounia",
-   "address": "1 av Mokhtar Essoussi, Inezgane",
-   "phone": "+212528832161",
-   "lat": 30.360067,
-   "lng": -9.528083,
-   "shift": "jour",
+   "name": "Pharmacie Nass Jorf",
+   "address": "18 Jorf Inezgane rue 442, Inezgane",
+   "phone": "+212528337474",
+   "lat": 30.344283,
+   "lng": -9.53932,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3539,
-  -9.5443
+  30.3467,
+  -9.5386
  ]
 }

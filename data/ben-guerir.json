@@ -10,14 +10,14 @@
    "name": "Pharmacie Jaafar",
    "address": "Avenue Hassan II (Chaib Ainou)شارع الحسن الثاني (شايب عينو)",
    "phone": "+212524323300",
-   "lat": 32.2389984,
-   "lng": -7.9581299,
+   "lat": 32.2279488,
+   "lng": -7.9502983,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.239,
-  -7.9581
+  32.2279,
+  -7.9503
  ]
 }

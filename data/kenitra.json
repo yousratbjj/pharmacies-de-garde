@@ -34,20 +34,20 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lourak",
-   "address": "lotiss. Ourida rue 164 n°25, Kénitra",
-   "phone": "+212537381144",
-   "lat": 34.259945,
-   "lng": -6.557299,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Mosquée Al Abrar",
    "address": "hay Bir Rami Sud - Autre ville Jnane 2, Kénitra",
    "phone": "+212537307531",
    "lat": 34.2173009,
    "lng": -6.6223083,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lourak",
+   "address": "lotiss. Ourida rue 164 n°25, Kénitra",
+   "phone": "+212537381144",
+   "lat": 34.259945,
+   "lng": -6.557299,
    "shift": "jour",
    "shift_label": ""
   },

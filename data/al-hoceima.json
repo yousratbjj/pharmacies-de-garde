@@ -14,10 +14,19 @@
    "lng": -3.945542,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de Lhopital Provincial",
+   "address": "la rocad vers nador Le nouveau hopital provincial, ait youssef ouali, N16, Al Hoceïma",
+   "phone": "",
+   "lat": 35.1936213,
+   "lng": -3.9107516,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.248,
-  -3.9455
+  35.2208,
+  -3.9281
  ]
 }

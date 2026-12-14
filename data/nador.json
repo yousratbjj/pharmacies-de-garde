@@ -25,6 +25,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie de la Côte",
+   "address": "26 corniche",
+   "phone": "+212536603696",
+   "lat": 35.190891,
+   "lng": -2.930362,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Jaadar",
    "address": "Rte de Zghanghan, Nador",
    "phone": "+212536352755",
@@ -41,10 +50,28 @@
    "lng": -2.926183,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nouvelle",
+   "address": "35, rue Sakya",
+   "phone": "+212536605867",
+   "lat": 35.1737151,
+   "lng": -2.9203442,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Taouima",
+   "address": "43MC+5M6, Unnamed Road",
+   "phone": "+212536336105",
+   "lat": 35.1330333,
+   "lng": -2.9282,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.1662,
-  -2.9505
+  35.1661,
+  -2.9401
  ]
 }

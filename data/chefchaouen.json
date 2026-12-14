@@ -7,24 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie La Province",
-   "address": "av La Marche Verte Quartier Administratif, Chefchaouen",
-   "phone": "+212539883250",
-   "lat": 35.170517,
-   "lng": -5.272983,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ras El Ma",
-   "address": "22 av Melilia q. Sidi Boujemaa, Chefchaouen",
-   "phone": "+212539988586",
-   "lat": 35.15797,
-   "lng": -5.261768,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Assalam",
    "address": "77 Rue Sayeda Al Horra",
    "phone": "+212539988195",
@@ -41,10 +23,19 @@
    "lng": -5.269391,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie La Province",
+   "address": "av La Marche Verte Quartier Administratif, Chefchaouen",
+   "phone": "+212539883250",
+   "lat": 35.170517,
+   "lng": -5.272983,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.1628,
-  -5.2669
+  35.1644,
+  -5.2686
  ]
 }
