@@ -23,10 +23,28 @@
    "lng": -8.5035478,
    "shift": "24h",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Khalil Jabrane",
+   "address": "108 lotiss. El Wafa imm. A q. Al Matar, El Jadida",
+   "phone": "+212523371757",
+   "lat": 33.228595,
+   "lng": -8.51984,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Source",
+   "address": "20 X rue Jabal Habri, El Jadida",
+   "phone": "+212523393333",
+   "lat": 33.254983,
+   "lng": -8.517383,
+   "shift": "nuit",
+   "shift_label": ""
   }
  ],
  "center": [
-  33.233,
-  -8.5065
+  33.2374,
+  -8.5125
  ]
 }

@@ -12,7 +12,7 @@
    "phone": "+212537878819",
    "lat": 34.069007,
    "lng": -6.792062,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537780777",
    "lat": 34.032448,
    "lng": -6.803918,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212537823186",
    "lat": 34.091204,
    "lng": -6.776712,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -43,12 +43,12 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Nouvelle Cité Ex: Cité Royale",
+   "name": "Pharmacie la Nouvelle Cité Ex: Cite Royale",
    "address": "avenue atlass imb 4 (prés station taxi & hamam zahra)",
    "phone": "+212537532696",
    "lat": 33.9919551,
    "lng": -6.7403575,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212537806007",
    "lat": 34.048872,
    "lng": -6.779146,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212537863680",
    "lat": 34.035459,
    "lng": -6.805909,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,7 +75,7 @@
    "phone": "+212537781877",
    "lat": 34.034883,
    "lng": -6.821717,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -84,7 +84,7 @@
    "phone": "+212537851291",
    "lat": 34.048433,
    "lng": -6.805617,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

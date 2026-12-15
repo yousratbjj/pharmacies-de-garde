@@ -25,15 +25,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lina",
-   "address": "10 rue El Mourabitine, Meknès",
-   "phone": "+212535402751",
-   "lat": 33.903183,
-   "lng": -5.55025,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Riad Annassi",
    "address": "Meknès",
    "phone": "+212535469992",
@@ -48,24 +39,6 @@
    "phone": "+212535537628",
    "lat": 33.8665647,
    "lng": -5.5524892,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Abdelkarim Khattabi",
-   "address": "31 rue Chefchaouen - Autre ville derb 23, Meknès",
-   "phone": "+212640932359",
-   "lat": 33.893217,
-   "lng": -5.527629,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Ikhlasse",
-   "address": "27 hay Al Bassatine lotiss. Laaraichi 6, Meknès",
-   "phone": "+212535502981",
-   "lat": 33.890333,
-   "lng": -5.500117,
    "shift": "jour",
    "shift_label": ""
   },
@@ -75,15 +48,6 @@
    "phone": "+212667939013",
    "lat": 33.9085845,
    "lng": -5.5319222,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Izdihar",
-   "address": "hay El Izdihar sect 10 n°4 Bmo, Meknès",
-   "phone": "+212535524549",
-   "lat": 33.905361,
-   "lng": -5.523262,
    "shift": "jour",
    "shift_label": ""
   },
@@ -93,12 +57,21 @@
    "phone": "+212535503701",
    "lat": 33.885381,
    "lng": -5.501882,
-   "shift": "24h",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bahajji",
+   "address": "655 Bis, hay Riad, Toulal655 مكرر رياض التولال",
+   "phone": "+212535460194",
+   "lat": 33.8903573,
+   "lng": -5.5948114,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8873,
-  -5.5375
+  33.8816,
+  -5.5526
  ]
 }

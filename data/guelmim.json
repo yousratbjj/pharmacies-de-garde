@@ -7,53 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Beddine",
-   "address": "av Tan Tan, Guelmim",
-   "phone": "+212528771760",
-   "lat": 28.986117,
-   "lng": -10.06185,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Palais",
-   "address": "179 av. ElMassira place 20 Août",
-   "phone": "+212528771030",
-   "lat": 28.989643,
-   "lng": -10.0596443,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Peuple (Chaab)",
-   "address": "138 av ElKourchi, Guelmim",
-   "phone": "+212528772816",
-   "lat": 28.988567,
-   "lng": -10.049833,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Souk",
-   "address": "place Hassan II n°90, Guelmim",
-   "phone": "+212528872013",
-   "lat": 28.981517,
-   "lng": -10.05805,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Oumaima",
-   "address": "av. Ibn Rochd",
-   "phone": "+212528772838",
-   "lat": 28.9859564,
-   "lng": -10.0527293,
-   "shift": "jour",
+   "name": "Pharmacie Moderne",
+   "address": "bd Ibn Toumert n°314/316, Guelmim",
+   "phone": "+212528772460",
+   "lat": 28.989083,
+   "lng": -10.052167,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  28.9864,
-  -10.0564
+  28.9891,
+  -10.0522
  ]
 }

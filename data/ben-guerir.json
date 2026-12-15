@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Jaafar",
-   "address": "Avenue Hassan II (Chaib Ainou)شارع الحسن الثاني (شايب عينو)",
-   "phone": "+212524323300",
-   "lat": 32.2279488,
-   "lng": -7.9502983,
-   "shift": "jour",
+   "name": "Pharmacie Jnane Adam",
+   "address": "3 lotiss. Jinane, Ben Guerir",
+   "phone": "+212633318964",
+   "lat": 32.241583,
+   "lng": -7.936819,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2279,
-  -7.9503
+  32.2416,
+  -7.9368
  ]
 }

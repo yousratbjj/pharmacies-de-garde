@@ -12,7 +12,7 @@
    "phone": "+212537796856",
    "lat": 33.990909,
    "lng": -6.872155,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537655554",
    "lat": 33.981858,
    "lng": -6.813386,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212537631224",
    "lat": 33.987275,
    "lng": -6.818552,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +39,16 @@
    "phone": "+212537761695",
    "lat": 34.010921,
    "lng": -6.854084,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Imane Ex: Benyahia",
+   "address": "457 Av Hassan II Résid Meryem",
+   "phone": "+212537693900",
+   "lat": 34.0218454,
+   "lng": -6.8408929,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +57,7 @@
    "phone": "+212537711516",
    "lat": 33.96309,
    "lng": -6.866607,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +66,7 @@
    "phone": "+212537695390",
    "lat": 34.001866,
    "lng": -6.861918,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,12 +75,12 @@
    "phone": "+212808508679",
    "lat": 34.021741,
    "lng": -6.836299,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.994,
-  -6.8461
+  33.9974,
+  -6.8455
  ]
 }

@@ -7,17 +7,44 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ammour",
-   "address": "Hay Al Amal Extension, Ouled Arfaحي الامل إمتداد أولاد عرفة",
-   "phone": "+212537393032",
-   "lat": 34.245207,
-   "lng": -6.539549,
+   "name": "Pharmacie Al Boustane",
+   "address": "hay Bir Rami Est Jnane 3 n°903, Kénitra",
+   "phone": "+212530963339",
+   "lat": 34.22386,
+   "lng": -6.617358,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Moustachfa Idrissi",
+   "address": "hay Maâmora n°2 bloc A, Kénitra",
+   "phone": "+212537373276",
+   "lat": 34.2495,
+   "lng": -6.5795,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Route Mehdia",
+   "address": "134, lotiss. Azharoune, n°1",
+   "phone": "+212537355407",
+   "lat": 34.2703566,
+   "lng": -6.6014508,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lourak",
+   "address": "lotiss. ourida, rue 164 n°25 (tel2: 08 08 39 39 56)",
+   "phone": "+212537381144",
+   "lat": 34.2600008,
+   "lng": -6.5572822,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2452,
-  -6.5395
+  34.2509,
+  -6.5889
  ]
 }

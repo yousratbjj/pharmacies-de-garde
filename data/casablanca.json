@@ -7,69 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "PHARMACIE HSIBOU",
-   "address": "2 BIS, ALLEE DES PRITCHARDIAS - AIN SEBAA (A COTE ECOLE ITTIHAD)",
-   "phone": "+212522672420",
-   "lat": 33.6129,
-   "lng": -7.5425,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Olympia",
-   "address": "55, RUE SIJILMASSA - BELVEDERE",
-   "phone": "+212522246375",
-   "lat": 33.5924041,
-   "lng": -7.5923399,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Oussama",
-   "address": "18, IMMEUBLE MOUBARAKA N° 25 HAY EL QODS - SIDI BERNOUSSI",
-   "phone": "+212522735737",
-   "lat": 33.6147265,
-   "lng": -7.5002235,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Porte d'Anfa",
-   "address": "197 bd de Bourgogne, Casablanca",
-   "phone": "+212522369259",
-   "lat": 33.595105,
-   "lng": -7.650655,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rabii Al Moustakbal",
-   "address": "PROJET AL MOUSTAKBAL (ADDOHA) GH34, IMM. T 301- PROLONGEMENT BD. AL QODS",
-   "phone": "+212522583415",
-   "lat": 33.5306967,
-   "lng": -7.6454168,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rahmani",
-   "address": "LOTISSEMENT RAHMANI RUE 14 N° 76 - SIDI MOUMEN",
-   "phone": "+212522728988",
-   "lat": 33.5332985,
-   "lng": -7.5833302,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE SOUFIANE",
-   "address": "EL OULFA GROUPE K N° 57 RUE 154",
-   "phone": "+212522890963",
-   "lat": 33.5493262,
-   "lng": -7.6814228,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Abdelmoumen",
    "address": "116 bd Abdelmoumen, Casablanca",
    "phone": "+212522255897",
@@ -95,10 +32,73 @@
    "lng": -7.565774,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlOukhoua",
+   "address": "88 lotiss. Rakia Ct rte 1100 lot \"G\", Casablanca",
+   "phone": "+212522321240",
+   "lat": 33.513636,
+   "lng": -7.643735,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alwahda",
+   "address": "avenue Docteur Moulasim Bouafi hay Jamila II (Cité Djemaa), Casablanca",
+   "phone": "+212522370716",
+   "lat": 33.5488,
+   "lng": -7.58327,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlWissal",
+   "address": "rue Mostachfa Mohammed V projet Hassan II bloc 2 n°18, Casablanca",
+   "phone": "+212522636633",
+   "lat": 33.587452,
+   "lng": -7.555462,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Annia",
+   "address": "lotiss. Assafa imm. 18 n° 4 A hay El Oulfa, Casablanca",
+   "phone": "+212522934633",
+   "lat": 33.541538,
+   "lng": -7.687729,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Avenue Naciri",
+   "address": "253 bd Mohamed Taieb Naciri, Casablanca",
+   "phone": "+212522692042",
+   "lat": 33.550561,
+   "lng": -7.670518,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bab AlMaghariba",
+   "address": "lot. Anassi groupe 2 imm. 7 mag. 1, Casablanca",
+   "phone": "+212643094485",
+   "lat": 33.586598,
+   "lng": -7.483512,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Centrale Aïn Borja",
+   "address": "hay Arsalane (Aïn Borja) rue 7 lot. 82, Casablanca",
+   "phone": "+212522604176",
+   "lat": 33.582295,
+   "lng": -7.580552,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  33.5772,
-  -7.5954
+  33.5655,
+  -7.5963
  ]
 }

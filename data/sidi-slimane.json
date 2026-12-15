@@ -12,12 +12,21 @@
    "phone": "+212768389115",
    "lat": 34.256795,
    "lng": -5.905375,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jalal",
+   "address": "hay Essalam bloc G n°9",
+   "phone": "+212537500442",
+   "lat": 34.2590402,
+   "lng": -5.9182947,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2568,
-  -5.9054
+  34.2579,
+  -5.9118
  ]
 }

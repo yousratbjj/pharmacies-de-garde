@@ -12,16 +12,7 @@
    "phone": "+212537604590",
    "lat": 33.933516,
    "lng": -6.894899,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Source",
-   "address": "1 lotissement sapeur pompier masjid elikhaa massira 1",
-   "phone": "+212537604778",
-   "lat": 33.9344541,
-   "lng": -6.8919581,
-   "shift": "24h",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +21,7 @@
    "phone": "+212537641870",
    "lat": 33.9016216,
    "lng": -6.9187741,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,7 +30,7 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,15 +39,6 @@
    "phone": "+212537744445",
    "lat": 33.9436808,
    "lng": -6.9340169,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie MOSQUEE ZAHRA",
-   "address": "Centre, Témara",
-   "phone": "+212537644775",
-   "lat": 33.9112587,
-   "lng": -6.9219571,
    "shift": "jour",
    "shift_label": ""
   },
@@ -66,12 +48,21 @@
    "phone": "+212537740559",
    "lat": 33.903422,
    "lng": -6.935823,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Sup Herbes Maroc",
+   "address": "86 av. Tarik Ibnou Ziad hay Al Maghrib Al Arabi, Témara",
+   "phone": "+212537602066",
+   "lat": 33.92915,
+   "lng": -6.891,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9177,
-  -6.919
+  33.9179,
+  -6.9183
  ]
 }

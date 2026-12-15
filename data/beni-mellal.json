@@ -16,20 +16,20 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Elamal",
-   "address": "hay ElAmal bloc 12 n°43رقم43 حي الأمل . بلوك12",
-   "phone": "+212523484914",
-   "lat": 32.3386935,
-   "lng": -6.3623713,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Raed",
    "address": "1 lotiss. Essalam - Autre ville, Beni Mellal",
    "phone": "+212523421400",
    "lat": 32.323444,
    "lng": -6.367501,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elamal",
+   "address": "hay ElAmal bloc 12 n°43رقم43 حي الأمل . بلوك12",
+   "phone": "+212523484914",
+   "lat": 32.3386935,
+   "lng": -6.3623713,
    "shift": "jour",
    "shift_label": ""
   }
