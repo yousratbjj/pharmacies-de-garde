@@ -1,23 +1,23 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Jnane Adam",
-   "address": "3 lotiss. Jinane, Ben Guerir",
-   "phone": "+212633318964",
-   "lat": 32.241583,
-   "lng": -7.936819,
-   "shift": "nuit",
+   "name": "Pharmacie Jaâfar",
+   "address": "4 av Hassan II hay El Amal, Ben Guerir",
+   "phone": "+212524317407",
+   "lat": 32.228233,
+   "lng": -7.95025,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2416,
-  -7.9368
+  32.2282,
+  -7.9502
  ]
 }

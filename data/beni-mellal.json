@@ -1,7 +1,7 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
@@ -25,17 +25,53 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Elamal",
-   "address": "hay ElAmal bloc 12 n°43رقم43 حي الأمل . بلوك12",
-   "phone": "+212523484914",
-   "lat": 32.3386935,
-   "lng": -6.3623713,
+   "name": "Pharmacie Béni Mellal",
+   "address": "16, Rue Des Martyrs, 23000, Béni Mellal",
+   "phone": "+212523483652",
+   "lat": 32.33365,
+   "lng": -6.35345,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dar Dbagh",
+   "address": "8MJ4+XP4, Béni Mellal107، زنقة 10، شارع نواكشوط. حي دار الدباغ",
+   "phone": "+212523424041",
+   "lat": 32.3323781,
+   "lng": -6.343164,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ennajat",
+   "address": "av. Laayoune n°151 bloc 15 hay El Houda, Beni Mellal",
+   "phone": "+212523485982",
+   "lat": 32.3409167,
+   "lng": -6.3485,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Pasteur",
+   "address": "8JPW+QV7 entre CTM et SUPRER@TOUR, Av. Mohammed VI, Béni Mellalرقم 238 شارع محمد الخامس",
+   "phone": "+212523483372",
+   "lat": 32.3369167,
+   "lng": -6.353,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Takadoum",
+   "address": "rue bouzakeri ben khallouk lot barak N10, Béni Mellalبلوك 28، رقم 9. حي التقدم",
+   "phone": "+212523486949",
+   "lat": 32.343267,
+   "lng": -6.3462,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.3382,
-  -6.3632
+  32.3376,
+  -6.3531
  ]
 }

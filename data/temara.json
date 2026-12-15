@@ -1,26 +1,17 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlMouhafada",
-   "address": "1105 Massira I, Témara",
-   "phone": "+212537604590",
-   "lat": 33.933516,
-   "lng": -6.894899,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bensaid",
-   "address": "Résidence rif 3 bloc 1 av tarik ibn zyadإقامة ريف 3 بلوك 1 شارع تاريك يبن زياد",
-   "phone": "+212537641870",
-   "lat": 33.9016216,
-   "lng": -6.9187741,
+   "name": "Pharmacie le Croissant Vert",
+   "address": "832 av. My Driss 1er Massira 1, Témara",
+   "phone": "+212537601951",
+   "lat": 33.930967,
+   "lng": -6.89665,
    "shift": "jour",
    "shift_label": ""
   },
@@ -30,39 +21,21 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Miramar",
-   "address": "257. avenue moulay abdellah257 شارع مولاي ابديللاه",
-   "phone": "+212537744445",
-   "lat": 33.9436808,
-   "lng": -6.9340169,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Socrate",
-   "address": "1 lot. Ittissalat AlMaghreb, Témara",
-   "phone": "+212537740559",
-   "lat": 33.903422,
-   "lng": -6.935823,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Sup Herbes Maroc",
-   "address": "86 av. Tarik Ibnou Ziad hay Al Maghrib Al Arabi, Témara",
-   "phone": "+212537602066",
-   "lat": 33.92915,
-   "lng": -6.891,
-   "shift": "nuit",
+   "name": "Pharmacie Izdihar",
+   "address": "154 hay El Izdihar - Autre ville, El Harhoura",
+   "phone": "+212537626739",
+   "lat": 33.91168,
+   "lng": -6.96999,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9179,
-  -6.9183
+  33.9129,
+  -6.9341
  ]
 }

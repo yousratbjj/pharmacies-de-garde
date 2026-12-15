@@ -1,23 +1,23 @@
 {
  "city": "mechraa-bel-ksiri",
  "label": "Mechraâ Bel Ksiri",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mechraa-bel-ksiri",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElMassira",
-   "address": "2 av des F.a.r., Mechraa Bel Ksiri",
-   "phone": "+212537905475",
-   "lat": 34.575833,
-   "lng": -5.962388,
+   "name": "Pharmacie ElKettani",
+   "address": "56 bd Mohamed V, Mechraa Bel Ksiri",
+   "phone": "+212537905737",
+   "lat": 34.583355,
+   "lng": -5.954653,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.5758,
-  -5.9624
+  34.5834,
+  -5.9547
  ]
 }

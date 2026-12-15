@@ -1,41 +1,32 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Jiyarine",
-   "address": "hay Jiyarine, Taza",
-   "phone": "+212535283703",
-   "lat": 34.208033,
-   "lng": -3.999967,
-   "shift": "nuit",
+   "name": "Pharmacie Adarissa",
+   "address": "17 bd Bir Anzarane - Autre ville, Taza",
+   "phone": "+212535673238",
+   "lat": 34.231241,
+   "lng": -4.012895,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Oued Dahab",
-   "address": "91 hay Oued Eddahab - Autre ville douar Jdid",
-   "phone": "+212656851775",
-   "lat": 34.21271,
-   "lng": -4.008001,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ourida",
-   "address": "111 Avenue Allal Ben Abdallah, Taza",
-   "phone": "+212535673819",
-   "lat": 34.218717,
-   "lng": -4.005133,
-   "shift": "nuit",
+   "name": "Pharmacie Ibnou Baja",
+   "address": "25 Av. Hassan II imm. Couscous, Taza",
+   "phone": "+212535673075",
+   "lat": 34.22475,
+   "lng": -4.009033,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2132,
-  -4.0044
+  34.228,
+  -4.011
  ]
 }

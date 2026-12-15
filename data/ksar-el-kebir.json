@@ -1,23 +1,23 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Almahata",
-   "address": "77 bd. Med. Zerktouni, Ksar El Kébir",
-   "phone": "+212539919005",
-   "lat": 34.996133,
-   "lng": -5.902633,
+   "name": "Pharmacie Oued Elmakhazine",
+   "address": "2 Place Chouhada, Ksar El Kébir",
+   "phone": "+212539918772",
+   "lat": 35.0019,
+   "lng": -5.905867,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.9961,
-  -5.9026
+  35.0019,
+  -5.9059
  ]
 }

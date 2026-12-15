@@ -1,7 +1,7 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
@@ -34,20 +34,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Afra",
-   "address": "96 av Mly. Rachid Jaadar, Nador",
-   "phone": "+212536350808",
-   "lat": 35.178594,
-   "lng": -2.925437,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Kadaoui",
-   "address": "K050 Rte de Zegangan km 5 Ihdadden, Nador",
-   "phone": "+212536351995",
-   "lat": 35.174677,
-   "lng": -2.923315,
+   "name": "Pharmacie Al Hikma",
+   "address": "294 bd. Mohammed V Jaadar, Nador",
+   "phone": "+212536353338",
+   "lat": 35.15457,
+   "lng": -2.97977,
    "shift": "jour",
    "shift_label": ""
   },
@@ -61,20 +52,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Chems",
-   "address": "rte de Zghanghan n°26030, Nador",
-   "phone": "+212536600402",
-   "lat": 35.166783,
-   "lng": -2.949233,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Hassani",
-   "address": "quartier Choumay, Nador",
-   "phone": "+212536600334",
-   "lat": 35.17446,
-   "lng": -2.93834,
+   "name": "Pharmacie Dar El Makhzen",
+   "address": "Douar Bouyzarzaren, Nador",
+   "phone": "+212536330361",
+   "lat": 35.162917,
+   "lng": -2.969766,
    "shift": "jour",
    "shift_label": ""
   },
@@ -86,10 +68,28 @@
    "lng": -2.983483,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Laarassi",
+   "address": "356 bd Prince Héritier Sidi Mohamed q. Laârassi, Nador",
+   "phone": "+212536600380",
+   "lat": 35.1769,
+   "lng": -2.925367,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Terakaa",
+   "address": "42 Rte Melilia q. Teraquaa 2, Nador",
+   "phone": "+212536600750",
+   "lat": 35.195717,
+   "lng": -2.931117,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.1691,
-  -2.9357
+  35.1686,
+  -2.9434
  ]
 }

@@ -1,23 +1,41 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Khalid Ibn Alwalid",
-   "address": "17 av. Hajarat Nekour, Al Hoceima",
-   "phone": "+212539840863",
-   "lat": 35.241533,
-   "lng": -3.931983,
+   "name": "Pharmacie Meditérraneo",
+   "address": "41 rue Houman El Fetouaki, Al Hoceima",
+   "phone": "+212539840808",
+   "lat": 35.247967,
+   "lng": -3.945542,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Qods",
+   "address": "24 bd El Qods rte Sidi Mansour, Al Hoceima",
+   "phone": "+212539840669",
+   "lat": 35.237455,
+   "lng": -3.93936,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de Lhopital Provincial",
+   "address": "la rocad vers nador Le nouveau hopital provincial, ait youssef ouali, N16, Al Hoceïma",
+   "phone": "",
+   "lat": 35.1936213,
+   "lng": -3.9107516,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2415,
-  -3.932
+  35.2263,
+  -3.9319
  ]
 }

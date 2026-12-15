@@ -1,95 +1,86 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Firdaous",
-   "address": "213 rte de Kénitra hay Al Amal, Salé",
-   "phone": "+212537878819",
-   "lat": 34.069007,
-   "lng": -6.792062,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlOmrane",
-   "address": "52 bd Mediouna Bettana, Salé",
-   "phone": "+212537780777",
-   "lat": 34.032448,
-   "lng": -6.803918,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Belmaati",
-   "address": "01 rte de Kénitra imm 154 portes de salé, Salé",
-   "phone": "+212537823186",
-   "lat": 34.091204,
-   "lng": -6.776712,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ellimoune Hssain",
-   "address": "Lotissement Rida N°4 Hssain en Face Ecole Achbal Karaouieneتجزئة الرضا رقم 4 حسين قبالة مدرسة أشبال القرويين",
-   "phone": "+212537830449",
-   "lat": 34.021525,
-   "lng": -6.752278,
+   "name": "Pharmacie Ahmed Hajji",
+   "address": "3 bd Hassan II imm. 6 lot Mouline Bettana, Salé",
+   "phone": "+212537803271",
+   "lat": 34.035123,
+   "lng": -6.808587,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Nouvelle Cité Ex: Cite Royale",
-   "address": "avenue atlass imb 4 (prés station taxi & hamam zahra)",
-   "phone": "+212537532696",
-   "lat": 33.9919551,
-   "lng": -6.7403575,
-   "shift": "nuit",
+   "name": "Pharmacie Al Abridi",
+   "address": "Rés. Dalal, Imb 4 Mag 12 Ouled Hlal Hssain",
+   "phone": "+212537831886",
+   "lat": 34.0031947,
+   "lng": -6.7467236,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Meriem",
-   "address": "90 rue Sidi Yahya hay Inbiat, Salé",
-   "phone": "+212537806007",
-   "lat": 34.048872,
-   "lng": -6.779146,
-   "shift": "nuit",
+   "name": "Pharmacie Al Mouahad",
+   "address": "9 bd Mehdi Ben Toumert, Salé",
+   "phone": "+212537860968",
+   "lat": 34.041433,
+   "lng": -6.802648,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Rida",
-   "address": "9 bd Lalla Amina lotiss. Sabounji, Salé",
-   "phone": "+212537863680",
-   "lat": 34.035459,
-   "lng": -6.805909,
-   "shift": "nuit",
+   "name": "Pharmacie Azzahra",
+   "address": "7 X bd Oued Arromane hay Inbiat, Salé",
+   "phone": "+212537807100",
+   "lat": 34.050299,
+   "lng": -6.776232,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Amal",
-   "address": "24 X bd Ahmed Ben Aboud, Salé",
-   "phone": "+212537781877",
-   "lat": 34.034883,
-   "lng": -6.821717,
-   "shift": "nuit",
+   "name": "Pharmacie Bouchouk",
+   "address": "3 Lotiss Bouchouk 1 Rte Kénitra résid. Salah-Eddine imm.4, Salé",
+   "phone": "+212537846691",
+   "lat": 34.0543,
+   "lng": -6.79154,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Dahab",
-   "address": "47 bd Six Novembre hay Hourya Tabriquet, Salé",
-   "phone": "+212537851291",
-   "lat": 34.048433,
-   "lng": -6.805617,
-   "shift": "nuit",
+   "name": "Pharmacie du Maghreb Arabe",
+   "address": "Lot Villa 1223 N°4, (Prés du lycée-Collège du Maghreb Arabe)",
+   "phone": "+212537531310",
+   "lat": 33.9982188,
+   "lng": -6.7337354,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Al Baytar",
+   "address": "128 lotiss. RIad Sala Sidi Brahim Boulaajoul, Salé",
+   "phone": "+212641027703",
+   "lat": 34.071336,
+   "lng": -6.744381,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Osra",
+   "address": "lotiss. Rommane rue 3 n° 50 Sidi Moussa, Salé",
+   "phone": "+212537880242",
+   "lat": 34.046841,
+   "lng": -6.820284,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0415,
-  -6.7864
+  34.0376,
+  -6.778
  ]
 }

@@ -1,68 +1,68 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Jawahir",
-   "address": "82 rue Al Jawahir - Autre ville Bensouda, Fès",
-   "phone": "+212535974545",
-   "lat": 34.034223,
-   "lng": -5.061526,
+   "name": "Pharmacie Al Ouafae",
+   "address": "394 lotiss. El Wafa, Fès",
+   "phone": "+212535619201",
+   "lat": 34.011097,
+   "lng": -4.976476,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie de la Santé",
-   "address": "58 rue Ismailia Mont Fleuri I, Fès",
-   "phone": "+212535656723",
-   "lat": 34.012783,
-   "lng": -4.985717,
+   "name": "Pharmacie AlYoumne",
+   "address": "1 lotiss. Dalila résid. Dalia I4, Fès",
+   "phone": "+212535726564",
+   "lat": 34.009336,
+   "lng": -5.04156,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Awab",
-   "address": "douar Ouled Maalla Aandalous, Fès",
-   "phone": "+212709052737",
-   "lat": 34.0346534,
-   "lng": -5.0161926,
+   "name": "Pharmacie El Ghazi",
+   "address": "263 lotiss. Jad ex- Tajmouati Tghat Ain Kadous, Fès",
+   "phone": "+212535623456",
+   "lat": 34.056669,
+   "lng": -5.015642,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Elfath",
-   "address": "18 bd Mohamed Slaoui imm. Kadmiri, Fès",
-   "phone": "+212535623089",
-   "lat": 34.037267,
-   "lng": -4.983483,
+   "name": "Pharmacie Erriad",
+   "address": "161 hay Raha lotiss. Bennis, Fès",
+   "phone": "+212535607337",
+   "lat": 34.024,
+   "lng": -5.011333,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ElMenzeh",
-   "address": "hay Sahrij Gnaoua n°46 Bab Ftouh, Fès",
-   "phone": "+212535711096",
-   "lat": 34.055513,
-   "lng": -4.956505,
+   "name": "Pharmacie Sidi Ahmed Chaoui",
+   "address": "28 Chaoui Siége ang. Sidi Ahmed Talaâ Sghira, Fès",
+   "phone": "+212535740573",
+   "lat": 34.006153,
+   "lng": -4.978067,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Taha",
-   "address": "242 lotiss. Al Hadika hay Tghat Ain Kadouss, Fès",
-   "phone": "+212535701869",
-   "lat": 34.057824,
-   "lng": -5.026854,
+   "name": "Pharmacie Tanara",
+   "address": "5 lotiss. Jenane - Autre ville extension 10 Ain Chkef, Fès",
+   "phone": "+212535979120",
+   "lat": 33.946787,
+   "lng": -5.034023,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0387,
-  -5.005
+  34.009,
+  -5.0095
  ]
 }

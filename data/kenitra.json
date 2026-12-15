@@ -1,29 +1,11 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Al Boustane",
-   "address": "hay Bir Rami Est Jnane 3 n°903, Kénitra",
-   "phone": "+212530963339",
-   "lat": 34.22386,
-   "lng": -6.617358,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Moustachfa Idrissi",
-   "address": "hay Maâmora n°2 bloc A, Kénitra",
-   "phone": "+212537373276",
-   "lat": 34.2495,
-   "lng": -6.5795,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Route Mehdia",
    "address": "134, lotiss. Azharoune, n°1",
@@ -34,17 +16,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lourak",
-   "address": "lotiss. ourida, rue 164 n°25 (tel2: 08 08 39 39 56)",
-   "phone": "+212537381144",
-   "lat": 34.2600008,
-   "lng": -6.5572822,
+   "name": "Pharmacie Elmassira",
+   "address": "hay Chabab grp. 90, Kénitra",
+   "phone": "+212537380627",
+   "lat": 34.252018,
+   "lng": -6.550299,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie hôtel de ville",
+   "address": "412 bd Mohammed V, Kénitra",
+   "phone": "+212537371398",
+   "lat": 34.25785,
+   "lng": -6.58789,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2509,
-  -6.5889
+  34.2601,
+  -6.5799
  ]
 }

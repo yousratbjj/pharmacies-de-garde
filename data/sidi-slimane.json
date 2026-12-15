@@ -1,32 +1,23 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie El Amri Gharb",
-   "address": "lotiss. El Kheir - Autre ville, Sidi Slimane",
-   "phone": "+212768389115",
-   "lat": 34.256795,
-   "lng": -5.905375,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jalal",
-   "address": "hay Essalam bloc G n°9",
-   "phone": "+212537500442",
-   "lat": 34.2590402,
-   "lng": -5.9182947,
+   "name": "Pharmacie la Clinique",
+   "address": "Hay Essalam bloc 5 n°10, Sidi Slimane",
+   "phone": "+212537501392",
+   "lat": 34.255413,
+   "lng": -5.918227,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2579,
-  -5.9118
+  34.2554,
+  -5.9182
  ]
 }

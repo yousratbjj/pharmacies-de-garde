@@ -1,35 +1,35 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bab Kbich",
-   "address": "23, rue Zair , sidi Mbarek",
-   "phone": "+212535439584",
-   "lat": 33.863094,
-   "lng": -5.550935,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Cheikh Elkamel",
-   "address": "96, Bab Jdid -souk El Aouda 50000",
-   "phone": "+212535530446",
-   "lat": 33.89866,
-   "lng": -5.572127,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Riad Annassi",
+   "name": "Pharmacie El Ouali",
    "address": "Meknès",
-   "phone": "+212535469992",
-   "lat": 33.85884,
-   "lng": -5.56417,
+   "phone": "+212535535044",
+   "lat": 33.897093,
+   "lng": -5.584377,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Radi",
+   "address": "180, av AlQods , Ryad Meknès",
+   "phone": "+212535468404",
+   "lat": 33.881677,
+   "lng": -5.584677,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Saadi",
+   "address": "Pharmacie Saadi, lotiss. chahdia, bloc b résid sunasr. a cote collège mansour chahdia. ou marjane. hôtel menzeh dalia. marjane al manssour",
+   "phone": "+212550012029",
+   "lat": 33.861504,
+   "lng": -5.59024,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,41 +37,68 @@
    "name": "Pharmacie Zitoune",
    "address": "20 lot Saoud , rue Jmaa Zitoune",
    "phone": "+212535537628",
-   "lat": 33.8665647,
-   "lng": -5.5524892,
+   "lat": 33.867967,
+   "lng": -5.546954,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Alismailia",
-   "address": "hay Boujdour sect 8 n°59 Bmo, Meknès",
-   "phone": "+212667939013",
-   "lat": 33.9085845,
-   "lng": -5.5319222,
+   "name": "Pharmacie Al Hikma",
+   "address": "63 rue Nador hay Salam Ouislane, Meknès",
+   "phone": "+212535548835",
+   "lat": 33.912545,
+   "lng": -5.483473,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Azouhour",
-   "address": "2334 hay Al Bassatine 7 Tranche 2 Bougaraaحي البساتين7 رقم 2334 الشطر 2",
-   "phone": "+212535503701",
-   "lat": 33.885381,
-   "lng": -5.501882,
+   "name": "Pharmacie des Urgences",
+   "address": "9 bd Yacoub El Mansour, Meknès",
+   "phone": "+212535523814",
+   "lat": 33.9021,
+   "lng": -5.544517,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bahajji",
-   "address": "655 Bis, hay Riad, Toulal655 مكرر رياض التولال",
-   "phone": "+212535460194",
-   "lat": 33.8903573,
-   "lng": -5.5948114,
+   "name": "Pharmacie El Hamd",
+   "address": "197 rue Agadir hay El Ezdihar, Meknès",
+   "phone": "+212535548949",
+   "lat": 33.91,
+   "lng": -5.484467,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Iraqi",
+   "address": "56 bd Essaadiyine Al Bassatine, Meknès",
+   "phone": "+212535504715",
+   "lat": 33.89203,
+   "lng": -5.504557,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Masjid Al Anouar",
+   "address": "5 bd Khalid Bnou Loualid - Autre ville, Meknès",
+   "phone": "+212669038904",
+   "lat": 33.906827,
+   "lng": -5.548051,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rhribi",
+   "address": "hay Toulal, rue 1 n°262",
+   "phone": "+212535559492",
+   "lat": 33.882,
+   "lng": -5.597133,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8816,
-  -5.5526
+  33.8914,
+  -5.5468
  ]
 }

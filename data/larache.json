@@ -1,32 +1,23 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie du Nord",
-   "address": "33 bd Omar Ibn Abdelaziz, Larache",
-   "phone": "+212539501886",
-   "lat": 35.17805,
-   "lng": -6.14505,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Larache",
-   "address": "5 bd Omar Ben Abdelaziz",
-   "phone": "+212539914543",
-   "lat": 35.1892942,
-   "lng": -6.1480772,
+   "name": "Pharmacie Ibn Rochd",
+   "address": "88 bd. Abdelmoumen Ben Ali, Larache",
+   "phone": "+212539915607",
+   "lat": 35.188983,
+   "lng": -6.151483,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1837,
-  -6.1466
+  35.189,
+  -6.1515
  ]
 }

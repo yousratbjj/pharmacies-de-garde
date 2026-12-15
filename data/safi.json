@@ -1,32 +1,50 @@
 {
  "city": "safi",
  "label": "Safi",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/safi",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hadmi",
-   "address": "1 lotiss. Bouzoubâa q. Plateau, Safi",
-   "phone": "+212524611066",
-   "lat": 32.2953,
-   "lng": -9.2321,
-   "shift": "nuit",
+   "name": "Pharmacie Abc",
+   "address": "161 av Mohammed V, Safi",
+   "phone": "+212524629831",
+   "lat": 32.29835,
+   "lng": -9.227883,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hay Mohammadi",
-   "address": "hay Mohammadi, Safi",
-   "phone": "+212524620114",
-   "lat": 32.275971,
-   "lng": -9.228216,
-   "shift": "nuit",
+   "name": "Pharmacie Chakir",
+   "address": "Kaouki rue 1 n°105 douar Rmel, Safi",
+   "phone": "+212524650206",
+   "lat": 32.257767,
+   "lng": -9.251917,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Labiar",
+   "address": "34 av Boujdour, Safi",
+   "phone": "+212524650683",
+   "lat": 32.270017,
+   "lng": -9.2487,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie l'Avenir",
+   "address": "115 av Marche Verte, Safi",
+   "phone": "+212524623559",
+   "lat": 32.2832,
+   "lng": -9.224917,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2856,
-  -9.2302
+  32.2773,
+  -9.2384
  ]
 }

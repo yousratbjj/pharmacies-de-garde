@@ -1,32 +1,50 @@
 {
  "city": "ait-melloul",
  "label": "Aït Melloul",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ait-melloul",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Grande Pharmacie Laarab",
-   "address": "92 douar Laarab bloc 2, Aït Melloul",
-   "phone": "+212528240763",
-   "lat": 30.362147,
-   "lng": -9.479289,
-   "shift": "nuit",
+   "name": "Pharmacie alhouda",
+   "address": "rte Lkhmaiss koleaa, Aït Melloul",
+   "phone": "+212528310361",
+   "lat": 30.296267,
+   "lng": -9.4676,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ait Oujrar (Al Amal)",
-   "address": "181 hay Al Amal Ait Oujrar, Aït Melloul",
-   "phone": "+212528244545",
-   "lat": 30.352463,
-   "lng": -9.491514,
-   "shift": "nuit",
+   "name": "Pharmacie Lmima",
+   "address": "59 rue El Moussaoui, Aït Melloul",
+   "phone": "+212528241818",
+   "lat": 30.335474,
+   "lng": -9.495473,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nahda",
+   "address": "N°13 Bloc C Rue 04",
+   "phone": "+212528241111",
+   "lat": 30.4271745,
+   "lng": -9.584439,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nour Al Imane",
+   "address": "426 q. Essafa lot blad salama, Aït Melloul",
+   "phone": "+212528242434",
+   "lat": 30.338037,
+   "lng": -9.512898,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3573,
-  -9.4854
+  30.3492,
+  -9.5151
  ]
 }

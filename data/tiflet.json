@@ -1,23 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlAnouar",
-   "address": "234 av Bir Anzarane, Tiflet",
-   "phone": "+212537512640",
-   "lat": 33.890207,
-   "lng": -6.318391,
-   "shift": "nuit",
+   "name": "Pharmacie Ezzaouia",
+   "address": "134 rue ElJadida hay ElFarah, Tiflet",
+   "phone": "+212537514381",
+   "lat": 33.89258,
+   "lng": -6.32137,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8902,
-  -6.3184
+  33.8926,
+  -6.3214
  ]
 }
