@@ -291,7 +291,7 @@
     <footer>
       <span id="datasrc">Chargement des données…</span><br>
       Source&nbsp;: <a id="srcLink" href="#" target="_blank" rel="noopener">—</a>
-      · <a href="../">Version classique</a><br>Carte © OpenStreetMap © CARTO
+      · <a href="../">Version classique</a><br>Carte © Esri
     </footer>
   </div>
 </section>
@@ -333,6 +333,7 @@ let userLL = null;           // [lat, lng]
 let selectedIdx = -1;
 let hintDismissedFor = null;
 let pendingRoute = null;
+let fitOnNextRender = false;
 
 /* ---------------- Map ---------------- */
 let map = null, markers = [], userMarker = null, routeLine = null;
@@ -340,9 +341,14 @@ if (typeof L !== "undefined") {
   map = L.map("map", { zoomControl: false, attributionControl: true })
          .setView([35.7595, -5.8340], 13);
   L.control.zoom({ position: "topright" }).addTo(map);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+  /* CARTO dark tiles now watermark without an API key (seen live 2026-12-15);
+     Esri's dark canvas is the same provider v1 already uses, no key needed. */
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
     maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>'
+    attribution: "Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ"
+  }).addTo(map);
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {
+    maxZoom: 19
   }).addTo(map);
 } else {
   $("map").innerHTML = '<div class="empty" style="padding-top:22vh"><span class="big">🗺️</span>' +
@@ -474,6 +480,7 @@ function toast(msg) {
 
 /* ---------------- Render ---------------- */
 function render() {
+  if (!payload) return; /* data not loaded yet: keep skeletons, no false empty state */
   const groups = shiftGroups();
   if (groups.length && !groups.some(g => g.key === selectedShift))
     selectedShift = defaultShift(groups);
@@ -511,6 +518,14 @@ function render() {
   })).sort((x, y) => (x.km === null ? 1e9 : x.km) - (y.km === null ? 1e9 : y.km));
 
   renderMarkers(items);
+  if (fitOnNextRender && map && markers.length && !userLL) {
+    fitOnNextRender = false;
+    const bounds = L.latLngBounds(markers.map(m => m.getLatLng()));
+    const desktop = window.innerWidth >= 900;
+    map.fitBounds(bounds, desktop
+      ? { paddingTopLeft: [470, 80], paddingBottomRight: [40, 40], maxZoom: 14 }
+      : { paddingTopLeft: [36, 90], paddingBottomRight: [36, Math.round(window.innerHeight * .58)], maxZoom: 14 });
+  }
   renderHero(items[0] || null);
   renderList(items);
 }
@@ -700,6 +715,7 @@ function loadCity(slug, save) {
       if (!data || !data.pharmacies || !data.pharmacies.length) throw new Error("empty");
       payload = data;
       pharmacies = data.pharmacies;
+      fitOnNextRender = true;
       selectedShift = null;
       if (map && data.center && !userLL)
         map.flyTo(data.center, 12, { duration: .8 });
