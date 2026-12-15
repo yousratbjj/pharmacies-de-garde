@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06110c">
+<title>Pharmacies de garde — la plus proche de vous</title>
+<meta name="description" content="Trouvez la pharmacie de garde la plus proche de vous au Maroc : localisation automatique, carte, appel et itinéraire en un toucher.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2306110c'/%3E%3Cpath d='M26 12h12v14h14v12H38v14H26V38H12V26h14z' fill='%238dff6e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root{
+    --bg:#06110c; --panel:rgba(10,26,19,.92); --panel2:rgba(255,255,255,.055);
+    --line:rgba(255,255,255,.10); --txt:#eef7f0; --muted:#9db8a8; --faint:#6d8a79;
+    --lime:#8dff6e; --lime-d:#12351c; --amber:#ffc24d; --coral:#ff7a66; --blue:#57b6ff;
+    --r:22px; --sheet-h:56dvh;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{height:100%; margin:0}
+  body{
+    font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--bg); color:var(--txt); overflow:hidden;
+  }
+  button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
+  a{color:inherit}
+
+  /* ---------- Map ---------- */
+  #map{position:fixed; inset:0; background:#0a1a12; z-index:0}
+  .leaflet-container{font:inherit}
+  .leaflet-control-attribution{background:rgba(6,17,12,.72)!important; color:#7d9687!important; font-size:10px}
+  .leaflet-control-attribution a{color:#9db8a8!important}
+  .leaflet-top.leaflet-right{margin-top:calc(68px + env(safe-area-inset-top))}
+  .leaflet-bar{border:0!important; box-shadow:0 6px 20px rgba(0,0,0,.45)!important}
+  .leaflet-bar a{background:rgba(10,26,19,.92)!important; color:var(--txt)!important; border:0!important}
+  .pin{position:relative; width:34px; height:34px; margin:-17px 0 0 -17px}
+  .pin .body{
+    position:absolute; inset:0; border-radius:50% 50% 50% 4px; transform:rotate(-45deg);
+    background:var(--c,#888); border:2px solid #06110c;
+    box-shadow:0 6px 16px rgba(0,0,0,.55);
+  }
+  .pin .cross{position:absolute; inset:0; display:grid; place-items:center; color:#06110c; font-weight:900; font-size:17px; line-height:1}
+  .pin .rank{
+    position:absolute; top:-7px; right:-9px; min-width:19px; height:19px; padding:0 4px;
+    border-radius:99px; background:#eef7f0; color:#06110c; font-size:11px; font-weight:800;
+    display:grid; place-items:center; border:2px solid #06110c;
+  }
+  .pin.nearest{width:44px; height:44px; margin:-22px 0 0 -22px}
+  .pin.nearest .cross{font-size:22px}
+  .pin.nearest::after{
+    content:""; position:absolute; inset:-10px; border-radius:50%;
+    border:2px solid var(--lime); opacity:.7; animation:pulse 1.8s ease-out infinite;
+  }
+  @keyframes pulse{0%{transform:scale(.55); opacity:.85}100%{transform:scale(1.25); opacity:0}}
+  .me{position:relative; width:20px; height:20px; margin:-10px 0 0 -10px}
+  .me::before{content:""; position:absolute; inset:0; border-radius:50%; background:var(--blue); border:3px solid #fff; box-shadow:0 2px 10px rgba(0,0,0,.6)}
+  .me::after{content:""; position:absolute; inset:-13px; border-radius:50%; border:2px solid var(--blue); animation:pulse 2s ease-out infinite}
+  .leaflet-popup-content-wrapper{background:#0d2418; color:var(--txt); border-radius:16px; border:1px solid var(--line)}
+  .leaflet-popup-tip{background:#0d2418}
+  .leaflet-popup-content{margin:12px 14px; font-size:13px; line-height:1.45}
+  .leaflet-popup-content b{font-size:14px}
+
+  /* ---------- Top bar ---------- */
+  #topbar{
+    position:fixed; z-index:600; top:calc(10px + env(safe-area-inset-top)); left:10px; right:10px;
+    display:flex; align-items:center; gap:8px; pointer-events:none;
+  }
+  #topbar > *{pointer-events:auto}
+  .brand{
+    display:flex; align-items:center; gap:10px; padding:8px 14px 8px 8px; border-radius:99px;
+    background:var(--panel); border:1px solid var(--line); backdrop-filter:blur(14px);
+    box-shadow:0 10px 30px rgba(0,0,0,.45); min-width:0;
+  }
+  .logo{width:36px; height:36px; flex:0 0 36px; border-radius:12px; background:var(--lime); display:grid; place-items:center; color:#06110c; font-size:22px; font-weight:900}
+  .brand h1{font-size:15px; margin:0; line-height:1.15; white-space:nowrap}
+  .brand small{display:block; font-size:11px; color:var(--muted); font-weight:600; white-space:nowrap}
+  .spacer{flex:1}
+  .pillbtn{
+    display:flex; align-items:center; gap:7px; padding:11px 15px; border-radius:99px;
+    background:var(--panel); border:1px solid var(--line); backdrop-filter:blur(14px);
+    font-weight:750; font-size:14px; box-shadow:0 10px 30px rgba(0,0,0,.45); white-space:nowrap;
+  }
+  .pillbtn:active{transform:scale(.97)}
+  .roundbtn{
+    width:46px; height:46px; flex:0 0 46px; border-radius:50%; display:grid; place-items:center;
+    background:var(--lime); color:#06110c; font-size:20px; box-shadow:0 10px 30px rgba(0,0,0,.45);
+  }
+  .roundbtn.busy{animation:spin 1s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* ---------- Nearby-city suggestion ---------- */
+  #cityHint{
+    position:fixed; z-index:590; left:10px; right:10px; top:calc(72px + env(safe-area-inset-top));
+    display:none; align-items:center; gap:10px; padding:12px 14px; border-radius:18px;
+    background:rgba(18,53,28,.95); border:1px solid rgba(141,255,110,.4); backdrop-filter:blur(14px);
+    box-shadow:0 14px 34px rgba(0,0,0,.5); font-size:14px;
+  }
+  #cityHint.show{display:flex}
+  #cityHint b{color:var(--lime)}
+  #cityHint .go{background:var(--lime); color:#06110c; font-weight:800; padding:8px 13px; border-radius:99px; white-space:nowrap}
+  #cityHint .x{color:var(--muted); font-size:17px; padding:4px}
+
+  /* ---------- Bottom sheet ---------- */
+  #sheet{
+    position:fixed; z-index:550; left:0; right:0; bottom:0; height:var(--sheet-h);
+    background:var(--panel); border-top:1px solid var(--line); border-radius:28px 28px 0 0;
+    backdrop-filter:blur(20px); box-shadow:0 -18px 50px rgba(0,0,0,.55);
+    display:flex; flex-direction:column; transition:height .28s cubic-bezier(.32,.72,.24,1);
+  }
+  #sheet.dragging{transition:none}
+  #grab{padding:10px 0 4px; cursor:grab; touch-action:none; flex:0 0 auto}
+  #grab::before{content:""; display:block; width:46px; height:5px; border-radius:99px; background:rgba(255,255,255,.28); margin:0 auto}
+  #sheetScroll{overflow-y:auto; overscroll-behavior:contain; padding:2px 16px calc(18px + env(safe-area-inset-bottom)); scrollbar-width:none}
+  #sheetScroll::-webkit-scrollbar{display:none}
+
+  #status{display:flex; align-items:center; gap:8px; font-size:13px; color:var(--muted); font-weight:650; padding:4px 2px 10px; min-height:32px}
+  #status .dot{width:9px; height:9px; border-radius:50%; background:var(--amber); flex:0 0 9px}
+  #status.ok .dot{background:var(--lime)}
+  #status.err .dot{background:var(--coral)}
+  #status button{color:var(--lime); font-weight:800; text-decoration:underline; padding:2px}
+
+  /* Shift segmented control */
+  #shifts{display:none; background:rgba(0,0,0,.35); border:1px solid var(--line); border-radius:99px; padding:4px; gap:4px; margin-bottom:6px}
+  #shifts.show{display:flex}
+  #shifts button{flex:1; padding:9px 4px; border-radius:99px; font-weight:800; font-size:14px; color:var(--muted); position:relative}
+  #shifts button.sel{background:var(--lime); color:#06110c}
+  #shifts .live{font-size:9px; font-weight:900; letter-spacing:.06em; vertical-align:2px; color:var(--coral)}
+  #shifts button.sel .live{color:#b3261a}
+  #shiftInfo{font-size:12.5px; color:var(--faint); text-align:center; padding:4px 8px 10px; min-height:18px}
+  #shiftInfo .st-active{color:var(--lime); font-weight:750}
+  #shiftInfo .st-upcoming{color:var(--amber); font-weight:750}
+
+  /* Hero: nearest */
+  .hero{
+    border-radius:var(--r); padding:16px; margin-bottom:12px; position:relative; overflow:hidden;
+    background:linear-gradient(135deg, rgba(141,255,110,.20), rgba(141,255,110,.05) 55%, rgba(87,182,255,.10));
+    border:1px solid rgba(141,255,110,.45);
+  }
+  .hero .tag{font-size:11px; font-weight:900; letter-spacing:.12em; text-transform:uppercase; color:var(--lime)}
+  .hero h2{margin:5px 0 2px; font-size:23px; line-height:1.15}
+  .hero.has-dist h2, .hero.has-dist .tag{padding-right:108px}
+  .hero .ar{color:var(--muted); font-size:15px}
+  .hero .addr{color:var(--muted); font-size:13.5px; margin-top:5px; line-height:1.4}
+  .hero .dist{position:absolute; top:14px; right:14px; text-align:right}
+  .hero .dist b{display:block; font-size:21px; color:var(--lime)}
+  .hero .dist span{font-size:11px; color:var(--muted); font-weight:650}
+  .actions{display:flex; gap:8px; margin-top:13px}
+  .actions a, .actions button{
+    flex:1; text-align:center; padding:12px 6px; border-radius:15px; font-weight:850; font-size:14.5px;
+    text-decoration:none; display:flex; align-items:center; justify-content:center; gap:6px;
+  }
+  .btn-call{background:var(--lime); color:#06110c}
+  .btn-go{background:rgba(255,255,255,.10); color:var(--txt); border:1px solid var(--line)}
+  .btn-share{flex:0 0 48px!important; background:rgba(255,255,255,.10); border:1px solid var(--line)}
+  .actions a:active, .actions button:active{transform:scale(.97)}
+  .nophone{opacity:.45; pointer-events:none}
+
+  /* Route bar */
+  #routeBar{
+    display:none; align-items:center; gap:10px; padding:12px 14px; border-radius:18px; margin-bottom:12px;
+    background:rgba(87,182,255,.13); border:1px solid rgba(87,182,255,.45); font-size:14px;
+  }
+  #routeBar.show{display:flex}
+  #routeBar .info{flex:1; line-height:1.35}
+  #routeBar a{background:var(--blue); color:#04121f; font-weight:850; padding:9px 13px; border-radius:99px; text-decoration:none; white-space:nowrap}
+  #routeBar .x{color:var(--muted); font-size:17px}
+
+  /* List */
+  #listTitle{font-size:12px; font-weight:900; letter-spacing:.12em; text-transform:uppercase; color:var(--faint); padding:6px 2px 8px}
+  .card{
+    display:flex; gap:12px; align-items:flex-start; width:100%; text-align:left;
+    background:var(--panel2); border:1px solid var(--line); border-radius:var(--r);
+    padding:14px; margin-bottom:9px;
+  }
+  .card:active{transform:scale(.99)}
+  .card.sel{border-color:rgba(141,255,110,.65); background:rgba(141,255,110,.08)}
+  .rankbadge{
+    flex:0 0 34px; width:34px; height:34px; border-radius:12px; display:grid; place-items:center;
+    font-weight:900; font-size:15px; color:#06110c; background:var(--c,#888);
+  }
+  .card .main{flex:1; min-width:0}
+  .card h3{margin:0; font-size:16.5px; line-height:1.2}
+  .card .ar{color:var(--muted); font-size:13.5px}
+  .card .addr{color:var(--muted); font-size:12.5px; line-height:1.4; margin-top:3px}
+  .chips{display:flex; flex-wrap:wrap; gap:5px; margin-top:8px}
+  .chip{font-size:11px; font-weight:800; padding:4px 9px; border-radius:99px; background:rgba(255,255,255,.09); color:var(--muted)}
+  .chip.shift-jour{color:var(--amber)} .chip.shift-nuit{color:#b9a7ff} .chip.shift-24h{color:var(--lime)}
+  .card .side{text-align:right; flex:0 0 auto}
+  .card .side b{display:block; font-size:16px}
+  .card .side span{font-size:11px; color:var(--faint); font-weight:650}
+  .card .quick{display:flex; gap:6px; margin-top:8px; justify-content:flex-end}
+  .card .quick a, .card .quick button{
+    width:38px; height:38px; border-radius:12px; display:grid; place-items:center; font-size:16px;
+    background:rgba(255,255,255,.09); border:1px solid var(--line); text-decoration:none;
+  }
+  .empty{padding:34px 18px; text-align:center; color:var(--muted); font-size:14.5px; line-height:1.55}
+  .empty .big{font-size:36px; display:block; margin-bottom:8px}
+  .skeleton{height:86px; border-radius:var(--r); margin-bottom:9px; background:linear-gradient(100deg, rgba(255,255,255,.05) 40%, rgba(255,255,255,.12) 50%, rgba(255,255,255,.05) 60%); background-size:200% 100%; animation:shim 1.2s infinite}
+  @keyframes shim{to{background-position:-200% 0}}
+
+  footer{padding:14px 4px 4px; font-size:12px; color:var(--faint); line-height:1.6; text-align:center}
+  footer a{color:var(--muted)}
+  .stale{color:var(--amber); font-weight:750}
+
+  /* City picker */
+  #cityModal{position:fixed; inset:0; z-index:900; display:none; background:rgba(2,8,5,.66); backdrop-filter:blur(6px)}
+  #cityModal.show{display:block}
+  #citySheet{
+    position:absolute; left:0; right:0; bottom:0; max-height:86dvh; display:flex; flex-direction:column;
+    background:#0a1f14; border-top:1px solid var(--line); border-radius:28px 28px 0 0;
+    padding:12px 16px calc(16px + env(safe-area-inset-bottom));
+  }
+  #citySheet h2{margin:8px 2px 12px; font-size:19px}
+  #citySearch{
+    width:100%; padding:14px 16px; border-radius:16px; border:1px solid var(--line);
+    background:rgba(0,0,0,.35); color:var(--txt); font:inherit; font-size:16px; outline:none;
+  }
+  #citySearch:focus{border-color:rgba(141,255,110,.6)}
+  #cityList{overflow-y:auto; margin-top:10px; scrollbar-width:none}
+  #cityList::-webkit-scrollbar{display:none}
+  .cityrow{
+    display:flex; align-items:center; gap:10px; width:100%; text-align:left;
+    padding:13px 12px; border-radius:15px; font-size:15.5px; font-weight:700;
+  }
+  .cityrow:active{background:rgba(255,255,255,.08)}
+  .cityrow.sel{background:rgba(141,255,110,.13); color:var(--lime)}
+  .cityrow .ann{margin-left:auto; font-size:10.5px; font-weight:850; letter-spacing:.05em; color:var(--amber);
+    border:1px solid rgba(255,194,77,.45); padding:3px 8px; border-radius:99px}
+  .cityrow .check{margin-left:auto; color:var(--lime)}
+
+  #toast{
+    position:fixed; z-index:1000; left:50%; bottom:calc(var(--sheet-h) + 16px); transform:translate(-50%,16px);
+    background:#eef7f0; color:#06110c; font-weight:750; font-size:13.5px; padding:11px 17px; border-radius:99px;
+    opacity:0; pointer-events:none; transition:.25s; box-shadow:0 14px 34px rgba(0,0,0,.5); max-width:92vw; text-align:center;
+  }
+  #toast.show{opacity:1; transform:translate(-50%,0)}
+
+  @media (min-width:900px){
+    #sheet{left:14px; right:auto; bottom:14px; width:430px; height:calc(100dvh - 96px)!important; border-radius:28px; border:1px solid var(--line)}
+    #grab{display:none}
+    #topbar{right:14px}
+    .leaflet-top.leaflet-right{margin-top:66px}
+    #cityHint{left:458px; right:14px}
+    #citySheet{left:50%; right:auto; width:460px; transform:translateX(-50%); border-radius:28px; bottom:14px; border:1px solid var(--line)}
+    #toast{bottom:26px}
+  }
+</style>
+</head>
+<body>
+
+<div id="map" aria-label="Carte des pharmacies de garde"></div>
+
+<header id="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">✚</div>
+    <div>
+      <h1>Pharmacies de garde</h1>
+      <small id="brandSub">La plus proche de vous</small>
+    </div>
+  </div>
+  <div class="spacer"></div>
+  <button class="pillbtn" id="cityBtn" aria-haspopup="dialog">📍 <span id="cityName">Tanger</span> ▾</button>
+  <button class="roundbtn" id="locateBtn" aria-label="Me localiser">◎</button>
+</header>
+
+<div id="cityHint" role="status">
+  <span style="flex:1">Vous semblez être près de <b id="hintCity"></b>. Afficher ses pharmacies&nbsp;?</span>
+  <button class="go" id="hintGo">Oui</button>
+  <button class="x" id="hintX" aria-label="Ignorer">✕</button>
+</div>
+
+<section id="sheet" aria-label="Liste des pharmacies de garde">
+  <div id="grab" aria-hidden="true"></div>
+  <div id="sheetScroll">
+    <div id="status"><span class="dot"></span><span id="statusTxt">Localisation en cours…</span></div>
+
+    <div id="shifts" role="tablist" aria-label="Type de garde"></div>
+    <div id="shiftInfo"></div>
+
+    <div id="routeBar">
+      <span class="info" id="routeInfo"></span>
+      <a id="routeGmaps" href="#" target="_blank" rel="noopener">Naviguer ▶</a>
+      <button class="x" id="routeClose" aria-label="Fermer l'itinéraire">✕</button>
+    </div>
+
+    <div id="hero"></div>
+    <div id="listTitle" style="display:none"></div>
+    <div id="list">
+      <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+    </div>
+
+    <footer>
+      <span id="datasrc">Chargement des données…</span><br>
+      Source&nbsp;: <a id="srcLink" href="#" target="_blank" rel="noopener">—</a>
+      · <a href="../">Version classique</a><br>Carte © OpenStreetMap © CARTO
+    </footer>
+  </div>
+</section>
+
+<div id="cityModal" role="dialog" aria-modal="true" aria-label="Choisir la ville">
+  <div id="citySheet">
+    <h2>Choisir la ville</h2>
+    <input id="citySearch" type="search" placeholder="Rechercher une ville…" autocomplete="off">
+    <div id="cityList"></div>
+  </div>
+</div>
+
+<div id="toast" role="status"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function () {
+"use strict";
+
+/* Cities are generated from the same data/*.json files the refresh jobs maintain.
+   v2 reads ../data/<slug>.json — the exact files v1 uses — so both stay fresh. */
+const CITIES = [{"slug": "tanger", "label": "Tanger", "kind": "roster", "center": [35.7488, -5.8227]}, {"slug": "agadir", "label": "Agadir", "kind": "roster", "center": [30.408, -9.5584]}, {"slug": "al-arrui", "label": "Al Arrui", "kind": "roster", "center": [35.0111, -3.0102]}, {"slug": "al-hoceima", "label": "Al Hoceïma", "kind": "roster", "center": [35.2415, -3.932]}, {"slug": "azilal", "label": "Azilal", "kind": "directory", "center": [31.6412, -7.9802]}, {"slug": "azrou", "label": "Azrou", "kind": "roster", "center": [33.4549, -5.2266]}, {"slug": "ait-melloul", "label": "Aït Melloul", "kind": "roster", "center": [30.3573, -9.4854]}, {"slug": "ben-guerir", "label": "Ben Guérir", "kind": "roster", "center": [32.2416, -7.9368]}, {"slug": "benslimane", "label": "Ben Slimane", "kind": "directory", "center": [33.6892, -7.3227]}, {"slug": "berkane", "label": "Berkane", "kind": "roster", "center": [34.9227, -2.3263]}, {"slug": "biougra", "label": "Biougra", "kind": "roster", "center": [30.2164, -9.3719]}, {"slug": "boujad", "label": "Boujad", "kind": "roster", "center": [32.7691, -6.3966]}, {"slug": "boulemane", "label": "Boulemane", "kind": "directory", "center": [33.9497, -4.943]}, {"slug": "beni-mellal", "label": "Béni Mellal", "kind": "roster", "center": [32.3382, -6.3632]}, {"slug": "casablanca", "label": "Casablanca", "kind": "roster", "center": [33.5655, -7.5963]}, {"slug": "chefchaouen", "label": "Chefchaouen", "kind": "roster", "center": [35.1634, -5.2662]}, {"slug": "chichaoua", "label": "Chichaoua", "kind": "directory", "center": [31.6274, -8.0437]}, {"slug": "dcheira", "label": "Dcheira El Jihadia", "kind": "roster", "center": [30.3832, -9.4839]}, {"slug": "el-jadida", "label": "El Jadida", "kind": "roster", "center": [33.2374, -8.5125]}, {"slug": "al-kelaa-des-sraghna", "label": "El Kelaâ des Sraghna", "kind": "directory", "center": [31.6475, -7.9922]}, {"slug": "errachidia", "label": "Errachidia", "kind": "roster", "center": [31.9224, -4.4386]}, {"slug": "essaouira", "label": "Essaouira", "kind": "directory", "center": [30.3859, -9.5486]}, {"slug": "figuig", "label": "Figuig", "kind": "directory", "center": [33.8288, -4.8346]}, {"slug": "fes", "label": "Fès", "kind": "roster", "center": [34.0387, -5.005]}, {"slug": "guelmim", "label": "Guelmim", "kind": "roster", "center": [28.9891, -10.0522]}, {"slug": "guercif", "label": "Guercif", "kind": "roster", "center": [34.2306, -3.3526]}, {"slug": "ifrane", "label": "Ifrane", "kind": "directory", "center": [33.8288, -4.8346]}, {"slug": "inezgane", "label": "Inezgane", "kind": "roster", "center": [30.3467, -9.5386]}, {"slug": "khouribga", "label": "Khouribga", "kind": "roster", "center": [32.8912, -6.915]}, {"slug": "khemisset", "label": "Khémisset", "kind": "roster", "center": [33.8276, -6.0807]}, {"slug": "khenifra", "label": "Khénifra", "kind": "roster", "center": [32.9388, -5.6522]}, {"slug": "ksar-el-kebir", "label": "Ksar El Kebir", "kind": "roster", "center": [34.9961, -5.9026]}, {"slug": "kenitra", "label": "Kénitra", "kind": "roster", "center": [34.2509, -6.5889]}, {"slug": "larache", "label": "Larache", "kind": "roster", "center": [35.1837, -6.1466]}, {"slug": "laayoune", "label": "Laâyoune", "kind": "roster", "center": [27.1406, -13.1795]}, {"slug": "marrakech", "label": "Marrakech", "kind": "roster", "center": [31.6286, -8.0117]}, {"slug": "mechraa-bel-ksiri", "label": "Mechraâ Bel Ksiri", "kind": "roster", "center": [34.5758, -5.9624]}, {"slug": "meknes", "label": "Meknès", "kind": "roster", "center": [33.8816, -5.5526]}, {"slug": "mohammedia", "label": "Mohammedia", "kind": "directory", "center": [33.6902, -7.3865]}, {"slug": "mrirt", "label": "Mrirt", "kind": "roster", "center": [33.1745, -5.5642]}, {"slug": "nador", "label": "Nador", "kind": "roster", "center": [35.1691, -2.9357]}, {"slug": "ouarzazate", "label": "Ouarzazate", "kind": "roster", "center": [30.9242, -6.9079]}, {"slug": "oued-zem", "label": "Oued Zem", "kind": "roster", "center": [32.8623, -6.5664]}, {"slug": "ouazzane", "label": "Ouezzane", "kind": "roster", "center": [34.7965, -5.5803]}, {"slug": "oujda", "label": "Oujda", "kind": "roster", "center": [34.6749, -1.911]}, {"slug": "rabat", "label": "Rabat", "kind": "roster", "center": [33.9974, -6.8455]}, {"slug": "safi", "label": "Safi", "kind": "roster", "center": [32.2856, -9.2302]}, {"slug": "sale", "label": "Salé", "kind": "roster", "center": [34.0415, -6.7864]}, {"slug": "sefrou", "label": "Sefrou", "kind": "roster", "center": [33.8324, -4.8338]}, {"slug": "selouane", "label": "Selouane", "kind": "roster", "center": [35.072, -2.9339]}, {"slug": "settat", "label": "Settat", "kind": "directory", "center": [31.6639, -8.0182]}, {"slug": "sidi-kacem", "label": "Sidi Kacem", "kind": "roster", "center": [34.2121, -5.7078]}, {"slug": "sidi-slimane", "label": "Sidi Slimane", "kind": "roster", "center": [34.2579, -5.9118]}, {"slug": "souk-el-arba-du-gharb", "label": "Souk El Arba du Gharb", "kind": "roster", "center": [34.6889, -6.0]}, {"slug": "tahla", "label": "Tahla", "kind": "roster", "center": [34.0538, -4.433]}, {"slug": "tamesna", "label": "Tamesna", "kind": "roster", "center": [33.8808, -6.9199]}, {"slug": "tan-tan", "label": "Tan-Tan", "kind": "directory", "center": [30.3566, -9.53]}, {"slug": "taounate", "label": "Taounate", "kind": "directory", "center": [33.9497, -4.943]}, {"slug": "taourirt", "label": "Taourirt", "kind": "roster", "center": [34.4051, -2.8931]}, {"slug": "taroudannt", "label": "Taroudant", "kind": "directory", "center": [30.3604, -9.5203]}, {"slug": "tata", "label": "Tata", "kind": "directory", "center": [30.3591, -9.521]}, {"slug": "taza", "label": "Taza", "kind": "roster", "center": [34.2132, -4.0044]}, {"slug": "tiflet", "label": "Tiflet", "kind": "roster", "center": [33.8902, -6.3184]}, {"slug": "tikiouine", "label": "Tikiouine", "kind": "roster", "center": [30.38, -9.5141]}, {"slug": "tinghir", "label": "Tinghir", "kind": "roster", "center": [31.5196, -5.5318]}, {"slug": "tiznit", "label": "Tiznit", "kind": "roster", "center": [29.7029, -9.743]}, {"slug": "temara", "label": "Témara", "kind": "roster", "center": [33.9179, -6.9183]}, {"slug": "tetouan", "label": "Tétouan", "kind": "roster", "center": [35.5774, -5.3426]}, {"slug": "youssoufia", "label": "Youssoufia", "kind": "roster", "center": [32.2445, -8.5351]}, {"slug": "zagora", "label": "Zagora", "kind": "roster", "center": [30.3407, -5.8391]}, {"slug": "zeghanghane", "label": "Zeghanghane", "kind": "roster", "center": [35.1655, -2.9448]}];
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>\"']/g,
+  c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+let city = "tanger";
+try {
+  const s = localStorage.getItem("pg_city");
+  if (s && CITIES.some(c => c.slug === s)) city = s;
+} catch (e) {}
+
+let payload = null;          // current city data
+let pharmacies = [];
+let selectedShift = null;    // 'jour' | 'nuit' | '24h' | null
+let userLL = null;           // [lat, lng]
+let selectedIdx = -1;
+let hintDismissedFor = null;
+let pendingRoute = null;
+
+/* ---------------- Map ---------------- */
+let map = null, markers = [], userMarker = null, routeLine = null;
+if (typeof L !== "undefined") {
+  map = L.map("map", { zoomControl: false, attributionControl: true })
+         .setView([35.7595, -5.8340], 13);
+  L.control.zoom({ position: "topright" }).addTo(map);
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>'
+  }).addTo(map);
+} else {
+  $("map").innerHTML = '<div class="empty" style="padding-top:22vh"><span class="big">🗺️</span>' +
+    "La carte n'a pas pu se charger.<br>La liste ci-dessous fonctionne quand même.</div>";
+}
+
+function colorFor(km) {
+  if (km === null) return "#8fa89a";
+  if (km < 2) return "#8dff6e";
+  if (km <= 5) return "#ffc24d";
+  return "#ff7a66";
+}
+function havKm(a, b, c, d) {
+  const R = 6371, t = Math.PI / 180;
+  const h = Math.sin((c - a) * t / 2) ** 2 +
+            Math.cos(a * t) * Math.cos(c * t) * Math.sin((d - b) * t / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+function fmtKm(km) {
+  if (km === null) return "";
+  return km < 1 ? Math.round(km * 1000) + " m" : km.toFixed(1).replace(".", ",") + " km";
+}
+function fmtEta(km) {
+  if (km === null) return "";
+  if (km < 2) return "🚶 ~" + Math.max(1, Math.round(km / 5 * 60)) + " min à pied";
+  return "🚗 ~" + Math.max(2, Math.round(km / 28 * 60)) + " min en voiture";
+}
+function fmtDur(sec) {
+  const m = Math.round(sec / 60);
+  if (m < 1) return "moins d'1 min";
+  if (m < 60) return "~" + m + " min";
+  return "~" + Math.floor(m / 60) + " h " + (m % 60) + " min";
+}
+function telHref(p) { return "tel:" + String(p.phone || "").replace(/[^+0-9]/g, ""); }
+function gmapsDir(p) {
+  return "https://www.google.com/maps/dir/?api=1" +
+    (userLL ? "&origin=" + userLL[0] + "," + userLL[1] : "") +
+    "&destination=" + p.lat + "," + p.lng;
+}
+
+/* ---------------- Shifts (same rules as v1) ---------------- */
+const MOIS_FR = {janvier:0, fevrier:1, "février":1, mars:2, avril:3, mai:4, juin:5,
+  juillet:6, aout:7, "août":7, septembre:8, octobre:9, novembre:10, decembre:11, "décembre":11};
+const shiftOrder = k => k === "jour" ? 0 : k === "nuit" ? 1 : k === "24h" ? 2 : 3;
+const shiftIcon  = k => k === "nuit" ? "🌙" : k === "24h" ? "🕐" : "☀️";
+const shiftName  = k => k === "nuit" ? "Nuit" : k === "24h" ? "24h/24" : "Jour";
+
+function parseShiftWindows(label) {
+  const txt = String(label || "");
+  let m = txt.match(/de (\d{1,2}) (\S+) (\d{1,2}):(\d{2}) à (\d{1,2}):(\d{2}) et de (\d{1,2}):(\d{2}) à (\d{1,2}):(\d{2}) du lendemain/);
+  if (m) {
+    const mo = MOIS_FR[m[2].toLowerCase()];
+    if (mo === undefined) return null;
+    const y = new Date().getFullYear(), d = +m[1];
+    const end = new Date(y, mo, d, +m[9], +m[10]); end.setDate(end.getDate() + 1);
+    return [[new Date(y, mo, d, +m[3], +m[4]), new Date(y, mo, d, +m[5], +m[6])],
+            [new Date(y, mo, d, +m[7], +m[8]), end]];
+  }
+  m = txt.match(/du (\d{1,2}) (\S+) (\d{1,2}):(\d{2}) à (\d{1,2}) (\S+) (\d{1,2}):(\d{2})/);
+  if (m) {
+    const mo1 = MOIS_FR[m[2].toLowerCase()], mo2 = MOIS_FR[m[6].toLowerCase()];
+    if (mo1 === undefined || mo2 === undefined) return null;
+    const y = new Date().getFullYear();
+    const s = new Date(y, mo1, +m[1], +m[3], +m[4]);
+    const e = new Date(y, mo2, +m[5], +m[7], +m[8]);
+    if (e < s) e.setFullYear(e.getFullYear() + 1);
+    return [[s, e]];
+  }
+  return null;
+}
+const fmtTime = d => String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
+function groupStatus(g, now) {
+  const w = parseShiftWindows(g.label);
+  if (!w) return { st: "active", txt: "", timed: false };
+  for (const [s, e] of w)
+    if (now >= s && now <= e) return { st: "active", txt: "En cours jusqu'à " + fmtTime(e), timed: true };
+  let next = null;
+  for (const [s] of w) if (s > now && (!next || s < next)) next = s;
+  if (next) return { st: "upcoming", txt: "Prochaine garde à " + fmtTime(next), timed: true };
+  return { st: "ended", txt: "Garde terminée", timed: true };
+}
+function shiftGroups() {
+  const byKey = {};
+  pharmacies.forEach(p => {
+    const k = p.shift || "";
+    if (!k) return;
+    if (!byKey[k]) byKey[k] = { key: k, label: p.shift_label || "", items: [] };
+    byKey[k].items.push(p);
+  });
+  return Object.keys(byKey).map(k => byKey[k])
+    .sort((a, b) => shiftOrder(a.key) - shiftOrder(b.key));
+}
+function defaultShift(groups) {
+  const now = new Date();
+  const active = groups.filter(g => {
+    const s = groupStatus(g, now);
+    return s.timed && s.st === "active";
+  });
+  if (active.length) return active[0].key;
+  const h = now.getHours();
+  const prefer = (h >= 9 && h < 20) ? "jour" : "nuit";
+  if (groups.some(g => g.key === prefer)) return prefer;
+  return groups.length ? groups[0].key : null;
+}
+function visiblePharmacies() {
+  if (!selectedShift) return pharmacies.slice();
+  return pharmacies.filter(p => {
+    const s = p.shift || "";
+    return !s || s === selectedShift || (selectedShift !== "24h" && s === "24h");
+  });
+}
+
+/* ---------------- Status / toast ---------------- */
+function setStatus(txt, kind, retry) {
+  const el = $("status");
+  el.className = kind || "";
+  $("statusTxt").innerHTML = esc(txt) +
+    (retry ? ' <button id="statusRetry" type="button">Réessayer</button>' : "");
+  if (retry) $("statusRetry").addEventListener("click", () => locate(true));
+}
+let toastTimer = null;
+function toast(msg) {
+  const t = $("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("show"), 2600);
+}
+
+/* ---------------- Render ---------------- */
+function render() {
+  const groups = shiftGroups();
+  if (groups.length && !groups.some(g => g.key === selectedShift))
+    selectedShift = defaultShift(groups);
+  if (!groups.length) selectedShift = null;
+
+  /* shift segmented control */
+  const sh = $("shifts");
+  sh.innerHTML = "";
+  sh.classList.toggle("show", groups.length > 1);
+  const now = new Date();
+  let infoHtml = "";
+  groups.forEach(g => {
+    const st = groupStatus(g, now);
+    const b = document.createElement("button");
+    b.setAttribute("role", "tab");
+    b.className = g.key === selectedShift ? "sel" : "";
+    b.innerHTML = shiftIcon(g.key) + " " + shiftName(g.key) +
+      (st.timed && st.st === "active" ? ' <span class="live">● EN COURS</span>' : "");
+    b.addEventListener("click", () => { selectedShift = g.key; selectedIdx = -1; clearRoute(); render(); });
+    sh.appendChild(b);
+    if (g.key === selectedShift) {
+      if (st.timed)
+        infoHtml = esc(g.label) + (st.txt ? ' — <span class="st-' + st.st + '">' + esc(st.txt) + "</span>" : "");
+      else if (payload && payload.kind === "directory")
+        infoHtml = esc(g.label || shiftName(g.key)) + " — annuaire des pharmacies";
+      else if (payload)
+        infoHtml = "Garde du " + esc(isoToFr(payload.date));
+    }
+  });
+  $("shiftInfo").innerHTML = infoHtml;
+
+  /* sorted items */
+  const items = visiblePharmacies().map(p => Object.assign({}, p, {
+    km: userLL ? havKm(userLL[0], userLL[1], p.lat, p.lng) : null
+  })).sort((x, y) => (x.km === null ? 1e9 : x.km) - (y.km === null ? 1e9 : y.km));
+
+  renderMarkers(items);
+  renderHero(items[0] || null);
+  renderList(items);
+}
+
+function renderMarkers(items) {
+  if (!map) return;
+  markers.forEach(m => m.remove());
+  markers = [];
+  items.forEach((p, i) => {
+    const icon = L.divIcon({
+      className: "",
+      html: '<div class="pin' + (i === 0 && userLL ? " nearest" : "") +
+            '" style="--c:' + colorFor(p.km) + '">' +
+            '<div class="body"></div><div class="cross">✚</div>' +
+            '<div class="rank">' + (i + 1) + "</div></div>",
+      iconSize: [0, 0]
+    });
+    const mk = L.marker([p.lat, p.lng], { icon }).addTo(map)
+      .bindPopup("<b>" + esc(p.name) + "</b><br>" + esc(p.address || "") +
+        (p.phone ? "<br>" + esc(p.phone) : "") +
+        (p.km !== null ? "<br><b>" + fmtKm(p.km) + "</b> · " + esc(fmtEta(p.km)) : ""));
+    mk.on("click", () => selectCard(i, false));
+    markers.push(mk);
+  });
+}
+
+function actionButtons(p, big) {
+  const call = p.phone
+    ? '<a class="btn-call" href="' + telHref(p) + '">📞 ' + (big ? esc(p.phone) : "Appeler") + "</a>"
+    : '<a class="btn-call nophone" href="#">📞 Pas de numéro</a>';
+  return call +
+    '<button class="btn-go" data-go="' + p.lat + "," + p.lng + '" data-name="' + esc(p.name) + '">🧭 Itinéraire</button>' +
+    (big ? '<button class="btn-share" data-share="' + esc(p.name) + '" data-lat="' + p.lat +
+           '" data-lng="' + p.lng + '" aria-label="Partager">↗</button>' : "");
+}
+
+function renderHero(p) {
+  const hero = $("hero");
+  if (!p) { hero.innerHTML = ""; return; }
+  hero.innerHTML =
+    '<div class="hero' + (p.km !== null ? " has-dist" : "") + '">' +
+      '<div class="tag">' + (userLL ? "✚ La plus proche de vous" : "✚ Pharmacie de garde") + "</div>" +
+      (p.km !== null
+        ? '<div class="dist"><b>' + fmtKm(p.km) + "</b><span>" + esc(fmtEta(p.km)) + "</span></div>"
+        : "") +
+      "<h2>" + esc(p.name) + "</h2>" +
+      (p.name_ar ? '<div class="ar" dir="rtl" style="text-align:left">' + esc(p.name_ar) + "</div>" : "") +
+      (p.address ? '<div class="addr">' + esc(p.address) + "</div>" : "") +
+      '<div class="actions">' + actionButtons(p, true) + "</div>" +
+    "</div>";
+}
+
+function renderList(items) {
+  const list = $("list"), title = $("listTitle");
+  if (!items.length) {
+    title.style.display = "none";
+    list.innerHTML = '<div class="empty"><span class="big">🔍</span>' +
+      "Aucune pharmacie dans cette garde pour le moment.<br>Essayez l'autre garde ci-dessus.</div>";
+    return;
+  }
+  title.style.display = "";
+  title.textContent = items.length + " pharmacie" + (items.length > 1 ? "s" : "") +
+    (userLL ? " — de la plus proche à la plus éloignée" : " de garde");
+  list.innerHTML = items.map((p, i) =>
+    '<article class="card' + (i === selectedIdx ? " sel" : "") + '" data-idx="' + i +
+      '" style="--c:' + colorFor(p.km) + '">' +
+      '<div class="rankbadge">' + (i + 1) + "</div>" +
+      '<div class="main"><h3>' + esc(p.name) + "</h3>" +
+        (p.name_ar ? '<div class="ar">' + esc(p.name_ar) + "</div>" : "") +
+        (p.address ? '<div class="addr">' + esc(p.address) + "</div>" : "") +
+        '<div class="chips">' +
+          (p.shift ? '<span class="chip shift-' + esc(p.shift) + '">' + shiftIcon(p.shift) + " " + shiftName(p.shift) + "</span>" : "") +
+          (payload && payload.kind === "directory" ? '<span class="chip">Annuaire</span>' : "") +
+        "</div>" +
+      "</div>" +
+      '<div class="side">' +
+        (p.km !== null ? "<b>" + fmtKm(p.km) + "</b><span>" + esc(fmtEta(p.km).replace(/^[^\s]+\s/, "")) + "</span>"
+                       : "<span>distance<br>après GPS</span>") +
+        '<div class="quick">' +
+          (p.phone ? '<a href="' + telHref(p) + '" aria-label="Appeler ' + esc(p.name) + '">📞</a>' : "") +
+          '<button data-go="' + p.lat + "," + p.lng + '" data-name="' + esc(p.name) +
+            '" aria-label="Itinéraire vers ' + esc(p.name) + '">🧭</button>' +
+        "</div>" +
+      "</div>" +
+    "</article>"
+  ).join("");
+  list.querySelectorAll(".card").forEach(card => {
+    card.addEventListener("click", e => {
+      if (e.target.closest("a,button")) return;
+      selectCard(+card.dataset.idx, true);
+    });
+  });
+}
+
+function selectCard(i, fly) {
+  selectedIdx = i;
+  document.querySelectorAll(".card").forEach(c =>
+    c.classList.toggle("sel", +c.dataset.idx === i));
+  const mk = markers[i];
+  if (map && mk) {
+    if (fly) map.flyTo(mk.getLatLng(), Math.max(map.getZoom(), 15), { duration: .7 });
+    setTimeout(() => mk.openPopup(), fly ? 650 : 0);
+  }
+}
+
+/* ---------------- Route (OSRM, same as v1) ---------------- */
+function clearRoute() {
+  if (routeLine && map) { routeLine.remove(); routeLine = null; }
+  $("routeBar").classList.remove("show");
+}
+$("routeClose").addEventListener("click", clearRoute);
+
+function routeTo(lat, lng, name) {
+  if (!userLL) {
+    pendingRoute = { lat, lng, name };
+    setStatus("Localisation en cours pour calculer l'itinéraire…");
+    locate(true);
+    return;
+  }
+  setStatus("Calcul de l'itinéraire vers " + name + "…");
+  const url = "https://router.project-osrm.org/route/v1/driving/" +
+    userLL[1] + "," + userLL[0] + ";" + lng + "," + lat +
+    "?overview=full&geometries=geojson";
+  fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(data => {
+      const r = data.routes && data.routes[0];
+      if (!r || !r.geometry) throw new Error("no route");
+      clearRoute();
+      if (map) {
+        routeLine = L.geoJSON(r.geometry, {
+          style: { color: "#57b6ff", weight: 5, opacity: .95 }
+        }).addTo(map);
+        map.fitBounds(routeLine.getBounds(), { padding: [50, 50] });
+      }
+      $("routeInfo").innerHTML = "<b>" + esc(name) + "</b> — " +
+        fmtKm(r.distance / 1000) + " · " + fmtDur(r.duration) + " en voiture";
+      $("routeGmaps").href = gmapsDir({ lat, lng });
+      $("routeBar").classList.add("show");
+      setStatus("Itinéraire affiché sur la carte.", "ok");
+      setSheet(0.40);
+    })
+    .catch(() => {
+      setStatus("Itinéraire indisponible ici — ouverture de Google Maps…", "err");
+      window.open(gmapsDir({ lat, lng }), "_blank");
+    });
+}
+
+document.addEventListener("click", e => {
+  const go = e.target.closest("[data-go]");
+  if (go) {
+    const [lat, lng] = go.dataset.go.split(",").map(Number);
+    routeTo(lat, lng, go.dataset.name || "");
+    return;
+  }
+  const sh = e.target.closest("[data-share]");
+  if (sh) {
+    const text = "Pharmacie de garde : " + sh.dataset.share +
+      " — https://www.google.com/maps/search/?api=1&query=" + sh.dataset.lat + "," + sh.dataset.lng;
+    if (navigator.share) navigator.share({ title: "Pharmacie de garde", text }).catch(() => {});
+    else if (navigator.clipboard)
+      navigator.clipboard.writeText(text).then(() => toast("Copié — collez-le où vous voulez ✓"));
+  }
+});
+
+/* ---------------- City loading ---------------- */
+function isoToFr(iso) {
+  const p = String(iso || "").split("-");
+  return p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : "";
+}
+function cityEntry(slug) { return CITIES.find(c => c.slug === slug) || CITIES[0]; }
+
+function loadCity(slug, save) {
+  city = slug;
+  if (save) { try { localStorage.setItem("pg_city", slug); } catch (e) {} }
+  const meta = cityEntry(slug);
+  $("cityName").textContent = meta.label;
+  $("brandSub").textContent = meta.kind === "directory"
+    ? "Annuaire — " + meta.label : "De garde à " + meta.label;
+  $("list").innerHTML = '<div class="skeleton"></div><div class="skeleton"></div>';
+  $("hero").innerHTML = "";
+  clearRoute();
+  selectedIdx = -1;
+
+  fetch("../data/" + slug + ".json?v=" + Date.now())
+    .then(r => { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+    .then(data => {
+      if (!data || !data.pharmacies || !data.pharmacies.length) throw new Error("empty");
+      payload = data;
+      pharmacies = data.pharmacies;
+      selectedShift = null;
+      if (map && data.center && !userLL)
+        map.flyTo(data.center, 12, { duration: .8 });
+      else if (map && data.center && userLL &&
+               havKm(userLL[0], userLL[1], data.center[0], data.center[1]) > 40)
+        map.flyTo(data.center, 12, { duration: .8 });
+      render();
+      updateFooter();
+      maybeHintCity();
+    })
+    .catch(() => {
+      payload = null; pharmacies = [];
+      $("listTitle").style.display = "none";
+      $("list").innerHTML = '<div class="empty"><span class="big">⚠️</span>' +
+        "Données indisponibles pour " + esc(meta.label) + " pour le moment.<br>" +
+        '<button id="retryCity" style="color:var(--lime);font-weight:850;text-decoration:underline;padding:8px">Réessayer</button></div>';
+      $("datasrc").textContent = "Données indisponibles pour " + meta.label + ".";
+      const rb = $("retryCity");
+      if (rb) rb.addEventListener("click", () => loadCity(slug, false));
+    });
+}
+
+function updateFooter() {
+  if (!payload) return;
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const d = new Date(payload.date + "T00:00:00");
+  const ageDays = Math.round((today - d) / 86400000);
+  let txt;
+  if (payload.kind === "directory") {
+    txt = "Annuaire des pharmacies — " + payload.label +
+          " (relevé le " + isoToFr(payload.date) + ")";
+  } else {
+    txt = "Garde du " + isoToFr(payload.date) + " — " + payload.label +
+          " · " + pharmacies.length + " pharmacies";
+    if (ageDays > 1)
+      txt += ' · <span class="stale">⚠️ données de plus d\'un jour, appelez avant de vous déplacer</span>';
+  }
+  $("datasrc").innerHTML = txt;
+  const l = $("srcLink");
+  l.href = payload.source_url || "#";
+  l.textContent = payload.source || "source";
+}
+
+/* If GPS puts the user near a different covered city, offer it — never switch silently. */
+function maybeHintCity() {
+  const hint = $("cityHint");
+  hint.classList.remove("show");
+  if (!userLL) return;
+  const cur = cityEntry(city);
+  if (!cur.center) return;
+  const curKm = havKm(userLL[0], userLL[1], cur.center[0], cur.center[1]);
+  if (curKm < 35) return;
+  let best = null, bestKm = 1e9;
+  CITIES.forEach(c => {
+    if (!c.center) return;
+    const km = havKm(userLL[0], userLL[1], c.center[0], c.center[1]);
+    if (km < bestKm) { bestKm = km; best = c; }
+  });
+  if (!best || best.slug === city || bestKm > 35 || hintDismissedFor === best.slug) return;
+  $("hintCity").textContent = best.label;
+  hint.classList.add("show");
+  $("hintGo").onclick = () => { hint.classList.remove("show"); loadCity(best.slug, true); };
+  $("hintX").onclick = () => { hintDismissedFor = best.slug; hint.classList.remove("show"); };
+}
+
+/* ---------------- Geolocation (automatic on load, like v1) ---------------- */
+function locate(manual) {
+  if (!("geolocation" in navigator)) {
+    setStatus("La géolocalisation n'est pas prise en charge par ce navigateur.", "err");
+    return;
+  }
+  $("locateBtn").classList.add("busy");
+  if (manual) setStatus("Localisation en cours…");
+  requestPos(true);
+}
+function requestPos(highAccuracy) {
+  navigator.geolocation.getCurrentPosition(pos => {
+    $("locateBtn").classList.remove("busy");
+    userLL = [pos.coords.latitude, pos.coords.longitude];
+    if (map) {
+      if (userMarker) userMarker.remove();
+      userMarker = L.marker(userLL, {
+        icon: L.divIcon({ className: "", html: '<div class="me"></div>', iconSize: [0, 0] }),
+        zIndexOffset: 1000
+      }).addTo(map).bindPopup("Vous êtes ici");
+      const cur = cityEntry(city);
+      const farFromCity = cur.center &&
+        havKm(userLL[0], userLL[1], cur.center[0], cur.center[1]) > 40;
+      if (!farFromCity) map.flyTo(userLL, 13, { duration: .8 });
+    }
+    render();
+    const items = visiblePharmacies();
+    setStatus(items.length
+      ? "Position trouvée — pharmacies classées de la plus proche à la plus éloignée."
+      : "Position trouvée.", "ok");
+    maybeHintCity();
+    if (pendingRoute) {
+      const pr = pendingRoute; pendingRoute = null;
+      routeTo(pr.lat, pr.lng, pr.name);
+    }
+  }, err => {
+    if (err.code === 3 && highAccuracy) { requestPos(false); return; }
+    $("locateBtn").classList.remove("busy");
+    pendingRoute = null;
+    if (err.code === 1)
+      setStatus("Accès à la position refusé. Autorisez la localisation pour ce site, puis réessayez.", "err", true);
+    else if (err.code === 3)
+      setStatus("Localisation impossible sur cet appareil. Sur téléphone, activez le GPS et réessayez.", "err", true);
+    else
+      setStatus("Position indisponible pour le moment.", "err", true);
+    render();
+  }, { enableHighAccuracy: highAccuracy, timeout: 30000, maximumAge: 60000 });
+}
+$("locateBtn").addEventListener("click", () => locate(true));
+
+/* ---------------- City picker ---------------- */
+function buildCityList(filter) {
+  const q = norm(filter || "");
+  const rows = CITIES
+    .filter(c => !q || norm(c.label).includes(q))
+    .slice()
+    .sort((a, b) => a.label.localeCompare(b.label, "fr"));
+  $("cityList").innerHTML = rows.length ? rows.map(c =>
+    '<button class="cityrow' + (c.slug === city ? " sel" : "") + '" data-city="' + c.slug + '">' +
+      "📍 " + esc(c.label) +
+      (c.kind === "directory" ? '<span class="ann">ANNUAIRE</span>'
+        : c.slug === city ? '<span class="check">✓</span>' : "") +
+    "</button>").join("")
+    : '<div class="empty">Aucune ville trouvée.</div>';
+  $("cityList").querySelectorAll("[data-city]").forEach(b =>
+    b.addEventListener("click", () => {
+      closeCityModal();
+      if (b.dataset.city !== city) loadCity(b.dataset.city, true);
+    }));
+}
+function openCityModal() {
+  $("cityModal").classList.add("show");
+  $("citySearch").value = "";
+  buildCityList("");
+  setTimeout(() => $("citySearch").focus(), 60);
+}
+function closeCityModal() { $("cityModal").classList.remove("show"); }
+$("cityBtn").addEventListener("click", openCityModal);
+$("citySearch").addEventListener("input", e => buildCityList(e.target.value));
+$("cityModal").addEventListener("click", e => { if (e.target === $("cityModal")) closeCityModal(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeCityModal(); });
+
+/* ---------------- Bottom-sheet drag ---------------- */
+const sheet = $("sheet");
+function setSheet(frac) {
+  sheet.style.height = Math.round(frac * 100) + "dvh";
+  if (map) setTimeout(() => map.invalidateSize(), 320);
+}
+(function () {
+  const grab = $("grab");
+  let startY = 0, startH = 0, dragging = false;
+  grab.addEventListener("pointerdown", e => {
+    dragging = true; startY = e.clientY; startH = sheet.offsetHeight;
+    sheet.classList.add("dragging");
+    grab.setPointerCapture(e.pointerId);
+  });
+  grab.addEventListener("pointermove", e => {
+    if (!dragging) return;
+    const h = Math.min(window.innerHeight * .92,
+              Math.max(window.innerHeight * .24, startH + (startY - e.clientY)));
+    sheet.style.height = h + "px";
+  });
+  const end = () => {
+    if (!dragging) return;
+    dragging = false;
+    sheet.classList.remove("dragging");
+    const frac = sheet.offsetHeight / window.innerHeight;
+    setSheet(frac < .40 ? .30 : frac > .72 ? .90 : .56);
+  };
+  grab.addEventListener("pointerup", end);
+  grab.addEventListener("pointercancel", end);
+  grab.addEventListener("dblclick", () =>
+    setSheet(sheet.offsetHeight / window.innerHeight > .7 ? .56 : .90));
+})();
+
+/* ---------------- Boot ---------------- */
+loadCity(city, false);
+locate(false);
+})();
+</script>
+</body>
+</html>
