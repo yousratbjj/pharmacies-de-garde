@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ben Jamal",
-   "address": "lotiss. Yassmine - Autre ville n°131, Sidi Kacem",
-   "phone": "+212537594480",
-   "lat": 34.226412,
-   "lng": -5.711434,
+   "name": "Pharmacie du Gharb",
+   "address": "279 bd Mohammed V, Sidi Kacem",
+   "phone": "+212537593192",
+   "lat": 34.222517,
+   "lng": -5.706917,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2264,
-  -5.7114
+  34.2225,
+  -5.7069
  ]
 }
