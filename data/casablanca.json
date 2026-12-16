@@ -1,7 +1,7 @@
 {
  "city": "casablanca",
  "label": "Casablanca",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/casablanca",
  "kind": "roster",
@@ -39,6 +39,15 @@
    "phone": "+212522321240",
    "lat": 33.513636,
    "lng": -7.643735,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alwahda",
+   "address": "avenue Docteur Moulasim Bouafi hay Jamila II (Cité Djemaa), Casablanca",
+   "phone": "+212522370716",
+   "lat": 33.5488,
+   "lng": -7.58327,
    "shift": "jour",
    "shift_label": ""
   },
@@ -86,19 +95,10 @@
    "lng": -7.580552,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE CENTRE COMMERCIAL",
-   "address": "346, COMPLEXE ARTISANAL ET COMMERCIAL LISSASFA",
-   "phone": "+212522650660",
-   "lat": 33.533122,
-   "lng": -7.674829,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.5639,
-  -7.6054
+  33.5655,
+  -7.5963
  ]
 }

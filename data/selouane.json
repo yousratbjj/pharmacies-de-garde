@@ -1,32 +1,23 @@
 {
  "city": "selouane",
  "label": "Selouane",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/selouane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie El Ayadi",
-   "address": "lot Al Omrane, Selouane",
-   "phone": "+212536359091",
-   "lat": 35.070629,
-   "lng": -2.923369,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Selouane",
-   "address": "bd. Mohammed V, Selouane",
-   "phone": "+212536358469",
-   "lat": 35.07085,
-   "lng": -2.94085,
-   "shift": "nuit",
+   "name": "Pharmacie Abderrahmane",
+   "address": "Rte Zaio, Selouane",
+   "phone": "+212652678895",
+   "lat": 35.071491,
+   "lng": -2.939954,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0707,
-  -2.9321
+  35.0715,
+  -2.94
  ]
 }

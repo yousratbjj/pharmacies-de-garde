@@ -1,23 +1,32 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie AlFerdaous",
+   "address": "1689 lot. AlWafaa, Larache",
+   "phone": "+212539520873",
+   "lat": 35.175983,
+   "lng": -6.149067,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Ibn Rochd",
    "address": "88 bd. Abdelmoumen Ben Ali, Larache",
    "phone": "+212539915607",
-   "lat": 35.188983,
-   "lng": -6.151483,
+   "lat": 35.1890139,
+   "lng": -6.1515995,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.189,
-  -6.1515
+  35.1825,
+  -6.1503
  ]
 }

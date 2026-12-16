@@ -1,23 +1,23 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Abouab El Kheir",
-   "address": "1350 lotiss. Jnane El Kheir, Ben Guerir",
-   "phone": "+212708869166",
-   "lat": 32.236654,
-   "lng": -7.944377,
-   "shift": "nuit",
+   "name": "Pharmacie Jaâfar",
+   "address": "4 av Hassan II hay El Amal, Ben Guerir",
+   "phone": "+212524317407",
+   "lat": 32.228233,
+   "lng": -7.95025,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2367,
-  -7.9444
+  32.2282,
+  -7.9502
  ]
 }

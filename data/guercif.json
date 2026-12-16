@@ -1,32 +1,32 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Madina",
-   "address": "av. Abdelmoumen ben Ali, Guercif",
-   "phone": "+212535675809",
-   "lat": 34.22393,
-   "lng": -3.34611,
+   "name": "Pharmacie Centrale",
+   "address": "bd. Mohammed V ang. av. Al Ittihad, Guercif",
+   "phone": "+212535675056",
+   "lat": 34.2242,
+   "lng": -3.350067,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Moderne",
-   "address": "lotissement laaricha, Guercif",
-   "phone": "+212535201321",
-   "lat": 34.2381,
-   "lng": -3.34483,
+   "name": "Pharmacie Moulay Ahmed",
+   "address": "Route Saka, Guercif",
+   "phone": "+212535200573",
+   "lat": 34.231311,
+   "lng": -3.350973,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.231,
-  -3.3455
+  34.2278,
+  -3.3505
  ]
 }

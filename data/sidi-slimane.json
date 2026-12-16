@@ -1,23 +1,23 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie la Clinique",
-   "address": "Hay Essalam bloc 5 n°10, Sidi Slimane",
-   "phone": "+212537501392",
-   "lat": 34.255413,
-   "lng": -5.918227,
+   "name": "Pharmacie Menara",
+   "address": "36 Menara III, Sidi Slimane",
+   "phone": "+212537503323",
+   "lat": 34.252787,
+   "lng": -5.916866,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2554,
-  -5.9182
+  34.2528,
+  -5.9169
  ]
 }

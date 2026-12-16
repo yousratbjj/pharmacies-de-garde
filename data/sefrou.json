@@ -1,32 +1,50 @@
 {
  "city": "sefrou",
  "label": "Sefrou",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sefrou",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Charifi",
-   "address": "av ElIdrissi rue 227 n°97 Habouna, Séfrou",
-   "phone": "+212535660689",
-   "lat": 33.825286,
-   "lng": -4.833772,
-   "shift": "nuit",
+   "name": "Pharmacie Fadil",
+   "address": "648 rue Aghaliba, Séfrou",
+   "phone": "+212535661818",
+   "lat": 33.8315,
+   "lng": -4.830333,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Rachad",
-   "address": "rue Errachad, Séfrou",
-   "phone": "+212535662603",
-   "lat": 33.838359,
-   "lng": -4.82254,
-   "shift": "nuit",
+   "name": "Pharmacie Habitat",
+   "address": "114 bd Hassan 1ér Sette Massouda, Séfrou",
+   "phone": "+212535969242",
+   "lat": 33.83212,
+   "lng": -4.83702,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie les Cérises",
+   "address": "140 Ibnou Zaidoun Habouna, Séfrou",
+   "phone": "+212535683583",
+   "lat": 33.82639,
+   "lng": -4.83121,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rfaif",
+   "address": "lotiss. Essabah Rfaif, Séfrou",
+   "phone": "+212535969809",
+   "lat": 33.82067,
+   "lng": -4.82625,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8318,
-  -4.8282
+  33.8277,
+  -4.8312
  ]
 }

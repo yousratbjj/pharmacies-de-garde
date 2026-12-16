@@ -1,86 +1,59 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ahmed Hajji",
-   "address": "3 bd Hassan II imm. 6 lot Mouline Bettana, Salé",
-   "phone": "+212537803271",
-   "lat": 34.035123,
-   "lng": -6.808587,
-   "shift": "nuit",
+   "name": "Pharmacie AlHanane",
+   "address": "18 rue Abda résid. Idriss II Bettana, Salé",
+   "phone": "+212537801585",
+   "lat": 34.031466,
+   "lng": -6.799557,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Mouahad",
-   "address": "9 bd Mehdi Ben Toumert, Salé",
-   "phone": "+212537860968",
-   "lat": 34.041433,
-   "lng": -6.802648,
-   "shift": "nuit",
+   "name": "Pharmacie Arrahma",
+   "address": "155 bd Ibn El Haytem cité oued Eddahab, Salé",
+   "phone": "+212537871805",
+   "lat": 34.064046,
+   "lng": -6.768797,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Azzahra",
-   "address": "7 X bd Oued Arromane hay Inbiat, Salé",
-   "phone": "+212537807100",
-   "lat": 34.050299,
-   "lng": -6.776232,
-   "shift": "nuit",
+   "name": "Pharmacie Bayt Al Mostakbal 2",
+   "address": "Projet Bayt Al Mostakbal 2 Imm. A5 mag. Douar Mika Tribu Ameur - Laayayda°1, Salé",
+   "phone": "+212537875287",
+   "lat": 34.084007,
+   "lng": -6.771265,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bouchouk",
-   "address": "3 Lotiss Bouchouk 1 Rte Kénitra résid. Salah-Eddine imm.4, Salé",
-   "phone": "+212537846691",
-   "lat": 34.0543,
-   "lng": -6.79154,
-   "shift": "nuit",
+   "name": "Pharmacie ElBaz",
+   "address": "5 lotiss. Al Jazira Khadra hay Chmaou, Salé",
+   "phone": "+212537482342",
+   "lat": 34.067766,
+   "lng": -6.80592,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du Maghreb Arabe",
-   "address": "Lot Villa 1223 N°4, (Prés du lycée-Collège du Maghreb Arabe)",
-   "phone": "+212537531310",
-   "lat": 33.9982188,
-   "lng": -6.7337354,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Al Baytar",
-   "address": "128 lotiss. RIad Sala Sidi Brahim Boulaajoul, Salé",
-   "phone": "+212641027703",
-   "lat": 34.071336,
-   "lng": -6.744381,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Osra",
-   "address": "lotiss. Rommane rue 3 n° 50 Sidi Moussa, Salé",
-   "phone": "+212537880242",
-   "lat": 34.046841,
-   "lng": -6.820284,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE AR",
-   "address": "Rond point plateau Lot Zanfari N°1, Route de Meknes",
-   "phone": "+212537873524",
-   "lat": 34.063166,
-   "lng": -6.782766,
-   "shift": "nuit",
+   "name": "Pharmacie Pasteur",
+   "address": "bd Mohammed V résid. AlBouchra imm. B mag. 8, Salé",
+   "phone": "+212537855141",
+   "lat": 34.048068,
+   "lng": -6.800758,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0451,
-  -6.7825
+  34.0591,
+  -6.7893
  ]
 }

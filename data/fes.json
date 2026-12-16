@@ -1,68 +1,68 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Ouafae",
-   "address": "394 lotiss. El Wafa, Fès",
-   "phone": "+212535619201",
-   "lat": 34.011097,
-   "lng": -4.976476,
+   "name": "Pharmacie Chifae Oulad Maala",
+   "address": "hay Ain Chkef - Autre ville douar oulad Maala, Fès",
+   "phone": "+212662271416",
+   "lat": 34.040402,
+   "lng": -5.008672,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlYoumne",
-   "address": "1 lotiss. Dalila résid. Dalia I4, Fès",
-   "phone": "+212535726564",
-   "lat": 34.009336,
-   "lng": -5.04156,
+   "name": "Pharmacie ElHijazi",
+   "address": "17 lotiss. Hatim Bensouda, Fès",
+   "phone": "+212535729764",
+   "lat": 34.018412,
+   "lng": -5.046102,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Ghazi",
-   "address": "263 lotiss. Jad ex- Tajmouati Tghat Ain Kadous, Fès",
-   "phone": "+212535623456",
-   "lat": 34.056669,
-   "lng": -5.015642,
+   "name": "Pharmacie Lblida",
+   "address": "30 derb Chouwara hay Lblida, Fès",
+   "phone": "+212632775720",
+   "lat": 34.066514,
+   "lng": -4.971259,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Erriad",
-   "address": "161 hay Raha lotiss. Bennis, Fès",
-   "phone": "+212535607337",
-   "lat": 34.024,
-   "lng": -5.011333,
+   "name": "Pharmacie Mamalik",
+   "address": "113 rue Mamalik q. Bendebab, Fès",
+   "phone": "+212535703699",
+   "lat": 34.065898,
+   "lng": -4.996815,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Sidi Ahmed Chaoui",
-   "address": "28 Chaoui Siége ang. Sidi Ahmed Talaâ Sghira, Fès",
-   "phone": "+212535740573",
-   "lat": 34.006153,
-   "lng": -4.978067,
+   "name": "Pharmacie Menzeh Saiss",
+   "address": "40 rte Sidi Harazem - Autre ville lot Menzeh, Fès",
+   "phone": "+212535766040",
+   "lat": 34.007505,
+   "lng": -4.954,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Tanara",
-   "address": "5 lotiss. Jenane - Autre ville extension 10 Ain Chkef, Fès",
-   "phone": "+212535979120",
-   "lat": 33.946787,
-   "lng": -5.034023,
+   "name": "Pharmacie Zahra",
+   "address": "5 rte de Sefrou ville nouvelle, Fès",
+   "phone": "+212535642924",
+   "lat": 34.02875,
+   "lng": -4.99205,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.009,
-  -5.0095
+  34.0379,
+  -4.9948
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ezzaouia",
-   "address": "134 rue ElJadida hay ElFarah, Tiflet",
-   "phone": "+212537514381",
-   "lat": 33.89258,
-   "lng": -6.32137,
-   "shift": "nuit",
+   "name": "Pharmacie Intilak",
+   "address": "15 q. Andaloussia, Tiflet",
+   "phone": "+212654044089",
+   "lat": 33.89266,
+   "lng": -6.3302,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8926,
-  -6.3214
+  33.8927,
+  -6.3302
  ]
 }

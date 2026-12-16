@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Centrale",
-   "address": "119 place Mohammed V, Boujad",
-   "phone": "+212523414207",
-   "lat": 32.771353,
-   "lng": -6.394628,
+   "name": "Pharmacie Nahda",
+   "address": "51 hay Nahda - Autre ville NA 3, Boujad",
+   "phone": "+212523414823",
+   "lat": 32.785351,
+   "lng": -6.389207,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7714,
-  -6.3946
+  32.7854,
+  -6.3892
  ]
 }
