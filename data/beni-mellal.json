@@ -7,6 +7,24 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "La Grande Pharmacie",
+   "address": "37 lotiss. Mabrouka, Beni Mellal",
+   "phone": "+212523480955",
+   "lat": 32.321714,
+   "lng": -6.378928,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Beni Mellal",
+   "address": "16 rue des Martyrs",
+   "phone": "+212523483652",
+   "lat": 32.33365,
+   "lng": -6.35345,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Bismi Allah",
    "address": "53 bd Hassan II hay ElMassira II bloc n°10, Beni Mellal",
    "phone": "+212523483022",
@@ -16,29 +34,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Raed",
-   "address": "1 lotiss. Essalam - Autre ville, Beni Mellal",
-   "phone": "+212523421400",
-   "lat": 32.323444,
-   "lng": -6.367501,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Béni Mellal",
-   "address": "16, Rue Des Martyrs, 23000, Béni Mellal",
-   "phone": "+212523483652",
-   "lat": 32.33365,
-   "lng": -6.35345,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Dar Dbagh",
    "address": "8MJ4+XP4, Béni Mellal107، زنقة 10، شارع نواكشوط. حي دار الدباغ",
    "phone": "+212523424041",
-   "lat": 32.3323781,
-   "lng": -6.343164,
+   "lat": 32.3332299,
+   "lng": -6.3458368,
    "shift": "jour",
    "shift_label": ""
   },
@@ -61,17 +61,26 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Raed",
+   "address": "1 lotiss. Essalam - Autre ville, Beni Mellal",
+   "phone": "+212523421400",
+   "lat": 32.323444,
+   "lng": -6.367501,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Takadoum",
    "address": "rue bouzakeri ben khallouk lot barak N10, Béni Mellalبلوك 28، رقم 9. حي التقدم",
    "phone": "+212523486949",
-   "lat": 32.343267,
+   "lat": 32.3432667,
    "lng": -6.3462,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.3376,
-  -6.3531
+  32.3357,
+  -6.3566
  ]
 }

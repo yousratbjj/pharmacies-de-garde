@@ -43,6 +43,33 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie du Parc",
+   "address": "Pharmacie Du Parc, masjid al oumma ex melhaoui N 15 Place",
+   "phone": "+212536707170",
+   "lat": 34.670705,
+   "lng": -1.908386,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Essaada",
+   "address": "3 Rue Abdelmalek Saadi, Oujda",
+   "phone": "+212536683404",
+   "lat": 34.6924,
+   "lng": -1.9180167,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Baja",
+   "address": "Pharmacie Ibn Baja, hay Andalous, résid. Kenzi 2 bloc S imm.33",
+   "phone": "+212536505639",
+   "lat": 34.6532939,
+   "lng": -1.8792348,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie La Maman",
    "address": "hay Riad lot Mouahidine n°335, Oujda",
    "phone": "+212536512043",
@@ -52,35 +79,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Irchad",
-   "address": "Hay Al Hikma Bouarfa rue Abderahim Maarouf N°1حي الحكمة بوعرفة زنقة عبد الرحيم معروف رقم1",
-   "phone": "+212 536502459",
-   "lat": 34.6565776,
-   "lng": -1.9042065,
+   "name": "Pharmacie Nil",
+   "address": "75 rue AlFourat hay Najd Sidi Yahya, Oujda",
+   "phone": "+212536540062",
+   "lat": 34.6624333,
+   "lng": -1.8733167,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Manar",
-   "address": "Hay AlManar lotiss. AlAmri n°17 Rte de Taza, Oujda",
-   "phone": "+212 536518585",
-   "lat": 34.6819804,
-   "lng": -1.9413182,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Parc",
-   "address": "Pharmacie Du Parc, masjid al oumma ex melhaoui N 15 Place",
-   "phone": "+212 536 70 71 70",
-   "lat": 34.6709584,
-   "lng": -1.9079627,
+   "name": "Pharmacie Principale",
+   "address": "37 bd. Bir Anzarane, Oujda",
+   "phone": "+212536682698",
+   "lat": 34.6763,
+   "lng": -1.92245,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6747,
-  -1.9179
+  34.6744,
+  -1.9091
  ]
 }

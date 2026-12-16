@@ -12,16 +12,7 @@
    "phone": "+212537803271",
    "lat": 34.035123,
    "lng": -6.808587,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Abridi",
-   "address": "Rés. Dalal, Imb 4 Mag 12 Ouled Hlal Hssain",
-   "phone": "+212537831886",
-   "lat": 34.0031947,
-   "lng": -6.7467236,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +21,7 @@
    "phone": "+212537860968",
    "lat": 34.041433,
    "lng": -6.802648,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +30,7 @@
    "phone": "+212537807100",
    "lat": 34.050299,
    "lng": -6.776232,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +39,7 @@
    "phone": "+212537846691",
    "lat": 34.0543,
    "lng": -6.79154,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +48,7 @@
    "phone": "+212537531310",
    "lat": 33.9982188,
    "lng": -6.7337354,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +57,7 @@
    "phone": "+212641027703",
    "lat": 34.071336,
    "lng": -6.744381,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,12 +66,21 @@
    "phone": "+212537880242",
    "lat": 34.046841,
    "lng": -6.820284,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "PHARMACIE AR",
+   "address": "Rond point plateau Lot Zanfari N°1, Route de Meknes",
+   "phone": "+212537873524",
+   "lat": 34.063166,
+   "lng": -6.782766,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0376,
-  -6.778
+  34.0451,
+  -6.7825
  ]
 }
