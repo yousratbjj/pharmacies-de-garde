@@ -1,11 +1,20 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "La Grande Pharmacie",
+   "address": "37 lotiss. Mabrouka, Beni Mellal",
+   "phone": "+212523480955",
+   "lat": 32.321714,
+   "lng": -6.378928,
+   "shift": "24h",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Bismi Allah",
    "address": "53 bd Hassan II hay ElMassira II bloc n°10, Beni Mellal",
@@ -30,7 +39,7 @@
    "phone": "+212523483652",
    "lat": 32.3336981,
    "lng": -6.3535899,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -39,12 +48,12 @@
    "phone": "+212523424041",
    "lat": 32.3323781,
    "lng": -6.343164,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  32.3355,
-  -6.356
+  32.3327,
+  -6.3606
  ]
 }

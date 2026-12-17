@@ -1,32 +1,23 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Centrale",
-   "address": "bd. Mohammed V ang. av. Al Ittihad, Guercif",
-   "phone": "+212535675056",
-   "lat": 34.2242,
-   "lng": -3.350067,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Moulay Ahmed",
-   "address": "Route Saka, Guercif",
-   "phone": "+212535200573",
-   "lat": 34.231311,
-   "lng": -3.350973,
+   "name": "Pharmacie Nougd (Hamria AlJadida)",
+   "address": "36 bd. Abdelkrim El Khattabi hay Nougd, Guercif",
+   "phone": "+212535200115",
+   "lat": 34.232395,
+   "lng": -3.353883,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2278,
-  -3.3505
+  34.2324,
+  -3.3539
  ]
 }

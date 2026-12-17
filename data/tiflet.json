@@ -1,23 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Intilak",
-   "address": "15 q. Andaloussia, Tiflet",
-   "phone": "+212654044089",
-   "lat": 33.89266,
-   "lng": -6.3302,
-   "shift": "nuit",
+   "name": "Pharmacie AlWarda",
+   "address": "Cité Warda n°83, Tiflet",
+   "phone": "+212537514500",
+   "lat": 33.89237,
+   "lng": -6.32223,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8927,
-  -6.3302
+  33.8924,
+  -6.3222
  ]
 }

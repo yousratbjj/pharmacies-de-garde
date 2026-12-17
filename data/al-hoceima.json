@@ -1,32 +1,23 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Achifa",
-   "address": "1 av. Abbas M'Saadi, Al Hoceima",
-   "phone": "+212539980655",
-   "lat": 35.247704,
-   "lng": -3.936112,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de Lhopital Provincial",
-   "address": "la rocad vers nador Le nouveau hopital provincial, ait youssef ouali, N16, Al Hoceïma",
-   "phone": "",
-   "lat": 35.1936213,
-   "lng": -3.9107516,
+   "name": "Pharmacie Noumidia",
+   "address": "57 rue Abdellah BenYacine, Al Hoceima",
+   "phone": "+212539980645",
+   "lat": 35.238983,
+   "lng": -3.9274,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2207,
-  -3.9234
+  35.239,
+  -3.9274
  ]
 }

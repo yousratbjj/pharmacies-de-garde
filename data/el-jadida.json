@@ -1,7 +1,7 @@
 {
  "city": "el-jadida",
  "label": "El Jadida",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/el-jadida",
  "kind": "roster",
@@ -25,26 +25,80 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Khalil Jabrane",
-   "address": "108 lotiss. El Wafa imm. A q. Al Matar, El Jadida",
-   "phone": "+212523371757",
-   "lat": 33.228595,
-   "lng": -8.51984,
-   "shift": "nuit",
+   "name": "Pharmacie Achraf Al Idrissi",
+   "address": "bd Khalil Jabrane Diar Al Mansour imm. 8 GH 52 n°6, El Jadida",
+   "phone": "+212523374920",
+   "lat": 33.230838,
+   "lng": -8.527671,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Source",
-   "address": "20 X rue Jabal Habri, El Jadida",
-   "phone": "+212523393333",
-   "lat": 33.254983,
-   "lng": -8.517383,
-   "shift": "nuit",
+   "name": "Pharmacie Albreija",
+   "address": "59 Pl. Abdelkrim Khattabi, El Jadida",
+   "phone": "+212523343928",
+   "lat": 33.257267,
+   "lng": -8.505667,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Atlas",
+   "address": "rte de Marrakech imm. Abou El Faraj, El Jadida",
+   "phone": "+212523340900",
+   "lat": 33.218983,
+   "lng": -8.4922,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hakima",
+   "address": "31 lotiss. Hakima Sidi Moussa, El Jadida",
+   "phone": "+212523355653",
+   "lat": 33.2375,
+   "lng": -8.49145,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Izdihare",
+   "address": "hay Ennajd n°1 Riad Essalam Res. Izdihare, El Jadida",
+   "phone": "+212523392279",
+   "lat": 33.229406,
+   "lng": -8.512636,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Santé",
+   "address": "rte Sidi Bouzid résid. Najmat AlJanoub III D1 n°5, El Jadida",
+   "phone": "+212523392487",
+   "lat": 33.237817,
+   "lng": -8.531233,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie l'Hôpital",
+   "address": "32 rue Fès Plateau, El Jadida",
+   "phone": "+212523355745",
+   "lat": 33.249033,
+   "lng": -8.513167,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Najih",
+   "address": "44 X bd Kacem Al Iraqi Essaada III, El Jadida",
+   "phone": "+212523393307",
+   "lat": 33.2432,
+   "lng": -8.531017,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.2374,
-  -8.5125
+  33.237,
+  -8.5118
  ]
 }

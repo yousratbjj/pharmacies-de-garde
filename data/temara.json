@@ -1,36 +1,54 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie du quartier",
-   "address": "1457 av. Tarik Ibn Ziyad Massira II, Témara",
-   "phone": "+212537600779",
-   "lat": 33.922833,
-   "lng": -6.897467,
-   "shift": "nuit",
+   "name": "Pharmacie 15 Novembre",
+   "address": "Résidence Soufia ,N4 Avenue Mohamed 5",
+   "phone": "+212537415999",
+   "lat": 33.917166,
+   "lng": -6.923804,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie MIRAMAR",
-   "address": "Harhoura, Témara",
-   "phone": "+212537744445",
-   "lat": 33.9438848,
-   "lng": -6.9337189,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Andaloussi",
-   "address": "62 bd Mohammed V, Témara",
+   "name": "Pharmacie ANDALOUSSI",
+   "address": "Centre, Témara",
    "phone": "+212537642712",
-   "lat": 33.916817,
-   "lng": -6.920383,
-   "shift": "nuit",
+   "lat": 33.9169582,
+   "lng": -6.9199853,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie l`Olivier",
+   "address": "Oulad Mtaâ, Témara",
+   "phone": "+212537608801",
+   "lat": 33.917166,
+   "lng": -6.923804,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mirador",
+   "address": "2 bd Allal Ben Abdallah - Autre ville résid. Faouzi, El Harhoura",
+   "phone": "+212537744493",
+   "lat": 33.924958,
+   "lng": -6.958937,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Moulay Idriss",
+   "address": "lot 103 sect.1 Massira I, Témara",
+   "phone": "+212537602270",
+   "lat": 33.932667,
+   "lng": -6.898133,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,21 +57,21 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Val d'Or",
-   "address": "22 av Moulay Abdellah, El Harhoura",
-   "phone": "+212537749494",
-   "lat": 33.904887,
-   "lng": -6.989039,
-   "shift": "nuit",
+   "name": "Pharmacie l'Amitié",
+   "address": "49 Projet Ennasr résid. des Bidon Ville, Témara",
+   "phone": "+212537644683",
+   "lat": 33.89651,
+   "lng": -6.92955,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9169,
-  -6.9352
+  33.9145,
+  -6.9271
  ]
 }

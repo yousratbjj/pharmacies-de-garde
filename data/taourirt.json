@@ -1,23 +1,32 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ennahda (Renaissance)",
-   "address": "195 rue ElHoceima hay Ennahda, Taourirt",
-   "phone": "+212536698424",
-   "lat": 34.411433,
-   "lng": -2.892654,
-   "shift": "nuit",
+   "name": "Pharmacie 20 Août",
+   "address": "52 lotiss. 20 Août hay Takaddoum, Taourirt",
+   "phone": "+212536679255",
+   "lat": 34.39814,
+   "lng": -2.9032,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Taourirte",
+   "address": "Taourirt",
+   "phone": "",
+   "lat": 34.4104307,
+   "lng": -2.8921317,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4114,
-  -2.8927
+  34.4043,
+  -2.8977
  ]
 }

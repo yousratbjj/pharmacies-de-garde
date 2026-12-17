@@ -1,68 +1,50 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chifae Oulad Maala",
-   "address": "hay Ain Chkef - Autre ville douar oulad Maala, Fès",
-   "phone": "+212662271416",
-   "lat": 34.040402,
-   "lng": -5.008672,
+   "name": "Pharmacie Bahia",
+   "address": "66 rue Midelt hay Najah Sidi Brahim, Fès",
+   "phone": "+212535732870",
+   "lat": 34.02465,
+   "lng": -4.985333,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ElHijazi",
-   "address": "17 lotiss. Hatim Bensouda, Fès",
-   "phone": "+212535729764",
-   "lat": 34.018412,
-   "lng": -5.046102,
+   "name": "Pharmacie Errachid",
+   "address": "hay Al Wifaq rue 9 n°36 38 Aïn Haroun, Fès",
+   "phone": "+212535646400",
+   "lat": 34.070614,
+   "lng": -5.002119,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lblida",
-   "address": "30 derb Chouwara hay Lblida, Fès",
-   "phone": "+212632775720",
-   "lat": 34.066514,
-   "lng": -4.971259,
+   "name": "Pharmacie Kenza Skalli",
+   "address": "rte Ain Chkef lotiss. Ryad Al Yassamine, Fès",
+   "phone": "+212664412027",
+   "lat": 33.99164,
+   "lng": -5.00535,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mamalik",
-   "address": "113 rue Mamalik q. Bendebab, Fès",
-   "phone": "+212535703699",
-   "lat": 34.065898,
-   "lng": -4.996815,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Menzeh Saiss",
-   "address": "40 rte Sidi Harazem - Autre ville lot Menzeh, Fès",
-   "phone": "+212535766040",
-   "lat": 34.007505,
-   "lng": -4.954,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zahra",
-   "address": "5 rte de Sefrou ville nouvelle, Fès",
-   "phone": "+212535642924",
-   "lat": 34.02875,
-   "lng": -4.99205,
+   "name": "Pharmacie Sehb Elward",
+   "address": "hay Sehb El Ward rue 3 n°5 bled Bennani, Fès",
+   "phone": "+212535761484",
+   "lat": 34.057896,
+   "lng": -4.952568,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0379,
-  -4.9948
+  34.0362,
+  -4.9863
  ]
 }

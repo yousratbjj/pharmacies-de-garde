@@ -1,7 +1,7 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
@@ -43,24 +43,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du Parc",
-   "address": "Pharmacie Du Parc, masjid al oumma ex melhaoui N 15 Place",
-   "phone": "+212536707170",
-   "lat": 34.670705,
-   "lng": -1.908386,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Baja",
-   "address": "Pharmacie Ibn Baja, hay Andalous, résid. Kenzi 2 bloc S imm.33",
-   "phone": "+212536505639",
-   "lat": 34.6532939,
-   "lng": -1.8792348,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie La Maman",
    "address": "hay Riad lot Mouahidine n°335, Oujda",
    "phone": "+212536512043",
@@ -77,10 +59,28 @@
    "lng": -1.9042065,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie du Parc",
+   "address": "Pharmacie Du Parc, masjid al oumma ex melhaoui N 15 Place",
+   "phone": "+212 536 70 71 70",
+   "lat": 34.6709584,
+   "lng": -1.9079627,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elachouri Stade d'Honneur",
+   "address": "Rue Ibn El Baraa",
+   "phone": "+212 536512980",
+   "lat": 34.664806,
+   "lng": -1.9328012,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.6711,
-  -1.9102
+  34.6726,
+  -1.9168
  ]
 }

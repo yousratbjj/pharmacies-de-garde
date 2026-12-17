@@ -1,32 +1,32 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibnou Baja",
-   "address": "25 Av. Hassan II imm. Couscous",
-   "phone": "+212535673075",
-   "lat": 34.22475,
-   "lng": -4.009033,
-   "shift": "nuit",
+   "name": "Pharmacie Aharrach",
+   "address": "Place Mly ElHassan Taza haut, Taza",
+   "phone": "+212535270008",
+   "lat": 34.209617,
+   "lng": -4.0153,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mly Youssef",
-   "address": "bd. My Youssef résid. Sara n°6, Taza",
-   "phone": "+212535285801",
-   "lat": 34.213667,
-   "lng": -4.010867,
-   "shift": "nuit",
+   "name": "Pharmacie Victoria",
+   "address": "Cité Ourida C n°87, Taza",
+   "phone": "+212535281146",
+   "lat": 34.21815,
+   "lng": -3.998933,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2192,
-  -4.0099
+  34.2139,
+  -4.0071
  ]
 }

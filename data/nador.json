@@ -1,7 +1,7 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
@@ -34,11 +34,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ahkim",
-   "address": "12 rue Tanger, Nador",
-   "phone": "+212536320906",
-   "lat": 35.189333,
-   "lng": -2.926667,
+   "name": "Pharmacie AlAssil",
+   "address": "rue Abass Mohamed, Nador",
+   "phone": "+212536337255",
+   "lat": 35.171683,
+   "lng": -2.922167,
    "shift": "jour",
    "shift_label": ""
   },
@@ -52,35 +52,35 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlWatane",
-   "address": "Quartier Oulad Boutayeb rte de Zghanghan, Nador",
-   "phone": "+212536606230",
-   "lat": 35.159117,
-   "lng": -2.953283,
+   "name": "Pharmacie Hamama",
+   "address": "K050 rte de Zghanghan km 5 Ehaddaden, Nador",
+   "phone": "+212536330425",
+   "lat": 35.161953,
+   "lng": -2.964738,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Jaadar",
-   "address": "Rte de Zghanghan, Nador",
-   "phone": "+212536352755",
-   "lat": 35.154267,
-   "lng": -2.983483,
+   "name": "Pharmacie Igounaf",
+   "address": "q. Igounaf, Nador",
+   "phone": "+212536603796",
+   "lat": 35.18356,
+   "lng": -2.936536,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mariam",
-   "address": "Ihaddaden, Nador",
-   "phone": "+212536351403",
-   "lat": 35.162974,
-   "lng": -2.975704,
+   "name": "Pharmacie Taha Houssein",
+   "address": "av Prince Héritier Sidi Mohamed, Nador",
+   "phone": "+212536350017",
+   "lat": 35.157033,
+   "lng": -2.985917,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1673,
-  -2.9426
+  35.1684,
+  -2.9388
  ]
 }

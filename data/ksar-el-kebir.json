@@ -1,32 +1,23 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Alwafae",
-   "address": "43 Avenue Bir Anzarane, Ksar El Kébir",
-   "phone": "+212539918888",
-   "lat": 34.99495,
-   "lng": -5.9055,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Oued Elmakhazine",
-   "address": "2",
-   "phone": "+212539918772",
-   "lat": 35.0016178,
-   "lng": -5.906638,
+   "name": "Pharmacie Nouvelle",
+   "address": "hay Ourouba rue 16 n°8, Ksar El Kébir",
+   "phone": "+212539907229",
+   "lat": 34.998967,
+   "lng": -5.8978,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.9983,
-  -5.9061
+  34.999,
+  -5.8978
  ]
 }

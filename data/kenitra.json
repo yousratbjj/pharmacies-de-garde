@@ -1,7 +1,7 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
@@ -16,35 +16,44 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hôtel de Ville",
-   "address": "412 bd Mohammed V, Kénitra",
-   "phone": "+212537371398",
-   "lat": 34.258304,
-   "lng": -6.5882253,
+   "name": "Pharmacie 20 Août",
+   "address": "hay El Wafa 4 n°110, Kénitra",
+   "phone": "+212534425190",
+   "lat": 34.229974,
+   "lng": -6.54464,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de l'Ecole",
+   "address": "hay Ouled Oujih bloc A lot 172, Kénitra",
+   "phone": "+212537350276",
+   "lat": 34.262761,
+   "lng": -6.620962,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Irchad",
-   "address": "117 bd Massira El Khadra lotiss. Irchad Saknia, Kénitra",
+   "address": "117 boulevard Massira El Khadra, lotissement Irchad117 شارع المسيرة الخضراء، تجزئة إرشاد، الساكنية",
    "phone": "+212537392900",
    "lat": 34.24118,
-   "lng": -6.548486,
+   "lng": -6.5484857,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Youssef",
-   "address": "1777 lotiss. Ismailia rte de Mehdia, Kénitra",
+   "address": "Route de Mehdia,lot Ismailia n1777",
    "phone": "+212537351605",
-   "lat": 34.272558,
-   "lng": -6.604431,
+   "lat": 34.2725581,
+   "lng": -6.6044313,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.256,
-  -6.5729
+  34.2517,
+  -6.5738
  ]
 }

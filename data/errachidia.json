@@ -1,32 +1,23 @@
 {
  "city": "errachidia",
  "label": "Errachidia",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/errachidia",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chifae",
-   "address": "27 rue Knadssa, Errachidia",
-   "phone": "+212535571443",
-   "lat": 31.930891,
-   "lng": -4.430753,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mohamed Yasser",
-   "address": "22 lotiss. Al Oukhouwa, Errachidia",
-   "phone": "+212535573226",
-   "lat": 31.913964,
-   "lng": -4.446363,
-   "shift": "nuit",
+   "name": "Pharmacie Populaire",
+   "address": "lot Mly Ali Chérif, Errachidia",
+   "phone": "+212535790685",
+   "lat": 31.939742,
+   "lng": -4.45141,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  31.9224,
-  -4.4386
+  31.9397,
+  -4.4514
  ]
 }

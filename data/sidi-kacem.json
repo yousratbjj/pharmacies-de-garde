@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie du Gharb",
-   "address": "279 bd Mohammed V, Sidi Kacem",
-   "phone": "+212537593192",
-   "lat": 34.222517,
-   "lng": -5.706917,
-   "shift": "nuit",
+   "name": "Pharmacie Nouvelle",
+   "address": "33 Rue 22, Sidi Kacem",
+   "phone": "+212537593346",
+   "lat": 34.2228,
+   "lng": -5.709,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2225,
-  -5.7069
+  34.2228,
+  -5.709
  ]
 }

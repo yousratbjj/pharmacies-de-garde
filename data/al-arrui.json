@@ -1,23 +1,23 @@
 {
  "city": "al-arrui",
  "label": "Al Arrui",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-arrui",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Rahmani",
-   "address": "160 bd Al Massira Al Khadra, Al Arrui",
-   "phone": "+212536361359",
-   "lat": 35.011733,
-   "lng": -2.999083,
+   "name": "Pharmacie l'Hôpital",
+   "address": "bd Allal Ben Abdallah - Autre ville, Al Arrui",
+   "phone": "+212536362261",
+   "lat": 35.00375,
+   "lng": -3.00723,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0117,
-  -2.9991
+  35.0037,
+  -3.0072
  ]
 }
