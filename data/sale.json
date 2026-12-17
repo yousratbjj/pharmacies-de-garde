@@ -12,7 +12,7 @@
    "phone": "+212537801585",
    "lat": 34.031466,
    "lng": -6.799557,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537871805",
    "lat": 34.064046,
    "lng": -6.768797,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212537875287",
    "lat": 34.084007,
    "lng": -6.771265,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +39,16 @@
    "phone": "+212537482342",
    "lat": 34.067766,
    "lng": -6.80592,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jardins Maamoura",
+   "address": "Résidence jardins maamoura imm 230 magasin 1",
+   "phone": "+212537536274",
+   "lat": 34.044889,
+   "lng": -6.814017,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,12 +57,39 @@
    "phone": "+212537855141",
    "lat": 34.048068,
    "lng": -6.800758,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dahab",
+   "address": "47 bd Six Novembre hay Hourya Tabriquet, Salé",
+   "phone": "+212537851291",
+   "lat": 34.048433,
+   "lng": -6.805617,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Karrakchou",
+   "address": "45 rue Boutswana hay Oued Eddahab, Salé",
+   "phone": "+212537873755",
+   "lat": 34.065665,
+   "lng": -6.768453,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Koutoubia",
+   "address": "41 rte de Mehdia lotiss. Koutoubia II n°1, Salé",
+   "phone": "+212537784633",
+   "lat": 34.062873,
+   "lng": -6.807902,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0591,
-  -6.7893
+  34.0575,
+  -6.7936
  ]
 }

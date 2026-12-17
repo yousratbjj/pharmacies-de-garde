@@ -34,71 +34,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ahl Assiha",
-   "address": "1061 lotiss. Al Omrane Ouisslane tranche 7, Meknès",
-   "phone": "+212535410274",
-   "lat": 33.900517,
-   "lng": -5.458908,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Qods",
-   "address": "4 rue Youssoufia Al Bassatine, Meknès",
-   "phone": "+212535503221",
-   "lat": 33.8934,
-   "lng": -5.503917,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Urgences",
-   "address": "9 bd Yacoub El Mansour, Meknès",
-   "phone": "+212535523814",
-   "lat": 33.9021,
-   "lng": -5.544517,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dkhissa Ouislane",
-   "address": "26 lotiss. Addoha, Meknès",
-   "phone": "+212663289828",
-   "lat": 33.929851,
-   "lng": -5.500975,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Croissant",
-   "address": "hay Toulal rue 1 n°103/105, Meknès",
-   "phone": "+212535559473",
-   "lat": 33.883817,
-   "lng": -5.594367,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie l'Aviation",
-   "address": "3 rue El Houssine, Meknès",
-   "phone": "+212661575231",
-   "lat": 33.88234,
-   "lng": -5.53549,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mamounia",
-   "address": "26 rte de Fès résid. Fadwa, Meknès",
-   "phone": "+212535511617",
-   "lat": 33.898254,
-   "lng": -5.540018,
+   "name": "Pharmacie Masjid Al Anouar",
+   "address": "hay my ismail près de la mosquée el anouar terminus bus 14 17 l'haciendaرقم 45مسجد الأنوار زنقة خالد إبن الوليد",
+   "phone": "+212 5 35 64 90 77",
+   "lat": 33.860505,
+   "lng": -5.5346736,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8942,
-  -5.5392
+  33.878,
+  -5.562
  ]
 }

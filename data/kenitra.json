@@ -7,6 +7,24 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Elmassira",
+   "address": "hay Chabab grp. 90, Kénitra",
+   "phone": "+212537380627",
+   "lat": 34.2520175,
+   "lng": -6.5502989,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hôtel de Ville",
+   "address": "412 bd Mohammed V, Kénitra",
+   "phone": "+212537371398",
+   "lat": 34.258304,
+   "lng": -6.5882253,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Irchad",
    "address": "117 bd Massira El Khadra lotiss. Irchad Saknia, Kénitra",
    "phone": "+212537392900",
@@ -26,7 +44,7 @@
   }
  ],
  "center": [
-  34.2569,
-  -6.5765
+  34.256,
+  -6.5729
  ]
 }

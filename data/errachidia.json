@@ -7,17 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Populaire",
-   "address": "lot Mly Ali Chérif, Errachidia",
-   "phone": "+212535790685",
-   "lat": 31.939742,
-   "lng": -4.45141,
-   "shift": "jour",
+   "name": "Pharmacie Chifae",
+   "address": "27 rue Knadssa, Errachidia",
+   "phone": "+212535571443",
+   "lat": 31.930891,
+   "lng": -4.430753,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mohamed Yasser",
+   "address": "22 lotiss. Al Oukhouwa, Errachidia",
+   "phone": "+212535573226",
+   "lat": 31.913964,
+   "lng": -4.446363,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  31.9397,
-  -4.4514
+  31.9224,
+  -4.4386
  ]
 }

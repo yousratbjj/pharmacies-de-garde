@@ -34,11 +34,20 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Moulay Ismail",
+   "address": "24. Av Mly Ismail, 4 Bis Hassan",
+   "phone": "+212537203781",
+   "lat": 34.0223999,
+   "lng": -6.8345399,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Rhaouti",
    "address": "Avenue Allal El Fassi  (A côté de l’hôpital Cheikh Zaïd)",
    "phone": "+212537772324",
-   "lat": 33.976008,
-   "lng": -6.8699708,
+   "lat": 33.9760028,
+   "lng": -6.8699932,
    "shift": "jour",
    "shift_label": ""
   },
@@ -62,7 +71,7 @@
   }
  ],
  "center": [
-  34.0067,
-  -6.8436
+  34.0089,
+  -6.8423
  ]
 }
