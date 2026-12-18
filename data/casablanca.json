@@ -88,17 +88,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Derb Sultan",
-   "address": "Derb Baladia (nvlle médina) rue Chaouia n°24/25/26, Casablanca",
-   "phone": "+212522828210",
-   "lat": 33.574404,
-   "lng": -7.605875,
+   "name": "PHARMACIE CENTRE COMMERCIAL",
+   "address": "346, COMPLEXE ARTISANAL ET COMMERCIAL LISSASFA",
+   "phone": "+212522650660",
+   "lat": 33.533122,
+   "lng": -7.674829,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.568,
-  -7.5985
+  33.5639,
+  -7.6054
  ]
 }

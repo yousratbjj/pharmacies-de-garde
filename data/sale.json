@@ -12,7 +12,7 @@
    "phone": "+212537782646",
    "lat": 34.043345,
    "lng": -6.826252,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,16 +21,16 @@
    "phone": "+212537845928",
    "lat": 34.059379,
    "lng": -6.802657,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Elixir",
    "address": "Sala El Jadida, Salé",
    "phone": "+212537531304",
-   "lat": 33.9869735,
-   "lng": -6.7378151,
-   "shift": "jour",
+   "lat": 33.9869614,
+   "lng": -6.737769,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212537861818",
    "lat": 34.046528,
    "lng": -6.800798,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212537887373",
    "lat": 34.063495,
    "lng": -6.763144,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,16 +57,16 @@
    "phone": "+212537863186",
    "lat": 34.045667,
    "lng": -6.794783,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Safir",
    "address": "Sect 12 N°1584 Av Imam Malik et Av Med Alaoui",
    "phone": "+212537802846",
-   "lat": 34.0407105,
-   "lng": -6.7843419,
-   "shift": "jour",
+   "lat": 34.0407039,
+   "lng": -6.7843584,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,12 +75,30 @@
    "phone": "+212537810403",
    "lat": 34.049078,
    "lng": -6.78064,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bettana",
+   "address": "1 bd Al Wattassiyine Kharrouba, Salé",
+   "phone": "+212537800556",
+   "lat": 34.029525,
+   "lng": -6.803929,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dahab",
+   "address": "47 bd Six Novembre hay Hourya Tabriquet, Salé",
+   "phone": "+212537851291",
+   "lat": 34.048433,
+   "lng": -6.805617,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0419,
-  -6.7863
+  34.0413,
+  -6.79
  ]
 }

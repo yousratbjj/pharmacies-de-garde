@@ -16,6 +16,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Daif",
+   "address": "rte Ain Chkef - Autre ville lot. Aziza n°586, Fès",
+   "phone": "+212535607397",
+   "lat": 33.9975918,
+   "lng": -5.0371967,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Errachid",
    "address": "hay Al Wifaq rue 9 n°36 38 Aïn Haroun, Fès",
    "phone": "+212535646400",
@@ -44,7 +53,7 @@
   }
  ],
  "center": [
-  34.0362,
-  -4.9863
+  34.0285,
+  -4.9965
  ]
 }

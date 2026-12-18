@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Aladin",
+   "address": "14 rte de Fès Laktarat Ouislane, Meknès",
+   "phone": "+212535548815",
+   "lat": 33.899133,
+   "lng": -5.4804,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Andalousie",
    "address": "4871, lot Erac Badr , Oujah Arouss",
    "phone": "+212535557909",
@@ -25,29 +34,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Kamelia",
-   "address": "ElMokhtar Soussi , marjane 6 n°13",
-   "phone": "+212535452432",
-   "lat": 33.881316,
-   "lng": -5.586274,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Aladin",
-   "address": "14 rte de Fès Laktarat Ouislane, Meknès",
-   "phone": "+212535548815",
-   "lat": 33.899133,
-   "lng": -5.4804,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Urgences",
-   "address": "9 bd Yacoub El Mansour, Meknès",
-   "phone": "+212535523814",
-   "lat": 33.9021,
-   "lng": -5.544517,
+   "name": "Pharmacie Dior Jdad",
+   "address": "771, Dior Jdad Beni M'hamed Sbata",
+   "phone": "+212535452925",
+   "lat": 33.8777404,
+   "lng": -5.56055,
    "shift": "jour",
    "shift_label": ""
   },
@@ -70,11 +61,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Rosée",
-   "address": "bd Moulay Youssef ang. Abou Ali ben Rahal, Meknès",
-   "phone": "+212535526141",
-   "lat": 33.894767,
-   "lng": -5.543217,
+   "name": "Pharmacie Kamelia",
+   "address": "ElMokhtar Soussi , marjane 6 n°13",
+   "phone": "+212535452432",
+   "lat": 33.881316,
+   "lng": -5.586274,
    "shift": "jour",
    "shift_label": ""
   },
@@ -86,10 +77,19 @@
    "lng": -5.536417,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Toulal",
+   "address": "hay Toulal lot El Fath, Meknès",
+   "phone": "+212535554821",
+   "lat": 33.885667,
+   "lng": -5.597383,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  33.8938,
-  -5.5403
+  33.8901,
+  -5.5481
  ]
 }

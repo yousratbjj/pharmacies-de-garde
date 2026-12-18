@@ -7,39 +7,12 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie 15 Novembre",
-   "address": "Résidence Soufia ,N4 Avenue Mohamed 5",
-   "phone": "+212537415999",
-   "lat": 33.917166,
-   "lng": -6.923804,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ANDALOUSSI",
-   "address": "Centre, Témara",
-   "phone": "+212537642712",
-   "lat": 33.9169582,
-   "lng": -6.9199853,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie l`Olivier",
-   "address": "Oulad Mtaâ, Témara",
-   "phone": "+212537608801",
-   "lat": 33.917166,
-   "lng": -6.923804,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Mirador",
    "address": "2 bd Allal Ben Abdallah - Autre ville résid. Faouzi, El Harhoura",
    "phone": "+212537744493",
    "lat": 33.924958,
    "lng": -6.958937,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +21,7 @@
    "phone": "+212537602270",
    "lat": 33.932667,
    "lng": -6.898133,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +30,7 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,12 +39,12 @@
    "phone": "+212537644683",
    "lat": 33.89651,
    "lng": -6.92955,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9145,
-  -6.9271
+  33.9125,
+  -6.9306
  ]
 }

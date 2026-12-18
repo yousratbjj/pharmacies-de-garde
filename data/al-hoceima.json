@@ -7,6 +7,24 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Méditerraneo",
+   "address": "41 Rue Houmman El Fatwaki, Al Hoceïmaشارع حمان الفطواكي",
+   "phone": "+212539840808",
+   "lat": 35.2479673,
+   "lng": -3.9455424,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de Lhopital Provincial",
+   "address": "la rocad vers nador Le nouveau hopital provincial, ait youssef ouali, N16, Al Hoceïma",
+   "phone": "",
+   "lat": 35.1936213,
+   "lng": -3.9107516,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Noumidia",
    "address": "57 rue Abdellah BenYacine, Al Hoceima",
    "phone": "+212539980645",
@@ -17,7 +35,7 @@
   }
  ],
  "center": [
-  35.239,
-  -3.9274
+  35.2269,
+  -3.9279
  ]
 }

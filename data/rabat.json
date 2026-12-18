@@ -16,20 +16,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie de Kebibat",
-   "address": "7 Rue Omar Slaoui Kebibat",
-   "phone": "+212537690507",
-   "lat": 34.013128,
-   "lng": -6.855597,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie des Cliniques",
    "address": "N°9 Avenue Ouazane - Hassan",
    "phone": "+212537203364",
-   "lat": 34.0210339,
-   "lng": -6.8213996,
+   "lat": 34.0223999,
+   "lng": -6.8345399,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,8 +28,17 @@
    "name": "Pharmacie la Pinede",
    "address": "155.Av Med VI (Route des Zaers)",
    "phone": "+212537630706",
-   "lat": 33.9854203,
-   "lng": -6.828252,
+   "lat": 33.9856978,
+   "lng": -6.8282766,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Marche de Gros",
+   "address": "67, Rue N°7, Souk Al Joumla Hay Al Ahbass C.Y.M",
+   "phone": "+212537231177",
+   "lat": 34.004286,
+   "lng": -6.868785,
    "shift": "jour",
    "shift_label": ""
   },
@@ -46,8 +46,8 @@
    "name": "Pharmacie Moderne",
    "address": "Place Rabiaa al Adaouia, (entre marché de l'Agdal et résidence Kays)",
    "phone": "+212537778982",
-   "lat": 34.0002024,
-   "lng": -6.8468272,
+   "lat": 34.0001977,
+   "lng": -6.8468734,
    "shift": "jour",
    "shift_label": ""
   },
@@ -89,7 +89,7 @@
   }
  ],
  "center": [
-  33.9908,
-  -6.8562
+  33.99,
+  -6.8591
  ]
 }

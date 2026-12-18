@@ -7,17 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Menara",
+   "address": "36 Menara III",
+   "phone": "+212537503323",
+   "lat": 34.2527079,
+   "lng": -5.9169915,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Riyad",
    "address": "329 lotiss. Riad, Sidi Slimane",
    "phone": "+212677123919",
    "lat": 34.253617,
    "lng": -5.91312,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2536,
-  -5.9131
+  34.2532,
+  -5.9151
  ]
 }

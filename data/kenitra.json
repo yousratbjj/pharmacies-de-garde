@@ -7,29 +7,20 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Elmassira",
-   "address": "hay Chabab grp. 90, Kénitra",
-   "phone": "+212537380627",
-   "lat": 34.2520175,
-   "lng": -6.5502989,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie 20 Août",
-   "address": "hay El Wafa 4 n°110, Kénitra",
-   "phone": "+212534425190",
-   "lat": 34.229974,
-   "lng": -6.54464,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie de l'Ecole",
    "address": "hay Ouled Oujih bloc A lot 172, Kénitra",
    "phone": "+212537350276",
    "lat": 34.262761,
    "lng": -6.620962,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elmassira",
+   "address": "hay Chabab grp. 90, Kénitra",
+   "phone": "+212537380627",
+   "lat": 34.2520175,
+   "lng": -6.5502989,
    "shift": "jour",
    "shift_label": ""
   },
@@ -48,6 +39,15 @@
    "phone": "+212537351605",
    "lat": 34.2725581,
    "lng": -6.6044313,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie 20 Août",
+   "address": "hay El Wafa 4 n°110, Kénitra",
+   "phone": "+212534425190",
+   "lat": 34.229974,
+   "lng": -6.54464,
    "shift": "jour",
    "shift_label": ""
   }

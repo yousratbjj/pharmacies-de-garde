@@ -7,33 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie de la Côte",
-   "address": "26 corniche",
-   "phone": "+212536603696",
-   "lat": 35.190891,
-   "lng": -2.930362,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Nouvelle",
-   "address": "35, rue Sakya",
-   "phone": "+212536605867",
-   "lat": 35.1737151,
-   "lng": -2.9203442,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Taouima",
-   "address": "43MC+5M6, Unnamed Road",
-   "phone": "+212536336105",
-   "lat": 35.1330333,
-   "lng": -2.9282,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie AlAssil",
    "address": "rue Abass Mohamed, Nador",
    "phone": "+212536337255",
@@ -49,6 +22,15 @@
    "lat": 35.1751,
    "lng": -2.922383,
    "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de la Côte",
+   "address": "26 corniche",
+   "phone": "+212536603696",
+   "lat": 35.190891,
+   "lng": -2.930362,
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -70,12 +52,30 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Nouvelle",
+   "address": "35, rue Sakya",
+   "phone": "+212536605867",
+   "lat": 35.1737151,
+   "lng": -2.9203442,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Taha Houssein",
    "address": "av Prince Héritier Sidi Mohamed, Nador",
    "phone": "+212536350017",
    "lat": 35.157033,
    "lng": -2.985917,
    "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Taouima",
+   "address": "43MC+5M6, Unnamed Road",
+   "phone": "+212536336105",
+   "lat": 35.1330333,
+   "lng": -2.9282,
+   "shift": "24h",
    "shift_label": ""
   }
  ],

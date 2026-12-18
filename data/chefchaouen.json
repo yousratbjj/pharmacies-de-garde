@@ -7,15 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assalam",
-   "address": "av Essayeda AlHorra, Chefchaouen",
-   "phone": "+212539988195",
-   "lat": 35.168433,
-   "lng": -5.263333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Dhar Ben Ayad",
    "address": "SECTEUR, Dhar Ben Ayyad",
    "phone": "+212539987720",
@@ -32,10 +23,19 @@
    "lng": -5.2731165,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chefchaouen",
+   "address": "4 av Moulay Idriss, Chefchaouen",
+   "phone": "+212539986158",
+   "lat": 35.167583,
+   "lng": -5.266017,
+   "shift": "nuit",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.1644,
-  -5.2686
+  35.1641,
+  -5.2695
  ]
 }
