@@ -1,95 +1,68 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Arrahman",
-   "address": "15 X quartier Bouitat grp. 20, Rabat",
-   "phone": "+212537282961",
-   "lat": 33.986133,
-   "lng": -6.882417,
+   "name": "Pharmacie Al Mountazah",
+   "address": "quartier Amal VI lotiss. Bouregreg n°26, Rabat",
+   "phone": "+212537790016",
+   "lat": 33.969571,
+   "lng": -6.900576,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Cliniques",
-   "address": "N°9 Avenue Ouazane - Hassan",
-   "phone": "+212537203364",
-   "lat": 34.0223999,
-   "lng": -6.8345399,
+   "name": "Pharmacie Bouchra Aloum",
+   "address": "502 rue Chebanat c.y.m., Rabat",
+   "phone": "+212537291245",
+   "lat": 33.983977,
+   "lng": -6.888504,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Pinede",
-   "address": "155.Av Med VI (Route des Zaers)",
-   "phone": "+212537630706",
-   "lat": 33.9856978,
-   "lng": -6.8282766,
+   "name": "Pharmacie Centre de Transfusion Sanguine",
+   "address": "avenue Hassan II résid. AlRibat n°9 C.y.m., Rabat",
+   "phone": "+212537692469",
+   "lat": 33.998844,
+   "lng": -6.863107,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Marche de Gros",
-   "address": "67, Rue N°7, Souk Al Joumla Hay Al Ahbass C.Y.M",
-   "phone": "+212537231177",
-   "lat": 34.004286,
-   "lng": -6.868785,
+   "name": "Pharmacie du Theatre",
+   "address": "Centre Ville, Rabat",
+   "phone": "+212537702794",
+   "lat": 34.0195429,
+   "lng": -6.8310709,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Moderne",
-   "address": "Place Rabiaa al Adaouia, (entre marché de l'Agdal et résidence Kays)",
-   "phone": "+212537778982",
-   "lat": 34.0001977,
-   "lng": -6.8468734,
+   "name": "Pharmacie Galaxy Santé",
+   "address": "avenue Med. Belhassan El Ouazzani Nahda 2, Rabat",
+   "phone": "+212537636056",
+   "lat": 33.966752,
+   "lng": -6.822467,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ryad Andalous",
-   "address": "86, Av Kamal Zebdi Sect 19 (En face l'école ASTERIX)",
-   "phone": "+212537564778",
-   "lat": 33.9570777,
-   "lng": -6.8831228,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Fatih",
-   "address": "121 quartier Takadoum bloc 4, Rabat",
-   "phone": "+212537631690",
-   "lat": 33.98271,
-   "lng": -6.826642,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Attine",
-   "address": "830 bd Armées Royales, Rabat",
-   "phone": "+212537281284",
-   "lat": 33.977531,
-   "lng": -6.889314,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Tofail",
-   "address": "Avenue Essalam (c.y.m.), Rabat",
-   "phone": "+212537695685",
-   "lat": 33.99396,
-   "lng": -6.871985,
+   "name": "Pharmacie la Vitalite",
+   "address": "Croisement Avenue Mehdi Ben Barka et Avenue Al Arz",
+   "phone": "+212537711684",
+   "lat": 33.9569468,
+   "lng": -6.8595193,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.99,
-  -6.8591
+  33.9826,
+  -6.8609
  ]
 }

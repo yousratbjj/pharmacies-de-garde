@@ -1,18 +1,18 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie 20 Août",
-   "address": "52 lotiss. 20 Août hay Takaddoum, Taourirt",
-   "phone": "+212536679255",
-   "lat": 34.39814,
-   "lng": -2.9032,
-   "shift": "nuit",
+   "name": "Pharmacie El Malhi",
+   "address": "987 rue El Mangoub hay Takaddoum, Taourirt",
+   "phone": "+212536694610",
+   "lat": 34.398867,
+   "lng": -2.905862,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,12 +21,12 @@
    "phone": "",
    "lat": 34.4104307,
    "lng": -2.8921317,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4043,
-  -2.8977
+  34.4046,
+  -2.899
  ]
 }

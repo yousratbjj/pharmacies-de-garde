@@ -1,17 +1,44 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlAssil",
-   "address": "rue Abass Mohamed, Nador",
-   "phone": "+212536337255",
-   "lat": 35.171683,
-   "lng": -2.922167,
+   "name": "Pharmacie de la Côte",
+   "address": "26 corniche",
+   "phone": "+212536603696",
+   "lat": 35.190891,
+   "lng": -2.930362,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nouvelle",
+   "address": "35, rue Sakya",
+   "phone": "+212536605867",
+   "lat": 35.1737151,
+   "lng": -2.9203442,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Taouima",
+   "address": "43MC+5M6, Unnamed Road",
+   "phone": "+212536336105",
+   "lat": 35.1330333,
+   "lng": -2.9282,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlAzhar",
+   "address": "quartier Oulad Boutaib sect. A n°145, Nador",
+   "phone": "+212536603875",
+   "lat": 35.171574,
+   "lng": -2.947906,
    "shift": "jour",
    "shift_label": ""
   },
@@ -25,62 +52,44 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie de la Côte",
-   "address": "26 corniche",
-   "phone": "+212536603696",
-   "lat": 35.190891,
-   "lng": -2.930362,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hamama",
-   "address": "K050 rte de Zghanghan km 5 Ehaddaden, Nador",
-   "phone": "+212536330425",
-   "lat": 35.161953,
-   "lng": -2.964738,
+   "name": "Pharmacie Bouyzarzar",
+   "address": "commune Ihaddaden, Nador",
+   "phone": "+212536601192",
+   "lat": 35.163787,
+   "lng": -2.920697,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Igounaf",
-   "address": "q. Igounaf, Nador",
-   "phone": "+212536603796",
-   "lat": 35.18356,
-   "lng": -2.936536,
+   "name": "Pharmacie ElFatouaki",
+   "address": "quartier Laârassi rue 121, Nador",
+   "phone": "+212536602696",
+   "lat": 35.165383,
+   "lng": -2.921333,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nouvelle",
-   "address": "35, rue Sakya",
-   "phone": "+212536605867",
-   "lat": 35.1737151,
-   "lng": -2.9203442,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Taha Houssein",
-   "address": "av Prince Héritier Sidi Mohamed, Nador",
-   "phone": "+212536350017",
-   "lat": 35.157033,
-   "lng": -2.985917,
+   "name": "Pharmacie ElOum",
+   "address": "bd. Mohammed V Jaadar, Nador",
+   "phone": "+212536353864",
+   "lat": 35.1538,
+   "lng": -2.98865,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Taouima",
-   "address": "43MC+5M6, Unnamed Road",
-   "phone": "+212536336105",
-   "lat": 35.1330333,
-   "lng": -2.9282,
-   "shift": "24h",
+   "name": "Pharmacie Kachadiya",
+   "address": "Douar Kachadia, Nador",
+   "phone": "+212536609183",
+   "lat": 35.097187,
+   "lng": -2.940959,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1684,
-  -2.9388
+  35.1583,
+  -2.9356
  ]
 }

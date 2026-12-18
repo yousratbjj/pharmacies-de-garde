@@ -1,7 +1,7 @@
 {
  "city": "youssoufia",
  "label": "Youssoufia",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/youssoufia",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212524649669",
    "lat": 32.2415,
    "lng": -8.53705,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212524649548",
    "lat": 32.247583,
    "lng": -8.533083,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

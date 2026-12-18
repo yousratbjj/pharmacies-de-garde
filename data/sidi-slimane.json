@@ -1,32 +1,23 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Menara",
-   "address": "36 Menara III",
-   "phone": "+212537503323",
-   "lat": 34.2527079,
-   "lng": -5.9169915,
+   "name": "Pharmacie Al Houda",
+   "address": "av Al Hansali hay Essalam bloc 20 n°9, Sidi Slimane",
+   "phone": "+212537505669",
+   "lat": 34.25645,
+   "lng": -5.921817,
    "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Riyad",
-   "address": "329 lotiss. Riad, Sidi Slimane",
-   "phone": "+212677123919",
-   "lat": 34.253617,
-   "lng": -5.91312,
-   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2532,
-  -5.9151
+  34.2565,
+  -5.9218
  ]
 }

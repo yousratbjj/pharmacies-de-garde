@@ -1,32 +1,23 @@
 {
  "city": "selouane",
  "label": "Selouane",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/selouane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Bourj",
-   "address": "lotiss. Al Manar n° 111, Selouane",
-   "phone": "+212654044591",
-   "lat": 35.049209,
-   "lng": -2.945882,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Taourirt Bousatta",
-   "address": "Taourirt Bousatta, Selouane",
-   "phone": "+212536609735",
-   "lat": 35.088742,
-   "lng": -2.939189,
-   "shift": "nuit",
+   "name": "Pharmacie Boukraa",
+   "address": "lot Al Omrane 4°tranche, Selouane",
+   "phone": "+212536358344",
+   "lat": 35.069139,
+   "lng": -2.918728,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.069,
-  -2.9425
+  35.0691,
+  -2.9187
  ]
 }

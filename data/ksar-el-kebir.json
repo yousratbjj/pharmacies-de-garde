@@ -1,23 +1,23 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Nouvelle",
-   "address": "hay Ourouba rue 16 n°8, Ksar El Kébir",
-   "phone": "+212539907229",
-   "lat": 34.998967,
-   "lng": -5.8978,
+   "name": "Pharmacie AlQods",
+   "address": "42 X av. My Ali Boughaleb, Ksar El Kébir",
+   "phone": "+212539918763",
+   "lat": 35.008328,
+   "lng": -5.910217,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.999,
-  -5.8978
+  35.0083,
+  -5.9102
  ]
 }

@@ -1,59 +1,68 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bahia",
-   "address": "66 rue Midelt hay Najah Sidi Brahim, Fès",
-   "phone": "+212535732870",
-   "lat": 34.02465,
-   "lng": -4.985333,
+   "name": "Pharmacie Ain Chkef",
+   "address": "3 hay Ain Chkef - Autre ville, Fès",
+   "phone": "+212 5 35 96 70 93",
+   "lat": 33.998543,
+   "lng": -5.009265,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Daif",
-   "address": "rte Ain Chkef - Autre ville lot. Aziza n°586, Fès",
-   "phone": "+212535607397",
-   "lat": 33.9975918,
-   "lng": -5.0371967,
+   "name": "Pharmacie El Mountazah",
+   "address": "137 lotiss. Al Mountazah 1 - Autre ville, Fès",
+   "phone": "+212535755102",
+   "lat": 34.055889,
+   "lng": -5.044965,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Errachid",
-   "address": "hay Al Wifaq rue 9 n°36 38 Aïn Haroun, Fès",
-   "phone": "+212535646400",
-   "lat": 34.070614,
-   "lng": -5.002119,
+   "name": "Pharmacie les Trois Sources",
+   "address": "rte d'Imouzzer lotiss. Labar n°61, Fès",
+   "phone": "+212535963300",
+   "lat": 33.996574,
+   "lng": -4.994174,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Kenza Skalli",
-   "address": "rte Ain Chkef lotiss. Ryad Al Yassamine, Fès",
-   "phone": "+212664412027",
-   "lat": 33.99164,
-   "lng": -5.00535,
+   "name": "Pharmacie Saiss",
+   "address": "hay Pam rue A n°13 q. Bensouda, Fès",
+   "phone": "+212535655213",
+   "lat": 34.014683,
+   "lng": -5.054433,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Sehb Elward",
-   "address": "hay Sehb El Ward rue 3 n°5 bled Bennani, Fès",
-   "phone": "+212535761484",
-   "lat": 34.057896,
-   "lng": -4.952568,
+   "name": "Pharmacie Ziat",
+   "address": "12 hay Ziat batha, Fès",
+   "phone": "+212535634446",
+   "lat": 34.058646,
+   "lng": -4.979038,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "PHARMACIE LA COMMUNE NOUVELLE",
+   "address": "Champs de Cours Pres de la Clinique Errayane13 تجزئة PRESTIGIA ملعب الخيل قرب جماعة فاس و مقهى السنابل",
+   "phone": "+212535931157",
+   "lat": 34.0333816,
+   "lng": -5.0153706,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0285,
-  -4.9965
+  34.0263,
+  -5.0162
  ]
 }

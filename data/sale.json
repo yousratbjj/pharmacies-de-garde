@@ -1,90 +1,54 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bab Chaafa",
-   "address": "207 bd Hassan 1er, Salé",
-   "phone": "+212537782646",
-   "lat": 34.043345,
-   "lng": -6.826252,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Centre Carrefour",
-   "address": "rte de Kénitra c.com. Carrefour, Salé",
-   "phone": "+212537845928",
-   "lat": 34.059379,
-   "lng": -6.802657,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Elixir",
+   "name": "Pharmacie Guissi",
    "address": "Sala El Jadida, Salé",
-   "phone": "+212537531304",
-   "lat": 33.9869614,
-   "lng": -6.737769,
-   "shift": "nuit",
+   "phone": "+212537530345",
+   "lat": 33.9910836,
+   "lng": -6.7351757,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Naciri",
-   "address": "bd Al Salwa sect.4B Tabriquet, Salé",
-   "phone": "+212537861818",
-   "lat": 34.046528,
-   "lng": -6.800798,
-   "shift": "nuit",
+   "name": "Pharmacie hay Karima",
+   "address": "46 bd Mohammed V, Salé",
+   "phone": "+212537855058",
+   "lat": 34.055167,
+   "lng": -6.79345,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Parc Addoha",
-   "address": "Projet al hadika doha imm 75 magasin 1 laayayda oued dahab, Salé",
-   "phone": "+212537887373",
-   "lat": 34.063495,
-   "lng": -6.763144,
-   "shift": "nuit",
+   "name": "Pharmacie Moussadikine",
+   "address": "525 X rue Dar Essalam av. Ennasr, Salé",
+   "phone": "+212537873944",
+   "lat": 34.067254,
+   "lng": -6.774081,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Rostane",
-   "address": "759 bd du Sahara sect. 8, Salé",
-   "phone": "+212537863186",
-   "lat": 34.045667,
-   "lng": -6.794783,
-   "shift": "nuit",
+   "name": "Pharmacie Alqods",
+   "address": "32 bd Moulay Youssef, Salé",
+   "phone": "+212537862671",
+   "lat": 34.037649,
+   "lng": -6.803539,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Safir",
-   "address": "Sect 12 N°1584 Av Imam Malik et Av Med Alaoui",
-   "phone": "+212537802846",
-   "lat": 34.0407039,
-   "lng": -6.7843584,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Salaheddine",
-   "address": "468 rue Ait Sghir hay Inbiaat, Salé",
-   "phone": "+212537810403",
-   "lat": 34.049078,
-   "lng": -6.78064,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bettana",
-   "address": "1 bd Al Wattassiyine Kharrouba, Salé",
-   "phone": "+212537800556",
-   "lat": 34.029525,
-   "lng": -6.803929,
-   "shift": "nuit",
+   "name": "Pharmacie Annour",
+   "address": "126 bd Ibn El Haytem hay Inbiât, Salé",
+   "phone": "+212537800517",
+   "lat": 34.055086,
+   "lng": -6.779145,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -93,12 +57,21 @@
    "phone": "+212537851291",
    "lat": 34.048433,
    "lng": -6.805617,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Koutoubia",
+   "address": "41 rte de Mehdia lotiss. Koutoubia II n°1, Salé",
+   "phone": "+212537784633",
+   "lat": 34.062873,
+   "lng": -6.807902,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0413,
-  -6.79
+  34.0454,
+  -6.7856
  ]
 }

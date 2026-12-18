@@ -1,23 +1,23 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hay Moulay Rachid",
-   "address": "63 hay Moulay Rachid - Autre ville, Ben Guerir",
-   "phone": "+212524317117",
-   "lat": 32.214542,
-   "lng": -7.927694,
-   "shift": "nuit",
+   "name": "Pharmacie Jaâfar",
+   "address": "4 av Hassan II hay El Amal, Ben Guerir",
+   "phone": "+212524317407",
+   "lat": 32.228233,
+   "lng": -7.95025,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2145,
-  -7.9277
+  32.2282,
+  -7.9502
  ]
 }

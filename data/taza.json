@@ -1,32 +1,32 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Aharrach",
-   "address": "Place Mly ElHassan Taza haut, Taza",
-   "phone": "+212535270008",
-   "lat": 34.209617,
-   "lng": -4.0153,
-   "shift": "nuit",
+   "name": "Pharmacie de la Gare",
+   "address": "hay El Adarissa Taza bas, Taza",
+   "phone": "+212535672991",
+   "lat": 34.230783,
+   "lng": -4.00795,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Victoria",
-   "address": "Cité Ourida C n°87, Taza",
-   "phone": "+212535281146",
-   "lat": 34.21815,
-   "lng": -3.998933,
-   "shift": "nuit",
+   "name": "Pharmacie Ibn Haitem",
+   "address": "171 bd. Hassan II Bin Jradi, Taza",
+   "phone": "+212535672065",
+   "lat": 34.22815,
+   "lng": -4.005483,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2139,
-  -4.0071
+  34.2295,
+  -4.0067
  ]
 }

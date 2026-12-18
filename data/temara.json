@@ -1,27 +1,45 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Mirador",
-   "address": "2 bd Allal Ben Abdallah - Autre ville résid. Faouzi, El Harhoura",
-   "phone": "+212537744493",
-   "lat": 33.924958,
-   "lng": -6.958937,
-   "shift": "nuit",
+   "name": "Pharmacie 15 Novembre",
+   "address": "Résidence Soufia ,N4 Avenue Mohamed 5",
+   "phone": "+212537415999",
+   "lat": 33.917166,
+   "lng": -6.923804,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Moulay Idriss",
-   "address": "lot 103 sect.1 Massira I, Témara",
-   "phone": "+212537602270",
-   "lat": 33.932667,
-   "lng": -6.898133,
-   "shift": "nuit",
+   "name": "Pharmacie de Palma",
+   "address": "1 av. Moulay Abdellah résid. Chems, El Harhoura",
+   "phone": "+212537747006",
+   "lat": 33.934388,
+   "lng": -6.943994,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie l`Olivier",
+   "address": "Oulad Mtaâ, Témara",
+   "phone": "+212537608801",
+   "lat": 33.917166,
+   "lng": -6.923804,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bensaid",
+   "address": "Fouarat résid Rif III mag.8, Témara",
+   "phone": "+212537641870",
+   "lat": 33.901614,
+   "lng": -6.918921,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,21 +48,21 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie l'Amitié",
-   "address": "49 Projet Ennasr résid. des Bidon Ville, Témara",
-   "phone": "+212537644683",
-   "lat": 33.89651,
-   "lng": -6.92955,
-   "shift": "nuit",
+   "name": "Pharmacie Mly Ali Cherif",
+   "address": "468 av Moulay Ali Cherif Massira I, Témara",
+   "phone": "+212537600525",
+   "lat": 33.932817,
+   "lng": -6.90715,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9125,
-  -6.9306
+  33.9165,
+  -6.9255
  ]
 }

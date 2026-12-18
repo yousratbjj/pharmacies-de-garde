@@ -1,7 +1,7 @@
 {
  "city": "guelmim",
  "label": "Guelmim",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guelmim",
  "kind": "roster",
@@ -16,17 +16,35 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Moderne",
-   "address": "bd Ibn Toumert n°314/316, Guelmim",
-   "phone": "+212528772460",
-   "lat": 28.989083,
-   "lng": -10.052167,
-   "shift": "nuit",
+   "name": "Pharmacie Beddine",
+   "address": "av Tan Tan, Guelmim",
+   "phone": "+212528771760",
+   "lat": 28.986117,
+   "lng": -10.06185,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie du Peuple (Chaab)",
+   "address": "138 av ElKourchi, Guelmim",
+   "phone": "+212528772816",
+   "lat": 28.988567,
+   "lng": -10.049833,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie du Souk",
+   "address": "place Hassan II n°90, Guelmim",
+   "phone": "+212528872013",
+   "lat": 28.981517,
+   "lng": -10.05805,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  28.9877,
-  -10.0548
+  28.9856,
+  -10.0568
  ]
 }

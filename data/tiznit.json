@@ -1,18 +1,36 @@
 {
  "city": "tiznit",
  "label": "Tiznit",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiznit",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Attakwine",
+   "address": "27 lotiss. Ikrame, Tiznit",
+   "phone": "+212525255060",
+   "lat": 29.691103,
+   "lng": -9.717589,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Charif Idrissi",
    "address": "P737+Xfc",
    "phone": "+212528602525",
    "lat": 29.7049436,
    "lng": -9.7363398,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Enakhil",
+   "address": "lot. Enakhil n°6, Tiznit",
+   "phone": "+212528601507",
+   "lat": 29.683967,
+   "lng": -9.719467,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,21 +39,12 @@
    "phone": "",
    "lat": 29.7059267,
    "lng": -9.7460065,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rahmat Allah",
-   "address": "lotiss. Nahda II - Autre ville, Tiznit",
-   "phone": "+212528866233",
-   "lat": 29.69794,
-   "lng": -9.74676,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  29.7029,
-  -9.743
+  29.6965,
+  -9.7299
  ]
 }

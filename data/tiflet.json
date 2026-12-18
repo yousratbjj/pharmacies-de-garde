@@ -1,23 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlWarda",
-   "address": "Cité Warda n°83, Tiflet",
-   "phone": "+212537514500",
-   "lat": 33.89237,
-   "lng": -6.32223,
-   "shift": "nuit",
+   "name": "Pharmacie Laadir",
+   "address": "96 av Marche Verte, Tiflet",
+   "phone": "+212537513539",
+   "lat": 33.89095,
+   "lng": -6.31274,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8924,
-  -6.3222
+  33.8909,
+  -6.3127
  ]
 }

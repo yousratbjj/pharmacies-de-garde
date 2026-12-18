@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Nouvelle",
-   "address": "33 Rue 22, Sidi Kacem",
-   "phone": "+212537593346",
-   "lat": 34.2228,
-   "lng": -5.709,
-   "shift": "nuit",
+   "name": "Pharmacie Chrarda",
+   "address": "31 av Hassan II, Sidi Kacem",
+   "phone": "+212537595060",
+   "lat": 34.220317,
+   "lng": -5.709067,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2228,
-  -5.709
+  34.2203,
+  -5.7091
  ]
 }

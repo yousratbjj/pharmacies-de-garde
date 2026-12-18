@@ -1,27 +1,18 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie de l'Ecole",
-   "address": "hay Ouled Oujih bloc A lot 172, Kénitra",
+   "name": "Pharmacie de l'École",
+   "address": "hay Ouled Oujih bloc A lot 172",
    "phone": "+212537350276",
-   "lat": 34.262761,
-   "lng": -6.620962,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Elmassira",
-   "address": "hay Chabab grp. 90, Kénitra",
-   "phone": "+212537380627",
-   "lat": 34.2520175,
-   "lng": -6.5502989,
-   "shift": "jour",
+   "lat": 34.2627244,
+   "lng": -6.6209935,
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -43,17 +34,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie 20 Août",
-   "address": "hay El Wafa 4 n°110, Kénitra",
-   "phone": "+212534425190",
-   "lat": 34.229974,
-   "lng": -6.54464,
+   "name": "Pharmacie Chiboub",
+   "address": "1117 Jnane 4 - Autre ville, Kénitra",
+   "phone": "+212609272883",
+   "lat": 34.225893,
+   "lng": -6.614354,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Touijar",
+   "address": "26 rue Hammam lif khabbazate, Kénitra",
+   "phone": "+212537376243",
+   "lat": 34.263097,
+   "lng": -6.56266,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2517,
-  -6.5738
+  34.2531,
+  -6.5902
  ]
 }

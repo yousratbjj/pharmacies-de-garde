@@ -1,7 +1,7 @@
 {
  "city": "agadir",
  "label": "Agadir",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/agadir",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212528321112",
    "lat": 30.3924646,
    "lng": -9.5408751,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212528211874",
    "lat": 30.396537,
    "lng": -9.54973,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212528292576",
    "lat": 30.4289826,
    "lng": -9.5536557,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212528262177",
    "lat": 30.389796,
    "lng": -9.50058,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212528220145",
    "lat": 30.4143704,
    "lng": -9.5511032,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212528844443",
    "lat": 30.4272087,
    "lng": -9.5928347,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212528220307",
    "lat": 30.4197962,
    "lng": -9.5708436,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -75,7 +75,7 @@
    "phone": "+212528280677",
    "lat": 30.3849705,
    "lng": -9.5713955,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -84,7 +84,7 @@
    "phone": "+212528233939",
    "lat": 30.414633,
    "lng": -9.563717,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -93,7 +93,7 @@
    "phone": "+212528820552",
    "lat": 30.4107661,
    "lng": -9.5890907,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   }
  ],

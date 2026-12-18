@@ -1,95 +1,68 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Aladin",
-   "address": "14 rte de Fès Laktarat Ouislane, Meknès",
-   "phone": "+212535548815",
-   "lat": 33.899133,
-   "lng": -5.4804,
+   "name": "Pharmacie Faculté des lettres",
+   "address": "10, bd. Bir Anzarane , lot. Farah",
+   "phone": "+212535451319",
+   "lat": 33.871667,
+   "lng": -5.538883,
    "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Oujah Arrous",
+   "address": "4021, bd ElKebir , Oujah Arrous",
+   "phone": "+212535532606",
+   "lat": 33.903467,
+   "lng": -5.577633,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Squali",
+   "address": "Meknès",
+   "phone": "+212535467722",
+   "lat": 33.89416,
+   "lng": -5.544238,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Addoha Dkhissa",
+   "address": "28 douar Zoualeth Dkhissa, Meknès",
+   "phone": "+212535433959",
+   "lat": 33.936894,
+   "lng": -5.465416,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Hanane",
+   "address": "Hay arrayhane Hamria ex ibn rochd à gauche de la rentrée principale de l'hôpital med v",
+   "phone": "+212535400708",
+   "lat": 33.9054484,
+   "lng": -5.5420253,
+   "shift": "24h",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Andalousie",
-   "address": "4871, lot Erac Badr , Oujah Arouss",
+   "address": "4871 hay Oujah Arous lot Erac Badr",
    "phone": "+212535557909",
-   "lat": 33.904057,
-   "lng": -5.573704,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de l'Université",
-   "address": "2, av Ahmed Ben Hmad , Dighoussi Zitoune",
-   "phone": "+212535537435",
-   "lat": 33.869376,
-   "lng": -5.552572,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dior Jdad",
-   "address": "771, Dior Jdad Beni M'hamed Sbata",
-   "phone": "+212535452925",
-   "lat": 33.8777404,
-   "lng": -5.56055,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElHanane",
-   "address": "43 hay Arrayhane Ibn Rochd III, Meknès",
-   "phone": "+212535400708",
-   "lat": 33.905521,
-   "lng": -5.541933,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie In Yansorkom Allah",
-   "address": "35 lotiss. Al Bassatine, Meknès",
-   "phone": "+212535502246",
-   "lat": 33.893433,
-   "lng": -5.503917,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kamelia",
-   "address": "ElMokhtar Soussi , marjane 6 n°13",
-   "phone": "+212535452432",
-   "lat": 33.881316,
-   "lng": -5.586274,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rawnak",
-   "address": "45 rue Jamaleddine El Afghani résid. Al Andalous place d'armes, Meknès",
-   "phone": "+212535511342",
-   "lat": 33.894683,
-   "lng": -5.536417,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Toulal",
-   "address": "hay Toulal lot El Fath, Meknès",
-   "phone": "+212535554821",
-   "lat": 33.885667,
-   "lng": -5.597383,
-   "shift": "jour",
+   "lat": 33.9039513,
+   "lng": -5.5738025,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8901,
-  -5.5481
+  33.9026,
+  -5.5403
  ]
 }
