@@ -7,33 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie de la Côte",
-   "address": "26 corniche",
-   "phone": "+212536603696",
-   "lat": 35.190891,
-   "lng": -2.930362,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Nouvelle",
-   "address": "35, rue Sakya",
-   "phone": "+212536605867",
-   "lat": 35.1737151,
-   "lng": -2.9203442,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Taouima",
-   "address": "43MC+5M6, Unnamed Road",
-   "phone": "+212536336105",
-   "lat": 35.1330333,
-   "lng": -2.9282,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie AlAzhar",
    "address": "quartier Oulad Boutaib sect. A n°145, Nador",
    "phone": "+212536603875",
@@ -61,6 +34,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie de la Côte",
+   "address": "26 corniche",
+   "phone": "+212536603696",
+   "lat": 35.190891,
+   "lng": -2.930362,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie ElFatouaki",
    "address": "quartier Laârassi rue 121, Nador",
    "phone": "+212536602696",
@@ -85,6 +67,24 @@
    "lat": 35.097187,
    "lng": -2.940959,
    "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nouvelle",
+   "address": "35, rue Sakya",
+   "phone": "+212536605867",
+   "lat": 35.1737151,
+   "lng": -2.9203442,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Taouima",
+   "address": "43MC+5M6, Unnamed Road",
+   "phone": "+212536336105",
+   "lat": 35.1330333,
+   "lng": -2.9282,
+   "shift": "24h",
    "shift_label": ""
   }
  ],

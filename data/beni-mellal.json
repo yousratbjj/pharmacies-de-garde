@@ -7,11 +7,47 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Beni Mellal",
+   "address": "16 rue des Martyrs",
+   "phone": "+212523483652",
+   "lat": 32.33365,
+   "lng": -6.35345,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Bismi Allah",
    "address": "53 bd Hassan II hay ElMassira II bloc n°10, Beni Mellal",
    "phone": "+212523483022",
    "lat": 32.352416,
    "lng": -6.359784,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dar Dbagh",
+   "address": "8MJ4+XP4, Béni Mellal107، زنقة 10، شارع نواكشوط. حي دار الدباغ",
+   "phone": "+212523424041",
+   "lat": 32.3332299,
+   "lng": -6.3458368,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ennajat",
+   "address": "av. Laayoune n°151 bloc 15 hay El Houda, Beni Mellal",
+   "phone": "+212523485982",
+   "lat": 32.3409167,
+   "lng": -6.3485,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Pasteur",
+   "address": "8JPW+QV7 entre CTM et SUPRER@TOUR, Av. Mohammed VI, Béni Mellalرقم 238 شارع محمد الخامس",
+   "phone": "+212523483372",
+   "lat": 32.3369167,
+   "lng": -6.353,
    "shift": "24h",
    "shift_label": ""
   },
@@ -25,26 +61,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Beni Mellal",
-   "address": "16 rue des Martyrs",
-   "phone": "+212523483652",
-   "lat": 32.3336981,
-   "lng": -6.3535899,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dar Dbagh",
-   "address": "8MJ4+XP4, Béni Mellal107، زنقة 10، شارع نواكشوط. حي دار الدباغ",
-   "phone": "+212523424041",
-   "lat": 32.3323781,
-   "lng": -6.343164,
+   "name": "Pharmacie Takadoum",
+   "address": "rue bouzakeri ben khallouk lot barak N10, Béni Mellalبلوك 28، رقم 9. حي التقدم",
+   "phone": "+212523486949",
+   "lat": 32.3432667,
+   "lng": -6.3462,
    "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  32.3355,
-  -6.356
+  32.3377,
+  -6.3535
  ]
 }

@@ -7,12 +7,21 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Chiboub",
+   "address": "1117 Jnane 4 - Autre ville, Kénitra",
+   "phone": "+212609272883",
+   "lat": 34.225893,
+   "lng": -6.614354,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie de l'École",
    "address": "hay Ouled Oujih bloc A lot 172",
    "phone": "+212537350276",
    "lat": 34.2627244,
    "lng": -6.6209935,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -34,11 +43,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Chiboub",
-   "address": "1117 Jnane 4 - Autre ville, Kénitra",
-   "phone": "+212609272883",
-   "lat": 34.225893,
-   "lng": -6.614354,
+   "name": "Pharmacie El Manzeh",
+   "address": "Hay Al Fath, n 372",
+   "phone": "",
+   "lat": 34.2538223,
+   "lng": -6.5559103,
    "shift": "jour",
    "shift_label": ""
   },
@@ -53,7 +62,7 @@
   }
  ],
  "center": [
-  34.2531,
-  -6.5902
+  34.2532,
+  -6.5845
  ]
 }

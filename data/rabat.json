@@ -7,12 +7,21 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Abdelkrim El Khatabi",
+   "address": "272 Av. Abdelkrim Al Khattabi, (Prés Ancien Hôpital Marifie)",
+   "phone": "+212537203881",
+   "lat": 34.0218454,
+   "lng": -6.8408929,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Al Mountazah",
    "address": "quartier Amal VI lotiss. Bouregreg n°26, Rabat",
    "phone": "+212537790016",
    "lat": 33.969571,
    "lng": -6.900576,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +30,7 @@
    "phone": "+212537291245",
    "lat": 33.983977,
    "lng": -6.888504,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,16 +39,7 @@
    "phone": "+212537692469",
    "lat": 33.998844,
    "lng": -6.863107,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Theatre",
-   "address": "Centre Ville, Rabat",
-   "phone": "+212537702794",
-   "lat": 34.0195429,
-   "lng": -6.8310709,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,21 +48,30 @@
    "phone": "+212537636056",
    "lat": 33.966752,
    "lng": -6.822467,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Yassine",
+   "address": "Agdal, Rabat",
+   "phone": "+212537772743",
+   "lat": 34.0051128,
+   "lng": -6.8475799,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie la Vitalite",
    "address": "Croisement Avenue Mehdi Ben Barka et Avenue Al Arz",
    "phone": "+212537711684",
-   "lat": 33.9569468,
-   "lng": -6.8595193,
-   "shift": "jour",
+   "lat": 33.9568322,
+   "lng": -6.859455,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9826,
-  -6.8609
+  33.9861,
+  -6.8604
  ]
 }

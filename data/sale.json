@@ -12,7 +12,7 @@
    "phone": "+212537530345",
    "lat": 33.9910836,
    "lng": -6.7351757,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537855058",
    "lat": 34.055167,
    "lng": -6.79345,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212537873944",
    "lat": 34.067254,
    "lng": -6.774081,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212537862671",
    "lat": 34.037649,
    "lng": -6.803539,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212537800517",
    "lat": 34.055086,
    "lng": -6.779145,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212537851291",
    "lat": 34.048433,
    "lng": -6.805617,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,12 +66,21 @@
    "phone": "+212537784633",
    "lat": 34.062873,
    "lng": -6.807902,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Marjana",
+   "address": "85 lotiss. Said Hajji, Salé",
+   "phone": "+212537877219",
+   "lat": 34.074272,
+   "lng": -6.795679,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0454,
-  -6.7856
+  34.049,
+  -6.7868
  ]
 }

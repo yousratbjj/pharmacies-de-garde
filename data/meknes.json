@@ -7,11 +7,47 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Addoha Dkhissa",
+   "address": "28 douar Zoualeth Dkhissa, Meknès",
+   "phone": "+212535433959",
+   "lat": 33.936894,
+   "lng": -5.465416,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Faculté des lettres",
    "address": "10, bd. Bir Anzarane , lot. Farah",
    "phone": "+212535451319",
    "lat": 33.871667,
    "lng": -5.538883,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lakbibat",
+   "address": "8 rue Keifa, Meknès",
+   "phone": "+212535520123",
+   "lat": 33.8984131,
+   "lng": -5.5321582,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mekka",
+   "address": "499 lotiss. Al Bassatine 6, Meknès",
+   "phone": "+212535501648",
+   "lat": 33.893945,
+   "lng": -5.506271,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Millenaire",
+   "address": "hay Borj Moulay Omar anciens combatants imm. Zerhoune bloc D n°10, Meknès",
+   "phone": "+212535402094",
+   "lat": 33.902227,
+   "lng": -5.525464,
    "shift": "jour",
    "shift_label": ""
   },
@@ -34,35 +70,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Addoha Dkhissa",
-   "address": "28 douar Zoualeth Dkhissa, Meknès",
-   "phone": "+212535433959",
-   "lat": 33.936894,
-   "lng": -5.465416,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Al Hanane",
    "address": "Hay arrayhane Hamria ex ibn rochd à gauche de la rentrée principale de l'hôpital med v",
    "phone": "+212535400708",
    "lat": 33.9054484,
    "lng": -5.5420253,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Andalousie",
-   "address": "4871 hay Oujah Arous lot Erac Badr",
-   "phone": "+212535557909",
-   "lat": 33.9039513,
-   "lng": -5.5738025,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9026,
-  -5.5403
+  33.9008,
+  -5.529
  ]
 }

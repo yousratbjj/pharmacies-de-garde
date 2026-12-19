@@ -7,12 +7,21 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AL IZDIHAR",
-   "address": "Maison Suzuki devant Hamam Dalila et Mosquée Izdihar 1 près du pont Hay Sinai, Marrakech HAY AL IZDIHAR",
-   "phone": "+212524335456",
-   "lat": 31.666263,
-   "lng": -8.032437,
-   "shift": "jour",
+   "name": "Pharmacie AL AMANA",
+   "address": "78, Douar Ouled El Garne Rte Ait Ourir Marrakech, Marrakech NAKHIL SUD",
+   "phone": "+212524328328",
+   "lat": 31.6343658,
+   "lng": -7.9205577,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AL ANDALOUS",
+   "address": "Derrière l'école privée Nizar Abdou, prés de la Mosquée Al Massira (Tihihit) et de l’Arrondissement Hay Hassani, Marrakech HAY HASSANI",
+   "phone": "+212524490230",
+   "lat": 31.632755,
+   "lng": -8.056435,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -79,15 +88,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie CHAHRAZADE",
-   "address": "212, derrière le Stade de Foot Hay Mohammadi Unité III (Diour L’massakine), Marrakech DAOUDIAT",
-   "phone": "+212524305757",
-   "lat": 31.656299,
-   "lng": -7.996954,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie CHAMS NAKHIL",
    "address": "Lakhili Arset El Mellakh n°43, Marrakech Sud près du Centre de Santé Annakhil Route de Tallaght, Marrakech NAKHIL SUD",
    "phone": "+212529805083",
@@ -98,7 +98,7 @@
   }
  ],
  "center": [
-  31.6341,
-  -8.017
+  31.6286,
+  -8.0117
  ]
 }
