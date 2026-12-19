@@ -1,77 +1,50 @@
 {
  "city": "tetouan",
  "label": "Tétouan",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tetouan",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Aïn Melloul",
-   "address": "14 rue ElFannous14 زنقة يلفاننوس",
-   "phone": "+212539715451",
-   "lat": 35.5841913,
-   "lng": -5.341259,
-   "shift": "nuit",
+   "name": "Pharmacie Ain Khabbaz",
+   "address": "131 rue Oum Rabie, Tétouan",
+   "phone": "+212539713133",
+   "lat": 35.568833,
+   "lng": -5.380967,
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Atlas",
-   "address": "51, Av. Dakhla , Q. Atlas",
+   "address": "51 av. Dakhla q. Atlas, Tétouan",
    "phone": "+212539972368",
-   "lat": 35.569451,
-   "lng": -5.3516074,
-   "shift": "nuit",
+   "lat": 35.569367,
+   "lng": -5.372033,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Birouni",
-   "address": "102 Rue Abdelkhalek Torres102 زنقة ابديلخاليك تورريس",
-   "phone": "+212539973010",
-   "lat": 35.5720667,
-   "lng": -5.3561833,
-   "shift": "nuit",
+   "name": "Pharmacie Jamaâ Mezouak",
+   "address": "26 rue AlMamoune, Tétouan",
+   "phone": "+212539961844",
+   "lat": 35.5745,
+   "lng": -5.39245,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Chaachoo",
-   "address": "N30 lotissement, Hay souani, Boulevard Egypt",
-   "phone": "+212539995147",
-   "lat": 35.573,
-   "lng": -5.13691,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dersa Principale",
-   "address": "606 av. Otman Ibn Affane Jbel Dersa, Tétouan",
-   "phone": "+212539710585",
-   "lat": 35.5783285,
-   "lng": -5.3776272,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Haddad",
-   "address": "av des Far rte de Marjaneشارع فار طريق مارجاني",
-   "phone": "+212539996719",
-   "lat": 35.596363,
-   "lng": -5.3399282,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hôpital des Spécialités",
-   "address": "14 bd Abdelkhalek Torres Résid Chems, Tétouan",
-   "phone": "+212669812415",
-   "lat": 35.581735,
-   "lng": -5.333691,
-   "shift": "nuit",
+   "name": "Pharmacie Zekri",
+   "address": "56 rue Al Wiam av de Rif Khandak Zer Bouh, Tétouan",
+   "phone": "+212539714116",
+   "lat": 35.569167,
+   "lng": -5.395,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.5793,
-  -5.3196
+  35.5705,
+  -5.3851
  ]
 }

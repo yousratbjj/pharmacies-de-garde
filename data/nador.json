@@ -1,20 +1,11 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie AlAzhar",
-   "address": "quartier Oulad Boutaib sect. A n°145, Nador",
-   "phone": "+212536603875",
-   "lat": 35.171574,
-   "lng": -2.947906,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie AlMahatta",
    "address": "254 av Hassan II, Nador",
@@ -25,48 +16,12 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bouyzarzar",
-   "address": "commune Ihaddaden, Nador",
-   "phone": "+212536601192",
-   "lat": 35.163787,
-   "lng": -2.920697,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie de la Côte",
    "address": "26 corniche",
    "phone": "+212536603696",
    "lat": 35.190891,
    "lng": -2.930362,
    "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElFatouaki",
-   "address": "quartier Laârassi rue 121, Nador",
-   "phone": "+212536602696",
-   "lat": 35.165383,
-   "lng": -2.921333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElOum",
-   "address": "bd. Mohammed V Jaadar, Nador",
-   "phone": "+212536353864",
-   "lat": 35.1538,
-   "lng": -2.98865,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kachadiya",
-   "address": "Douar Kachadia, Nador",
-   "phone": "+212536609183",
-   "lat": 35.097187,
-   "lng": -2.940959,
-   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -86,10 +41,46 @@
    "lng": -2.9282,
    "shift": "24h",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Afra",
+   "address": "96 av Mly. Rachid Jaadar, Nador",
+   "phone": "+212536350808",
+   "lat": 35.178594,
+   "lng": -2.925437,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alikhlass",
+   "address": "route Zghanghan Ihddaden, Nador",
+   "phone": "+212536330508",
+   "lat": 35.159633,
+   "lng": -2.969467,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Charif Ameziane",
+   "address": "44 av Hassan II, Nador",
+   "phone": "+212536331128",
+   "lat": 35.181217,
+   "lng": -2.926633,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elfatouaki",
+   "address": "quartier Laârassi rue 121",
+   "phone": "+212536602696",
+   "lat": 35.1940235,
+   "lng": -2.9321663,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.1583,
-  -2.9356
+  35.1733,
+  -2.9319
  ]
 }

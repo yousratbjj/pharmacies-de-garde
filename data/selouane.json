@@ -1,23 +1,23 @@
 {
  "city": "selouane",
  "label": "Selouane",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/selouane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Boukraa",
-   "address": "lot Al Omrane 4°tranche, Selouane",
-   "phone": "+212536358344",
-   "lat": 35.069139,
-   "lng": -2.918728,
-   "shift": "nuit",
+   "name": "Pharmacie Al Jamiaa",
+   "address": "lotiss. Al Omrane lot. n°3079, Selouane",
+   "phone": "+212536358625",
+   "lat": 35.064614,
+   "lng": -2.91082,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0691,
-  -2.9187
+  35.0646,
+  -2.9108
  ]
 }

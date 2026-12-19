@@ -1,23 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Laadir",
-   "address": "96 av Marche Verte, Tiflet",
-   "phone": "+212537513539",
-   "lat": 33.89095,
-   "lng": -6.31274,
-   "shift": "nuit",
+   "name": "Pharmacie les Iris",
+   "address": "4 av. El Fida, Tiflet",
+   "phone": "+212537514152",
+   "lat": 33.888876,
+   "lng": -6.311889,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8909,
-  -6.3127
+  33.8889,
+  -6.3119
  ]
 }

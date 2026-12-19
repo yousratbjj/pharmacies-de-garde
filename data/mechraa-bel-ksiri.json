@@ -1,23 +1,23 @@
 {
  "city": "mechraa-bel-ksiri",
  "label": "Mechraâ Bel Ksiri",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mechraa-bel-ksiri",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Qods",
-   "address": "31 hay Bouitat widadiat Riad, Mechraa Bel Ksiri",
-   "phone": "+212537438365",
-   "lat": 34.581392,
-   "lng": -5.946825,
+   "name": "Pharmacie AlMahatta",
+   "address": "34 X rue 16 Novembre (ex la Gare), Mechraa Bel Ksiri",
+   "phone": "+212537905539",
+   "lat": 34.576991,
+   "lng": -5.961993,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.5814,
-  -5.9468
+  34.577,
+  -5.962
  ]
 }

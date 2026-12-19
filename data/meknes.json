@@ -1,44 +1,35 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Addoha Dkhissa",
-   "address": "28 douar Zoualeth Dkhissa, Meknès",
-   "phone": "+212535433959",
-   "lat": 33.936894,
-   "lng": -5.465416,
+   "name": "Pharmacie Cheikh Elkamel",
+   "address": "96, Bab Jdid -souk El Aouda 50000",
+   "phone": "+212535530446",
+   "lat": 33.8973294,
+   "lng": -5.5705045,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Faculté des lettres",
-   "address": "10, bd. Bir Anzarane , lot. Farah",
-   "phone": "+212535451319",
-   "lat": 33.871667,
-   "lng": -5.538883,
+   "name": "Pharmacie Croissant Vert",
+   "address": "296 lotiss. Zarhounia extension 4 Meknès - Maroc",
+   "phone": "+212535535305",
+   "lat": 33.899829,
+   "lng": -5.58515,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lakbibat",
-   "address": "8 rue Keifa, Meknès",
-   "phone": "+212535520123",
-   "lat": 33.8984131,
-   "lng": -5.5321582,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mekka",
-   "address": "499 lotiss. Al Bassatine 6, Meknès",
-   "phone": "+212535501648",
-   "lat": 33.893945,
-   "lng": -5.506271,
+   "name": "Pharmacie Mabrouka",
+   "address": "hay Sabonne 181, rue 38 sidi Bouzekri",
+   "phone": "+212535439611",
+   "lat": 33.855517,
+   "lng": -5.54465,
    "shift": "jour",
    "shift_label": ""
   },
@@ -52,35 +43,44 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Oujah Arrous",
-   "address": "4021, bd ElKebir , Oujah Arrous",
-   "phone": "+212535532606",
-   "lat": 33.903467,
-   "lng": -5.577633,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Squali",
+   "name": "Pharmacie Principal Zitoun",
    "address": "Meknès",
-   "phone": "+212535467722",
-   "lat": 33.89416,
-   "lng": -5.544238,
+   "phone": "+212530102372",
+   "lat": 33.870171,
+   "lng": -5.555241,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Hanane",
-   "address": "Hay arrayhane Hamria ex ibn rochd à gauche de la rentrée principale de l'hôpital med v",
-   "phone": "+212535400708",
-   "lat": 33.9054484,
-   "lng": -5.5420253,
+   "name": "Pharmacie Radi",
+   "address": "180, av AlQods , Ryad Meknès",
+   "phone": "+212535538499",
+   "lat": 33.881677,
+   "lng": -5.584677,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Saadi",
+   "address": "Pharmacie Saadi, lotiss. chahdia, bloc b résid sunasr. a cote collège mansour chahdia. ou marjane. hôtel menzeh dalia. marjane al manssour",
+   "phone": "+212550012029",
+   "lat": 33.861504,
+   "lng": -5.59024,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Qods",
+   "address": "4 rue Youssoufia Al Bassatine, Meknès",
+   "phone": "+212535503221",
+   "lat": 33.8934,
+   "lng": -5.503917,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9008,
-  -5.529
+  33.8827,
+  -5.5575
  ]
 }

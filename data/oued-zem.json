@@ -1,7 +1,7 @@
 {
  "city": "oued-zem",
  "label": "Oued Zem",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oued-zem",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212523521218",
    "lat": 32.862325,
    "lng": -6.566439,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

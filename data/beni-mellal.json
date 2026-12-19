@@ -1,18 +1,18 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Beni Mellal",
-   "address": "16 rue des Martyrs",
+   "name": "Pharmacie Béni Mellal",
+   "address": "16, Rue Des Martyrs, 23000, Béni Mellal",
    "phone": "+212523483652",
    "lat": 32.33365,
    "lng": -6.35345,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212523424041",
    "lat": 32.3332299,
    "lng": -6.3458368,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212523485982",
    "lat": 32.3409167,
    "lng": -6.3485,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212523483372",
    "lat": 32.3369167,
    "lng": -6.353,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212523486949",
    "lat": 32.3432667,
    "lng": -6.3462,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

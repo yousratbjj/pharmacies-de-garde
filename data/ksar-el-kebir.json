@@ -1,7 +1,7 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
@@ -14,10 +14,19 @@
    "lng": -5.910217,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Hassanate",
+   "address": "283 sidi Biyati, Ksar El Kébir",
+   "phone": "+212705430351",
+   "lat": 34.99578,
+   "lng": -5.88643,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.0083,
-  -5.9102
+  35.0021,
+  -5.8983
  ]
 }

@@ -1,68 +1,104 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ain Chkef",
-   "address": "3 hay Ain Chkef - Autre ville, Fès",
-   "phone": "+212535962645",
-   "lat": 33.998543,
-   "lng": -5.009265,
+   "name": "Pharmacie Agdal",
+   "address": "hay Badr, Fès",
+   "phone": "+212535612523",
+   "lat": 34.021583,
+   "lng": -5.020633,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Mountazah",
-   "address": "137 lotiss. Al Mountazah 1 - Autre ville, Fès",
-   "phone": "+212535755102",
-   "lat": 34.055889,
-   "lng": -5.044965,
+   "name": "Pharmacie Al Amal",
+   "address": "bled Hajoui rue 1 n°4 Ben Debbab, Fès",
+   "phone": "+212535645529",
+   "lat": 34.059633,
+   "lng": -5.005,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie les Trois Sources",
-   "address": "rte d'Imouzzer lotiss. Labar n°61, Fès",
-   "phone": "+212535963300",
-   "lat": 33.996574,
-   "lng": -4.994174,
+   "name": "Pharmacie Al Fath",
+   "address": "18 bd Mohamed Slaoui imm. Kadmiri, Fès",
+   "phone": "+212535623089",
+   "lat": 34.037267,
+   "lng": -4.983483,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Saiss",
-   "address": "hay Pam rue A n°13 q. Bensouda, Fès",
-   "phone": "+212535655213",
-   "lat": 34.014683,
-   "lng": -5.054433,
+   "name": "Pharmacie Al Madina",
+   "address": "809 lotiss. Al Karaouiyine rte Ain Chkef, Fès",
+   "phone": "+212535604686",
+   "lat": 34.003283,
+   "lng": -5.011333,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ziat",
-   "address": "12 hay Ziat batha, Fès",
-   "phone": "+212535634446",
-   "lat": 34.058646,
-   "lng": -4.979038,
+   "name": "Pharmacie Attaakhi",
+   "address": "362 hay Bensouda - Autre ville Star Assakan Al Marja, Fès",
+   "phone": "+212532111599",
+   "lat": 34.031696,
+   "lng": -5.051477,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE LA COMMUNE NOUVELLE",
-   "address": "Champs de Cours Pres de la Clinique Errayane13 تجزئة PRESTIGIA ملعب الخيل قرب جماعة فاس و مقهى السنابل",
-   "phone": "+212535931157",
-   "lat": 34.0333816,
-   "lng": -5.0153706,
+   "name": "Pharmacie Bab Guissa",
+   "address": "25 Bab Guissa, Fès",
+   "phone": "+212535635584",
+   "lat": 34.069743,
+   "lng": -4.974272,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bismillah",
+   "address": "674 hay Al Wahda q. Bensouda, Fès",
+   "phone": "+212535655665",
+   "lat": 34.01277,
+   "lng": -5.057898,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Fés Saiss",
+   "address": "lotiss. Yassmine rte D'immouzer, Fès",
+   "phone": "+212535611033",
+   "lat": 33.995609,
+   "lng": -4.997715,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Nafis",
+   "address": "hay Ain Chkef - Autre ville dommaine Ain Chkef douar Tlalsa, Fès",
+   "phone": "+212614414474",
+   "lat": 33.960694,
+   "lng": -5.024584,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lina",
+   "address": "119 bd Al Majd rte de Sefrou hay Narjis C, Fès",
+   "phone": "+212535733721",
+   "lat": 34.016883,
+   "lng": -4.974617,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0263,
-  -5.0162
+  34.0209,
+  -5.0101
  ]
 }

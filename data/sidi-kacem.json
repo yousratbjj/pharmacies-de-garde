@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chrarda",
-   "address": "31 av Hassan II, Sidi Kacem",
-   "phone": "+212537595060",
-   "lat": 34.220317,
-   "lng": -5.709067,
-   "shift": "nuit",
+   "name": "Pharmacie Bir Anzarane",
+   "address": "78 Rue Bir Anzarane, Sidi Kacem",
+   "phone": "+212537593598",
+   "lat": 34.222283,
+   "lng": -5.711633,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2203,
-  -5.7091
+  34.2223,
+  -5.7116
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "souk-el-arba-du-gharb",
  "label": "Souk El Arba du Gharb",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/souk-el-arba-du-gharb",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hôpital",
-   "address": "37 av Mfadel Cherkaoui, Souk El Arba du Gharb",
-   "phone": "+212537902224",
-   "lat": 34.682466,
-   "lng": -6.001877,
-   "shift": "nuit",
+   "name": "Pharmacie AlMasjid",
+   "address": "26 av Moukaouama, Souk El Arba du Gharb",
+   "phone": "+212537902519",
+   "lat": 34.688861,
+   "lng": -6.000042,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6825,
-  -6.0019
+  34.6889,
+  -6.0
  ]
 }

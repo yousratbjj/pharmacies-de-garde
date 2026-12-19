@@ -1,23 +1,32 @@
 {
  "city": "ouazzane",
  "label": "Ouezzane",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouazzane",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Ibn Sina",
+   "address": "57 av. Mohammed Bel Hassan Ouazzani, Ouazzane",
+   "phone": "+212537460415",
+   "lat": 34.798517,
+   "lng": -5.5757,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Qods",
    "address": "Derb Ahmed Bouhdane q. Kachrayene n°6, Ouazzane",
    "phone": "+212537907007",
    "lat": 34.796467,
    "lng": -5.580317,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.7965,
-  -5.5803
+  34.7975,
+  -5.578
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "berkane",
  "label": "Berkane",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/berkane",
  "kind": "roster",
@@ -16,6 +16,24 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Beni Attig",
+   "address": "8 X bd ben Attiq hay Moulouya, Berkane",
+   "phone": "+212536230661",
+   "lat": 34.932817,
+   "lng": -2.33975,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Khaiber",
+   "address": "184 hay Zitoune lotiss. Khaiber, Berkane",
+   "phone": "+212536616362",
+   "lat": 34.908963,
+   "lng": -2.306849,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Ouarch",
    "address": "rue souk Larbaa hay El Andalous, Berkane",
    "phone": "+212536230815",
@@ -26,7 +44,7 @@
   }
  ],
  "center": [
-  34.9246,
-  -2.3262
+  34.9228,
+  -2.3248
  ]
 }

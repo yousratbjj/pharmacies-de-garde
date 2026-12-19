@@ -1,32 +1,23 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Hilal",
-   "address": "105 av Sidi Abid, Al Hoceima",
-   "phone": "+212539980033",
-   "lat": 35.251983,
-   "lng": -3.9342,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de Lhopital Provincial",
-   "address": "la rocad vers nador Le nouveau hopital provincial, ait youssef ouali, N16, Al Hoceïma",
-   "phone": "",
-   "lat": 35.1936213,
-   "lng": -3.9107516,
+   "name": "Pharmacie Al Hoda",
+   "address": "166 bd Tarik Ibn Ziad, Al Hoceima",
+   "phone": "+212539980944",
+   "lat": 35.247923,
+   "lng": -3.933354,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2228,
-  -3.9225
+  35.2479,
+  -3.9334
  ]
 }

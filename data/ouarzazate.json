@@ -1,18 +1,18 @@
 {
  "city": "ouarzazate",
  "label": "Ouarzazate",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouarzazate",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Maghreb Al Arabi",
-   "address": "1398 bd Al Maghrib Al Arabi cité Al Wahda, Ouarzazate",
-   "phone": "+212524888355",
-   "lat": 30.928167,
-   "lng": -6.8994,
-   "shift": "nuit",
+   "name": "Pharmacie Caré For",
+   "address": "6 bd Mohammed V - Autre ville résid. Addiche 3 imm.A, Ouarzazate",
+   "phone": "+212524886216",
+   "lat": 30.92003,
+   "lng": -6.91968,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,12 +21,21 @@
    "phone": "",
    "lat": 30.9201487,
    "lng": -6.9164236,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Itrane",
+   "address": "bd Al Maghrib Al Arabi, Ouarzazate",
+   "phone": "+212669846770",
+   "lat": 30.927217,
+   "lng": -6.904117,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.9242,
-  -6.9079
+  30.9225,
+  -6.9134
  ]
 }

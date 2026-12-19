@@ -1,7 +1,7 @@
 {
  "city": "tikiouine",
  "label": "Tikiouine",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tikiouine",
  "kind": "roster",
@@ -12,21 +12,21 @@
    "phone": "+212528288211",
    "lat": 30.37888,
    "lng": -9.51537,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Masjid Assaka",
-   "address": "بلوك B، رقم 104، أساكا، قرب مسجد أساكا، تيكيوين.",
-   "phone": "+212528290330",
-   "lat": 30.3811756,
-   "lng": -9.5127637,
-   "shift": "nuit",
+   "name": "Pharmacie Sefrihi",
+   "address": "lotiss. Zaitoune bloc F n° 9, Tikiouine",
+   "phone": "+212528290939",
+   "lat": 30.382361,
+   "lng": -9.49683,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.38,
-  -9.5141
+  30.3806,
+  -9.5061
  ]
 }

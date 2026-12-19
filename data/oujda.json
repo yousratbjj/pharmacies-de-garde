@@ -1,54 +1,18 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie AlHikma",
-   "address": "10 rue Bouknadel lotiss. Hila Lazaret, Oujda",
-   "phone": "+212536743284",
-   "lat": 34.675217,
-   "lng": -1.891933,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Maghreb Al Arabi",
-   "address": "Bd Sidi Yahya ang. bd. Sidi Maâfa, Oujda",
-   "phone": "+212536503830",
-   "lat": 34.6648,
-   "lng": -1.8962,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Annahar",
-   "address": "175 Masjid Annahar Ahfir n°3 & 4, Oujda",
-   "phone": "+212536521331",
-   "lat": 34.7201303,
-   "lng": -1.9372318,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Armée de libération",
-   "address": "34 X bd. Armée de libération, Oujda",
-   "phone": "+212536711953",
-   "lat": 34.671517,
-   "lng": -1.920517,
-   "shift": "nuit",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie du Parc",
    "address": "Pharmacie Du Parc, masjid al oumma ex melhaoui N 15 Place",
    "phone": "+212536707170",
    "lat": 34.670705,
    "lng": -1.908386,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -57,7 +21,7 @@
    "phone": "+212536512980",
    "lat": 34.6647,
    "lng": -1.932817,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -66,16 +30,7 @@
    "phone": "+212536505639",
    "lat": 34.6532939,
    "lng": -1.8792348,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie La Maman",
-   "address": "hay Riad lot Mouahidine n°335, Oujda",
-   "phone": "+212536512043",
-   "lat": 34.656761,
-   "lng": -1.943633,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -84,12 +39,48 @@
    "phone": "+212536749091",
    "lat": 34.69614,
    "lng": -1.88234,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Irchad",
+   "address": "Hay Al Hikma Bouarfa rue Abderahim Maarouf N°1حي الحكمة بوعرفة زنقة عبد الرحيم معروف رقم1",
+   "phone": "+212 536502459",
+   "lat": 34.6565776,
+   "lng": -1.9042065,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlMichkat",
+   "address": "Hay AlAndalous rue Adoha III n°1, Oujda",
+   "phone": "+212536506712",
+   "lat": 34.6582,
+   "lng": -1.899933,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie ElAounia",
+   "address": "rte ElAounia Mosqué Essoufa, Oujda",
+   "phone": "+212536700904",
+   "lat": 34.68525,
+   "lng": -1.900933,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie La Polyclinique",
+   "address": "28 rue Echouhada, Oujda",
+   "phone": "+212536684948",
+   "lat": 34.6695,
+   "lng": -1.912167,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6748,
-  -1.9103
+  34.6693,
+  -1.9025
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "al-arrui",
  "label": "Al Arrui",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-arrui",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ayoub",
-   "address": "660 av Hassan II Aruit, Al Arrui",
-   "phone": "+212536361224",
-   "lat": 35.007583,
-   "lng": -3.01345,
+   "name": "Pharmacie Aruit",
+   "address": "82 bd. Hassan II, Al Arrui",
+   "phone": "+212536362042",
+   "lat": 35.011833,
+   "lng": -3.00405,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0076,
-  -3.0135
+  35.0118,
+  -3.004
  ]
 }

@@ -1,17 +1,17 @@
 {
  "city": "khemisset",
  "label": "Khémisset",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khemisset",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElMouna",
-   "address": "227 lot ElMouna, Khémisset",
-   "phone": "+212537559169",
-   "lat": 33.82765,
-   "lng": -6.08065,
+   "name": "Pharmacie Assafar",
+   "address": "hay Riad bloc 19 lot 17, Khémisset",
+   "phone": "+212537557675",
+   "lat": 33.826166,
+   "lng": -6.082988,
    "shift": "jour",
    "shift_label": ""
   },
@@ -23,10 +23,19 @@
    "lng": -6.0714923,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Souk Ezzahra",
+   "address": "62 hay Ezzahra, Khémisset",
+   "phone": "+212537558732",
+   "lat": 33.825903,
+   "lng": -6.069194,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  33.8269,
-  -6.0761
+  33.8261,
+  -6.0746
  ]
 }
