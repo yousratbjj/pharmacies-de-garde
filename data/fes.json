@@ -16,24 +16,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Amal",
-   "address": "bled Hajoui rue 1 n°4 Ben Debbab, Fès",
-   "phone": "+212535645529",
-   "lat": 34.059633,
-   "lng": -5.005,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Fath",
-   "address": "18 bd Mohamed Slaoui imm. Kadmiri, Fès",
-   "phone": "+212535623089",
-   "lat": 34.037267,
-   "lng": -4.983483,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Al Madina",
    "address": "809 lotiss. Al Karaouiyine rte Ain Chkef, Fès",
    "phone": "+212535604686",
@@ -66,6 +48,24 @@
    "phone": "+212535655665",
    "lat": 34.01277,
    "lng": -5.057898,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie ElAmal",
+   "address": "bled Hajoui rue 1 n°4 Ben Debbab, Fès",
+   "phone": "+212535645529",
+   "lat": 34.059633,
+   "lng": -5.005,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elfath",
+   "address": "18 bd Mohamed Slaoui imm. Kadmiri, Fès",
+   "phone": "+212535623089",
+   "lat": 34.037267,
+   "lng": -4.983483,
    "shift": "jour",
    "shift_label": ""
   },

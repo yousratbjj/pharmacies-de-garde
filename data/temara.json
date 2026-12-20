@@ -12,16 +12,7 @@
    "phone": "+212537646898",
    "lat": 33.937146,
    "lng": -6.939353,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Mamoune",
-   "address": "Rue Al Anisse, Guich Loudaya",
-   "phone": "+212537560315",
-   "lat": 33.9427007,
-   "lng": -6.8834139,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,16 +21,7 @@
    "phone": "+212537602082",
    "lat": 33.931217,
    "lng": -6.901617,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie les Jardins de Temara",
-   "address": "Rés Les Jardins de Témara Im 30 GH F Mag 1",
-   "phone": "+212537405910",
-   "lat": 33.9252812,
-   "lng": -6.9172712,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +30,7 @@
    "phone": "+212537605360",
    "lat": 33.926163,
    "lng": -6.890054,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +39,7 @@
    "phone": "+212537611884",
    "lat": 33.905822,
    "lng": -6.912191,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +48,7 @@
    "phone": "+212537011040",
    "lat": 33.85223,
    "lng": -6.850122,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,12 +57,30 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Santé ElWifak",
+   "address": "1197 lot. ElWifak 1, Témara",
+   "phone": "+212537645554",
+   "lat": 33.921101,
+   "lng": -6.937245,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Skikina",
+   "address": "av. Hassan II résid. Skikina n°2, Témara",
+   "phone": "+212537741637",
+   "lat": 33.917357,
+   "lng": -6.931252,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9146,
-  -6.9037
+  33.9109,
+  -6.9122
  ]
 }

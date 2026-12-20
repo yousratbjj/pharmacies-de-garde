@@ -7,21 +7,21 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assaka",
-   "address": "149 rue Chabab q. Assaka, Tikiouine",
-   "phone": "+212528288211",
-   "lat": 30.37888,
-   "lng": -9.51537,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Sefrihi",
    "address": "lotiss. Zaitoune bloc F n° 9, Tikiouine",
    "phone": "+212528290939",
    "lat": 30.382361,
    "lng": -9.49683,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Assaka",
+   "address": "149 rue Chabab q. Assaka, Tikiouine",
+   "phone": "+212528288211",
+   "lat": 30.37888,
+   "lng": -9.51537,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

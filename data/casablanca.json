@@ -43,6 +43,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Alwahda",
+   "address": "avenue Docteur Moulasim Bouafi hay Jamila II (Cité Djemaa), Casablanca",
+   "phone": "+212522370716",
+   "lat": 33.5488,
+   "lng": -7.58327,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie AlWissal",
    "address": "rue Mostachfa Mohammed V projet Hassan II bloc 2 n°18, Casablanca",
    "phone": "+212522636633",
@@ -86,19 +95,10 @@
    "lng": -7.580552,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE CENTRE COMMERCIAL",
-   "address": "346, COMPLEXE ARTISANAL ET COMMERCIAL LISSASFA",
-   "phone": "+212522650660",
-   "lat": 33.533122,
-   "lng": -7.674829,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.5639,
-  -7.6054
+  33.5655,
+  -7.5963
  ]
 }

@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Hay Riad",
+   "address": "N 1819, Lotissement Riyad, R59",
+   "phone": "+212633821622",
+   "lat": 31.929089,
+   "lng": -4.4340807,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Naim",
    "address": "lotiss. Al Moustakbal - Autre ville N°1, Errachidia",
    "phone": "+212535474407",
@@ -16,17 +25,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Oum Aicha",
-   "address": "Cité Al Massira rue 21 n°13, Errachidia",
-   "phone": "+212535791552",
-   "lat": 31.917926,
-   "lng": -4.422861,
-   "shift": "jour",
+   "name": "Pharmacie Tetiana",
+   "address": "4 bd Mohammed VI - Autre ville cité El Jadid, Errachidia",
+   "phone": "+212535791846",
+   "lat": 31.934069,
+   "lng": -4.427107,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  31.916,
-  -4.4271
+  31.9257,
+  -4.4308
  ]
 }

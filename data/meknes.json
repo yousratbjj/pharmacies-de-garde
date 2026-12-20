@@ -34,15 +34,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Millenaire",
-   "address": "hay Borj Moulay Omar anciens combatants imm. Zerhoune bloc D n°10, Meknès",
-   "phone": "+212535402094",
-   "lat": 33.902227,
-   "lng": -5.525464,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Principal Zitoun",
    "address": "Meknès",
    "phone": "+212530102372",
@@ -77,10 +68,19 @@
    "lng": -5.503917,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Belle Vue",
+   "address": "1 X rue Mansour Eddahbi, Meknès",
+   "phone": "+212664116149",
+   "lat": 33.90115,
+   "lng": -5.554533,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  33.8827,
-  -5.5575
+  33.8826,
+  -5.5611
  ]
 }

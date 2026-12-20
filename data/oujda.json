@@ -7,6 +7,24 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Afaq Aounia",
+   "address": "236 Lot Talhaoui AlAounia, Oujda",
+   "phone": "+212536749091",
+   "lat": 34.69614,
+   "lng": -1.88234,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlMichkat",
+   "address": "Hay AlAndalous rue Adoha III n°1, Oujda",
+   "phone": "+212536506712",
+   "lat": 34.6582,
+   "lng": -1.899933,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie du Parc",
    "address": "Pharmacie Du Parc, masjid al oumma ex melhaoui N 15 Place",
    "phone": "+212536707170",
@@ -25,42 +43,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Baja",
-   "address": "Pharmacie Ibn Baja, hay Andalous, résid. Kenzi 2 bloc S imm.33",
-   "phone": "+212536505639",
-   "lat": 34.6532939,
-   "lng": -1.8792348,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Afaq Aounia",
-   "address": "236 Lot Talhaoui AlAounia, Oujda",
-   "phone": "+212536749091",
-   "lat": 34.69614,
-   "lng": -1.88234,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Irchad",
-   "address": "Hay Al Hikma Bouarfa rue Abderahim Maarouf N°1حي الحكمة بوعرفة زنقة عبد الرحيم معروف رقم1",
-   "phone": "+212 536502459",
-   "lat": 34.6565776,
-   "lng": -1.9042065,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlMichkat",
-   "address": "Hay AlAndalous rue Adoha III n°1, Oujda",
-   "phone": "+212536506712",
-   "lat": 34.6582,
-   "lng": -1.899933,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie ElAounia",
    "address": "rte ElAounia Mosqué Essoufa, Oujda",
    "phone": "+212536700904",
@@ -70,11 +52,29 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Ibn Baja",
+   "address": "Pharmacie Ibn Baja, hay Andalous, résid. Kenzi 2 bloc S imm.33",
+   "phone": "+212536505639",
+   "lat": 34.6532939,
+   "lng": -1.8792348,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie La Polyclinique",
    "address": "28 rue Echouhada, Oujda",
    "phone": "+212536684948",
    "lat": 34.6695,
    "lng": -1.912167,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Irchad",
+   "address": "Hay Al Hikma Bouarfa rue Abderahim Maarouf N°1حي الحكمة بوعرفة زنقة عبد الرحيم معروف رقم1",
+   "phone": "+212 536502459",
+   "lat": 34.6565776,
+   "lng": -1.9042065,
    "shift": "jour",
    "shift_label": ""
   }

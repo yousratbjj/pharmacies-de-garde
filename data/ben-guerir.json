@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Jaâfar",
-   "address": "4 av hassan ii hay el amal",
-   "phone": "+212524317407",
-   "lat": 32.228233,
-   "lng": -7.95025,
-   "shift": "jour",
+   "name": "Pharmacie Al Omrane",
+   "address": "3 hay riad, en face drougerie zitouni près immeubles al omrane",
+   "phone": "+212706336749",
+   "lat": 32.227887,
+   "lng": -7.940979,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2282,
-  -7.9502
+  32.2279,
+  -7.941
  ]
 }

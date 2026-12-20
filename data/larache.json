@@ -7,20 +7,20 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie de l'hôpital",
-   "address": "468 bd des far, Larache",
-   "phone": "+212539500306",
-   "lat": 35.186233,
-   "lng": -6.156033,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie du Stade Municipal",
    "address": "64 Lotissement Al Khadra rue des Orangers, Larache",
    "phone": "+212539501124",
    "lat": 35.180455,
    "lng": -6.147932,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de l'hôpital",
+   "address": "468 bd des far, Larache",
+   "phone": "+212539500306",
+   "lat": 35.186233,
+   "lng": -6.156033,
    "shift": "jour",
    "shift_label": ""
   }

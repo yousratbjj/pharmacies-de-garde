@@ -7,62 +7,44 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bouzgar",
-   "address": "Bouzgar rue 640 n°4, Inezgane",
-   "phone": "+212528838225",
-   "lat": 30.347496,
-   "lng": -9.545282,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Conseil",
-   "address": "Hay Nour rue 6 n°4, Inezgane",
-   "phone": "+212528834797",
-   "lat": 30.35409,
-   "lng": -9.55957,
-   "shift": "jour",
+   "name": "Pharmacie Assaïs",
+   "address": "12 rue Chtouka place Assaïs, Inezgane",
+   "phone": "+212528333683",
+   "lat": 30.355467,
+   "lng": -9.535167,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Hader",
    "address": "Lot. Rmel 2, N° E13, Tarrast, Inezgane, Agadirتجزئة رميل 2، E13، ترّاست",
    "phone": "+212528837650",
-   "lat": 30.3585031,
-   "lng": -9.5498036,
+   "lat": 30.3584486,
+   "lng": -9.5497622,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hagounia",
-   "address": "1 av Mokhtar Essoussi, Inezgane",
-   "phone": "+212528832161",
-   "lat": 30.360067,
-   "lng": -9.528083,
+   "name": "Pharmacie Hanane",
+   "address": "Pharmacie Hanane",
+   "phone": "+212528337236",
+   "lat": 30.3484714,
+   "lng": -9.5346444,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie populaire",
-   "address": "132 Rue Ksima, Inezgane",
-   "phone": "+212528834927",
-   "lat": 30.356983,
-   "lng": -9.536117,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rahal Ben Ahmed",
-   "address": "103 lot Amlal, Inezgane",
-   "phone": "+212528836747",
-   "lat": 30.358642,
-   "lng": -9.545815,
-   "shift": "jour",
+   "name": "Pharmacie Jorf",
+   "address": "route pl de Jorf Derb Aliouat, Inezgane",
+   "phone": "+212528836313",
+   "lat": 30.349083,
+   "lng": -9.537817,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.356,
-  -9.5441
+  30.3529,
+  -9.5393
  ]
 }
