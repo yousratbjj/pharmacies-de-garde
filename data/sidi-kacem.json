@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bir Anzarane",
-   "address": "78 Rue Bir Anzarane, Sidi Kacem",
-   "phone": "+212537593598",
-   "lat": 34.222283,
-   "lng": -5.711633,
-   "shift": "nuit",
+   "name": "Pharmacie Badr",
+   "address": "Rue 9 n°19, Sidi Kacem",
+   "phone": "+212537592638",
+   "lat": 34.2199,
+   "lng": -5.706483,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2223,
-  -5.7116
+  34.2199,
+  -5.7065
  ]
 }

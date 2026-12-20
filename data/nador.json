@@ -1,20 +1,11 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie AlMahatta",
-   "address": "254 av Hassan II, Nador",
-   "phone": "+212536604408",
-   "lat": 35.1751,
-   "lng": -2.922383,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie de la Côte",
    "address": "26 corniche",
@@ -52,35 +43,35 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Alikhlass",
-   "address": "route Zghanghan Ihddaden, Nador",
-   "phone": "+212536330508",
-   "lat": 35.159633,
-   "lng": -2.969467,
+   "name": "Pharmacie AlMahatta",
+   "address": "254 av Hassan II, Nador",
+   "phone": "+212536604408",
+   "lat": 35.1751,
+   "lng": -2.922383,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Charif Ameziane",
-   "address": "44 av Hassan II, Nador",
-   "phone": "+212536331128",
-   "lat": 35.181217,
-   "lng": -2.926633,
+   "name": "Pharmacie Mariam",
+   "address": "Ihaddaden, Nador",
+   "phone": "+212536351403",
+   "lat": 35.162974,
+   "lng": -2.975704,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Elfatouaki",
-   "address": "quartier Laârassi rue 121",
-   "phone": "+212536602696",
-   "lat": 35.1940235,
-   "lng": -2.9321663,
+   "name": "Pharmacie Ouled Mimoun",
+   "address": "190 quartier Ouled Mimoun, Nador",
+   "phone": "+212536606151",
+   "lat": 35.171683,
+   "lng": -2.93785,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1733,
-  -2.9319
+  35.1694,
+  -2.9343
  ]
 }

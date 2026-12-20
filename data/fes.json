@@ -1,7 +1,7 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212535612523",
    "lat": 34.021583,
    "lng": -5.020633,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212535604686",
    "lat": 34.003283,
    "lng": -5.011333,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212532111599",
    "lat": 34.031696,
    "lng": -5.051477,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212535635584",
    "lat": 34.069743,
    "lng": -4.974272,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212535655665",
    "lat": 34.01277,
    "lng": -5.057898,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212535645529",
    "lat": 34.059633,
    "lng": -5.005,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212535623089",
    "lat": 34.037267,
    "lng": -4.983483,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -75,7 +75,7 @@
    "phone": "+212535611033",
    "lat": 33.995609,
    "lng": -4.997715,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -84,7 +84,7 @@
    "phone": "+212614414474",
    "lat": 33.960694,
    "lng": -5.024584,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -93,7 +93,7 @@
    "phone": "+212535733721",
    "lat": 34.016883,
    "lng": -4.974617,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   }
  ],

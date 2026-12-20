@@ -1,26 +1,17 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Méditerraneo",
-   "address": "41 Rue Houmman El Fatwaki, Al Hoceïmaشارع حمان الفطواكي",
-   "phone": "+212539840808",
-   "lat": 35.2479673,
-   "lng": -3.9455424,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Hoda",
-   "address": "166 bd Tarik Ibn Ziad, Al Hoceima",
-   "phone": "+212539980944",
-   "lat": 35.247923,
-   "lng": -3.933354,
+   "name": "Pharmacie Al Baraka",
+   "address": "3 Lots Bades résid. Amina, Al Hoceima",
+   "phone": "+212539980115",
+   "lat": 35.24405,
+   "lng": -3.95387,
    "shift": "jour",
    "shift_label": ""
   },
@@ -35,7 +26,7 @@
   }
  ],
  "center": [
-  35.2298,
-  -3.9299
+  35.2188,
+  -3.9323
  ]
 }

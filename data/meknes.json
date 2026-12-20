@@ -1,26 +1,26 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Cheikh Elkamel",
-   "address": "96, Bab Jdid -souk El Aouda 50000",
-   "phone": "+212535530446",
-   "lat": 33.8973294,
-   "lng": -5.5705045,
+   "name": "Pharmacie Dior Jdad",
+   "address": "771, Dior Jdad Beni M'hamed Sbata",
+   "phone": "+212535452925",
+   "lat": 33.8777404,
+   "lng": -5.56055,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Croissant Vert",
-   "address": "296 lotiss. Zarhounia extension 4 Meknès - Maroc",
-   "phone": "+212535535305",
-   "lat": 33.899829,
-   "lng": -5.58515,
+   "name": "Pharmacie Dior Jdad",
+   "address": "771, Dior Jdad Beni M'hamed Sbata",
+   "phone": "+212535452925",
+   "lat": 33.877606,
+   "lng": -5.560718,
    "shift": "jour",
    "shift_label": ""
   },
@@ -34,11 +34,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Principal Zitoun",
-   "address": "Meknès",
-   "phone": "+212530102372",
-   "lat": 33.870171,
-   "lng": -5.555241,
+   "name": "Pharmacie Pharmassal",
+   "address": "Meknèsرقم858.تجزئة المنصوررقم858.تجزئة المنصوررقم858.تجزئة المنصور",
+   "phone": "+212535469668",
+   "lat": 33.870267,
+   "lng": -5.58005,
    "shift": "jour",
    "shift_label": ""
   },
@@ -52,35 +52,53 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Saadi",
-   "address": "Pharmacie Saadi, lotiss. chahdia, bloc b résid sunasr. a cote collège mansour chahdia. ou marjane. hôtel menzeh dalia. marjane al manssour",
-   "phone": "+212550012029",
-   "lat": 33.861504,
-   "lng": -5.59024,
+   "name": "Pharmacie Riad Anassi",
+   "address": "Meknèsرقم 520 شارع الزيتون تجزئة رياض الاسماعيلية",
+   "phone": "+212535469992",
+   "lat": 33.85884,
+   "lng": -5.56417,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Qods",
-   "address": "4 rue Youssoufia Al Bassatine, Meknès",
-   "phone": "+212535503221",
-   "lat": 33.8934,
-   "lng": -5.503917,
+   "name": "Pharmacie Riad Annassi",
+   "address": "Meknès",
+   "phone": "+212535469992",
+   "lat": 33.85884,
+   "lng": -5.56417,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Belle Vue",
-   "address": "1 X rue Mansour Eddahbi, Meknès",
-   "phone": "+212664116149",
-   "lat": 33.90115,
-   "lng": -5.554533,
+   "name": "Pharmacie Riad Salam",
+   "address": "24, lotiss. Fatiha , Riad I",
+   "phone": "+212535454977",
+   "lat": 33.886133,
+   "lng": -5.578433,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ryad",
+   "address": "180, av AlQods , Ryad Meknès",
+   "phone": "+212535538499",
+   "lat": 33.887733,
+   "lng": -5.57015,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Izdihar",
+   "address": "hay El Izdihar sect 10 n°4 Bmo, Meknès",
+   "phone": "+212535524549",
+   "lat": 33.905361,
+   "lng": -5.523262,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8826,
-  -5.5611
+  33.876,
+  -5.5631
  ]
 }

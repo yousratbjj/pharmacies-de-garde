@@ -1,7 +1,7 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
@@ -25,15 +25,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du Parc",
-   "address": "Pharmacie Du Parc, masjid al oumma ex melhaoui N 15 Place",
-   "phone": "+212536707170",
-   "lat": 34.670705,
-   "lng": -1.908386,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Elachouri Stade d'Honneur",
    "address": "233 lotiss. Camps des Manoeuvres, Oujda",
    "phone": "+212536512980",
@@ -52,15 +43,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Baja",
-   "address": "Pharmacie Ibn Baja, hay Andalous, résid. Kenzi 2 bloc S imm.33",
-   "phone": "+212536505639",
-   "lat": 34.6532939,
-   "lng": -1.8792348,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie La Polyclinique",
    "address": "28 rue Echouhada, Oujda",
    "phone": "+212536684948",
@@ -68,19 +50,10 @@
    "lng": -1.912167,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Irchad",
-   "address": "Hay Al Hikma Bouarfa rue Abderahim Maarouf N°1حي الحكمة بوعرفة زنقة عبد الرحيم معروف رقم1",
-   "phone": "+212 536502459",
-   "lat": 34.6565776,
-   "lng": -1.9042065,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.6693,
-  -1.9025
+  34.6748,
+  -1.9056
  ]
 }

@@ -1,11 +1,20 @@
 {
  "city": "ouarzazate",
  "label": "Ouarzazate",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouarzazate",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Caré For",
+   "address": "6 bd Mohammed V - Autre ville résid. Addiche 3 imm.A, Ouarzazate",
+   "phone": "+212524886216",
+   "lat": 30.92003,
+   "lng": -6.91968,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Centrale Izdihar",
    "address": "Résidence Espoir, 2, 4 Rte de Safi, Marrakesh",
@@ -16,17 +25,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Kasbah",
-   "address": "av. Mohamed V résid. AlWaha, Ouarzazate",
-   "phone": "+212524887900",
-   "lat": 30.919142,
-   "lng": -6.905565,
-   "shift": "nuit",
+   "name": "Pharmacie Itrane",
+   "address": "bd Al Maghrib Al Arabi, Ouarzazate",
+   "phone": "+212669846770",
+   "lat": 30.927217,
+   "lng": -6.904117,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.9196,
-  -6.911
+  30.9225,
+  -6.9134
  ]
 }

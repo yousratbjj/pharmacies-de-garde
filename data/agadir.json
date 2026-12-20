@@ -1,89 +1,17 @@
 {
  "city": "agadir",
  "label": "Agadir",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/agadir",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Adlouni",
-   "address": "hay Al Houda bloc K n°370, Agadir",
-   "phone": "+212528321112",
-   "lat": 30.3924646,
-   "lng": -9.5408751,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Adouz",
-   "address": "Hay Essalam imm. Bicha cplxe Azrou, Agadir",
-   "phone": "+212528211874",
-   "lat": 30.396537,
-   "lng": -9.54973,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ait Souss",
-   "address": "Hay Mohammadi n°2934, Agadir",
-   "phone": "+212528292576",
-   "lat": 30.4289826,
-   "lng": -9.5536557,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Akhawayne",
-   "address": "quartier Adrar n° parcelle 2034 Tikiouine, Agadir",
-   "phone": "+212528262177",
-   "lat": 30.389796,
-   "lng": -9.50058,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Almansour Eddahbi",
-   "address": "61 bd Mansour Eddahbi cité Dakhla, Agadir",
-   "phone": "+212528220145",
-   "lat": 30.4143704,
-   "lng": -9.5511032,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Almanzah",
-   "address": "Pharmacie AlManzah, bd cheikh saadi ang. av des far, entrée charaf - aswak salam et belvie talborjtزاوية شارع ف ر و شارع شييخ سعادي ينتري شاراف اسسواك اسسالام و بيلفيي تالبورجت",
-   "phone": "+212528844443",
-   "lat": 30.4272087,
-   "lng": -9.5928347,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Anir",
    "address": "programme Anir El Houda imm.16 n°162, Agadir",
    "phone": "+212528324383",
    "lat": 30.388712,
    "lng": -9.537703,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Annasr",
-   "address": "102 bd Mohamed Belhassan El Ouazzani Khiam II102 ك خييم يي جانب جامعا لاخيام",
-   "phone": "+212528220307",
-   "lat": 30.4197962,
-   "lng": -9.5708436,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bensergao",
-   "address": "50, hay bensergao, bloc 1, rte principale, en face salle des fêtes al firdaous50 حي بينسيرگاو بلوك 1 طريق برينكيبالي ين أمام ساللي فيتيس ال فيرداوس",
-   "phone": "+212528280677",
-   "lat": 30.3849705,
-   "lng": -9.5713955,
    "shift": "jour",
    "shift_label": ""
   },
@@ -95,10 +23,73 @@
    "lng": -9.571683,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Charaf",
+   "address": "hay Charaf marché Charaf n°8, Agadir",
+   "phone": "+212528843889",
+   "lat": 30.432483,
+   "lng": -9.589867,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie du Quartier",
+   "address": "32 rue Sidi Bouknadel q.i., Agadir",
+   "phone": "+212528821315",
+   "lat": 30.415967,
+   "lng": -9.592183,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Mira",
+   "address": "lotiss. Tilila rue Arreda n°932, Agadir",
+   "phone": "+212528285959",
+   "lat": 30.394282,
+   "lng": -9.515096,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hay Mohammadi",
+   "address": "187 Hay Mohammadi, Agadir",
+   "phone": "+212528217292",
+   "lat": 30.433002,
+   "lng": -9.551231,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie l'Université",
+   "address": "139 bd Onze Janvier cité Dakhla, Agadir",
+   "phone": "+212528230387",
+   "lat": 30.409817,
+   "lng": -9.548533,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nabd",
+   "address": "Hay Taddart - Autre ville Anza NPH2333, Agadir",
+   "phone": "+212528206181",
+   "lat": 30.46114,
+   "lng": -9.65175,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rajaa",
+   "address": "13 bd Abderrahman Benzidane quartier Salam, Agadir",
+   "phone": "+212528235670",
+   "lat": 30.3973,
+   "lng": -9.546317,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  30.4067,
-  -9.554
+  30.4174,
+  -9.5672
  ]
 }

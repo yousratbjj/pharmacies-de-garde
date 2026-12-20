@@ -1,50 +1,50 @@
 {
  "city": "inezgane",
  "label": "Inezgane",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/inezgane",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Assaïs",
-   "address": "12 rue Chtouka place Assaïs, Inezgane",
-   "phone": "+212528333683",
-   "lat": 30.355467,
-   "lng": -9.535167,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hader",
-   "address": "Lot. Rmel 2, N° E13, Tarrast, Inezgane, Agadirتجزئة رميل 2، E13، ترّاست",
-   "phone": "+212528837650",
-   "lat": 30.3584486,
-   "lng": -9.5497622,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hanane",
-   "address": "Pharmacie Hanane",
-   "phone": "+212528337236",
-   "lat": 30.3484714,
-   "lng": -9.5346444,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Jorf",
    "address": "route pl de Jorf Derb Aliouat, Inezgane",
    "phone": "+212528836313",
    "lat": 30.349083,
    "lng": -9.537817,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie populaire",
+   "address": "132 Rue Ksima, Inezgane",
+   "phone": "+212528834927",
+   "lat": 30.356983,
+   "lng": -9.536117,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rahal Ben Ahmed",
+   "address": "103 lot Amlal, Inezgane",
+   "phone": "+212528836747",
+   "lat": 30.358642,
+   "lng": -9.545815,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hader",
+   "address": "Lot. Rmel 2, N° E13, Tarrast, Inezgane, Agadirتجزئة رميل 2، E13، ترّاست",
+   "phone": "+212528837650",
+   "lat": 30.3585031,
+   "lng": -9.5498036,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3529,
-  -9.5393
+  30.3558,
+  -9.5424
  ]
 }

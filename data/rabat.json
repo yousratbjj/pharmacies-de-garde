@@ -1,20 +1,11 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Al Massira",
-   "address": "1081, Av Al Massira C.Y.M",
-   "phone": "+212537795061",
-   "lat": 33.973265,
-   "lng": -6.8912384,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Borj",
    "address": "Hay Ryad imm. A résid. Alborj sect.14, Rabat",
@@ -28,8 +19,8 @@
    "name": "Pharmacie Bouchra Al Oum",
    "address": "Cité Chbanat, 502 C.Y.M",
    "phone": "+212537291245",
-   "lat": 33.9839537,
-   "lng": -6.8885808,
+   "lat": 33.9840482,
+   "lng": -6.8885078,
    "shift": "jour",
    "shift_label": ""
   },
@@ -57,15 +48,6 @@
    "phone": "+212537686317",
    "lat": 33.981951,
    "lng": -6.864797,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Errahma",
-   "address": "Hay Al Maouadda N°63 - Route Al Oulja, (Prés de l'ancien mini parc)",
-   "phone": "+212607928897",
-   "lat": 33.9911947,
-   "lng": -6.8151648,
    "shift": "jour",
    "shift_label": ""
   },
@@ -98,7 +80,7 @@
   }
  ],
  "center": [
-  33.9905,
-  -6.8562
+  33.9925,
+  -6.8569
  ]
 }

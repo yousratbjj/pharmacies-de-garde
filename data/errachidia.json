@@ -1,41 +1,23 @@
 {
  "city": "errachidia",
  "label": "Errachidia",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/errachidia",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hay Riad",
-   "address": "N 1819, Lotissement Riyad, R59",
-   "phone": "+212633821622",
-   "lat": 31.929089,
-   "lng": -4.4340807,
+   "name": "Pharmacie Al Oum Aicha",
+   "address": "Cité Al Massira rue 21 n°13, Errachidia",
+   "phone": "+212535791552",
+   "lat": 31.917926,
+   "lng": -4.422861,
    "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Naim",
-   "address": "lotiss. Al Moustakbal - Autre ville N°1, Errachidia",
-   "phone": "+212535474407",
-   "lat": 31.913983,
-   "lng": -4.431266,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Tetiana",
-   "address": "4 bd Mohammed VI - Autre ville cité El Jadid, Errachidia",
-   "phone": "+212535791846",
-   "lat": 31.934069,
-   "lng": -4.427107,
-   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  31.9257,
-  -4.4308
+  31.9179,
+  -4.4229
  ]
 }

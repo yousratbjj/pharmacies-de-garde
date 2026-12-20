@@ -1,27 +1,18 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie de l'École",
-   "address": "hay Ouled Oujih bloc A lot 172",
-   "phone": "+212537350276",
-   "lat": 34.2627244,
-   "lng": -6.6209935,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Touijar",
    "address": "26 rue Hammam lif khabbazate, Kénitra",
    "phone": "+212537376243",
    "lat": 34.263097,
    "lng": -6.56266,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -62,7 +53,7 @@
   }
  ],
  "center": [
-  34.2507,
-  -6.5858
+  34.2482,
+  -6.5787
  ]
 }

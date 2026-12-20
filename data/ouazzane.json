@@ -1,7 +1,7 @@
 {
  "city": "ouazzane",
  "label": "Ouezzane",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouazzane",
  "kind": "roster",
@@ -14,19 +14,10 @@
    "lng": -5.5757,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Qods",
-   "address": "Derb Ahmed Bouhdane q. Kachrayene n°6, Ouazzane",
-   "phone": "+212537907007",
-   "lat": 34.796467,
-   "lng": -5.580317,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.7975,
-  -5.578
+  34.7985,
+  -5.5757
  ]
 }

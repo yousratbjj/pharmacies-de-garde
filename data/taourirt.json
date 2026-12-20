@@ -1,18 +1,18 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "La Grande Pharmacie",
-   "address": "11 av de la Résistance hay Jdid, Taourirt",
-   "phone": "+212536694208",
-   "lat": 34.412333,
-   "lng": -2.891483,
-   "shift": "nuit",
+   "name": "Pharmacie Boubker",
+   "address": "222 rue Lafkih ben Saleh hay Salam, Taourirt",
+   "phone": "+212536679504",
+   "lat": 34.413438,
+   "lng": -2.893825,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,12 +21,12 @@
    "phone": "",
    "lat": 34.4104307,
    "lng": -2.8921317,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4114,
-  -2.8918
+  34.4119,
+  -2.893
  ]
 }

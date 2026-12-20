@@ -1,11 +1,20 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Grande Pharmacie du Rif",
+   "address": "60 av Abdelmoumen Ben Ali, Guercif",
+   "phone": "+212535200441",
+   "lat": 34.226917,
+   "lng": -3.344933,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Guercif",
    "address": "11 av Mly Youssef, Guercif",
@@ -16,17 +25,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Labiad",
-   "address": "85 bd Abdelkrim Khattabi - Autre ville hay Annajd, Guercif",
-   "phone": "+212535203897",
-   "lat": 34.234,
-   "lng": -3.35017,
+   "name": "Pharmacie Harchat Gambir",
+   "address": "hay Al Arass, Guercif",
+   "phone": "+212535200293",
+   "lat": 34.25236,
+   "lng": -3.34633,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2307,
-  -3.3492
+  34.2356,
+  -3.3465
  ]
 }
