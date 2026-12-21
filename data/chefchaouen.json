@@ -16,6 +16,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Chefchaouen",
+   "address": "4 av Moulay Idriss, Chefchaouen",
+   "phone": "+212539986158",
+   "lat": 35.167583,
+   "lng": -5.266017,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Dhar Ben Ayad",
    "address": "SECTEUR, Dhar Ben Ayyad",
    "phone": "+212539987720",
@@ -26,7 +35,7 @@
   }
  ],
  "center": [
-  35.1612,
-  -5.2667
+  35.1634,
+  -5.2665
  ]
 }

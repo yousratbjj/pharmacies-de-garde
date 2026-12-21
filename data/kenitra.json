@@ -7,15 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Touijar",
-   "address": "26 rue Hammam lif khabbazate, Kénitra",
-   "phone": "+212537376243",
-   "lat": 34.263097,
-   "lng": -6.56266,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Azharoun",
    "address": "363 lotiss. Azharoune, Kénitra",
    "phone": "+212537350020",
@@ -48,6 +39,15 @@
    "phone": "+212766806921",
    "lat": 34.229033,
    "lng": -6.610661,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Touijar",
+   "address": "26 rue Hammam lif khabbazate, Kénitra",
+   "phone": "+212537376243",
+   "lat": 34.263097,
+   "lng": -6.56266,
    "shift": "jour",
    "shift_label": ""
   }

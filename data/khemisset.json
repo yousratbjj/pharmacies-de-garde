@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Fadoua",
+   "address": "RWVG+2PC, Khémisset",
+   "phone": "+212622169074",
+   "lat": 33.830287,
+   "lng": -6.072605,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Assafar",
    "address": "hay Riad bloc 19 lot 17, Khémisset",
    "phone": "+212537557675",
@@ -35,7 +44,7 @@
   }
  ],
  "center": [
-  33.8261,
-  -6.0746
+  33.8271,
+  -6.0741
  ]
 }

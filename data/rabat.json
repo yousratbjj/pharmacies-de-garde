@@ -12,16 +12,7 @@
    "phone": "+212537566783",
    "lat": 33.947448,
    "lng": -6.873612,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bouchra Al Oum",
-   "address": "Cité Chbanat, 502 C.Y.M",
-   "phone": "+212537291245",
-   "lat": 33.9840482,
-   "lng": -6.8885078,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +21,7 @@
    "phone": "+212537690507",
    "lat": 34.013128,
    "lng": -6.855597,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +30,7 @@
    "phone": "+212537726932",
    "lat": 34.017189,
    "lng": -6.845041,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +39,16 @@
    "phone": "+212537686317",
    "lat": 33.981951,
    "lng": -6.864797,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Errahma",
+   "address": "Hay Al Maouadda N°63 - Route Al Oulja, (Prés de l'ancien mini parc)",
+   "phone": "+212607928897",
+   "lat": 33.9911947,
+   "lng": -6.8151648,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212537690119",
    "lat": 34.003816,
    "lng": -6.865651,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212537754713",
    "lat": 33.977994,
    "lng": -6.825669,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,12 +75,30 @@
    "phone": "+212537206119",
    "lat": 34.014615,
    "lng": -6.836423,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Boukroune",
+   "address": "12 rue Bouqroun, Rabat",
+   "phone": "+212537722468",
+   "lat": 34.025635,
+   "lng": -6.83722,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Naim",
+   "address": "quartier Al Kouass bloc J3 n°80 bd Al Ijtihad, Rabat",
+   "phone": "+212534197823",
+   "lat": 33.988475,
+   "lng": -6.877732,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9925,
-  -6.8569
+  33.9961,
+  -6.8497
  ]
 }

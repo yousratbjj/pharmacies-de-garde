@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Méditerraneo",
+   "address": "41 Rue Houmman El Fatwaki, Al Hoceïmaشارع حمان الفطواكي",
+   "phone": "+212539840808",
+   "lat": 35.2479673,
+   "lng": -3.9455424,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Al Baraka",
    "address": "3 Lots Bades résid. Amina, Al Hoceima",
    "phone": "+212539980115",
@@ -26,7 +35,7 @@
   }
  ],
  "center": [
-  35.2188,
-  -3.9323
+  35.2285,
+  -3.9367
  ]
 }
