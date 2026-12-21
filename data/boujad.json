@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-17",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibtissam",
-   "address": "lotiss. Badr 2, Boujad",
-   "phone": "+212523525555",
-   "lat": 32.783618,
-   "lng": -6.398612,
+   "name": "Pharmacie la Santé",
+   "address": "242 av. Hassan II, Boujad",
+   "phone": "+212523413336",
+   "lat": 32.771222,
+   "lng": -6.386992,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7836,
-  -6.3986
+  32.7712,
+  -6.387
  ]
 }

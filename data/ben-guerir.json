@@ -1,23 +1,23 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Omrane",
-   "address": "3 hay riad, en face drougerie zitouni près immeubles al omrane",
-   "phone": "+212706336749",
-   "lat": 32.227887,
-   "lng": -7.940979,
-   "shift": "nuit",
+   "name": "Pharmacie Hay Al Farah",
+   "address": "Hay Al Farah, N° 345 Sissane, près Mosquée Al Mohssinineحي الفرح، رقم 345 السيسان، قرب مسجد المحسنين",
+   "phone": "",
+   "lat": 32.2364792,
+   "lng": -7.9522474,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2279,
-  -7.941
+  32.2365,
+  -7.9522
  ]
 }

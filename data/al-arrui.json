@@ -1,23 +1,23 @@
 {
  "city": "al-arrui",
  "label": "Al Arrui",
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-arrui",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Aruit",
-   "address": "82 bd. Hassan II, Al Arrui",
-   "phone": "+212536362042",
-   "lat": 35.011833,
-   "lng": -3.00405,
+   "name": "Pharmacie Zaidi",
+   "address": "av. Hassan II hay ElFarah, Al Arrui",
+   "phone": "+212550091758",
+   "lat": 35.002375,
+   "lng": -3.033163,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0118,
-  -3.004
+  35.0024,
+  -3.0332
  ]
 }
