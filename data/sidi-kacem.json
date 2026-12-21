@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Badr",
-   "address": "Rue 9 n°19, Sidi Kacem",
-   "phone": "+212537592638",
-   "lat": 34.2199,
-   "lng": -5.706483,
-   "shift": "nuit",
+   "name": "Pharmacie ElFath",
+   "address": "bd de Rabat rue 33 n°91, Sidi Kacem",
+   "phone": "+212537592707",
+   "lat": 34.218517,
+   "lng": -5.711,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2199,
-  -5.7065
+  34.2185,
+  -5.711
  ]
 }

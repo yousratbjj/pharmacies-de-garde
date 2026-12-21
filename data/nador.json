@@ -1,44 +1,17 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie de la Côte",
-   "address": "26 corniche",
-   "phone": "+212536603696",
-   "lat": 35.190891,
-   "lng": -2.930362,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Nouvelle",
-   "address": "35, rue Sakya",
-   "phone": "+212536605867",
-   "lat": 35.1737151,
-   "lng": -2.9203442,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Taouima",
-   "address": "43MC+5M6, Unnamed Road",
-   "phone": "+212536336105",
-   "lat": 35.1330333,
-   "lng": -2.9282,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Afra",
-   "address": "96 av Mly. Rachid Jaadar, Nador",
-   "phone": "+212536350808",
-   "lat": 35.178594,
-   "lng": -2.925437,
+   "name": "Pharmacie Alikhlass",
+   "address": "route Zghanghan Ihddaden, Nador",
+   "phone": "+212536330508",
+   "lat": 35.159633,
+   "lng": -2.969467,
    "shift": "jour",
    "shift_label": ""
   },
@@ -52,26 +25,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mariam",
-   "address": "Ihaddaden, Nador",
-   "phone": "+212536351403",
-   "lat": 35.162974,
-   "lng": -2.975704,
+   "name": "Pharmacie AlWahda",
+   "address": "quartier Oulad Boutayeb bloc A n°387, Nador",
+   "phone": "+212536332076",
+   "lat": 35.178833,
+   "lng": -2.9446,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ouled Mimoun",
-   "address": "190 quartier Ouled Mimoun, Nador",
-   "phone": "+212536606151",
-   "lat": 35.171683,
-   "lng": -2.93785,
+   "name": "Pharmacie Aviation",
+   "address": "68 rue Arrid Bloc 2, Nador",
+   "phone": "+212536606641",
+   "lat": 35.152967,
+   "lng": -2.930067,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1694,
-  -2.9343
+  35.1666,
+  -2.9416
  ]
 }

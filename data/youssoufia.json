@@ -1,32 +1,32 @@
 {
  "city": "youssoufia",
  "label": "Youssoufia",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/youssoufia",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Moderne",
-   "address": "9 rue Laâyoune q. Hassani, Youssoufia",
-   "phone": "+212524649669",
-   "lat": 32.2415,
-   "lng": -8.53705,
-   "shift": "nuit",
+   "name": "Pharmacie AlQods",
+   "address": "hay ElWahda 3 n°23, Youssoufia",
+   "phone": "+212524647546",
+   "lat": 32.254,
+   "lng": -8.535933,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Youssoufia",
-   "address": "8 place des Far, Youssoufia",
-   "phone": "+212524649548",
-   "lat": 32.247583,
-   "lng": -8.533083,
-   "shift": "nuit",
+   "name": "Pharmacie Essaada",
+   "address": "6 av AlAhram, Youssoufia",
+   "phone": "+212524646707",
+   "lat": 32.23625,
+   "lng": -8.536,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2445,
-  -8.5351
+  32.2451,
+  -8.536
  ]
 }

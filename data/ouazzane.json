@@ -1,23 +1,23 @@
 {
  "city": "ouazzane",
  "label": "Ouezzane",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouazzane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibn Sina",
-   "address": "57 av. Mohammed Bel Hassan Ouazzani, Ouazzane",
-   "phone": "+212537460415",
-   "lat": 34.798517,
-   "lng": -5.5757,
+   "name": "Pharmacie El Bidaoui",
+   "address": "81 bd Tarfaya - Autre ville quartier Palestine, Ouazzane",
+   "phone": "+212537790747",
+   "lat": 34.801422,
+   "lng": -5.584637,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.7985,
-  -5.5757
+  34.8014,
+  -5.5846
  ]
 }

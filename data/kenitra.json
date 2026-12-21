@@ -1,35 +1,35 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Azharoun",
-   "address": "363 lotiss. Azharoune, Kénitra",
-   "phone": "+212537350020",
-   "lat": 34.264973,
-   "lng": -6.601585,
+   "name": "Pharmacie Al Hikma",
+   "address": "hay Al Maghrib Al Arabi bloc D n°311, Kénitra",
+   "phone": "+212537365924",
+   "lat": 34.254159,
+   "lng": -6.613119,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie centre ville",
+   "name": "Pharmacie Azharoun",
+   "address": "Lotiss. Azharoun, Lot. 363تجزئة أزهرون، بقعة 363",
+   "phone": "+212537350020",
+   "lat": 34.2678735,
+   "lng": -6.6019298,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Centre Ville",
    "address": "bd Mohamed Diouri ang. rue Med. Amraoui, Kénitra",
    "phone": "+212537376729",
-   "lat": 34.257567,
-   "lng": -6.5835,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Doukkala",
-   "address": "lotiss. El Wafa 2 n°508, Kénitra",
-   "phone": "+212636168402",
-   "lat": 34.22657,
-   "lng": -6.53513,
+   "lat": 34.2576566,
+   "lng": -6.5832276,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,8 +37,17 @@
    "name": "Pharmacie Lafouissi",
    "address": "hay Bir Rami 172 rue 15 lot Jnane 5, Kénitra",
    "phone": "+212766806921",
-   "lat": 34.229033,
-   "lng": -6.610661,
+   "lat": 34.2290584,
+   "lng": -6.610728,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lotissement El Assam",
+   "address": "327 lotiss. Assam, Kénitra",
+   "phone": "+212696538664",
+   "lat": 34.28667,
+   "lng": -6.537074,
    "shift": "jour",
    "shift_label": ""
   },
@@ -46,14 +55,14 @@
    "name": "Pharmacie Touijar",
    "address": "26 rue Hammam lif khabbazate, Kénitra",
    "phone": "+212537376243",
-   "lat": 34.263097,
-   "lng": -6.56266,
+   "lat": 34.2628606,
+   "lng": -6.5624,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2482,
-  -6.5787
+  34.2597,
+  -6.5847
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "tikiouine",
  "label": "Tikiouine",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tikiouine",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212528290939",
    "lat": 30.382361,
    "lng": -9.49683,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

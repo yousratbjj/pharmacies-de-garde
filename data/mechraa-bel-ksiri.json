@@ -1,23 +1,23 @@
 {
  "city": "mechraa-bel-ksiri",
  "label": "Mechraâ Bel Ksiri",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mechraa-bel-ksiri",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlMahatta",
-   "address": "34 X rue 16 Novembre (ex la Gare), Mechraa Bel Ksiri",
-   "phone": "+212537905539",
-   "lat": 34.576991,
-   "lng": -5.961993,
+   "name": "Pharmacie Ezzarad",
+   "address": "154 lotiss. Sebou, Mechraa Bel Ksiri",
+   "phone": "+212660871021",
+   "lat": 34.579338,
+   "lng": -5.979953,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.577,
-  -5.962
+  34.5793,
+  -5.98
  ]
 }

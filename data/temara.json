@@ -1,54 +1,45 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Acima Harhoura",
-   "address": "bd Moulay Abdallah résid. Saad II mag.12, El Harhoura",
-   "phone": "+212537646898",
-   "lat": 33.937146,
-   "lng": -6.939353,
-   "shift": "nuit",
+   "name": "Pharmacie Sable d'Or",
+   "address": "bd Mustapha Essayeh centre commercial T-Galerie, El Harhoura",
+   "phone": "+212530375067",
+   "lat": 33.91676,
+   "lng": -6.97112,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bouarouss",
-   "address": "187 rue laayoune Elmassira I, Témara",
-   "phone": "+212537602082",
-   "lat": 33.931217,
-   "lng": -6.901617,
-   "shift": "nuit",
+   "name": "Pharmacie AlMaghreb AlArabi",
+   "address": "1684 av. AlAdarissa hay AlMaghreb AlArabi Massira II, Témara",
+   "phone": "+212537600765",
+   "lat": 33.920249,
+   "lng": -6.896549,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Naimi",
-   "address": "844 av Al Adarissa hay El Maghrib Arabi Massira II, Témara",
-   "phone": "+212537605360",
-   "lat": 33.926163,
-   "lng": -6.890054,
-   "shift": "nuit",
+   "name": "Pharmacie Al Wifak",
+   "address": "Lot Salah Eddine N°13 (Derrière le centre commercial, Marjane Market et à côté de la préfecture de Témara)",
+   "phone": "+212537747462",
+   "lat": 33.92022,
+   "lng": -6.926151,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Oum Aicha",
-   "address": "lotiss. Khaizourane imm. R n°3, Témara",
-   "phone": "+212537611884",
-   "lat": 33.905822,
-   "lng": -6.912191,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Jardins",
-   "address": "K020 route des Zaer km.20, Témara",
-   "phone": "+212537011040",
-   "lat": 33.85223,
-   "lng": -6.850122,
-   "shift": "nuit",
+   "name": "Pharmacie ERRAHA",
+   "address": "El Guich Oudaya, Témara",
+   "phone": "+212537561393",
+   "lat": 33.9423669,
+   "lng": -6.8862505,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -57,30 +48,12 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Santé ElWifak",
-   "address": "1197 lot. ElWifak 1, Témara",
-   "phone": "+212537645554",
-   "lat": 33.921101,
-   "lng": -6.937245,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Skikina",
-   "address": "av. Hassan II résid. Skikina n°2, Témara",
-   "phone": "+212537741637",
-   "lat": 33.917357,
-   "lng": -6.931252,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9109,
-  -6.9122
+  33.9191,
+  -6.9231
  ]
 }

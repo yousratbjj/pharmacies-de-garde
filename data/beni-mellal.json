@@ -1,7 +1,7 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
@@ -17,7 +17,7 @@
   },
   {
    "name": "Pharmacie Bismi Allah",
-   "address": "53 bd Hassan II hay ElMassira II bloc n°10, Beni Mellal",
+   "address": "53 bd Hassan II hay ElMassira II bloc n°10شارع القوات المسلحة الملكية",
    "phone": "+212523483022",
    "lat": 32.352416,
    "lng": -6.359784,
@@ -52,11 +52,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Raed",
-   "address": "1 lotiss. Essalam - Autre ville, Beni Mellal",
-   "phone": "+212523421400",
-   "lat": 32.323444,
-   "lng": -6.367501,
+   "name": "Pharmacie Ram",
+   "address": "23 bd Hassan II imm. Belle vue, Beni Mellal",
+   "phone": "+212523429824",
+   "lat": 32.326571,
+   "lng": -6.357089,
    "shift": "24h",
    "shift_label": ""
   },
@@ -68,10 +68,37 @@
    "lng": -6.3462,
    "shift": "24h",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bourra",
+   "address": "10 bd. Mohammed V rte de Marrakech, Beni Mellal",
+   "phone": "+212523420007",
+   "lat": 32.3321,
+   "lng": -6.364083,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Sina",
+   "address": "178 av. Bourkia, Beni Mellal",
+   "phone": "+212523482467",
+   "lat": 32.338297,
+   "lng": -6.34552,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rabat",
+   "address": "Rue de Rabat q. Elhouda bloc 2 n°40, Beni Mellal",
+   "phone": "+212523482851",
+   "lat": 32.344733,
+   "lng": -6.339983,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  32.3377,
-  -6.3535
+  32.3382,
+  -6.3513
  ]
 }

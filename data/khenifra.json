@@ -1,41 +1,23 @@
 {
  "city": "khenifra",
  "label": "Khénifra",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khenifra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assaka",
-   "address": "W8WF+QF7, Unnamed Road, Khénifra",
-   "phone": "+212535382029",
-   "lat": 32.9357718,
-   "lng": -5.6696504,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Chaab",
-   "address": "W8HR+78, Khénifra",
-   "phone": "+212538695890",
-   "lat": 32.9357718,
-   "lng": -5.6696504,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Habri",
-   "address": "185 bd El Massira Amalou Ighriben, Khénifra",
-   "phone": "+212535383003",
-   "lat": 32.938833,
-   "lng": -5.652233,
+   "name": "Pharmacie Afilal",
+   "address": "Centre Tighessaline, Khénifra",
+   "phone": "+212535384751",
+   "lat": 32.952111,
+   "lng": -5.687111,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.9368,
-  -5.6638
+  32.9521,
+  -5.6871
  ]
 }

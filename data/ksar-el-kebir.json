@@ -1,32 +1,23 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlQods",
-   "address": "42 X av. My Ali Boughaleb, Ksar El Kébir",
-   "phone": "+212539918763",
-   "lat": 35.008328,
-   "lng": -5.910217,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Hassanate",
-   "address": "283 sidi Biyati, Ksar El Kébir",
-   "phone": "+212705430351",
-   "lat": 34.99578,
-   "lng": -5.88643,
+   "name": "Pharmacie Laboratoire Essaada",
+   "address": "101 Av. 20 Aout, Ksar El Kébir",
+   "phone": "+212539918477",
+   "lat": 34.994233,
+   "lng": -5.90285,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0021,
-  -5.8983
+  34.9942,
+  -5.9028
  ]
 }

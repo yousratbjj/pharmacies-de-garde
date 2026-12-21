@@ -1,32 +1,41 @@
 {
  "city": "guelmim",
  "label": "Guelmim",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guelmim",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Aman Ouchen",
-   "address": "Xxw3+X5Q",
-   "phone": "+212669150159",
-   "lat": 28.9863852,
-   "lng": -10.0574351,
-   "shift": "24h",
+   "name": "Pharmacie Assalam",
+   "address": "189 bd Hassan I Nwader, Guelmim",
+   "phone": "+212528772155",
+   "lat": 28.979167,
+   "lng": -10.0627,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Moderne",
-   "address": "bd Ibn Toumert n°314/316, Guelmim",
-   "phone": "+212528772460",
-   "lat": 28.989083,
-   "lng": -10.052167,
-   "shift": "nuit",
+   "name": "Pharmacie Badr",
+   "address": "q. Saadyine, Guelmim",
+   "phone": "+212528872020",
+   "lat": 28.991953,
+   "lng": -10.04696,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Corniche",
+   "address": "bd Ibn Batouta, Guelmim",
+   "phone": "+212528774700",
+   "lat": 28.996667,
+   "lng": -10.063222,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  28.9877,
-  -10.0548
+  28.9893,
+  -10.0576
  ]
 }

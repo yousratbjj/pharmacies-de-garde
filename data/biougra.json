@@ -1,7 +1,7 @@
 {
  "city": "biougra",
  "label": "Biougra",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/biougra",
  "kind": "roster",
@@ -23,10 +23,19 @@
    "lng": -9.367917,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Route Sebt",
+   "address": "rte Sebt Biougra-Chtouka Ait Baha, Biougra",
+   "phone": "+212528810698",
+   "lat": 30.211175,
+   "lng": -9.368444,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  30.2155,
+  30.214,
   -9.3683
  ]
 }

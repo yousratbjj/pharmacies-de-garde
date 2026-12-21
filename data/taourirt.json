@@ -1,32 +1,23 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Boubker",
-   "address": "222 rue Lafkih ben Saleh hay Salam, Taourirt",
-   "phone": "+212536679504",
-   "lat": 34.413438,
-   "lng": -2.893825,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Taourirte",
-   "address": "Taourirt",
-   "phone": "",
-   "lat": 34.4104307,
-   "lng": -2.8921317,
-   "shift": "nuit",
+   "name": "Pharmacie Lafdil",
+   "address": "521 rue Taounat hay Salam, Taourirt",
+   "phone": "+212536698485",
+   "lat": 34.411349,
+   "lng": -2.902021,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4119,
-  -2.893
+  34.4113,
+  -2.902
  ]
 }

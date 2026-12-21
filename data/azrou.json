@@ -1,32 +1,23 @@
 {
  "city": "azrou",
  "label": "Azrou",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/azrou",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Sara",
-   "address": "13 lotiss. Haimadi Ahadaf, Azrou",
-   "phone": "+212669887676",
-   "lat": 33.454949,
-   "lng": -5.226575,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ramis",
-   "address": "365 lotiss. Essanaoubar Ahaddaf, Azrou",
-   "phone": "+212535561820",
-   "lat": 33.4528555,
-   "lng": -5.2208752,
+   "name": "Pharmacie Oum Rayane",
+   "address": "82 q. Tabadlit Al Jdida rue 7, Azrou",
+   "phone": "+212535560438",
+   "lat": 33.442571,
+   "lng": -5.235435,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.4539,
-  -5.2237
+  33.4426,
+  -5.2354
  ]
 }

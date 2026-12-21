@@ -1,41 +1,50 @@
 {
  "city": "laayoune",
  "label": "Laâyoune",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/laayoune",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Erraha",
-   "address": "707 av de la Mécque rte de Smara, Laâyoune",
-   "phone": "+212528892126",
-   "lat": 27.134733,
-   "lng": -13.17835,
+   "name": "Pharmacie Alaal",
+   "address": "lotiss. Al Wifak - Autre ville bloc C n°869, Laâyoune",
+   "phone": "+212708262786",
+   "lat": 27.113272,
+   "lng": -13.180235,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Nizar",
-   "address": "81 av Oum Saad, Laâyoune",
-   "phone": "+212528982225",
-   "lat": 27.151167,
-   "lng": -13.202133,
+   "name": "Pharmacie Azzahra",
+   "address": "av Maghrib Arabi cité Moulay Rachid n°66, Laâyoune",
+   "phone": "+212528997998",
+   "lat": 27.150117,
+   "lng": -13.195667,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Soukayna",
-   "address": "88 lotiss. Al Wahda - Autre ville bloc F, Laâyoune",
-   "phone": "+212528984984",
-   "lat": 27.136012,
-   "lng": -13.15809,
+   "name": "Pharmacie El Youssr",
+   "address": "47 Rte Smara, Laâyoune",
+   "phone": "+212528996584",
+   "lat": 27.135974,
+   "lng": -13.18153,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Tamli",
+   "address": "405 ville 25 Mars, Laâyoune",
+   "phone": "+212808601085",
+   "lat": 27.12252,
+   "lng": -13.15298,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  27.1406,
-  -13.1795
+  27.1305,
+  -13.1776
  ]
 }

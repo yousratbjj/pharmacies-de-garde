@@ -1,104 +1,68 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Agdal",
-   "address": "hay Badr, Fès",
-   "phone": "+212535612523",
-   "lat": 34.021583,
-   "lng": -5.020633,
-   "shift": "24h",
+   "name": "Pharmacie Al Imam Malik",
+   "address": "3 lotiss. Tghat 2 lot 184, Fès",
+   "phone": "+212535645815",
+   "lat": 34.062184,
+   "lng": -5.02171,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Madina",
-   "address": "809 lotiss. Al Karaouiyine rte Ain Chkef, Fès",
-   "phone": "+212535604686",
-   "lat": 34.003283,
-   "lng": -5.011333,
-   "shift": "24h",
+   "name": "Pharmacie Centrale Ain Chkef",
+   "address": "1 lotiss. Jinane, Fès",
+   "phone": "+212535691133",
+   "lat": 34.006669,
+   "lng": -5.010188,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Attaakhi",
-   "address": "362 hay Bensouda - Autre ville Star Assakan Al Marja, Fès",
-   "phone": "+212532111599",
-   "lat": 34.031696,
-   "lng": -5.051477,
-   "shift": "24h",
+   "name": "Pharmacie El Attar",
+   "address": "hay Jini rue 8 Doukkarat, Fès",
+   "phone": "+212535943030",
+   "lat": 34.042243,
+   "lng": -5.016916,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bab Guissa",
-   "address": "25 Bab Guissa, Fès",
-   "phone": "+212535635584",
-   "lat": 34.069743,
-   "lng": -4.974272,
-   "shift": "24h",
+   "name": "Pharmacie la Tulipe",
+   "address": "9 rte Ain Smen résid. Bismi Allah, Fès",
+   "phone": "+212535602060",
+   "lat": 34.015533,
+   "lng": -5.0206,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bismillah",
-   "address": "674 hay Al Wahda q. Bensouda, Fès",
-   "phone": "+212535655665",
-   "lat": 34.01277,
-   "lng": -5.057898,
-   "shift": "24h",
+   "name": "Pharmacie Oued Zhoun",
+   "address": "47 Arsat Lebtioui grpe F, Fès",
+   "phone": "+212535635969",
+   "lat": 34.03252,
+   "lng": -5.000586,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ElAmal",
-   "address": "bled Hajoui rue 1 n°4 Ben Debbab, Fès",
-   "phone": "+212535645529",
-   "lat": 34.059633,
-   "lng": -5.005,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Elfath",
-   "address": "18 bd Mohamed Slaoui imm. Kadmiri, Fès",
-   "phone": "+212535623089",
-   "lat": 34.037267,
-   "lng": -4.983483,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Fés Saiss",
-   "address": "lotiss. Yassmine rte D'immouzer, Fès",
-   "phone": "+212535611033",
-   "lat": 33.995609,
-   "lng": -4.997715,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Nafis",
-   "address": "hay Ain Chkef - Autre ville dommaine Ain Chkef douar Tlalsa, Fès",
-   "phone": "+212614414474",
-   "lat": 33.960694,
-   "lng": -5.024584,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lina",
-   "address": "119 bd Al Majd rte de Sefrou hay Narjis C, Fès",
-   "phone": "+212535733721",
-   "lat": 34.016883,
-   "lng": -4.974617,
-   "shift": "24h",
+   "name": "Pharmacie Salsabil",
+   "address": "1 rue Manama Mont Fleuri, Fès",
+   "phone": "+212535962616",
+   "lat": 34.013302,
+   "lng": -4.996445,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0209,
-  -5.0101
+  34.0287,
+  -5.0111
  ]
 }

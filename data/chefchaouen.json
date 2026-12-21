@@ -1,41 +1,23 @@
 {
  "city": "chefchaouen",
  "label": "Chefchaouen",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/chefchaouen",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assalam",
-   "address": "av Essayeda AlHorra, Chefchaouen",
-   "phone": "+212539988195",
-   "lat": 35.168433,
-   "lng": -5.263333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Chefchaouen",
-   "address": "4 av Moulay Idriss, Chefchaouen",
-   "phone": "+212539986158",
-   "lat": 35.167583,
-   "lng": -5.266017,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dhar Ben Ayad",
-   "address": "SECTEUR, Dhar Ben Ayyad",
-   "phone": "+212539987720",
-   "lat": 35.1540634,
-   "lng": -5.2700768,
+   "name": "Pharmacie ElMachichi",
+   "address": "bd. El Machichi, Chefchaouen",
+   "phone": "+212539987149",
+   "lat": 35.170383,
+   "lng": -5.2687,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1634,
-  -5.2665
+  35.1704,
+  -5.2687
  ]
 }

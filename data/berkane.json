@@ -1,50 +1,32 @@
 {
  "city": "berkane",
  "label": "Berkane",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/berkane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Hambra",
-   "address": "28 X bd El Ahram hay El Massira, Berkane",
-   "phone": "+212536619125",
-   "lat": 34.931111,
-   "lng": -2.331087,
+   "name": "Pharmacie Granada",
+   "address": "115 bd Chouhada q. Al Massira, Berkane",
+   "phone": "+212536619551",
+   "lat": 34.93015,
+   "lng": -2.335933,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Beni Attig",
-   "address": "8 X bd ben Attiq hay Moulouya, Berkane",
-   "phone": "+212536230661",
-   "lat": 34.932817,
-   "lng": -2.33975,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Khaiber",
-   "address": "184 hay Zitoune lotiss. Khaiber, Berkane",
-   "phone": "+212536616362",
-   "lat": 34.908963,
-   "lng": -2.306849,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ouarch",
-   "address": "rue souk Larbaa hay El Andalous, Berkane",
-   "phone": "+212536230815",
-   "lat": 34.91815,
-   "lng": -2.321367,
+   "name": "Pharmacie Khalid Ibnou El Walid -Lazaret",
+   "address": "hay El Moukawama rue 387 n°35, Berkane",
+   "phone": "+212536612020",
+   "lat": 34.919094,
+   "lng": -2.311534,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.9228,
-  -2.3248
+  34.9246,
+  -2.3237
  ]
 }

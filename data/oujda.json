@@ -1,7 +1,7 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
@@ -25,6 +25,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Centrale",
+   "address": "55 av Allal Ben Abdellah, Oujda",
+   "phone": "+212536712800",
+   "lat": 34.6766,
+   "lng": -1.919317,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Elachouri Stade d'Honneur",
    "address": "233 lotiss. Camps des Manoeuvres, Oujda",
    "phone": "+212536512980",
@@ -43,6 +52,24 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie El Mahjouby",
+   "address": "Boulevard Rte El Aounia, Oujda",
+   "phone": "+212536731034",
+   "lat": 34.701393,
+   "lng": -1.874009,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Essaada",
+   "address": "3 Rue Abdelmalek Saadi, Oujda",
+   "phone": "+212536683404",
+   "lat": 34.6924,
+   "lng": -1.918017,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie La Polyclinique",
    "address": "28 rue Echouhada, Oujda",
    "phone": "+212536684948",
@@ -50,10 +77,19 @@
    "lng": -1.912167,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Pont Benkhirane صيدلية قنطرة بنخيران",
+   "address": "58 Rue B17",
+   "phone": "+212536510593",
+   "lat": 34.6567,
+   "lng": -1.933743,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.6748,
-  -1.9056
+  34.6779,
+  -1.9081
  ]
 }

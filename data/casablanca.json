@@ -1,104 +1,104 @@
 {
  "city": "casablanca",
  "label": "Casablanca",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/casablanca",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Abdelmoumen",
-   "address": "116 bd Abdelmoumen, Casablanca",
+   "address": "116 Bd Abdelmoumen Derb Ghalef",
    "phone": "+212522255897",
-   "lat": 33.576,
-   "lng": -7.6259,
+   "lat": 33.5950627,
+   "lng": -7.6187768,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Adil",
-   "address": "hay Mohammadi ElMassira imm.71 n°3, Casablanca",
-   "phone": "+212522638758",
-   "lat": 33.576848,
-   "lng": -7.566214,
+   "name": "Pharmacie Abrar Laaonate",
+   "address": "quartier Ahl Loghlam GH A rue 7 n°42 Salam 2, Casablanca",
+   "phone": "+212522742325",
+   "lat": 33.582953,
+   "lng": -7.482001,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Afak",
-   "address": "hay Mohammadi bloc 22 rue 6 n°74, Casablanca",
-   "phone": "+212522628370",
-   "lat": 33.590917,
-   "lng": -7.565774,
+   "name": "Pharmacie Alouati",
+   "address": "bd du Fouarat lot.16 Capeluto rue 1, Casablanca",
+   "phone": "+212522601675",
+   "lat": 33.580792,
+   "lng": -7.556754,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlOukhoua",
-   "address": "88 lotiss. Rakia Ct rte 1100 lot \"G\", Casablanca",
-   "phone": "+212522321240",
-   "lat": 33.513636,
-   "lng": -7.643735,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Alwahda",
-   "address": "avenue Docteur Moulasim Bouafi hay Jamila II (Cité Djemaa), Casablanca",
-   "phone": "+212522370716",
-   "lat": 33.5488,
-   "lng": -7.58327,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlWissal",
-   "address": "rue Mostachfa Mohammed V projet Hassan II bloc 2 n°18, Casablanca",
-   "phone": "+212522636633",
-   "lat": 33.587452,
-   "lng": -7.555462,
+   "name": "Pharmacie Andalous",
+   "address": "394 boulevard Panoramique ang. av. 2 Mars, Casablanca",
+   "phone": "+212522211785",
+   "lat": 33.553983,
+   "lng": -7.603736,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Annia",
-   "address": "lotiss. Assafa imm. 18 n° 4 A hay El Oulfa, Casablanca",
+   "address": "Pharmacie Annia, Lotiss. Assafa, Imm. 18 N° 4 A Hay El Oulfa",
    "phone": "+212522934633",
-   "lat": 33.541538,
-   "lng": -7.687729,
+   "lat": 33.541524,
+   "lng": -7.687649,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Avenue Naciri",
-   "address": "253 bd Mohamed Taieb Naciri, Casablanca",
-   "phone": "+212522692042",
-   "lat": 33.550561,
-   "lng": -7.670518,
+   "name": "Pharmacie Arafat",
+   "address": "lot. El Azhar résid. Madinati Gh 11 imm. 6 mag. 1, Casablanca",
+   "phone": "+212522740724",
+   "lat": 33.605077,
+   "lng": -7.485199,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bab AlMaghariba",
-   "address": "lot. Anassi groupe 2 imm. 7 mag. 1, Casablanca",
-   "phone": "+212643094485",
-   "lat": 33.586598,
-   "lng": -7.483512,
+   "name": "Pharmacie de la Poste",
+   "address": "53 bd de Paris Aïn Chok, Casablanca",
+   "phone": "+212522222683",
+   "lat": 33.592611,
+   "lng": -7.617844,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Centrale Aïn Borja",
-   "address": "hay Arsalane (Aïn Borja) rue 7 lot. 82, Casablanca",
-   "phone": "+212522604176",
-   "lat": 33.582295,
-   "lng": -7.580552,
+   "name": "Pharmacie de l'étoile",
+   "address": "hay Omar Ibn Khattab rue 29 n°82, Casablanca",
+   "phone": "+212522815219",
+   "lat": 33.568057,
+   "lng": -7.579326,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Derb Elkabir",
+   "address": "262 bd de Croix lot.Ouled Ziane, Casablanca",
+   "phone": "+212522804169",
+   "lat": 33.57727,
+   "lng": -7.58899,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie derb Tolba",
+   "address": "derb Chorfa Tolba rue 23 n°50/52, Casablanca",
+   "phone": "+212522853106",
+   "lat": 33.570598,
+   "lng": -7.598091,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.5655,
-  -7.5963
+  33.5768,
+  -7.5818
  ]
 }

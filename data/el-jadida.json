@@ -1,32 +1,59 @@
 {
  "city": "el-jadida",
  "label": "El Jadida",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/el-jadida",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Khalil Jabrane",
-   "address": "108 lotiss. El Wafa imm. A q. Al Matar, El Jadida",
-   "phone": "+212523371757",
-   "lat": 33.228595,
-   "lng": -8.51984,
-   "shift": "nuit",
+   "name": "Pharmacie Albreija",
+   "address": "59 Pl. Abdelkrim Khattabi",
+   "phone": "+212523343928",
+   "lat": 33.257267,
+   "lng": -8.505667,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Source",
-   "address": "20 X rue Jabal Habri, El Jadida",
-   "phone": "+212523393333",
-   "lat": 33.254983,
-   "lng": -8.517383,
-   "shift": "nuit",
+   "name": "Pharmacie Hakima",
+   "address": "31 lotiss. Hakima Sidi Moussa",
+   "phone": "+212523355653",
+   "lat": 33.2376599,
+   "lng": -8.4914393,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Izdihare",
+   "address": "hay Ennajd n°1 Riad Essalam Res. Izdihare",
+   "phone": "+212523392279",
+   "lat": 33.2292485,
+   "lng": -8.5125414,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Najih",
+   "address": "44 X bd Kacem Al Iraqi Essaada III",
+   "phone": "+212523393307",
+   "lat": 33.243207,
+   "lng": -8.5312016,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Natale",
+   "address": "301 rte Sidi Bouzid ang. rue 34 résid. Naima 2 imm. B3 mag.6",
+   "phone": "+212523350079",
+   "lat": 33.2328583,
+   "lng": -8.5354618,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.2418,
-  -8.5186
+  33.24,
+  -8.5153
  ]
 }
