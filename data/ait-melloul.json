@@ -7,53 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Berrada",
-   "address": "q. Mly Omar bloc 8 n°137, Aït Melloul",
-   "phone": "+212528242419",
-   "lat": 30.343633,
-   "lng": -9.506067,
-   "shift": "jour",
+   "name": "Pharmacie Essaada",
+   "address": "lot. Admine n° A/8, Aït Melloul",
+   "phone": "+212528308250",
+   "lat": 30.342917,
+   "lng": -9.484017,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Essenhaji Agadir",
-   "address": "bd Hassan II - Autre ville, Aït Melloul",
-   "phone": "+212528302130",
-   "lat": 30.317211,
-   "lng": -9.502627,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lamine",
-   "address": "lot Argana BH, Aït Melloul",
-   "phone": "+212528308206",
-   "lat": 30.328226,
-   "lng": -9.498576,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Les Chalets",
-   "address": "388 av. Hassan II rte de Tiznit, Aït Melloul",
-   "phone": "+212528243425",
-   "lat": 30.341683,
-   "lng": -9.50225,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie alhouda",
-   "address": "rte Lkhmaiss koleaa, Aït Melloul",
-   "phone": "+212528310361",
-   "lat": 30.296267,
-   "lng": -9.4676,
-   "shift": "jour",
+   "name": "Pharmacie Ait Oujrar (Al Amal)",
+   "address": "181 hay Al Amal Ait Oujrar, Aït Melloul",
+   "phone": "+212528244545",
+   "lat": 30.352463,
+   "lng": -9.491514,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3254,
-  -9.4954
+  30.3477,
+  -9.4878
  ]
 }

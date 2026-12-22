@@ -12,7 +12,7 @@
    "phone": "+212537808724",
    "lat": 34.03664,
    "lng": -6.797695,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537874063",
    "lat": 34.068856,
    "lng": -6.746323,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +30,16 @@
    "phone": "+212537855600",
    "lat": 34.042095,
    "lng": -6.795778,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nahda",
+   "address": "807, Av Andalouss, Secteur 3807 شارع اندالوسس قطاع 3",
+   "phone": "+212537800435",
+   "lat": 34.044899,
+   "lng": -6.8140202,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +48,7 @@
    "phone": "+212537873435",
    "lat": 34.068837,
    "lng": -6.768916,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +57,7 @@
    "phone": "+212537814139",
    "lat": 34.049508,
    "lng": -6.774912,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +66,7 @@
    "phone": "+212537874595",
    "lat": 34.061024,
    "lng": -6.79564,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +75,7 @@
    "phone": "+212537851291",
    "lat": 34.048433,
    "lng": -6.805617,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,12 +84,21 @@
    "phone": "+212537784633",
    "lat": 34.062873,
    "lng": -6.807902,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Nour Salé",
+   "address": "13 rte de Kénitra résid. Salima II mag. I, Salé",
+   "phone": "",
+   "lat": 34.050575,
+   "lng": -6.812921,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0548,
-  -6.7866
+  34.0534,
+  -6.792
  ]
 }

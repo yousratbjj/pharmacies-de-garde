@@ -7,17 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Oum Aicha",
-   "address": "Cité Al Massira rue 21 n°13, Errachidia",
-   "phone": "+212535791552",
-   "lat": 31.917926,
-   "lng": -4.422861,
-   "shift": "jour",
+   "name": "Pharmacie Naim",
+   "address": "lotiss. Al Moustakbal - Autre ville N°1, Errachidia",
+   "phone": "+212535474407",
+   "lat": 31.913983,
+   "lng": -4.431266,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Tetiana",
+   "address": "4 bd Mohammed VI - Autre ville cité El Jadid, Errachidia",
+   "phone": "+212535791846",
+   "lat": 31.934069,
+   "lng": -4.427107,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  31.9179,
-  -4.4229
+  31.924,
+  -4.4292
  ]
 }

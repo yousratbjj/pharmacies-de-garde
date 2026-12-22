@@ -12,7 +12,7 @@
    "phone": "+212536749091",
    "lat": 34.69614,
    "lng": -1.88234,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212536506712",
    "lat": 34.6582,
    "lng": -1.899933,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212536712800",
    "lat": 34.6766,
    "lng": -1.919317,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212536512980",
    "lat": 34.6647,
    "lng": -1.932817,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212536700904",
    "lat": 34.68525,
    "lng": -1.900933,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212536731034",
    "lat": 34.701393,
    "lng": -1.874009,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212536683404",
    "lat": 34.6924,
    "lng": -1.918017,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,7 +75,7 @@
    "phone": "+212536684948",
    "lat": 34.6695,
    "lng": -1.912167,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -84,7 +84,7 @@
    "phone": "+212536510593",
    "lat": 34.6567,
    "lng": -1.933743,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

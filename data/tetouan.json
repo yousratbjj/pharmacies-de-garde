@@ -7,35 +7,53 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ain Khabbaz",
-   "address": "131 rue Oum Rabie",
-   "phone": "+212539713133",
-   "lat": 35.568301,
-   "lng": -5.3812684,
-   "shift": "jour",
+   "name": "Grande Pharmacie Nouvelle",
+   "address": "10 rue 10 Mai",
+   "phone": "+212539966255",
+   "lat": 35.5711799,
+   "lng": -5.3756053,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Jamaâ Mezouak",
-   "address": "26 rue AlMamoune",
-   "phone": "+212539961844",
-   "lat": 35.5746509,
-   "lng": -5.3921935,
-   "shift": "jour",
+   "name": "Pharmacie Chaachoo",
+   "address": "N30 lotissement, Hay souani, Boulevard Egypt",
+   "phone": "+212539995147",
+   "lat": 35.5996541,
+   "lng": -5.3255591,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Zekri",
-   "address": "56 rue Al Wiam av de Rif Khandak Zer Bouh",
-   "phone": "+212539714116",
-   "lat": 35.5693517,
-   "lng": -5.3949214,
-   "shift": "jour",
+   "name": "Pharmacie Laamrani",
+   "address": "bd Slimane Ben Mahran rte Tanger, Tétouan",
+   "phone": "+212539969058",
+   "lat": 35.562134,
+   "lng": -5.54641,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Omar Ibn Abdelaziz",
+   "address": "218 av Haj Mohamed Benouna, Tétouan",
+   "phone": "+212539993715",
+   "lat": 35.589617,
+   "lng": -5.3549,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Riad Taboula",
+   "address": "370 av. Omar ElMokhtar",
+   "phone": "+212539961440",
+   "lat": 35.5749299,
+   "lng": -5.4050648,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.5708,
-  -5.3895
+  35.5795,
+  -5.4015
  ]
 }

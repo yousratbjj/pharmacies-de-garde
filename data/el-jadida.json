@@ -7,53 +7,35 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Albreija",
-   "address": "59 Pl. Abdelkrim Khattabi",
-   "phone": "+212523343928",
-   "lat": 33.257267,
-   "lng": -8.505667,
-   "shift": "jour",
+   "name": "Pharmacie derb ElHajjar",
+   "address": "140 derb El Hajjar, El Jadida",
+   "phone": "+212523340135",
+   "lat": 33.256273,
+   "lng": -8.505046,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hakima",
-   "address": "31 lotiss. Hakima Sidi Moussa",
-   "phone": "+212523355653",
-   "lat": 33.2376599,
-   "lng": -8.4914393,
-   "shift": "jour",
+   "name": "Pharmacie Khalil Jabrane",
+   "address": "108 lotiss. El Wafa imm. A q. Al Matar",
+   "phone": "+212523371757",
+   "lat": 33.228664,
+   "lng": -8.5198234,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Izdihare",
-   "address": "hay Ennajd n°1 Riad Essalam Res. Izdihare",
-   "phone": "+212523392279",
-   "lat": 33.2292485,
-   "lng": -8.5125414,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Najih",
-   "address": "44 X bd Kacem Al Iraqi Essaada III",
-   "phone": "+212523393307",
-   "lat": 33.243207,
-   "lng": -8.5312016,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Natale",
-   "address": "301 rte Sidi Bouzid ang. rue 34 résid. Naima 2 imm. B3 mag.6",
-   "phone": "+212523350079",
-   "lat": 33.2328583,
-   "lng": -8.5354618,
-   "shift": "jour",
+   "name": "Pharmacie la Santé",
+   "address": "rte Sidi Bouzid résid. Najmat AlJanoub III D1 n°5, El Jadida",
+   "phone": "+212523392487",
+   "lat": 33.237817,
+   "lng": -8.531233,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.24,
-  -8.5153
+  33.2409,
+  -8.5187
  ]
 }

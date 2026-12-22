@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bel Haj",
-   "address": "21 souk Si Blaid, Tiznit",
-   "phone": "+212528601782",
-   "lat": 29.697133,
-   "lng": -9.732133,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Narjou Chifaa",
-   "address": "Ancienne Rte Aglou, Tiznit",
-   "phone": "+212707735712",
-   "lat": 29.705976,
-   "lng": -9.746006,
-   "shift": "jour",
+   "name": "Pharmacie de la Gare",
+   "address": "62 rue Laâyoune II lotiss. Hama, Tiznit",
+   "phone": "+212528864267",
+   "lat": 29.690617,
+   "lng": -9.70915,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  29.7016,
-  -9.7391
+  29.6906,
+  -9.7091
  ]
 }

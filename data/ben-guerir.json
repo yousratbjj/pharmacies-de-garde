@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hay Al Farah",
-   "address": "Hay Al Farah, N° 345 Sissane, près Mosquée Al Mohssinineحي الفرح، رقم 345 السيسان، قرب مسجد المحسنين",
-   "phone": "",
-   "lat": 32.2364792,
-   "lng": -7.9522474,
-   "shift": "jour",
+   "name": "Pharmacie Ouakib",
+   "address": "43 Rte dar Al mouwatine, Ben Guerir",
+   "phone": "+212524317241",
+   "lat": 32.240418,
+   "lng": -7.946187,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2365,
-  -7.9522
+  32.2404,
+  -7.9462
  ]
 }

@@ -12,7 +12,7 @@
    "phone": "+212530375067",
    "lat": 33.91676,
    "lng": -6.97112,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537600765",
    "lat": 33.920249,
    "lng": -6.896549,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,16 +30,7 @@
    "phone": "+212537747462",
    "lat": 33.92022,
    "lng": -6.926151,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ERRAHA",
-   "address": "El Guich Oudaya, Témara",
-   "phone": "+212537561393",
-   "lat": 33.9423669,
-   "lng": -6.8862505,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,12 +39,12 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9191,
-  -6.9231
+  33.9133,
+  -6.9324
  ]
 }

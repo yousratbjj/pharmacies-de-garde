@@ -7,20 +7,11 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Hikma",
-   "address": "hay Al Maghrib Al Arabi bloc D n°311, Kénitra",
-   "phone": "+212537365924",
-   "lat": 34.254159,
-   "lng": -6.613119,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Azharoun",
    "address": "Lotiss. Azharoun, Lot. 363تجزئة أزهرون، بقعة 363",
    "phone": "+212537350020",
-   "lat": 34.2678735,
-   "lng": -6.6019298,
+   "lat": 34.2649729,
+   "lng": -6.6015854,
    "shift": "jour",
    "shift_label": ""
   },
@@ -28,8 +19,17 @@
    "name": "Pharmacie Centre Ville",
    "address": "bd Mohamed Diouri ang. rue Med. Amraoui, Kénitra",
    "phone": "+212537376729",
-   "lat": 34.2576566,
-   "lng": -6.5832276,
+   "lat": 34.2575667,
+   "lng": -6.5835,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Doukkala",
+   "address": "lotiss. El Wafa 2 n°508, Kénitra",
+   "phone": "+212636168402",
+   "lat": 34.22657,
+   "lng": -6.53513,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,8 +37,26 @@
    "name": "Pharmacie Lafouissi",
    "address": "hay Bir Rami 172 rue 15 lot Jnane 5, Kénitra",
    "phone": "+212766806921",
-   "lat": 34.2290584,
-   "lng": -6.610728,
+   "lat": 34.2290326,
+   "lng": -6.6106607,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Touijar",
+   "address": "26 rue Hammam lif khabbazate, Kénitra",
+   "phone": "+212537376243",
+   "lat": 34.2630971,
+   "lng": -6.5626599,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Hikma",
+   "address": "hay Al Maghrib Al Arabi bloc D n°311, Kénitra",
+   "phone": "+212537365924",
+   "lat": 34.254159,
+   "lng": -6.613119,
    "shift": "jour",
    "shift_label": ""
   },
@@ -50,19 +68,10 @@
    "lng": -6.537074,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Touijar",
-   "address": "26 rue Hammam lif khabbazate, Kénitra",
-   "phone": "+212537376243",
-   "lat": 34.2628606,
-   "lng": -6.5624,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.2597,
-  -6.5847
+  34.2546,
+  -6.5777
  ]
 }

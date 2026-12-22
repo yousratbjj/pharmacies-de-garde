@@ -7,6 +7,24 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Allal Ben Abdellah",
+   "address": "1439 bd Allal Ben Abdallah, Meknès",
+   "phone": "+212535549976",
+   "lat": 33.915033,
+   "lng": -5.491083,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de la Santé",
+   "address": "60 bd Allal Ben Abdallah, Meknès",
+   "phone": "+212535521045",
+   "lat": 33.896683,
+   "lng": -5.54565,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Kortoba",
    "address": "lot Kortoba , sect.2 n°72",
    "phone": "+212535537082",
@@ -34,62 +52,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ain Slougui",
-   "address": "lotiss. Al Bassatine Alem Extention 5 n°16, Meknès",
-   "phone": "+212535501541",
-   "lat": 33.8934,
-   "lng": -5.503917,
-   "shift": "jour",
+   "name": "Pharmacie Anasse",
+   "address": "derrière madariss al kamila",
+   "phone": "+212535501854",
+   "lat": 33.8875944,
+   "lng": -5.503027,
+   "shift": "24h",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Allal Ben Abdellah",
-   "address": "1439 bd Allal Ben Abdallah, Meknès",
-   "phone": "+212535549976",
-   "lat": 33.915033,
-   "lng": -5.491083,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Mahaj",
-   "address": "120 lotiss. Riad Al Omrane tranche 2 Ouislane, Meknès",
-   "phone": "+212624589824",
-   "lat": 33.901632,
-   "lng": -5.466692,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de la Santé",
-   "address": "60 bd Allal Ben Abdallah, Meknès",
-   "phone": "+212535521045",
-   "lat": 33.896683,
-   "lng": -5.54565,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Urgences",
-   "address": "9 bd Yacoub El Mansour, Meknès",
-   "phone": "+212535523814",
-   "lat": 33.9021,
-   "lng": -5.544517,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hôpital Mohammed V",
-   "address": "34 lotiss. Ismailia 8, Meknès",
-   "phone": "+212535524981",
-   "lat": 33.904364,
-   "lng": -5.541906,
-   "shift": "jour",
+   "name": "Pharmacie Arrahmane",
+   "address": "hay Borj Moulay Omar Lahmidiyine n°222, Meknès",
+   "phone": "+212535404594",
+   "lat": 33.9099506,
+   "lng": -5.5338636,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8901,
-  -5.5297
+  33.8867,
+  -5.5353
  ]
 }
