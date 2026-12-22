@@ -1,54 +1,18 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Afaq Aounia",
-   "address": "236 Lot Talhaoui AlAounia, Oujda",
-   "phone": "+212536749091",
-   "lat": 34.69614,
-   "lng": -1.88234,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlMichkat",
-   "address": "Hay AlAndalous rue Adoha III n°1, Oujda",
-   "phone": "+212536506712",
-   "lat": 34.6582,
-   "lng": -1.899933,
-   "shift": "nuit",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Centrale",
    "address": "55 av Allal Ben Abdellah, Oujda",
    "phone": "+212536712800",
    "lat": 34.6766,
    "lng": -1.919317,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Elachouri Stade d'Honneur",
-   "address": "233 lotiss. Camps des Manoeuvres, Oujda",
-   "phone": "+212536512980",
-   "lat": 34.6647,
-   "lng": -1.932817,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElAounia",
-   "address": "rte ElAounia Mosqué Essoufa, Oujda",
-   "phone": "+212536700904",
-   "lat": 34.68525,
-   "lng": -1.900933,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -57,7 +21,16 @@
    "phone": "+212536731034",
    "lat": 34.701393,
    "lng": -1.874009,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Mouna",
+   "address": "bd. Hassan II rue Zaaraoul n°52, Oujda",
+   "phone": "+212536503353",
+   "lat": 34.664103,
+   "lng": -1.88875,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -66,16 +39,7 @@
    "phone": "+212536683404",
    "lat": 34.6924,
    "lng": -1.918017,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie La Polyclinique",
-   "address": "28 rue Echouhada, Oujda",
-   "phone": "+212536684948",
-   "lat": 34.6695,
-   "lng": -1.912167,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -84,12 +48,12 @@
    "phone": "+212536510593",
    "lat": 34.6567,
    "lng": -1.933743,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6779,
-  -1.9081
+  34.6782,
+  -1.9068
  ]
 }

@@ -1,20 +1,11 @@
 {
  "city": "casablanca",
  "label": "Casablanca",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/casablanca",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Abdelmoumen",
-   "address": "116 Bd Abdelmoumen Derb Ghalef",
-   "phone": "+212522255897",
-   "lat": 33.5950627,
-   "lng": -7.6187768,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Abrar Laaonate",
    "address": "quartier Ahl Loghlam GH A rue 7 n°42 Salam 2, Casablanca",
@@ -39,15 +30,6 @@
    "phone": "+212522211785",
    "lat": 33.553983,
    "lng": -7.603736,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Annia",
-   "address": "Pharmacie Annia, Lotiss. Assafa, Imm. 18 N° 4 A Hay El Oulfa",
-   "phone": "+212522934633",
-   "lat": 33.541524,
-   "lng": -7.687649,
    "shift": "jour",
    "shift_label": ""
   },
@@ -95,10 +77,28 @@
    "lng": -7.598091,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie des Mausolées",
+   "address": "30 rue Mausolée 1°ét. n°30, Casablanca",
+   "phone": "+212522862899",
+   "lat": 33.5726,
+   "lng": -7.61854,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie des Sciences",
+   "address": "route d' El jadida c. com. Alaimoune II, Casablanca",
+   "phone": "+212522994814",
+   "lat": 33.54526,
+   "lng": -7.659611,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  33.5768,
-  -7.5818
+  33.5749,
+  -7.579
  ]
 }

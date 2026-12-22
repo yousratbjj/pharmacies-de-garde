@@ -1,59 +1,14 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Azharoun",
-   "address": "Lotiss. Azharoun, Lot. 363تجزئة أزهرون، بقعة 363",
-   "phone": "+212537350020",
-   "lat": 34.2649729,
-   "lng": -6.6015854,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Centre Ville",
-   "address": "bd Mohamed Diouri ang. rue Med. Amraoui, Kénitra",
-   "phone": "+212537376729",
-   "lat": 34.2575667,
-   "lng": -6.5835,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Doukkala",
-   "address": "lotiss. El Wafa 2 n°508, Kénitra",
-   "phone": "+212636168402",
-   "lat": 34.22657,
-   "lng": -6.53513,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lafouissi",
-   "address": "hay Bir Rami 172 rue 15 lot Jnane 5, Kénitra",
-   "phone": "+212766806921",
-   "lat": 34.2290326,
-   "lng": -6.6106607,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Touijar",
-   "address": "26 rue Hammam lif khabbazate, Kénitra",
-   "phone": "+212537376243",
-   "lat": 34.2630971,
-   "lng": -6.5626599,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Al Hikma",
-   "address": "hay Al Maghrib Al Arabi bloc D n°311, Kénitra",
+   "address": "hay Al Maghrib Al Arabi bloc D n°311حي المغرب العربي بلوك د رقم 311",
    "phone": "+212537365924",
    "lat": 34.254159,
    "lng": -6.613119,
@@ -61,8 +16,26 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Corsica",
+   "address": "lotiss. Corsica mag.10, Kénitra",
+   "phone": "+212537355126",
+   "lat": 34.269827,
+   "lng": -6.605617,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie ElManzeh",
+   "address": "hay Al Fath n° 372, Kénitra",
+   "phone": "+212537380738",
+   "lat": 34.254722,
+   "lng": -6.557576,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Lotissement El Assam",
-   "address": "327 lotiss. Assam, Kénitra",
+   "address": "327 lotiss. Assam327 تجزئة العصام",
    "phone": "+212696538664",
    "lat": 34.28667,
    "lng": -6.537074,
@@ -71,7 +44,7 @@
   }
  ],
  "center": [
-  34.2546,
-  -6.5777
+  34.2663,
+  -6.5783
  ]
 }

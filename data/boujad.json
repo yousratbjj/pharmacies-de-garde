@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie la Santé",
-   "address": "242 av. Hassan II, Boujad",
-   "phone": "+212523413336",
-   "lat": 32.771222,
-   "lng": -6.386992,
+   "name": "Pharmacie Hamdi",
+   "address": "97 av. ElMoujahidine, Boujad",
+   "phone": "+212523412472",
+   "lat": 32.776025,
+   "lng": -6.389589,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7712,
-  -6.387
+  32.776,
+  -6.3896
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Populaire",
-   "address": "27 av. Al Massira Al Khadra, Larache",
-   "phone": "+212539501345",
-   "lat": 35.1965,
-   "lng": -6.150533,
+   "name": "Pharmacie Al Mohit",
+   "address": "hay Nador lotiss. Al Mohit imm. 8 mag. 16 rdc., Larache",
+   "phone": "+212620088404",
+   "lat": 35.186945,
+   "lng": -6.16836,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1965,
-  -6.1505
+  35.1869,
+  -6.1684
  ]
 }

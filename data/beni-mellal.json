@@ -1,20 +1,11 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Beni Mellal",
-   "address": "16 rue des Martyrs",
-   "phone": "+212523483652",
-   "lat": 32.33365,
-   "lng": -6.35345,
-   "shift": "24h",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Bismi Allah",
    "address": "53 bd Hassan II hay ElMassira II bloc n°10شارع القوات المسلحة الملكية",
@@ -25,47 +16,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Dar Dbagh",
-   "address": "8MJ4+XP4, Béni Mellal107، زنقة 10، شارع نواكشوط. حي دار الدباغ",
-   "phone": "+212523424041",
-   "lat": 32.3332299,
-   "lng": -6.3458368,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ennajat",
-   "address": "av. Laayoune n°151 bloc 15 hay El Houda, Beni Mellal",
-   "phone": "+212523485982",
-   "lat": 32.3409167,
-   "lng": -6.3485,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Pasteur",
-   "address": "8JPW+QV7 entre CTM et SUPRER@TOUR, Av. Mohammed VI, Béni Mellalرقم 238 شارع محمد الخامس",
-   "phone": "+212523483372",
-   "lat": 32.3369167,
-   "lng": -6.353,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Ram",
    "address": "23 bd Hassan II imm. Belle vue, Beni Mellal",
    "phone": "+212523429824",
    "lat": 32.326571,
    "lng": -6.357089,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Takadoum",
-   "address": "rue bouzakeri ben khallouk lot barak N10, Béni Mellalبلوك 28، رقم 9. حي التقدم",
-   "phone": "+212523486949",
-   "lat": 32.3432667,
-   "lng": -6.3462,
    "shift": "24h",
    "shift_label": ""
   },
@@ -95,10 +50,19 @@
    "lng": -6.339983,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Raed",
+   "address": "1 lotiss. Essalam - Autre ville, Beni Mellal",
+   "phone": "+212523421400",
+   "lat": 32.3234642,
+   "lng": -6.3674361,
+   "shift": "24h",
+   "shift_label": ""
   }
  ],
  "center": [
-  32.3382,
-  -6.3513
+  32.3363,
+  -6.3556
  ]
 }

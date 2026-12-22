@@ -1,36 +1,54 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Sable d'Or",
-   "address": "bd Mustapha Essayeh centre commercial T-Galerie, El Harhoura",
-   "phone": "+212530375067",
-   "lat": 33.91676,
-   "lng": -6.97112,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlMaghreb AlArabi",
-   "address": "1684 av. AlAdarissa hay AlMaghreb AlArabi Massira II, Témara",
-   "phone": "+212537600765",
-   "lat": 33.920249,
-   "lng": -6.896549,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Wifak",
-   "address": "Lot Salah Eddine N°13 (Derrière le centre commercial, Marjane Market et à côté de la préfecture de Témara)",
+   "name": "Pharmacie AL WIFAK",
+   "address": "Centre (Al Wifak), Témara",
    "phone": "+212537747462",
-   "lat": 33.92022,
-   "lng": -6.926151,
-   "shift": "nuit",
+   "lat": 34.0012208,
+   "lng": -6.8512268,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Erraha",
+   "address": "Rue daj guich oudaya, Prés du centre dentaire Kobryشارع الداج جيش الوداية، قرب المركز السني كوبري",
+   "phone": "+212537561393",
+   "lat": 33.9423669,
+   "lng": -6.8862505,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Fatine",
+   "address": "863 Av. Moulay Ali Chrif hay Almaghreb Arabie Massira II, Témara",
+   "phone": "+212537602705",
+   "lat": 33.924133,
+   "lng": -6.892233,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bensaid",
+   "address": "Résidence Rif 3 Bloc 1 Av Tarik Ibn Zyadإقامة ريف 3 بلوك 1 شارع تاريك يبن زياد",
+   "phone": "+212537641870",
+   "lat": 33.9016216,
+   "lng": -6.9187741,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chifaa",
+   "address": "4 av. Hassan II Sigal Sigalon, Témara",
+   "phone": "+212537741200",
+   "lat": 33.922217,
+   "lng": -6.920033,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,12 +57,21 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sid El Abed",
+   "address": "2 Amical Settat plage Val d'Or, El Harhoura",
+   "phone": "+212537623538",
+   "lat": 33.910984,
+   "lng": -6.974626,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9133,
-  -6.9324
+  33.9284,
+  -6.9112
  ]
 }

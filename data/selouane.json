@@ -1,32 +1,32 @@
 {
  "city": "selouane",
  "label": "Selouane",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/selouane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie des Bougies",
-   "address": "5 Route Zaio espace El Habib, Selouane",
-   "phone": "+212536358218",
-   "lat": 35.064487,
-   "lng": -2.962604,
-   "shift": "nuit",
+   "name": "Pharmacie Centrale la Perle",
+   "address": "2 Rte Nationale Al Omrane, Selouane",
+   "phone": "+212520715613",
+   "lat": 35.05945,
+   "lng": -2.91283,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Manco",
-   "address": "bd Mohammed V, Selouane",
-   "phone": "+212611162101",
-   "lat": 35.07494,
-   "lng": -2.939456,
-   "shift": "nuit",
+   "name": "Pharmacie Essalah",
+   "address": "rue Chefchaouen hay Ennasr, Selouane",
+   "phone": "+212536358089",
+   "lat": 35.073624,
+   "lng": -2.943201,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0697,
-  -2.951
+  35.0665,
+  -2.928
  ]
 }

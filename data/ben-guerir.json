@@ -1,23 +1,32 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ouakib",
-   "address": "43 Rte dar Al mouwatine, Ben Guerir",
-   "phone": "+212524317241",
-   "lat": 32.240418,
-   "lng": -7.946187,
-   "shift": "nuit",
+   "name": "Pharmacie Hay El Farah",
+   "address": "345 bd Zerktouni hay El Farah, Ben Guerir",
+   "phone": "+212524316538",
+   "lat": 32.237083,
+   "lng": -7.951933,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jnane Adam",
+   "address": "3 lotiss. Jinane, Ben Guerir",
+   "phone": "+212633318964",
+   "lat": 32.241583,
+   "lng": -7.936819,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2404,
-  -7.9462
+  32.2393,
+  -7.9444
  ]
 }

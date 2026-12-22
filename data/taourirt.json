@@ -1,23 +1,23 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Lafdil",
-   "address": "521 rue Taounat hay Salam, Taourirt",
-   "phone": "+212536698485",
-   "lat": 34.411349,
-   "lng": -2.902021,
-   "shift": "nuit",
+   "name": "Pharmacie Al Fath",
+   "address": "203 lotiss. My Ali Chrif, Taourirt",
+   "phone": "+212534556744",
+   "lat": 34.403205,
+   "lng": -2.892516,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4113,
-  -2.902
+  34.4032,
+  -2.8925
  ]
 }

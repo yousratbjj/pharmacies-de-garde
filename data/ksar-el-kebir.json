@@ -1,23 +1,23 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Laboratoire Essaada",
-   "address": "101 Av. 20 Aout, Ksar El Kébir",
-   "phone": "+212539918477",
-   "lat": 34.994233,
-   "lng": -5.90285,
+   "name": "Pharmacie ElMoussalah",
+   "address": "102 rte. de Larache, Ksar El Kébir",
+   "phone": "+212539907190",
+   "lat": 35.0021,
+   "lng": -5.90995,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.9942,
-  -5.9028
+  35.0021,
+  -5.91
  ]
 }
