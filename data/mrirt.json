@@ -1,23 +1,23 @@
 {
  "city": "mrirt",
  "label": "Mrirt",
- "date": "2026-12-10",
+ "date": "2026-12-22",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mrirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Souk Lakhmiss",
-   "address": "8 Rte Azrou P24 Ait Hajjou",
-   "phone": "+212535390097",
-   "lat": 33.1744899,
-   "lng": -5.5642326,
+   "name": "Pharmacie Ghoudaf",
+   "address": "29 bd Moulay Rachid - Autre ville Aït Ami Ali",
+   "phone": "+212532029196",
+   "lat": 33.166609,
+   "lng": -5.577241,
    "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.1745,
-  -5.5642
+  33.1666,
+  -5.5772
  ]
 }
