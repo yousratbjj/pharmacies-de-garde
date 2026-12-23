@@ -1,32 +1,32 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Irfane",
-   "address": "35 Rte d Oujda resid. Al Irfane, Taza",
-   "phone": "+212535211993",
-   "lat": 34.227391,
-   "lng": -3.99351,
-   "shift": "nuit",
+   "name": "Pharmacie Rachad",
+   "address": "hay Rachad bloc 2 n°75, Taza",
+   "phone": "+212535285298",
+   "lat": 34.21045,
+   "lng": -3.997333,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Mouaskar",
-   "address": "111 hay Chouhada - Autre ville, Taza",
-   "phone": "+212535281827",
-   "lat": 34.216055,
-   "lng": -4.020398,
-   "shift": "nuit",
+   "name": "Pharmacie Taza",
+   "address": "266 lotiss. Koucha, Taza",
+   "phone": "+212535270051",
+   "lat": 34.203417,
+   "lng": -4.016083,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2217,
-  -4.007
+  34.2069,
+  -4.0067
  ]
 }

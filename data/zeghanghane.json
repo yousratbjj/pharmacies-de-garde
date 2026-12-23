@@ -1,23 +1,23 @@
 {
  "city": "zeghanghane",
  "label": "Zeghanghane",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/zeghanghane",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie El Ghoufrane",
-   "address": "bd Mohamed Zerktouni, Zghanghan",
+   "address": "bd Mohamed Zerktouni",
    "phone": "+212536351976",
-   "lat": 35.154071,
-   "lng": -3.005332,
-   "shift": "nuit",
+   "lat": 35.1540934,
+   "lng": -3.0053579,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
   35.1541,
-  -3.0053
+  -3.0054
  ]
 }

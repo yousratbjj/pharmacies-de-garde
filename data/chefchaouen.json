@@ -1,23 +1,23 @@
 {
  "city": "chefchaouen",
  "label": "Chefchaouen",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/chefchaouen",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Oumouma",
-   "address": "bd Al Maghrib Al Arabi, Chefchaouen",
-   "phone": "+212539883111",
-   "lat": 35.166649,
-   "lng": -5.273293,
-   "shift": "nuit",
+   "name": "Pharmacie ElMachichi",
+   "address": "bd. El Machichi, Chefchaouen",
+   "phone": "+212539987149",
+   "lat": 35.170383,
+   "lng": -5.2687,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1666,
-  -5.2733
+  35.1704,
+  -5.2687
  ]
 }

@@ -1,32 +1,50 @@
 {
  "city": "safi",
  "label": "Safi",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/safi",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Centrale",
-   "address": "74 rue Lakhmiss q.i., Safi",
-   "phone": "+212524464498",
-   "lat": 32.28455,
-   "lng": -9.234767,
-   "shift": "nuit",
+   "name": "Pharmacie Hammou",
+   "address": "1592 hay Diour Jdad lot 2, Safi",
+   "phone": "+212665967762",
+   "lat": 32.274254,
+   "lng": -9.238714,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Marouan",
-   "address": "rte Sidi Bouzid - Autre ville, Safi",
-   "phone": "+212524664646",
-   "lat": 32.323828,
-   "lng": -9.251686,
-   "shift": "nuit",
+   "name": "Pharmacie Lamine",
+   "address": "231 rue Manzil sidi Ouassel, Safi",
+   "phone": "+212524652219",
+   "lat": 32.264117,
+   "lng": -9.246967,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lemkhoudem",
+   "address": "rue Wifak - Autre ville q.Fkih Haskouri Miftah El Kheir, Safi",
+   "phone": "+212524668663",
+   "lat": 32.326849,
+   "lng": -9.223845,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mouslih",
+   "address": "931 lotiss. Marja q. Chems, Safi",
+   "phone": "+212525033989",
+   "lat": 32.285623,
+   "lng": -9.208981,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.3042,
-  -9.2432
+  32.2877,
+  -9.2296
  ]
 }

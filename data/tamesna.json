@@ -1,32 +1,50 @@
 {
  "city": "tamesna",
  "label": "Tamesna",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tamesna",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Mers El Kheir",
-   "address": "Km 6, Temara",
-   "phone": "",
-   "lat": 33.8708641,
-   "lng": -6.9186411,
+   "name": "Masjid Annour",
+   "address": "39 Gr6 Résidence Annour 139 مجموعة 6 إقامة النور 1",
+   "phone": "+212537619778",
+   "lat": 33.8470047,
+   "lng": -6.9359075,
    "shift": "",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Sonia",
-   "address": "Route Sidi Yahia Zaers, Km 3, 12010, Témara",
+   "name": "Soussan",
+   "address": "Bd Abdallah Ben Yacine, Résid. Al Omran La Vigne, Tranche 3, Imm. 16 Mag. C1شارع عبد الله بن ياسين إقامة العمران فين شطر 3 عمارة 16 مكازة س1",
+   "phone": "+212537619055",
+   "lat": 33.8335635,
+   "lng": -6.9238843,
+   "shift": "",
+   "shift_label": ""
+  },
+  {
+   "name": "AL BORAQ",
+   "address": "Les jasmins III, n 63 les jardins de Tamesnaالياسمين ااا رقم 63 حدائق تامسنا",
    "phone": "",
-   "lat": 33.8906682,
-   "lng": -6.9211785,
+   "lat": 33.8388973,
+   "lng": -6.9324059,
+   "shift": "",
+   "shift_label": ""
+  },
+  {
+   "name": "alward",
+   "address": "Résidence Al Ward, Av. Mohamed Vإقامة الورد. شارع محمد الخامس",
+   "phone": "",
+   "lat": 33.8369218,
+   "lng": -6.9220432,
    "shift": "",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8808,
-  -6.9199
+  33.8391,
+  -6.9286
  ]
 }

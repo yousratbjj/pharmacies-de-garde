@@ -1,50 +1,86 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Douar Moussa",
-   "address": "110 hay Al Amal rue 45, Meknès",
-   "phone": "+212620087969",
-   "lat": 33.920515,
-   "lng": -5.488887,
+   "name": "Pharmacie Nassim",
+   "address": "hay Sidi Baba, douar Jdid n°63",
+   "phone": "+212532069376",
+   "lat": 33.907664,
+   "lng": -5.577209,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du progrès",
-   "address": "3, Derb Zemmouri , Dhar Smen 50000",
-   "phone": "+212535530414",
-   "lat": 33.893833,
-   "lng": -5.563433,
+   "name": "Pharmacie Saadi",
+   "address": "Pharmacie Saadi, lotiss. chahdia, bloc b résid sunasr. a cote collège mansour chahdia. ou marjane. hôtel menzeh dalia. marjane al manssour",
+   "phone": "+212535505468",
+   "lat": 33.892328,
+   "lng": -5.53477,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ain Slougui",
-   "address": "lotiss. Al Bassatine Alem Extention 5 n°16 Meknès",
-   "phone": "+212535501541",
-   "lat": 33.8917207,
-   "lng": -5.5061904,
-   "shift": "24h",
+   "name": "Pharmacie AlFirdaous",
+   "address": "65 rue Yougoslavie Hamria Meknés, Meknès",
+   "phone": "+212535525230",
+   "lat": 33.9074,
+   "lng": -5.556617,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Mahaj",
-   "address": "120 lotiss. Riad Al Omrane tranche 2 Ouislane120تجزئة رياض العمران , ترانش 2",
-   "phone": "+212624589824",
-   "lat": 33.9015365,
-   "lng": -5.4667511,
-   "shift": "24h",
+   "name": "Pharmacie des Urgences",
+   "address": "9 bd Yacoub El Mansour, Meknès",
+   "phone": "+212535523814",
+   "lat": 33.9021,
+   "lng": -5.544517,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hôpital Mohammed V",
+   "address": "34 lotiss. Ismailia 8, Meknès",
+   "phone": "+212535524981",
+   "lat": 33.904364,
+   "lng": -5.541906,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jardin des Plantes",
+   "address": "5 Jnane Kitane, Meknès",
+   "phone": "+212642051429",
+   "lat": 33.894417,
+   "lng": -5.555426,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Roche Rouge",
+   "address": "18 bd Al Madarisse - Autre ville hay Al Nasr, Meknès",
+   "phone": "+212535410242",
+   "lat": 33.914744,
+   "lng": -5.478623,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Source Al Omrane",
+   "address": "387 lotiss. Riad Al Omrane Tranche 3, Meknès",
+   "phone": "+212661444852",
+   "lat": 33.90638,
+   "lng": -5.47092,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9019,
-  -5.5063
+  33.9037,
+  -5.5325
  ]
 }

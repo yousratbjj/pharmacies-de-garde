@@ -1,27 +1,45 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Acima Harhoura",
+   "address": "bd Moulay Abdallah résid. Saad II mag.12, El Harhoura",
+   "phone": "+212537646898",
+   "lat": 33.937146,
+   "lng": -6.939353,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Erraha",
+   "address": "Rue daj guich oudaya, Prés du centre dentaire Kobryشارع الداج جيش الوداية، قرب المركز السني كوبري",
+   "phone": "+212537561393",
+   "lat": 33.9423669,
+   "lng": -6.8862505,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Atlal",
+   "address": "194 hay Skikina, Témara",
+   "phone": "+212537611401",
+   "lat": 33.900681,
+   "lng": -6.92521,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Fatine",
    "address": "863 Av. Moulay Ali Chrif hay Almaghreb Arabie Massira II, Témara",
    "phone": "+212537602705",
    "lat": 33.924133,
    "lng": -6.892233,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Chifaa",
-   "address": "4 av. Hassan II Sigal Sigalon, Témara",
-   "phone": "+212537741200",
-   "lat": 33.922217,
-   "lng": -6.920033,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,21 +48,12 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Sid El Abed",
-   "address": "2 Amical Settat plage Val d'Or, El Harhoura",
-   "phone": "+212537623538",
-   "lat": 33.910984,
-   "lng": -6.974626,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9133,
-  -6.9306
+  33.9201,
+  -6.9157
  ]
 }

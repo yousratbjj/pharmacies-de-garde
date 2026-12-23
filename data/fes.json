@@ -1,68 +1,68 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Alimam Mouslim",
-   "address": "hay Ain Haroun hay Karima n°61, Fès",
-   "phone": "+212535754159",
-   "lat": 34.067001,
-   "lng": -5.010793,
+   "name": "Pharmacie AlHilal",
+   "address": "lotiss. Oued Fès rue 27 n°63, Fès",
+   "phone": "+212535750922",
+   "lat": 34.06115,
+   "lng": -5.033067,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bab El Ghoul",
-   "address": "85 hay Dhar El Mehraz - Autre ville bab El Ghoul, Fès",
-   "phone": "+212535626927",
-   "lat": 34.04241,
-   "lng": -4.988094,
+   "name": "Pharmacie Ibn Haytam",
+   "address": "104 bd Kairaouane Narjiss, Fès",
+   "phone": "+212535960412",
+   "lat": 34.0212,
+   "lng": -4.9828,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Chifae",
-   "address": "53 bd des F.a.r. rte de Meknès, Fès",
-   "phone": "+212535650544",
-   "lat": 34.040317,
-   "lng": -5.0092,
+   "name": "Pharmacie Jawhara",
+   "address": "rte Ain Chkef - Autre ville Aïn Chkef, Fès",
+   "phone": "+212532313990",
+   "lat": 33.966483,
+   "lng": -5.029347,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Zekak Lahjar",
-   "address": "107 Zekak Lahjar Fès Médina, Fès",
-   "phone": "+212535633674",
-   "lat": 34.064267,
-   "lng": -4.97695,
+   "name": "Pharmacie Nour",
+   "address": "83 bd El Mariniyine Mellah, Fès",
+   "phone": "+212535943513",
+   "lat": 34.053118,
+   "lng": -4.991819,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bismillah",
-   "address": "674 hay Al Wahda q. Bensouda, Fès",
-   "phone": "+212535655665",
-   "lat": 34.01277,
-   "lng": -5.057898,
+   "name": "Pharmacie Saidi",
+   "address": "178 hay Zouagha - Autre ville lot Oliverie sect. 27 haut Fès, Fès",
+   "phone": "+212535691784",
+   "lat": 33.994292,
+   "lng": -5.040274,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Fés Saiss",
-   "address": "lotiss. Yassmine rte D'immouzer, Fès",
-   "phone": "+212535611033",
-   "lat": 33.995609,
-   "lng": -4.997715,
+   "name": "Pharmacie Al Madina",
+   "address": "809 lotiss. Al Karaouiyine rte Ain Chkef, Fès",
+   "phone": "+212535604686",
+   "lat": 34.003283,
+   "lng": -5.011333,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0371,
-  -5.0068
+  34.0166,
+  -5.0148
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Mohit",
-   "address": "hay Nador lotiss. Al Mohit imm. 8 mag. 16 rdc., Larache",
-   "phone": "+212620088404",
-   "lat": 35.186945,
-   "lng": -6.16836,
+   "name": "Pharmacie Al Yakout",
+   "address": "308 lotiss. Al Maghreb Al Jadid, Larache",
+   "phone": "+212539521039",
+   "lat": 35.172755,
+   "lng": -6.140326,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1869,
-  -6.1684
+  35.1728,
+  -6.1403
  ]
 }

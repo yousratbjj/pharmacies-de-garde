@@ -1,41 +1,23 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Beni Hssen",
-   "address": "55 av Mohamed Zerktouni Ouled ElGhazi rte de Dar Amri",
-   "phone": "+212537502176",
-   "lat": 34.2604391,
-   "lng": -5.9347693,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Gharb",
-   "address": "28 bd Hassan II, Sidi Slimane",
-   "phone": "+212645512140",
-   "lat": 34.2599362,
-   "lng": -5.9261144,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie les Urgences",
-   "address": "av de la Résistance, Sidi Slimane",
-   "phone": "+212537503690",
-   "lat": 34.26755,
-   "lng": -5.91935,
-   "shift": "nuit",
+   "name": "Pharmacie Agdal",
+   "address": "72 lotiss. Jalil Tazi, Sidi Slimane",
+   "phone": "+212537501033",
+   "lat": 34.256537,
+   "lng": -5.915988,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2626,
-  -5.9267
+  34.2565,
+  -5.916
  ]
 }

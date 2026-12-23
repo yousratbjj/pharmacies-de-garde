@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Principale",
-   "address": "23 bd Mohammed V, Sidi Kacem",
-   "phone": "+212537596989",
-   "lat": 34.224167,
-   "lng": -5.709333,
-   "shift": "nuit",
+   "name": "Pharmacie Al Quods",
+   "address": "1 hay Znibriya, Sidi Kacem",
+   "phone": "+212619466687",
+   "lat": 34.222823,
+   "lng": -5.720112,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2242,
-  -5.7093
+  34.2228,
+  -5.7201
  ]
 }

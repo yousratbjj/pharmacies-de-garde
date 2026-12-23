@@ -1,23 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Issrae",
-   "address": "15 rue Agadir - Autre ville, Tiflet",
-   "phone": "+212537511147",
-   "lat": 33.89612,
-   "lng": -6.30781,
-   "shift": "nuit",
+   "name": "Pharmacie Belharda",
+   "address": "53 q. Zemouria, Tiflet",
+   "phone": "+212537515592",
+   "lat": 33.89252,
+   "lng": -6.32219,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8961,
-  -6.3078
+  33.8925,
+  -6.3222
  ]
 }

@@ -1,50 +1,50 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Lotissement El Assam",
-   "address": "327 lotiss. Assam327 تجزئة العصام",
-   "phone": "+212696538664",
-   "lat": 34.28667,
-   "lng": -6.537074,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Hikma",
-   "address": "hay Al Maghrib Al Arabi bloc D n°311حي المغرب العربي بلوك د رقم 311",
-   "phone": "+212537365924",
-   "lat": 34.254206,
-   "lng": -6.6131693,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Corsica",
-   "address": "lotiss. Corsica mag.10, Kénitra",
+   "address": "lotiss. Corsica mag.10تجزئة كورسيكا، محل 10",
    "phone": "+212537355126",
-   "lat": 34.269827,
-   "lng": -6.605617,
+   "lat": 34.269117,
+   "lng": -6.6049903,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ElManzeh",
-   "address": "hay Al Fath n° 372, Kénitra",
+   "name": "Pharmacie Elmanzeh",
+   "address": "hay Al Fath n° 372حي الفتح رقم 372",
    "phone": "+212537380738",
-   "lat": 34.254722,
-   "lng": -6.557576,
+   "lat": 34.2538223,
+   "lng": -6.5559103,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Rochd",
+   "address": "102 rue Aryada quartier la Cigogne, Kénitra",
+   "phone": "+212537363598",
+   "lat": 34.260506,
+   "lng": -6.567739,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Omar",
+   "address": "176 lotiss. Taibya rte Mehdia, Kénitra",
+   "phone": "+212537366364",
+   "lat": 34.272877,
+   "lng": -6.599571,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2664,
-  -6.5784
+  34.2641,
+  -6.5821
  ]
 }
