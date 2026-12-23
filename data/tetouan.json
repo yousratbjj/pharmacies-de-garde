@@ -12,12 +12,30 @@
    "phone": "+212539995147",
    "lat": 35.5996541,
    "lng": -5.3255591,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lukach",
+   "address": "K030 bd Abdellah El Fakhar km 3 rte Azla hay Kouilma oued Law, Tétouan",
+   "phone": "+212539998666",
+   "lat": 35.567853,
+   "lng": -5.335966,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Palestine",
+   "address": "25 av. des F.a.r., Tétouan",
+   "phone": "+212539973845",
+   "lat": 35.578733,
+   "lng": -5.3561,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.5997,
-  -5.3256
+  35.5821,
+  -5.3392
  ]
 }

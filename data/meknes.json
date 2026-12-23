@@ -25,62 +25,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Assakina 5",
-   "address": "2 hay Toulal - Autre ville imm E mag.20, Meknès",
-   "phone": "+212648569943",
-   "lat": 33.90162,
-   "lng": -5.596821,
-   "shift": "jour",
+   "name": "Pharmacie Ain Slougui",
+   "address": "lotiss. Al Bassatine Alem Extention 5 n°16 Meknès",
+   "phone": "+212535501541",
+   "lat": 33.8917207,
+   "lng": -5.5061904,
+   "shift": "24h",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Chams",
-   "address": "rue Essaadiyine résid. Mabrouka imm. B ElBassatine, Meknès",
-   "phone": "+212535500881",
-   "lat": 33.8932,
-   "lng": -5.517817,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Urgences",
-   "address": "9 bd Yacoub El Mansour, Meknès",
-   "phone": "+212535523814",
-   "lat": 33.9021,
-   "lng": -5.544517,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie l'Hacienda",
-   "address": "rue Dawha douar Jdid grp. 7 n°85 l'Hacienda, Meknès",
-   "phone": "+212535404727",
-   "lat": 33.904656,
-   "lng": -5.517425,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Phafrmacie Al Osra",
-   "address": "368 rue Ifrane - Autre ville hay Riad, Meknès",
-   "phone": "+212535509598",
-   "lat": 33.918721,
-   "lng": -5.483639,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Place d'Armes",
-   "address": "25 bd Ibn Khaldoun, Meknès",
-   "phone": "+212535523095",
-   "lat": 33.893417,
-   "lng": -5.538817,
-   "shift": "jour",
+   "name": "Pharmacie Al Mahaj",
+   "address": "120 lotiss. Riad Al Omrane tranche 2 Ouislane120تجزئة رياض العمران , ترانش 2",
+   "phone": "+212624589824",
+   "lat": 33.9015365,
+   "lng": -5.4667511,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9035,
-  -5.5314
+  33.9019,
+  -5.5063
  ]
 }

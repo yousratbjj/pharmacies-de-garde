@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hay El Farah",
-   "address": "345 bd Zerktouni hay El Farah, Ben Guerir",
-   "phone": "+212524316538",
-   "lat": 32.237083,
-   "lng": -7.951933,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jnane Adam",
-   "address": "3 lotiss. Jinane, Ben Guerir",
-   "phone": "+212633318964",
-   "lat": 32.241583,
-   "lng": -7.936819,
-   "shift": "jour",
+   "name": "Pharmacie Jnane El Kheir",
+   "address": "2200 lotiss. Jnane El Kheir, Ben Guerir",
+   "phone": "+212524317206",
+   "lat": 32.23836,
+   "lng": -7.941081,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2393,
-  -7.9444
+  32.2384,
+  -7.9411
  ]
 }

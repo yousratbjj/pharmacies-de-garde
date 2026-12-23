@@ -28,8 +28,8 @@
    "name": "Pharmacie Bettana",
    "address": "Bettana",
    "phone": "+212537800556",
-   "lat": 34.029525,
-   "lng": -6.803929,
+   "lat": 34.044899,
+   "lng": -6.8140202,
    "shift": "jour",
    "shift_label": ""
   },
@@ -64,8 +64,8 @@
    "name": "Pharmacie Sid El Ghouti",
    "address": "Hay Essalam, Salé",
    "phone": "+212537814970",
-   "lat": 34.040883,
-   "lng": -6.792805,
+   "lat": 34.0405849,
+   "lng": -6.7940908,
    "shift": "jour",
    "shift_label": ""
   },
@@ -89,7 +89,7 @@
   }
  ],
  "center": [
-  34.0518,
-  -6.7888
+  34.0535,
+  -6.7901
  ]
 }

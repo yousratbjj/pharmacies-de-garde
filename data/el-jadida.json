@@ -7,98 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Bayane",
-   "address": "lotiss. Hiba - Autre ville sect Ibrahim Al Khalil, El Jadida",
-   "phone": "+212523395960",
-   "lat": 33.231502,
-   "lng": -8.504781,
-   "shift": "jour",
+   "name": "Pharmacie derb ElHajjar",
+   "address": "140 derb El Hajjar, El Jadida",
+   "phone": "+212523340135",
+   "lat": 33.256273,
+   "lng": -8.505046,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Amoury",
-   "address": "20 X rue M'barek Loughlimi Derb Ghalef, El Jadida",
-   "phone": "+212523342869",
-   "lat": 33.25467,
-   "lng": -8.506817,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de France",
-   "address": "13 rue France, El Jadida",
-   "phone": "+212523352275",
-   "lat": 33.2588,
-   "lng": -8.5089,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de la Clinique",
-   "address": "rte Sidi Bouzid lotiss. Bendagha, El Jadida",
-   "phone": "+212523391870",
-   "lat": 33.245967,
-   "lng": -8.519217,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Khair",
-   "address": "61 bd Doukkala lotiss. Mouilha, El Jadida",
-   "phone": "+212523390948",
-   "lat": 33.250917,
-   "lng": -8.520933,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElMassira",
-   "address": "205 bd Mohammed V, El Jadida",
-   "phone": "+212523371099",
-   "lat": 33.24365,
-   "lng": -8.515483,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibrahim AlKhalil",
-   "address": "4 bd Khalil Jabrane résid. Reda rte Sidi Bouzid, El Jadida",
-   "phone": "+212523395464",
-   "lat": 33.234985,
-   "lng": -8.532288,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kouassem",
-   "address": "rond-point Hassan II - Autre ville, El Jadida",
-   "phone": "+212540030711",
-   "lat": 33.250655,
-   "lng": -8.505884,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie La Pleiade",
-   "address": "lotiss. Firdaouss lot. n°1 hay Al Matar, El Jadida",
-   "phone": "+212523355364",
-   "lat": 33.23138,
-   "lng": -8.51901,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie les Parents",
-   "address": "bd Abdelhamid Bnou Badis ang. rue Brahim Roudani c.com. Acima B 3, El Jadida",
-   "phone": "+212523393043",
-   "lat": 33.24325,
-   "lng": -8.5125,
-   "shift": "jour",
+   "name": "Pharmacie la Santé",
+   "address": "rte Sidi Bouzid résid. Najmat AlJanoub III D1 n°5, El Jadida",
+   "phone": "+212523392487",
+   "lat": 33.237817,
+   "lng": -8.531233,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.2446,
-  -8.5146
+  33.247,
+  -8.5181
  ]
 }

@@ -7,35 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Jorf",
-   "address": "route pl de Jorf Derb Aliouat, Inezgane",
-   "phone": "+212528836313",
-   "lat": 30.349083,
-   "lng": -9.537817,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie populaire",
-   "address": "132 Rue Ksima, Inezgane",
-   "phone": "+212528834927",
-   "lat": 30.356983,
-   "lng": -9.536117,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rahal Ben Ahmed",
-   "address": "103 lot Amlal, Inezgane",
-   "phone": "+212528836747",
-   "lat": 30.358642,
-   "lng": -9.545815,
-   "shift": "jour",
+   "name": "Pharmacie Assaïs",
+   "address": "12 rue Chtouka place Assaïs, Inezgane",
+   "phone": "+212528333683",
+   "lat": 30.355467,
+   "lng": -9.535167,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3549,
-  -9.5399
+  30.3555,
+  -9.5352
  ]
 }
