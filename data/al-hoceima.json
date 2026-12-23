@@ -1,23 +1,23 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Khair",
-   "address": "bd Abou Fariss Hamadani hay Mirador",
-   "phone": "+212539841846",
-   "lat": 35.249299,
-   "lng": -3.946529,
+   "name": "Pharmacie Al Hoda",
+   "address": "166 bd Tarik Ibn Ziad, Al Hoceima",
+   "phone": "+212539980944",
+   "lat": 35.247923,
+   "lng": -3.933354,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2493,
-  -3.9465
+  35.2479,
+  -3.9334
  ]
 }
