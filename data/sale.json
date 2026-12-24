@@ -1,72 +1,63 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Anwal",
-   "address": "11 rue Goulmime av Base Aérienne, Salé",
-   "phone": "+212537875750",
-   "lat": 34.060519,
-   "lng": -6.767775,
-   "shift": "nuit",
+   "name": "Pharmacie Annajah",
+   "address": "2 rte de Mehdia hay Bouchouk, Salé",
+   "phone": "+212700908914",
+   "lat": 34.085055,
+   "lng": -6.78166,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Azzedine",
-   "address": "rte de Mehdia Bouchouk résid. Annajah 2 imm.17 n°1, Salé",
-   "phone": "+212537849195",
-   "lat": 34.087504,
-   "lng": -6.780839,
-   "shift": "nuit",
+   "name": "Pharmacie Dispensaire",
+   "address": "1842 lotiss. Said Hajji rte. de Kénitra, Salé",
+   "phone": "+212537877225",
+   "lat": 34.074542,
+   "lng": -6.785953,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Centre de Santé",
-   "address": "hay Errahma sect. D n°965, Salé",
-   "phone": "+212537871715",
-   "lat": 34.06555,
-   "lng": -6.789345,
-   "shift": "nuit",
+   "name": "Pharmacie Ibn ElHaytam",
+   "address": "189 bd Mohammed V hay Oued Eddahab, Salé",
+   "phone": "+212537873017",
+   "lat": 34.067615,
+   "lng": -6.778142,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du plateau",
-   "address": "6 bd Sakia El Hamra Bettana, Salé",
-   "phone": "+212537781317",
-   "lat": 34.030627,
-   "lng": -6.80923,
-   "shift": "nuit",
+   "name": "Pharmacie l'Honneur",
+   "address": "Sala El Jadida",
+   "phone": "+212537533928",
+   "lat": 34.0019026,
+   "lng": -6.7478607,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ikram",
-   "address": "Hay Essalam, Salé",
-   "phone": "+212537811363",
-   "lat": 34.0445566,
-   "lng": -6.7825127,
-   "shift": "nuit",
+   "name": "Pharmacie Ramadan",
+   "address": "q. Laayayda, Salé",
+   "phone": "+212646464109",
+   "lat": 34.073687,
+   "lng": -6.759608,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Pépinière",
-   "address": "128 quartier la Pépinière bloc L n°15, Salé",
-   "phone": "+212537863720",
-   "lat": 34.038443,
-   "lng": -6.813242,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "La Pharmacie Verte",
-   "address": "111 lotiss. Mara, Salé",
-   "phone": "+212717116225",
-   "lat": 34.078171,
-   "lng": -6.754644,
-   "shift": "nuit",
+   "name": "Pharmacie Sidi Abdellah Ben Hassoun",
+   "address": "141 rue Imouzzer hay Inbiât, Salé",
+   "phone": "+212537800608",
+   "lat": 34.055728,
+   "lng": -6.778501,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -75,21 +66,21 @@
    "phone": "+212537851291",
    "lat": 34.048433,
    "lng": -6.805617,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Etissir",
-   "address": "19 bd de la Base Aérienne Hay Inbiat, Salé",
-   "phone": "+212537800065",
-   "lat": 34.047615,
-   "lng": -6.774237,
-   "shift": "nuit",
+   "name": "Pharmacie IBN AL HAYTAM",
+   "address": "Hay Arrahma, Salé",
+   "phone": "+212537873017",
+   "lat": 34.066903,
+   "lng": -6.7783727,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0557,
-  -6.7864
+  34.0592,
+  -6.777
  ]
 }

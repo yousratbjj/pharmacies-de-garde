@@ -1,36 +1,45 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Acima Harhoura",
-   "address": "bd Moulay Abdallah résid. Saad II mag.12, El Harhoura",
-   "phone": "+212537646898",
-   "lat": 33.937146,
-   "lng": -6.939353,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Atlal",
-   "address": "194 hay Skikina, Témara",
+   "name": "Pharmacie ATLAL",
+   "address": "Centre, Témara",
    "phone": "+212537611401",
-   "lat": 33.900681,
-   "lng": -6.92521,
-   "shift": "nuit",
+   "lat": 33.9087987,
+   "lng": -6.9311325,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Fatine",
-   "address": "863 Av. Moulay Ali Chrif hay Almaghreb Arabie Massira II, Témara",
-   "phone": "+212537602705",
-   "lat": 33.924133,
-   "lng": -6.892233,
-   "shift": "nuit",
+   "name": "Pharmacie El Massira",
+   "address": "hay El Massira 1 sect. 3 n°336, Témara",
+   "phone": "+212537606057",
+   "lat": 33.928648,
+   "lng": -6.895735,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Erraha",
+   "address": "Rue daj guich oudaya, Prés du centre dentaire Kobryشارع الداج جيش الوداية، قرب المركز السني كوبري",
+   "phone": "+212537561393",
+   "lat": 33.9424306,
+   "lng": -6.8865786,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Granada",
+   "address": "Oulad Mtaâ, Témara",
+   "phone": "+212537601353",
+   "lat": 33.9385341,
+   "lng": -6.8952443,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,12 +48,30 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Moulay Slimane",
+   "address": "806 hay Nahda 2, Témara",
+   "phone": "+212537603913",
+   "lat": 33.92325,
+   "lng": -6.90525,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Vital",
+   "address": "1 résid. Shems imm. B, El Harhoura",
+   "phone": "+212661988779",
+   "lat": 33.916989,
+   "lng": -6.966684,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9145,
-  -6.9231
+  33.9221,
+  -6.9166
  ]
 }

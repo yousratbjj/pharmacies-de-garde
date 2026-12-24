@@ -1,20 +1,11 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Afra",
-   "address": "96 av Mly. Rachid Jaadar, Nador",
-   "phone": "+212536350808",
-   "lat": 35.178594,
-   "lng": -2.925437,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie AlMahatta",
    "address": "254 av Hassan II, Nador",
@@ -25,35 +16,35 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Majd",
-   "address": "hay Rouissi, Nador",
-   "phone": "+212536350706",
-   "lat": 35.178145,
-   "lng": -2.924224,
+   "name": "Pharmacie Mariam",
+   "address": "Ihaddaden, Nador",
+   "phone": "+212536351403",
+   "lat": 35.162974,
+   "lng": -2.975704,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Dar El Makhzen",
-   "address": "Douar Bouyzarzaren, Nador",
-   "phone": "+212536330361",
-   "lat": 35.162917,
-   "lng": -2.969766,
+   "name": "Pharmacie Mekka",
+   "address": "Rte Joutia, Nador",
+   "phone": "+212536336525",
+   "lat": 35.1538,
+   "lng": -2.98865,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Masjid Badr",
-   "address": "lotiss. Boulghoudan, Nador",
-   "phone": "+212536600832",
-   "lat": 35.152619,
-   "lng": -2.946634,
+   "name": "Pharmacie Nador ElJadid",
+   "address": "hay AlMatar lot. 35 n°2, Nador",
+   "phone": "+212536606460",
+   "lat": 35.151483,
+   "lng": -2.927283,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1695,
-  -2.9377
+  35.1608,
+  -2.9535
  ]
 }

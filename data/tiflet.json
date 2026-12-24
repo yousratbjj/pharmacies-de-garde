@@ -1,23 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Belharda",
-   "address": "53 q. Zemouria, Tiflet",
-   "phone": "+212537515592",
-   "lat": 33.89252,
-   "lng": -6.32219,
-   "shift": "nuit",
+   "name": "Pharmacie Elaissi",
+   "address": "1995 bd Tarik Ibn Ziad Ennahda II, Tiflet",
+   "phone": "+212537511745",
+   "lat": 33.89301,
+   "lng": -6.31809,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8925,
-  -6.3222
+  33.893,
+  -6.3181
  ]
 }

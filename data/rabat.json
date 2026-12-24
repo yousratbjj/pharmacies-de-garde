@@ -1,77 +1,104 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ghayth",
-   "address": "av. Annakhil résid. Amical des Cadres, Rabat",
-   "phone": "+212537571572",
-   "lat": 33.950894,
-   "lng": -6.860279,
+   "name": "Pharmacie AlMountalak",
+   "address": "23 lotissement Mountalak hay AlFath, Rabat",
+   "phone": "+212537294480",
+   "lat": 33.969571,
+   "lng": -6.900635,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Baytar",
-   "address": "40 quartier Amal 0 av AlMassira C.y.m., Rabat",
-   "phone": "+212537794364",
-   "lat": 33.969175,
-   "lng": -6.896834,
+   "name": "Pharmacie Chellah",
+   "address": "2 place de Melilya, Rabat",
+   "phone": "+212537724723",
+   "lat": 34.022211,
+   "lng": -6.831508,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mabella",
-   "address": "cité Mabella, Rabat",
-   "phone": "+212537651468",
-   "lat": 33.995337,
-   "lng": -6.819972,
+   "name": "Pharmacie Chifae",
+   "address": "1 avenue Al Fadila q.i. C.y.m., Rabat",
+   "phone": "+212537795344",
+   "lat": 34.015022,
+   "lng": -6.846199,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Napoli",
-   "address": "94 rue de Napoli Océan, Rabat",
-   "phone": "+212537720859",
+   "name": "Pharmacie la Corniche",
+   "address": "4 rue d' Addis Abeba Océan, Rabat",
+   "phone": "+212537729744",
    "lat": 34.02599,
-   "lng": -6.84802,
+   "lng": -6.849319,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Rabat Ville",
-   "address": "16 avenue Moulay Youssef, Rabat",
-   "phone": "+212537206119",
-   "lat": 34.014615,
-   "lng": -6.836423,
+   "name": "Pharmacie l'Oasis",
+   "address": "8 avenue Oqbah Agdal, Rabat",
+   "phone": "+212537682503",
+   "lat": 34.010211,
+   "lng": -6.843561,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlAlfiya",
-   "address": "15 avenue de Michlifen, Rabat",
-   "phone": "+212537673796",
-   "lat": 33.995093,
-   "lng": -6.850927,
+   "name": "Pharmacie Marjane Ryad",
+   "address": "Hay Riyad Marjane, Rabat",
+   "phone": "+212537714456",
+   "lat": 33.954013,
+   "lng": -6.85236,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Annour",
-   "address": "33 avenue Ennour sect.\"H\" Est c.y.m, Rabat",
-   "phone": "+212537691180",
-   "lat": 33.999835,
-   "lng": -6.867429,
+   "name": "Pharmacie Rabat Corniche ex- Sahbi",
+   "address": "hay Lahbass rue 13 n°2 c.y.m, Rabat",
+   "phone": "+212537698488",
+   "lat": 34.003233,
+   "lng": -6.871828,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie RHAOUTI",
+   "address": "Agdal, Rabat",
+   "phone": "+212537772324",
+   "lat": 33.976008,
+   "lng": -6.8699708,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Youssoufia",
+   "address": "quartier Youssoufia place du marché n°16, Rabat",
+   "phone": "+212537651027",
+   "lat": 33.997473,
+   "lng": -6.815129,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Manal",
+   "address": "240 Rue Sedrata (A coté de hammam NAHDA)",
+   "phone": "+212537281122",
+   "lat": 33.990251,
+   "lng": -6.874488,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.993,
-  -6.8543
+  33.9964,
+  -6.8555
  ]
 }

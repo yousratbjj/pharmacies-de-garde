@@ -1,23 +1,23 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Hoda",
-   "address": "166 bd Tarik Ibn Ziad, Al Hoceima",
-   "phone": "+212539980944",
-   "lat": 35.247923,
-   "lng": -3.933354,
+   "name": "Pharmacie Al Baraka",
+   "address": "3 Lots Bades résid. Amina, Al Hoceima",
+   "phone": "+212539980115",
+   "lat": 35.24405,
+   "lng": -3.95387,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2479,
-  -3.9334
+  35.2441,
+  -3.9539
  ]
 }

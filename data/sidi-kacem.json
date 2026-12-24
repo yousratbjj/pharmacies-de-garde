@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Quods",
-   "address": "1 hay Znibriya, Sidi Kacem",
-   "phone": "+212619466687",
-   "lat": 34.222823,
-   "lng": -5.720112,
-   "shift": "nuit",
+   "name": "Pharmacie Ezzahra",
+   "address": "rte de Tanger n°376, Sidi Kacem",
+   "phone": "+212537593065",
+   "lat": 34.230275,
+   "lng": -5.70773,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2228,
-  -5.7201
+  34.2303,
+  -5.7077
  ]
 }

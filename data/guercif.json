@@ -1,23 +1,32 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibnou Sina",
-   "address": "100 Av. Mly Hassan, Guercif",
-   "phone": "+212535675055",
-   "lat": 34.2321,
-   "lng": -3.34865,
+   "name": "Pharmacie Abdelkarim Khattabi",
+   "address": "bd Abdelkrim Kattabi - Autre ville, Guercif",
+   "phone": "+212535676876",
+   "lat": 34.23277,
+   "lng": -3.35143,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Malwiya",
+   "address": "av Mohamed V, Guercif",
+   "phone": "+212535675602",
+   "lat": 34.228683,
+   "lng": -3.34255,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2321,
-  -3.3487
+  34.2307,
+  -3.347
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Agdal",
-   "address": "72 lotiss. Jalil Tazi, Sidi Slimane",
-   "phone": "+212537501033",
-   "lat": 34.256537,
-   "lng": -5.915988,
-   "shift": "nuit",
+   "name": "Pharmacie Bir Anzarane",
+   "address": "63 bd. Bir Anzarane, Sidi Slimane",
+   "phone": "+212537502900",
+   "lat": 34.26424,
+   "lng": -5.923861,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2565,
-  -5.916
+  34.2642,
+  -5.9239
  ]
 }

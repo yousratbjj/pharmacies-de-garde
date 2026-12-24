@@ -1,23 +1,23 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assalam",
-   "address": "7 av Ennasr Jardin Assalam, Ksar El Kébir",
-   "phone": "+212539907022",
-   "lat": 34.99395,
-   "lng": -5.904683,
+   "name": "Pharmacie Loukkous",
+   "address": "9 rue Tlemcani, Ksar El Kébir",
+   "phone": "+212539918679",
+   "lat": 34.996483,
+   "lng": -5.907633,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.9939,
-  -5.9047
+  34.9965,
+  -5.9076
  ]
 }

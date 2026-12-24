@@ -1,35 +1,26 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Corsica",
-   "address": "lotiss. Corsica mag.10تجزئة كورسيكا، محل 10",
-   "phone": "+212537355126",
-   "lat": 34.2698273,
-   "lng": -6.6056168,
+   "name": "La Grande Pharmacie",
+   "address": "62 bd Mohamed Diouri, Kénitra",
+   "phone": "+212537371046",
+   "lat": 34.26065,
+   "lng": -6.585283,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Elmanzeh",
-   "address": "hay Al Fath n° 372حي الفتح رقم 372",
-   "phone": "+212537380738",
-   "lat": 34.2547223,
-   "lng": -6.5575758,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Rochd",
-   "address": "102 rue Aryada quartier la Cigogne, Kénitra",
-   "phone": "+212537363598",
-   "lat": 34.260506,
-   "lng": -6.567739,
+   "name": "Pharmacie Hay Tbib",
+   "address": "Hay Nasma rue 144 ang rue 196, Kénitra",
+   "phone": "+212537384163",
+   "lat": 34.25578,
+   "lng": -6.552238,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,14 +28,14 @@
    "name": "Pharmacie Omar",
    "address": "176 lotiss. Taibya rte Mehdia, Kénitra",
    "phone": "+212537366364",
-   "lat": 34.272877,
-   "lng": -6.599571,
+   "lat": 34.2728275,
+   "lng": -6.5996219,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2645,
-  -6.5826
+  34.2631,
+  -6.579
  ]
 }

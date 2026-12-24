@@ -1,23 +1,23 @@
 {
  "city": "al-arrui",
  "label": "Al Arrui",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-arrui",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Rond Point",
-   "address": "bd Hassan II route Principale, Al Arrui",
-   "phone": "+212536361827",
-   "lat": 35.017739,
-   "lng": -2.995072,
+   "name": "Pharmacie Belganche",
+   "address": "bd Moulay El Mehdi rte. Lahwissia, Al Arrui",
+   "phone": "+212536361714",
+   "lat": 35.00644,
+   "lng": -2.99458,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0177,
-  -2.9951
+  35.0064,
+  -2.9946
  ]
 }

@@ -1,32 +1,59 @@
 {
  "city": "sefrou",
  "label": "Sefrou",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sefrou",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Cascades",
-   "address": "rue Errachad bloc 2 n°°167, Séfrou",
-   "phone": "+212535682925",
-   "lat": 33.837071,
-   "lng": -4.825672,
-   "shift": "nuit",
+   "name": "Pharmacie Boudarham 2",
+   "address": "Rte Al Manzel n°558 hay Boudarham, Séfrou",
+   "phone": "+212535682479",
+   "lat": 33.828299,
+   "lng": -4.83424,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hôpital",
-   "address": "25 bd Marche Verte, Séfrou",
-   "phone": "+212535662970",
-   "lat": 33.827233,
-   "lng": -4.836267,
-   "shift": "nuit",
+   "name": "Pharmacie Chabbak",
+   "address": "Q. Chabbak 1 n°117 bis, Séfrou",
+   "phone": "+212535969207",
+   "lat": 33.829993,
+   "lng": -4.838255,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Khalil",
+   "address": "1218 Zalagh Ben Sefar, Séfrou",
+   "phone": "+212535660737",
+   "lat": 33.82943,
+   "lng": -4.8253,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Province",
+   "address": "q. chram v.n., Séfrou",
+   "phone": "+212535682139",
+   "lat": 33.828709,
+   "lng": -4.833836,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Victoria",
+   "address": "387 av AlFalah Ben Seffar, Séfrou",
+   "phone": "+212535969355",
+   "lat": 33.83307,
+   "lng": -4.82264,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8322,
-  -4.831
+  33.8299,
+  -4.8309
  ]
 }

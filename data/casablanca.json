@@ -1,11 +1,20 @@
 {
  "city": "casablanca",
  "label": "Casablanca",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/casablanca",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Abrar Laaonate",
+   "address": "quartier Ahl Loghlam GH A rue 7 n°42 Salam 2, Casablanca",
+   "phone": "+212522742325",
+   "lat": 33.582953,
+   "lng": -7.482001,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Alouati",
    "address": "bd du Fouarat lot.16 Capeluto rue 1, Casablanca",
@@ -16,11 +25,56 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Andalous",
+   "address": "394 boulevard Panoramique ang. av. 2 Mars, Casablanca",
+   "phone": "+212522211785",
+   "lat": 33.553983,
+   "lng": -7.603736,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Arafat",
+   "address": "lot. El Azhar résid. Madinati Gh 11 imm. 6 mag. 1, Casablanca",
+   "phone": "+212522740724",
+   "lat": 33.605077,
+   "lng": -7.485199,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de la Poste",
+   "address": "53 bd de Paris Aïn Chok, Casablanca",
+   "phone": "+212522222683",
+   "lat": 33.592611,
+   "lng": -7.617844,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie de l'étoile",
    "address": "hay Omar Ibn Khattab rue 29 n°82, Casablanca",
    "phone": "+212522815219",
    "lat": 33.568057,
    "lng": -7.579326,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Derb Elkabir",
+   "address": "262 bd de Croix lot.Ouled Ziane, Casablanca",
+   "phone": "+212522804169",
+   "lat": 33.57727,
+   "lng": -7.58899,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie derb Tolba",
+   "address": "derb Chorfa Tolba rue 23 n°50/52, Casablanca",
+   "phone": "+212522853106",
+   "lat": 33.570598,
+   "lng": -7.598091,
    "shift": "jour",
    "shift_label": ""
   },
@@ -41,64 +95,10 @@
    "lng": -7.659611,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Caf",
-   "address": "1 rue Oukhouane - ex Capit. Portalis, Casablanca",
-   "phone": "+212522398973",
-   "lat": 33.565642,
-   "lng": -7.647476,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Emile Zola",
-   "address": "221 bd Emile Zola, Casablanca",
-   "phone": "+212522242383",
-   "lat": 33.593981,
-   "lng": -7.596142,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Fakhir",
-   "address": "hay Sidi Moumen lotiss. Erribh rue 1 n°14, Casablanca",
-   "phone": "+212522728560",
-   "lat": 33.594503,
-   "lng": -7.50219,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Faouz",
-   "address": "138 bd de Dakhla Jamila 5, Casablanca",
-   "phone": "+212522383743",
-   "lat": 33.543924,
-   "lng": -7.576534,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jacaranda",
-   "address": "1 X rue El Gara (Oukacha) bd. Mly Slimane, Casablanca",
-   "phone": "+212522673006",
-   "lat": 33.6098,
-   "lng": -7.56486,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jobrani",
-   "address": "hay Sidi Moumen lotiss. Le Sarazin rue 2 n°28, Casablanca",
-   "phone": "+212522700343",
-   "lat": 33.598176,
-   "lng": -7.510298,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.5773,
-  -7.5812
+  33.5749,
+  -7.579
  ]
 }
