@@ -12,7 +12,7 @@
    "phone": "+212537875750",
    "lat": 34.060519,
    "lng": -6.767775,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537849195",
    "lat": 34.087504,
    "lng": -6.780839,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,16 +30,7 @@
    "phone": "+212537871715",
    "lat": 34.06555,
    "lng": -6.789345,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Villas",
-   "address": "Sala El Jadida",
-   "phone": "+212537531331",
-   "lat": 33.996983,
-   "lng": -6.7300312,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +39,7 @@
    "phone": "+212537781317",
    "lat": 34.030627,
    "lng": -6.80923,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +48,7 @@
    "phone": "+212537811363",
    "lat": 34.0445566,
    "lng": -6.7825127,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,7 +57,7 @@
    "phone": "+212537863720",
    "lat": 34.038443,
    "lng": -6.813242,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,7 +66,7 @@
    "phone": "+212717116225",
    "lat": 34.078171,
    "lng": -6.754644,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -84,12 +75,21 @@
    "phone": "+212537851291",
    "lat": 34.048433,
    "lng": -6.805617,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Etissir",
+   "address": "19 bd de la Base Aérienne Hay Inbiat, Salé",
+   "phone": "+212537800065",
+   "lat": 34.047615,
+   "lng": -6.774237,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0501,
-  -6.7815
+  34.0557,
+  -6.7864
  ]
 }

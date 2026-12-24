@@ -7,24 +7,6 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hay El Farah",
-   "address": "345 bd Zerktouni hay El Farah, Ben Guerir",
-   "phone": "+212524316538",
-   "lat": 32.237083,
-   "lng": -7.951933,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jnane Adam",
-   "address": "3 lotiss. Jinane, Ben Guerir",
-   "phone": "+212633318964",
-   "lat": 32.241583,
-   "lng": -7.936819,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Arreda",
    "address": "rte de Casablanca - Autre ville lotissement Arreda, Ben Guerir",
    "phone": "+212526060405",
@@ -32,10 +14,19 @@
    "lng": -7.961176,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "PHARMACIE NASR",
+   "address": "240, Lotiss. Nasr, Entre Ofppt Et Université Mohamed 6",
+   "phone": "+212524318474",
+   "lat": 32.222469,
+   "lng": -7.940571,
+   "shift": "nuit",
+   "shift_label": ""
   }
  ],
  "center": [
-  32.2397,
-  -7.95
+  32.2314,
+  -7.9509
  ]
 }

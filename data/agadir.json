@@ -7,12 +7,75 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Adlouni",
+   "address": "hay Al Houda bloc K n°370, Agadir",
+   "phone": "+212528321112",
+   "lat": 30.3924646,
+   "lng": -9.5408751,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Adouz",
+   "address": "Hay Essalam imm. Bicha cplxe Azrou, Agadir",
+   "phone": "+212528211874",
+   "lat": 30.3965547,
+   "lng": -9.5497102,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ait Souss",
+   "address": "Hay Mohammadi n°2934, Agadir",
+   "phone": "+212528292576",
+   "lat": 30.4289826,
+   "lng": -9.5536557,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Almansour Eddahbi",
+   "address": "61 bd Mansour Eddahbi cité Dakhla, Agadir",
+   "phone": "+212528220145",
+   "lat": 30.4143704,
+   "lng": -9.5511032,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Almanzah",
+   "address": "Pharmacie AlManzah, bd cheikh saadi ang. av des far, entrée charaf - aswak salam et belvie talborjtزاوية شارع ف ر و شارع شييخ سعادي ينتري شاراف اسسواك اسسالام و بيلفيي تالبورجت",
+   "phone": "+212528844443",
+   "lat": 30.4272087,
+   "lng": -9.5928347,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Anir",
    "address": "programme Anir El Houda imm.16 n°162, Agadir",
    "phone": "+212528324383",
    "lat": 30.388712,
    "lng": -9.537703,
    "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Annasr",
+   "address": "102 bd Mohamed Belhassan El Ouazzani Khiam II102 ك خييم يي جانب جامعا لاخيام",
+   "phone": "+212528220307",
+   "lat": 30.4197962,
+   "lng": -9.5708436,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bensergao",
+   "address": "50, hay bensergao, bloc 1, rte principale, en face salle des fêtes al firdaous50 حي بينسيرگاو بلوك 1 طريق برينكيبالي ين أمام ساللي فيتيس ال فيرداوس",
+   "phone": "+212528280677",
+   "lat": 30.3849705,
+   "lng": -9.5713955,
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -32,64 +95,10 @@
    "lng": -9.589867,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Quartier",
-   "address": "32 rue Sidi Bouknadel q.i., Agadir",
-   "phone": "+212528821315",
-   "lat": 30.415967,
-   "lng": -9.592183,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Mira",
-   "address": "lotiss. Tilila rue Arreda n°932, Agadir",
-   "phone": "+212528285959",
-   "lat": 30.394282,
-   "lng": -9.515096,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hay Mohammadi",
-   "address": "187 Hay Mohammadi, Agadir",
-   "phone": "+212528217292",
-   "lat": 30.433002,
-   "lng": -9.551231,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie l'Université",
-   "address": "139 bd Onze Janvier cité Dakhla, Agadir",
-   "phone": "+212528230387",
-   "lat": 30.409817,
-   "lng": -9.548533,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rajaa",
-   "address": "13 bd Abderrahman Benzidane quartier Salam, Agadir",
-   "phone": "+212528235670",
-   "lat": 30.3973,
-   "lng": -9.546317,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Riad Salam",
-   "address": "c. com. Sidi Youssef n°2, Agadir",
-   "phone": "+212528220598",
-   "lat": 30.409783,
-   "lng": -9.5764,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  30.4117,
-  -9.5588
+  30.4109,
+  -9.563
  ]
 }

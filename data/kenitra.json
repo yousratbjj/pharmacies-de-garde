@@ -10,8 +10,8 @@
    "name": "Pharmacie Corsica",
    "address": "lotiss. Corsica mag.10تجزئة كورسيكا، محل 10",
    "phone": "+212537355126",
-   "lat": 34.269117,
-   "lng": -6.6049903,
+   "lat": 34.2698273,
+   "lng": -6.6056168,
    "shift": "jour",
    "shift_label": ""
   },
@@ -19,8 +19,8 @@
    "name": "Pharmacie Elmanzeh",
    "address": "hay Al Fath n° 372حي الفتح رقم 372",
    "phone": "+212537380738",
-   "lat": 34.2538223,
-   "lng": -6.5559103,
+   "lat": 34.2547223,
+   "lng": -6.5575758,
    "shift": "jour",
    "shift_label": ""
   },
@@ -44,7 +44,7 @@
   }
  ],
  "center": [
-  34.2641,
-  -6.5821
+  34.2645,
+  -6.5826
  ]
 }

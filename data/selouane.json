@@ -12,7 +12,7 @@
    "phone": "+212536358927",
    "lat": 35.066398,
    "lng": -2.920034,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212536359471",
    "lat": 35.077489,
    "lng": -2.940661,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

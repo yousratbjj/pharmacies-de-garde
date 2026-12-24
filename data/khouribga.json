@@ -7,44 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie 21 Août",
-   "address": "rue 21 Août bloc D n°3, Khouribga",
-   "phone": "+212523561012",
-   "lat": 32.882653,
-   "lng": -6.915893,
-   "shift": "jour",
+   "name": "Pharmacie AlBouchra",
+   "address": "388 av. 16 Novembre hay Nahda, Khouribga",
+   "phone": "+212523498687",
+   "lat": 32.894131,
+   "lng": -6.904269,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Assouna",
-   "address": "34 lot. AlOuhoud hay Riad, Khouribga",
-   "phone": "+212523490560",
-   "lat": 32.878148,
-   "lng": -6.921384,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Essaten",
-   "address": "29 rue Allal ElFassi bloc U q. Ennahda, Khouribga",
-   "phone": "+212523566833",
-   "lat": 32.893864,
-   "lng": -6.900969,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Grand Maghreb",
-   "address": "814 bd Al Maghrib Al Arabi hay ElQods, Khouribga",
-   "phone": "+212523567895",
-   "lat": 32.887155,
-   "lng": -6.927992,
-   "shift": "jour",
+   "name": "Pharmacie Ibn Sina",
+   "address": "318 bd Palestine hay ElQods I, Khouribga",
+   "phone": "+212523561118",
+   "lat": 32.885036,
+   "lng": -6.929153,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.8855,
-  -6.9166
+  32.8896,
+  -6.9167
  ]
 }

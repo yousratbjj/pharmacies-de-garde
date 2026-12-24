@@ -7,35 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chaachoo",
-   "address": "N30 lotissement, Hay souani, Boulevard Egypt",
-   "phone": "+212539995147",
-   "lat": 35.5996541,
-   "lng": -5.3255591,
+   "name": "Pharmacie Carthaje",
+   "address": "7 bd Bni Maaden n°7 hay Qwilma rte Oued Laou, Tétouan",
+   "phone": "+212539990131",
+   "lat": 35.565839,
+   "lng": -5.342199,
    "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lukach",
-   "address": "K030 bd Abdellah El Fakhar km 3 rte Azla hay Kouilma oued Law, Tétouan",
-   "phone": "+212539998666",
-   "lat": 35.567853,
-   "lng": -5.335966,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Palestine",
-   "address": "25 av. des F.a.r., Tétouan",
-   "phone": "+212539973845",
-   "lat": 35.578733,
-   "lng": -5.3561,
+   "name": "Pharmacie Tnana",
+   "address": "294 av. Hassan II, Tétouan",
+   "phone": "+212539701711",
+   "lat": 35.567317,
+   "lng": -5.369783,
    "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.5821,
-  -5.3392
+  35.5666,
+  -5.356
  ]
 }
