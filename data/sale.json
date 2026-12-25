@@ -25,6 +25,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie El Menzeh",
+   "address": "Bettana",
+   "phone": "+212537803768",
+   "lat": 34.02792,
+   "lng": -6.80719,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Ibn ElHaytam",
    "address": "189 bd Mohammed V hay Oued Eddahab, Salé",
    "phone": "+212537873017",
@@ -80,7 +89,7 @@
   }
  ],
  "center": [
-  34.0592,
-  -6.777
+  34.0558,
+  -6.7803
  ]
 }

@@ -43,20 +43,20 @@
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE AL NAJOUA",
-   "address": "hay Mikou rue 9 n°1, Fès",
-   "phone": "+212535655648",
-   "lat": 34.036494,
-   "lng": -5.040517,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Boutouil",
    "address": "46 derb Btatha Boutouil, Fès",
    "phone": "+212535652845",
    "lat": 34.054873,
    "lng": -4.986868,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Najoua",
+   "address": "hay Mikou rue 9 n°1, Fès",
+   "phone": "+212535655648",
+   "lat": 34.036494,
+   "lng": -5.040517,
    "shift": "jour",
    "shift_label": ""
   }

@@ -7,39 +7,12 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ATLAL",
-   "address": "Centre, Témara",
-   "phone": "+212537611401",
-   "lat": 33.9087987,
-   "lng": -6.9311325,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie El Massira",
    "address": "hay El Massira 1 sect. 3 n°336, Témara",
    "phone": "+212537606057",
    "lat": 33.928648,
    "lng": -6.895735,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Erraha",
-   "address": "Rue daj guich oudaya, Prés du centre dentaire Kobryشارع الداج جيش الوداية، قرب المركز السني كوبري",
-   "phone": "+212537561393",
-   "lat": 33.9424306,
-   "lng": -6.8865786,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Granada",
-   "address": "Oulad Mtaâ, Témara",
-   "phone": "+212537601353",
-   "lat": 33.9385341,
-   "lng": -6.8952443,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +21,7 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,7 +30,7 @@
    "phone": "+212537603913",
    "lat": 33.92325,
    "lng": -6.90525,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -66,12 +39,12 @@
    "phone": "+212661988779",
    "lat": 33.916989,
    "lng": -6.966684,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9221,
-  -6.9166
+  33.9162,
+  -6.9258
  ]
 }

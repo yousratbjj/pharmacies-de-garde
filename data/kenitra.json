@@ -7,6 +7,24 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Ibn Rochd",
+   "address": "102 rue Aryada quartier la Cigogne102 زنقة أريادة، حي السيكون",
+   "phone": "+212537363598",
+   "lat": 34.2605048,
+   "lng": -6.5677869,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Omar",
+   "address": "176 lotiss. Taibya rte Mehdia, Kénitra",
+   "phone": "+212537366364",
+   "lat": 34.2728772,
+   "lng": -6.5995711,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "La Grande Pharmacie",
    "address": "62 bd Mohamed Diouri, Kénitra",
    "phone": "+212537371046",
@@ -23,19 +41,10 @@
    "lng": -6.552238,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Omar",
-   "address": "176 lotiss. Taibya rte Mehdia, Kénitra",
-   "phone": "+212537366364",
-   "lat": 34.2728275,
-   "lng": -6.5996219,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.2631,
-  -6.579
+  34.2625,
+  -6.5762
  ]
 }

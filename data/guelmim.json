@@ -7,35 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assalam",
-   "address": "189 bd Hassan I Nwader, Guelmim",
-   "phone": "+212528772155",
-   "lat": 28.979167,
-   "lng": -10.0627,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Badr",
-   "address": "q. Saadyine, Guelmim",
-   "phone": "+212528872020",
-   "lat": 28.991953,
-   "lng": -10.04696,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Corniche",
-   "address": "bd Ibn Batouta, Guelmim",
-   "phone": "+212528774700",
-   "lat": 28.996667,
-   "lng": -10.063222,
-   "shift": "jour",
+   "name": "Pharmacie Al Mssalla",
+   "address": "61 av. Ibn Sina q. Tayert, Guelmim",
+   "phone": "+212528773470",
+   "lat": 28.996218,
+   "lng": -10.04488,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  28.9893,
-  -10.0576
+  28.9962,
+  -10.0449
  ]
 }

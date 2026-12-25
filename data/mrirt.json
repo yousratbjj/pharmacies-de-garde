@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ghoudaf",
-   "address": "29 bd Moulay Rachid - Autre ville Aït Ami Ali",
-   "phone": "+212532029196",
-   "lat": 33.166609,
-   "lng": -5.577241,
+   "name": "Pharmacie Douyazane",
+   "address": "395 hay El Farah - Autre ville zelaqua",
+   "phone": "+212535392466",
+   "lat": 33.164421,
+   "lng": -5.571539,
    "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.1666,
-  -5.5772
+  33.1644,
+  -5.5715
  ]
 }

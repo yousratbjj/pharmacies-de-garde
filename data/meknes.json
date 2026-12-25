@@ -16,44 +16,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Assil",
-   "address": "lotiss. El Assil - Autre ville Addoha Riad Toulal, Meknès",
-   "phone": "+212535556129",
-   "lat": 33.902195,
-   "lng": -5.600864,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlMajd",
-   "address": "228 hay Ouislane lot AlYassmine 2, Meknès",
-   "phone": "+212535549469",
-   "lat": 33.91709,
-   "lng": -5.492845,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de Dispensaire",
-   "address": "33 hay Ouislane - Autre ville Olm Elbassatine, Meknès",
-   "phone": "+212535548196",
-   "lat": 33.918734,
-   "lng": -5.492372,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Urgences",
-   "address": "9 bd Yacoub El Mansour, Meknès",
-   "phone": "+212535523814",
-   "lat": 33.9021,
-   "lng": -5.544517,
+   "name": "Pharmacie Jardin des Plantes",
+   "address": "5 Jnane Kitane, Meknès",
+   "phone": "+212642051429",
+   "lat": 33.894417,
+   "lng": -5.555426,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.907,
-  -5.5432
+  33.8946,
+  -5.5703
  ]
 }
