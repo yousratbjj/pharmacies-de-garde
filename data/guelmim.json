@@ -1,23 +1,32 @@
 {
  "city": "guelmim",
  "label": "Guelmim",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guelmim",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Mssalla",
-   "address": "61 av. Ibn Sina q. Tayert, Guelmim",
-   "phone": "+212528773470",
-   "lat": 28.996218,
-   "lng": -10.04488,
-   "shift": "nuit",
+   "name": "Pharmacie Badr",
+   "address": "q. Saadyine",
+   "phone": "+212528872020",
+   "lat": 28.9918272,
+   "lng": -10.0470302,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Corniche",
+   "address": "bd Ibn Batouta",
+   "phone": "+212528774700",
+   "lat": 28.996762,
+   "lng": -10.0633205,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  28.9962,
-  -10.0449
+  28.9943,
+  -10.0552
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "berkane",
  "label": "Berkane",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/berkane",
  "kind": "roster",
@@ -11,13 +11,13 @@
    "address": "115 bd Chouhada q. Al Massira, Berkane",
    "phone": "+212536619551",
    "lat": 34.93015,
-   "lng": -2.335933,
+   "lng": -2.3359333,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Khalid Ibnou El Walid -Lazaret",
-   "address": "hay El Moukawama rue 387 n°35, Berkane",
+   "name": "Pharmacie Khalid Ibnou El Walid Lazaret",
+   "address": "hay El Moukawama rue 387 n°35",
    "phone": "+212536612020",
    "lat": 34.919094,
    "lng": -2.311534,

@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ezzahra",
-   "address": "rte de Tanger n°376, Sidi Kacem",
-   "phone": "+212537593065",
-   "lat": 34.230275,
-   "lng": -5.70773,
-   "shift": "nuit",
+   "name": "Pharmacie Al Bouchra",
+   "address": "456 lotiss. Zirari II",
+   "phone": "+212537590555",
+   "lat": 34.2325567,
+   "lng": -5.7118703,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2303,
-  -5.7077
+  34.2326,
+  -5.7119
  ]
 }
