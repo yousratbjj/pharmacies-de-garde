@@ -1,38 +1,11 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Centrale",
-   "address": "55 av Allal Ben Abdellah, Oujda",
-   "phone": "+212536712800",
-   "lat": 34.6766,
-   "lng": -1.919317,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Mahjouby",
-   "address": "Boulevard Rte El Aounia, Oujda",
-   "phone": "+212536731034",
-   "lat": 34.701393,
-   "lng": -1.874009,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Mouna",
-   "address": "bd. Hassan II rue Zaaraoul n°52, Oujda",
-   "phone": "+212536503353",
-   "lat": 34.664103,
-   "lng": -1.88875,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Essaada",
    "address": "3 Rue Abdelmalek Saadi, Oujda",
@@ -43,17 +16,62 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Al Yousr صيدلية اليسر",
+   "address": "26 Rue H1",
+   "phone": "+212536517529",
+   "lat": 34.661467,
+   "lng": -1.934867,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie du progrès",
+   "address": "92 bd. Maghreb Al Arabi, Oujda",
+   "phone": "+212536685510",
+   "lat": 34.6786,
+   "lng": -1.91135,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Mrabet صيدلية المرابط",
+   "address": "13 bis Boulevard Abderrahmane Mokhtari",
+   "phone": "+212536749119",
+   "lat": 34.696747,
+   "lng": -1.88948,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Faculté de Médecine صيدلية كلية الطب",
+   "address": "2 Rue S",
+   "phone": "+212536531313",
+   "lat": 34.662,
+   "lng": -1.911467,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hay Toba",
+   "address": "hay AlMohammadi rue 205 ang. rue 226, Oujda",
+   "phone": "+212536520924",
+   "lat": 34.715867,
+   "lng": -1.920517,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Pont Benkhirane صيدلية قنطرة بنخيران",
    "address": "58 Rue B17",
    "phone": "+212536510593",
-   "lat": 34.6567,
-   "lng": -1.933743,
+   "lat": 34.6593074,
+   "lng": -1.9303877,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6782,
-  -1.9068
+  34.6809,
+  -1.9166
  ]
 }

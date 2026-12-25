@@ -1,32 +1,32 @@
 {
  "city": "el-jadida",
  "label": "El Jadida",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/el-jadida",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie derb ElHajjar",
-   "address": "140 derb El Hajjar, El Jadida",
-   "phone": "+212523340135",
-   "lat": 33.256273,
-   "lng": -8.505046,
-   "shift": "nuit",
+   "name": "Pharmacie Amoury",
+   "address": "20 X rue M'barek Loughlimi Derb Ghalef",
+   "phone": "+212523342869",
+   "lat": 33.2538389,
+   "lng": -8.5190577,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Santé",
-   "address": "rte Sidi Bouzid résid. Najmat AlJanoub III D1 n°5, El Jadida",
-   "phone": "+212523392487",
-   "lat": 33.237817,
-   "lng": -8.531233,
-   "shift": "nuit",
+   "name": "Pharmacie La Pleiade",
+   "address": "lotiss. Firdaouss lot. n°1 hay Al Matar",
+   "phone": "+212523355364",
+   "lat": 33.2313479,
+   "lng": -8.5190773,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.247,
-  -8.5181
+  33.2426,
+  -8.5191
  ]
 }

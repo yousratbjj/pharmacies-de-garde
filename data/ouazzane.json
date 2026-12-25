@@ -1,23 +1,23 @@
 {
  "city": "ouazzane",
  "label": "Ouezzane",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouazzane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie El Bidaoui",
+   "name": "Pharmacie Bidaoui",
    "address": "81 bd Tarfaya - Autre ville quartier Palestine, Ouazzane",
-   "phone": "+212537790747",
-   "lat": 34.801422,
-   "lng": -5.584637,
+   "phone": "+212537907473",
+   "lat": 34.80137,
+   "lng": -5.5845061,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
   34.8014,
-  -5.5846
+  -5.5845
  ]
 }

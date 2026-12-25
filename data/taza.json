@@ -1,32 +1,32 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Jammaa Lakbir",
-   "address": "5 bd. Abdelkhalek Torrès, Taza",
-   "phone": "+212535270358",
-   "lat": 34.2118,
-   "lng": -4.01765,
-   "shift": "nuit",
+   "name": "Pharmacie AlMassira",
+   "address": "cité AlMassira 1 bloc 3 n°93, Taza",
+   "phone": "+212535211053",
+   "lat": 34.235233,
+   "lng": -3.993533,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Maarid",
-   "address": "cité Massoudia Taza ElJadida n°253, Taza",
-   "phone": "+212535284189",
-   "lat": 34.212033,
-   "lng": -4.00315,
-   "shift": "nuit",
+   "name": "Pharmacie ElAlaouiyine",
+   "address": "hay ElAlaouiyine n°45, Taza",
+   "phone": "+212535282973",
+   "lat": 34.228817,
+   "lng": -4.013933,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2119,
-  -4.0104
+  34.232,
+  -4.0037
  ]
 }

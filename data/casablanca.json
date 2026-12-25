@@ -1,14 +1,14 @@
 {
  "city": "casablanca",
  "label": "Casablanca",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/casablanca",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Abrar Laaonate",
-   "address": "quartier Ahl Loghlam GH A rue 7 n°42 Salam 2, Casablanca",
+   "address": "SALAM 2 GH A, N° 42 RUE 07 AHL LOUGHLAM - ANASSI",
    "phone": "+212522742325",
    "lat": 33.582953,
    "lng": -7.482001,
@@ -16,8 +16,8 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Alouati",
-   "address": "bd du Fouarat lot.16 Capeluto rue 1, Casablanca",
+   "name": "PHARMACIE ALOUATI",
+   "address": "BOULEVARD FOUARAT, LOT CAPELUTO - LOT 16 - HAY MOHAMMADI",
    "phone": "+212522601675",
    "lat": 33.580792,
    "lng": -7.556754,
@@ -25,80 +25,44 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Andalous",
-   "address": "394 boulevard Panoramique ang. av. 2 Mars, Casablanca",
-   "phone": "+212522211785",
-   "lat": 33.553983,
-   "lng": -7.603736,
+   "name": "PHARMACIE AZERKTOUNI",
+   "address": "252, BOULEVARD DE LA RESISTANCE (IMM. 17 ETAGES - BEN JDIA)",
+   "phone": "+212522222282",
+   "lat": 33.5836391,
+   "lng": -7.6128348,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Arafat",
-   "address": "lot. El Azhar résid. Madinati Gh 11 imm. 6 mag. 1, Casablanca",
-   "phone": "+212522740724",
-   "lat": 33.605077,
-   "lng": -7.485199,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de la Poste",
-   "address": "53 bd de Paris Aïn Chok, Casablanca",
-   "phone": "+212522222683",
-   "lat": 33.592611,
-   "lng": -7.617844,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de l'étoile",
-   "address": "hay Omar Ibn Khattab rue 29 n°82, Casablanca",
-   "phone": "+212522815219",
-   "lat": 33.568057,
-   "lng": -7.579326,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Derb Elkabir",
-   "address": "262 bd de Croix lot.Ouled Ziane, Casablanca",
-   "phone": "+212522804169",
-   "lat": 33.57727,
-   "lng": -7.58899,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie derb Tolba",
-   "address": "derb Chorfa Tolba rue 23 n°50/52, Casablanca",
+   "name": "PHARMACIE DERB TOLBA",
+   "address": "RUE 23 N° 50/52 DERB TOLBA & CHORFA - BD. EL FIDA (PLACE SRAGHNAS)",
    "phone": "+212522853106",
-   "lat": 33.570598,
-   "lng": -7.598091,
+   "lat": 33.5708542,
+   "lng": -7.5975232,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Mausolées",
-   "address": "30 rue Mausolée 1°ét. n°30, Casablanca",
+   "name": "PHARMACIE DES MAUSOLEES",
+   "address": "BOULEVARD MOULAY DRISS 1ER - 30, RUE DES MAUSOLEES - QUARTIER DES HOPITAUX (DERRIERE GENDARMERIE ROYALE)",
    "phone": "+212522862899",
-   "lat": 33.5726,
-   "lng": -7.61854,
+   "lat": 33.5576503,
+   "lng": -7.6449408,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Sciences",
-   "address": "route d' El jadida c. com. Alaimoune II, Casablanca",
-   "phone": "+212522994814",
-   "lat": 33.54526,
-   "lng": -7.659611,
+   "name": "Pharmacie Du C.A.F.",
+   "address": "1, RUE AL OUKHOUANE - BD OMAR AL KHAYAM - EX. JEAN MERMOZ - BEAUSEJOUR",
+   "phone": "+212522398973",
+   "lat": 33.565642,
+   "lng": -7.647476,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.5749,
-  -7.579
+  33.5736,
+  -7.5903
  ]
 }

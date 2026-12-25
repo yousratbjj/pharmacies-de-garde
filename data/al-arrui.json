@@ -1,23 +1,23 @@
 {
  "city": "al-arrui",
  "label": "Al Arrui",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-arrui",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Belganche",
-   "address": "bd Moulay El Mehdi rte. Lahwissia, Al Arrui",
-   "phone": "+212536361714",
-   "lat": 35.00644,
-   "lng": -2.99458,
+   "name": "Pharmacie Sidi Bouzekri",
+   "address": "rue Tanger n°192-194, Al Arrui",
+   "phone": "+212536361681",
+   "lat": 35.014808,
+   "lng": -3.011707,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0064,
-  -2.9946
+  35.0148,
+  -3.0117
  ]
 }

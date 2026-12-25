@@ -1,23 +1,23 @@
 {
  "city": "tetouan",
  "label": "Tétouan",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tetouan",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Bab El Okla",
-   "address": "av. M'fadel Afailal ang. av. Med Ameziane Bab Okla, Tétouan",
+   "address": "av. M'fadel Afailal ang. av. Med Ameziane Bab Okla",
    "phone": "+212539972738",
-   "lat": 35.5706,
-   "lng": -5.363333,
+   "lat": 35.5706719,
+   "lng": -5.3633031,
    "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Ghourghiz",
-   "address": "2 bd Neuf Avril résid. Al Fath, Tétouan",
+   "address": "2 bd Neuf Avril résid. Al Fath",
    "phone": "+212539714215",
    "lat": 35.562983,
    "lng": -5.375167,
@@ -27,6 +27,6 @@
  ],
  "center": [
   35.5668,
-  -5.3693
+  -5.3692
  ]
 }

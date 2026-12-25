@@ -1,23 +1,32 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Andalous",
+   "address": "hay Andalous résid. la Mosquée, Tiflet",
+   "phone": "+212537514011",
+   "lat": 33.89437,
+   "lng": -6.32763,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Elaissi",
-   "address": "1995 bd Tarik Ibn Ziad Ennahda II, Tiflet",
+   "address": "1995 bd Tarik Ibn Ziad Ennahda II",
    "phone": "+212537511745",
-   "lat": 33.89301,
-   "lng": -6.31809,
-   "shift": "nuit",
+   "lat": 33.8927623,
+   "lng": -6.3181531,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.893,
-  -6.3181
+  33.8936,
+  -6.3229
  ]
 }

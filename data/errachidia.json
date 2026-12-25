@@ -1,41 +1,32 @@
 {
  "city": "errachidia",
  "label": "Errachidia",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/errachidia",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Atlas",
-   "address": "av. Abou Salim Al Ayachi, Errachidia",
-   "phone": "+212535589967",
-   "lat": 31.940313,
-   "lng": -4.414179,
-   "shift": "nuit",
+   "name": "Pharmacie Al Oum Aicha",
+   "address": "Cité Al Massira rue 21 n°13, Errachidia",
+   "phone": "+212535791552",
+   "lat": 31.917926,
+   "lng": -4.422861,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Naim",
-   "address": "lotiss. Al Moustakbal - Autre ville N°1, Errachidia",
-   "phone": "+212535474407",
-   "lat": 31.913983,
-   "lng": -4.431266,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Tetiana",
-   "address": "4 bd Mohammed VI - Autre ville cité El Jadid, Errachidia",
-   "phone": "+212535791846",
-   "lat": 31.934069,
-   "lng": -4.427107,
-   "shift": "nuit",
+   "name": "Pharmacie Zerktouni",
+   "address": "54 bd Prince Moulay Abdallah - Autre ville lot. Boutalammine, Errachidia",
+   "phone": "+212750281197",
+   "lat": 31.922847,
+   "lng": -4.441275,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  31.9295,
-  -4.4242
+  31.9204,
+  -4.4321
  ]
 }

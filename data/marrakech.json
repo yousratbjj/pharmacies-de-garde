@@ -1,7 +1,7 @@
 {
  "city": "marrakech",
  "label": "Marrakech",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/marrakech",
  "kind": "roster",
@@ -12,15 +12,6 @@
    "phone": "+212524370047",
    "lat": 31.5907573,
    "lng": -8.061162,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AL AKHAWAYNE",
-   "address": "2531, Lot Azzouzia, à 100m du centre de santé urbaine Azzouzia, Marrakech SIDI GHANEM AZZOUZIA",
-   "phone": "+212524205244",
-   "lat": 31.683161,
-   "lng": -8.066376,
    "shift": "jour",
    "shift_label": ""
   },
@@ -79,26 +70,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie CENTRALE IZDIHAR",
-   "address": "2, Résidence Espoir 4 Izdihar, Route de Safi, près de la Mosquée Sanawbar et en face de BIM Izdihar, Marrakech HAY AL IZDIHAR",
-   "phone": "+212808560003",
-   "lat": 31.6684627,
-   "lng": -8.0295814,
-   "shift": "nuit",
+   "name": "Pharmacie DAR TOUNSI",
+   "address": "66, Biout El Boun Rte de Meknès après Aïn Itti et en face de Villas Borj Ennakhil et près de METRO, Marrakech AÏN ITTI",
+   "phone": "+212524329652",
+   "lat": 31.648667,
+   "lng": -7.952077,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie CHAMS NAKHIL",
-   "address": "Lakhili Arset El Mellakh n°43, Marrakech Sud près du Centre de Santé Annakhil Route de Tallaght, Marrakech NAKHIL SUD",
-   "phone": "+212529805083",
-   "lat": 31.6117637,
-   "lng": -8.0161719,
-   "shift": "nuit",
+   "name": "Pharmacie DE LA BASE",
+   "address": "19, Imm. 179, Hay saâda devant l'usine Somia à côté de la Base Militaire, Marrakech HAY HASSANI",
+   "phone": "+212524447989",
+   "lat": 31.624088,
+   "lng": -8.030301,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  31.6424,
-  -8.0421
+  31.637,
+  -8.0324
  ]
 }

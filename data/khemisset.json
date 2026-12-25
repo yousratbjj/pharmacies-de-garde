@@ -1,32 +1,23 @@
 {
  "city": "khemisset",
  "label": "Khémisset",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khemisset",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Jnane Zemmour",
-   "address": "Lot Jnane Zemmour 01, Khémisset",
+   "address": "Lot Jnane Zemmour 01",
    "phone": "+212537558342",
-   "lat": 33.813409,
-   "lng": -6.090369,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rattaha",
-   "address": "hay Sidi Ghandour Rattaha, Khémisset",
-   "phone": "+212537554399",
-   "lat": 33.8438,
-   "lng": -6.06626,
+   "lat": 33.8260867,
+   "lng": -6.0714923,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8286,
-  -6.0783
+  33.8261,
+  -6.0715
  ]
 }

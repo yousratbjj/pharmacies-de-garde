@@ -1,23 +1,23 @@
 {
  "city": "azrou",
  "label": "Azrou",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/azrou",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Oum Rayane",
-   "address": "82 q. Tabadlit Al Jdida rue 7, Azrou",
+   "address": "82 q. Tabadlit Al Jdida rue 7",
    "phone": "+212535560438",
-   "lat": 33.442571,
-   "lng": -5.235435,
+   "lat": 33.4423969,
+   "lng": -5.2354294,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.4426,
+  33.4424,
   -5.2354
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "laayoune",
  "label": "Laâyoune",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/laayoune",
  "kind": "roster",
@@ -14,37 +14,10 @@
    "lng": -13.180235,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Azzahra",
-   "address": "av Maghrib Arabi cité Moulay Rachid n°66, Laâyoune",
-   "phone": "+212528997998",
-   "lat": 27.150117,
-   "lng": -13.195667,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Youssr",
-   "address": "47 Rte Smara, Laâyoune",
-   "phone": "+212528996584",
-   "lat": 27.135974,
-   "lng": -13.18153,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Tamli",
-   "address": "405 ville 25 Mars, Laâyoune",
-   "phone": "+212808601085",
-   "lat": 27.12252,
-   "lng": -13.15298,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  27.1305,
-  -13.1776
+  27.1133,
+  -13.1802
  ]
 }

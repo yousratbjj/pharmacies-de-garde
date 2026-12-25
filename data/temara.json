@@ -1,18 +1,36 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie El Massira",
-   "address": "hay El Massira 1 sect. 3 n°336, Témara",
-   "phone": "+212537606057",
-   "lat": 33.928648,
-   "lng": -6.895735,
-   "shift": "nuit",
+   "name": "Pharmacie Erraha",
+   "address": "Rue daj guich oudaya, Prés du centre dentaire Kobry",
+   "phone": "+212537561393",
+   "lat": 33.9423669,
+   "lng": -6.8862505,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Miramar",
+   "address": "257 X av. prince Mly Abdellah, El Harhoura",
+   "phone": "+212537744445",
+   "lat": 33.9436808,
+   "lng": -6.9340169,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Aswak Assalam",
+   "address": "448 av Hassan II mag. n°18, Témara",
+   "phone": "+212537747355",
+   "lat": 33.908908,
+   "lng": -6.956259,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,30 +39,12 @@
    "phone": "+212537622291",
    "lat": 33.895935,
    "lng": -6.935582,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Moulay Slimane",
-   "address": "806 hay Nahda 2, Témara",
-   "phone": "+212537603913",
-   "lat": 33.92325,
-   "lng": -6.90525,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Vital",
-   "address": "1 résid. Shems imm. B, El Harhoura",
-   "phone": "+212661988779",
-   "lat": 33.916989,
-   "lng": -6.966684,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9162,
-  -6.9258
+  33.9227,
+  -6.928
  ]
 }

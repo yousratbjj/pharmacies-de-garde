@@ -1,7 +1,7 @@
 {
  "city": "agadir",
  "label": "Agadir",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/agadir",
  "kind": "roster",
@@ -44,7 +44,7 @@
   },
   {
    "name": "Pharmacie Almanzah",
-   "address": "Pharmacie AlManzah, bd cheikh saadi ang. av des far, entrée charaf - aswak salam et belvie talborjtزاوية شارع ف ر و شارع شييخ سعادي ينتري شاراف اسسواك اسسالام و بيلفيي تالبورجت",
+   "address": "bd cheikh saadi ang. av des far, entrée charaf - aswak salam et belvie talborjt",
    "phone": "+212528844443",
    "lat": 30.4272087,
    "lng": -9.5928347,
@@ -62,7 +62,7 @@
   },
   {
    "name": "Pharmacie Annasr",
-   "address": "102 bd Mohamed Belhassan El Ouazzani Khiam II102 ك خييم يي جانب جامعا لاخيام",
+   "address": "102 bd Mohamed Belhassan El Ouazzani Khiam II",
    "phone": "+212528220307",
    "lat": 30.4197962,
    "lng": -9.5708436,
@@ -71,7 +71,7 @@
   },
   {
    "name": "Pharmacie Bensergao",
-   "address": "50, hay bensergao, bloc 1, rte principale, en face salle des fêtes al firdaous50 حي بينسيرگاو بلوك 1 طريق برينكيبالي ين أمام ساللي فيتيس ال فيرداوس",
+   "address": "50, hay bensergao, bloc 1, rte principale, en face salle des fêtes al firdaous",
    "phone": "+212528280677",
    "lat": 30.3849705,
    "lng": -9.5713955,

@@ -1,23 +1,23 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assalam",
-   "address": "54 lotiss. Assalam, Larache",
-   "phone": "+212539911579",
-   "lat": 35.181783,
-   "lng": -6.14395,
+   "name": "Pharmacie AlAndalous",
+   "address": "165 av. Moulay Ismail, Larache",
+   "phone": "+212539911313",
+   "lat": 35.194817,
+   "lng": -6.159483,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1818,
-  -6.144
+  35.1948,
+  -6.1595
  ]
 }

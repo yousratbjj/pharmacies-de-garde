@@ -1,68 +1,59 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Elborj",
-   "address": "25 hay Dhar Lakhmis, Fès",
-   "phone": "+212535645342",
-   "lat": 34.068633,
-   "lng": -4.985967,
+   "name": "Pharmacie Al Bouchra",
+   "address": "64 hay jdid bensouda",
+   "phone": "+212535655983",
+   "lat": 34.015767,
+   "lng": -5.05,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ElMalhi",
-   "address": "hay Tarik 1 rue 2 n°2, Fès",
-   "phone": "+212535611029",
-   "lat": 34.03565,
-   "lng": -5.0247,
+   "name": "Pharmacie Chaymae",
+   "address": "Rte Bensouda lot Al Madina n°28, Fès",
+   "phone": "+212 5 35 72 13 54",
+   "lat": 34.0324461,
+   "lng": -5.0585174,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Espace Vert",
-   "address": "3 Lotiss. Ain Chkef, Fès",
-   "phone": "+212602908696",
-   "lat": 33.966483,
-   "lng": -5.029347,
+   "name": "Pharmacie Complexe Sportif",
+   "address": "28, bd arrahma narjis d. hay al qods. près de l'école al bakri et mosquée arrahma",
+   "phone": "+212 5 35 73 28 73",
+   "lat": 34.0171017,
+   "lng": -4.9699202,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lahbabi",
-   "address": "bd Beyrouth résid. Rawd Azhar Montfleuri II, Fès",
-   "phone": "+212535608407",
-   "lat": 34.00535,
-   "lng": -4.989417,
+   "name": "Pharmacie ElKobba",
+   "address": "X hay Ain Nokbi Jnane Hjiej rue 2 n°8 Ain Nokbi, Fès",
+   "phone": "+212535669159",
+   "lat": 34.064206,
+   "lng": -4.953426,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Boutouil",
-   "address": "46 derb Btatha Boutouil, Fès",
-   "phone": "+212535652845",
-   "lat": 34.054873,
-   "lng": -4.986868,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Najoua",
-   "address": "hay Mikou rue 9 n°1, Fès",
-   "phone": "+212535655648",
-   "lat": 34.036494,
-   "lng": -5.040517,
+   "name": "Pharmacie Soundous",
+   "address": "lotiss. Oued Fès rue 23, Fès",
+   "phone": "+212535752400",
+   "lat": 34.0593037,
+   "lng": -5.0364883,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0279,
-  -5.0095
+  34.0378,
+  -5.0137
  ]
 }

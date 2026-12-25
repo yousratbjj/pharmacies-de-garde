@@ -1,32 +1,59 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Injad",
-   "address": "297, Lotissement Dakhla , hay Salam",
-   "phone": "+212535530092",
-   "lat": 33.894869,
-   "lng": -5.5852147,
+   "name": "Pharmacie Zerhounia",
+   "address": "7 Bis, lot. Sfia Zerhounia",
+   "phone": "+212535534560",
+   "lat": 33.8996067,
+   "lng": -5.5790695,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Jardin des Plantes",
-   "address": "5 Jnane Kitane, Meknès",
-   "phone": "+212642051429",
-   "lat": 33.894417,
-   "lng": -5.555426,
+   "name": "Pharmacie Addoha Dkhissa",
+   "address": "28 douar Zoualeth Dkhissa, Meknès",
+   "phone": "+212535433959",
+   "lat": 33.936894,
+   "lng": -5.465416,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Mourad",
+   "address": "13 bd Bir Anzarane - Autre ville, Meknès",
+   "phone": "+212674802116",
+   "lat": 33.887543,
+   "lng": -5.541261,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Avenue Sekka",
+   "address": "41 rue Sekka Ain Bidrou Borj My. Omar, Meknès",
+   "phone": "+212535524848",
+   "lat": 33.907467,
+   "lng": -5.529488,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie des Urgences",
+   "address": "9 bd Yacoub El Mansour, Meknès",
+   "phone": "+212535523814",
+   "lat": 33.9021,
+   "lng": -5.544517,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8946,
-  -5.5703
+  33.9067,
+  -5.532
  ]
 }

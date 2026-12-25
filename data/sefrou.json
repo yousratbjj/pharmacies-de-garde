@@ -1,23 +1,32 @@
 {
  "city": "sefrou",
  "label": "Sefrou",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sefrou",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Khalil",
-   "address": "1218 Zalagh Ben Sefar, Séfrou",
-   "phone": "+212535660737",
-   "lat": 33.82943,
-   "lng": -4.8253,
+   "name": "Pharmacie Chabbak",
+   "address": "Q. Chabbak 1 n°117 bis",
+   "phone": "+212535969207",
+   "lat": 33.8299922,
+   "lng": -4.8383002,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mhirez",
+   "address": "lotiss. Essalam n°32 Mhirez",
+   "phone": "+212535682650",
+   "lat": 33.8355756,
+   "lng": -4.8327067,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8294,
-  -4.8253
+  33.8328,
+  -4.8355
  ]
 }
