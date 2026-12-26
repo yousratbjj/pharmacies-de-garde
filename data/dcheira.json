@@ -1,23 +1,23 @@
 {
  "city": "dcheira",
  "label": "Dcheira El Jihadia",
- "date": "2026-12-05",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/dcheira",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Vittoria",
-   "address": "hay rochdi a coté du 2eme arrondissement de police et du complexe loubane",
+   "name": "Pharmacie Najah Igroumai",
+   "address": "av. haj lahbib talti, dcheira el jihadia",
    "phone": "",
-   "lat": 30.3832238,
-   "lng": -9.4839112,
-   "shift": "nuit",
+   "lat": 30.3774992,
+   "lng": -9.5391625,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3832,
-  -9.4839
+  30.3775,
+  -9.5392
  ]
 }

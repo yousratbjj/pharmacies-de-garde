@@ -1,23 +1,41 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-12-24",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bir Anzarane",
-   "address": "63 bd. Bir Anzarane, Sidi Slimane",
-   "phone": "+212537502900",
-   "lat": 34.26424,
-   "lng": -5.923861,
-   "shift": "nuit",
+   "name": "Pharmacie Enassr",
+   "address": "hay Essalam bloc 2 n°32",
+   "phone": "+212537503029",
+   "lat": 34.2588689,
+   "lng": -5.9277702,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mohammedia",
+   "address": "190 lotiss. Mohammedia 4",
+   "phone": "+212537502210",
+   "lat": 34.2544771,
+   "lng": -5.9088475,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Populaire",
+   "address": "av Istiqlal ang. av Nations Unies",
+   "phone": "+212537502762",
+   "lat": 34.2622822,
+   "lng": -5.9262334,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2642,
-  -5.9239
+  34.2585,
+  -5.921
  ]
 }

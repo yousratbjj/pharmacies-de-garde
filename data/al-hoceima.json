@@ -1,23 +1,23 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-24",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Baraka",
-   "address": "3 Lots Bades résid. Amina, Al Hoceima",
-   "phone": "+212539980115",
-   "lat": 35.24405,
-   "lng": -3.95387,
+   "name": "Pharmacie Nouvelle",
+   "address": "4 rue Idriss Al Akbar",
+   "phone": "+212539982093",
+   "lat": 35.24325,
+   "lng": -3.930083,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2441,
-  -3.9539
+  35.2433,
+  -3.9301
  ]
 }
