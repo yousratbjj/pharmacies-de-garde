@@ -1,7 +1,7 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
@@ -12,21 +12,12 @@
    "phone": "+212537514011",
    "lat": 33.8941908,
    "lng": -6.3278453,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Elaissi",
-   "address": "1995 bd Tarik Ibn Ziad Ennahda II",
-   "phone": "+212537511745",
-   "lat": 33.8927623,
-   "lng": -6.3181531,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8935,
-  -6.323
+  33.8942,
+  -6.3278
  ]
 }

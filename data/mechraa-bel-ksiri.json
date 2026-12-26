@@ -1,7 +1,7 @@
 {
  "city": "mechraa-bel-ksiri",
  "label": "Mechraâ Bel Ksiri",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mechraa-bel-ksiri",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212537906094",
    "lat": 34.57129,
    "lng": -5.96252,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

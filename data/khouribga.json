@@ -1,23 +1,50 @@
 {
  "city": "khouribga",
  "label": "Khouribga",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khouribga",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibn Sina",
-   "address": "318 bd Palestine hay ElQods I",
-   "phone": "+212523561118",
-   "lat": 32.884964,
-   "lng": -6.9290827,
-   "shift": "nuit",
+   "name": "Pharmacie 21 Août",
+   "address": "rue 21 Août bloc D n°3",
+   "phone": "+212523561012",
+   "lat": 32.8826763,
+   "lng": -6.9159339,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Assouna",
+   "address": "34 lot. AlOuhoud hay Riad",
+   "phone": "+212523490560",
+   "lat": 32.8770811,
+   "lng": -6.9288784,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Essaten",
+   "address": "29 rue Allal ElFassi bloc U q. Ennahda",
+   "phone": "+212523566833",
+   "lat": 32.893864,
+   "lng": -6.900969,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Grand Maghreb",
+   "address": "814 bd Al Maghrib Al Arabi hay ElQods",
+   "phone": "+212523567895",
+   "lat": 32.8873925,
+   "lng": -6.9279442,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.885,
-  -6.9291
+  32.8853,
+  -6.9184
  ]
 }

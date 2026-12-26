@@ -1,7 +1,7 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212536679261",
    "lat": 34.41132,
    "lng": -2.88611,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

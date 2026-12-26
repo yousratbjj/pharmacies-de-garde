@@ -1,50 +1,23 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "La Grande Pharmacie",
-   "address": "62 bd Mohamed Diouri",
-   "phone": "+212537371046",
-   "lat": 34.26065,
-   "lng": -6.5852833,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Famiri",
-   "address": "lotiss. El Wafa 1 n°182 souk sebt, Kénitra",
-   "phone": "+212669073411",
-   "lat": 34.226373,
-   "lng": -6.518468,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hay Tbib",
-   "address": "Hay Nasma rue 144 ang rue 196, Kénitra",
-   "phone": "+212537384163",
-   "lat": 34.2557466,
-   "lng": -6.552245,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Taibia",
-   "address": "lotiss. Brika n°346 q. TaibIa, Kénitra",
+   "address": "lotiss. Brika n°346 q. TaibIa",
    "phone": "+212537362500",
-   "lat": 34.275511,
-   "lng": -6.597483,
+   "lat": 34.275246,
+   "lng": -6.5974252,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2546,
-  -6.5634
+  34.2752,
+  -6.5974
  ]
 }

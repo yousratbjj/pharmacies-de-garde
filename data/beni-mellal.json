@@ -1,7 +1,7 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
@@ -12,6 +12,15 @@
    "phone": "+212523420007",
    "lat": 32.3321,
    "lng": -6.3640833,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dar Dbagh",
+   "address": "107 bd Nouakchot rue 10 q. dar Dbagh, Beni Mellal",
+   "phone": "+212523424041",
+   "lat": 32.3332299,
+   "lng": -6.3458368,
    "shift": "jour",
    "shift_label": ""
   },
@@ -39,15 +48,6 @@
    "phone": "+212523429824",
    "lat": 32.3265712,
    "lng": -6.3570886,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Dar Dbagh",
-   "address": "107 bd Nouakchot rue 10 q. dar Dbagh, Beni Mellal",
-   "phone": "+212523424041",
-   "lat": 32.33323,
-   "lng": -6.345837,
    "shift": "jour",
    "shift_label": ""
   }

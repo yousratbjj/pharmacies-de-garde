@@ -1,23 +1,41 @@
 {
  "city": "inezgane",
  "label": "Inezgane",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/inezgane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assais",
-   "address": "12 rue Chtouka place Assaïs, Inezgane",
-   "phone": "+212528333683",
-   "lat": 30.3476852,
-   "lng": -9.5049886,
-   "shift": "nuit",
+   "name": "Pharmacie Jorf",
+   "address": "route pl de jorf, derb aliouat",
+   "phone": "+212528836313",
+   "lat": 30.3489706,
+   "lng": -9.537748,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie populaire",
+   "address": "132, rue ksima",
+   "phone": "+212528834927",
+   "lat": 30.3568301,
+   "lng": -9.5361553,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rahal Ben Ahmed",
+   "address": "103, lot amlal, en face lycée rahal ben ahmed",
+   "phone": "+212528836747",
+   "lat": 30.409047,
+   "lng": -9.5873048,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3477,
-  -9.505
+  30.3716,
+  -9.5537
  ]
 }

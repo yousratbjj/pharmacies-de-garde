@@ -1,7 +1,7 @@
 {
  "city": "al-arrui",
  "label": "Al Arrui",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-arrui",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212536361681",
    "lat": 35.014808,
    "lng": -3.011707,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

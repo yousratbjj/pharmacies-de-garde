@@ -1,14 +1,14 @@
 {
  "city": "casablanca",
  "label": "Casablanca",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/casablanca",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Abrar Laaonate",
-   "address": "SALAM 2 GH A, N° 42 RUE 07 AHL LOUGHLAM - ANASSI",
+   "address": "Salam 2 GH A, N° 42 rue 07 Ahl Loughlam - Anassi",
    "phone": "+212522742325",
    "lat": 33.582953,
    "lng": -7.482001,
@@ -17,7 +17,7 @@
   },
   {
    "name": "PHARMACIE ALOUATI",
-   "address": "BOULEVARD FOUARAT, LOT CAPELUTO - LOT 16 - HAY MOHAMMADI",
+   "address": "Boulevard Fouarat, Lot Capeluto - Lot 16 - Hay Mohammadi",
    "phone": "+212522601675",
    "lat": 33.5176501,
    "lng": -7.6773563,
@@ -26,7 +26,7 @@
   },
   {
    "name": "PHARMACIE ANDALOUS",
-   "address": "394, ANGLE BD. PANORAMIQUE & AVENUE DU 2 MARS",
+   "address": "394, angle Bd. Panoramique & avenue du 2 Mars",
    "phone": "+212522528031",
    "lat": 33.4605822,
    "lng": -7.6478776,
@@ -35,7 +35,7 @@
   },
   {
    "name": "PHARMACIE AZERKTOUNI",
-   "address": "252, BOULEVARD DE LA RESISTANCE (IMM. 17 ETAGES - BEN JDIA)",
+   "address": "252, boulevard de la Resistance (Imm. 17 Etages - Ben Jdia)",
    "phone": "+212522222282",
    "lat": 33.5836391,
    "lng": -7.6128348,
@@ -44,7 +44,7 @@
   },
   {
    "name": "PHARMACIE DERB TOLBA",
-   "address": "RUE 23 N° 50/52 DERB TOLBA & CHORFA - BD. EL FIDA (PLACE SRAGHNAS)",
+   "address": "Rue 23 N° 50/52 Derb Tolba & Chorfa - Bd. El Fida (Place Sraghnas)",
    "phone": "+212522853106",
    "lat": 33.5708542,
    "lng": -7.5975232,
@@ -53,7 +53,7 @@
   },
   {
    "name": "PHARMACIE DES MAUSOLEES",
-   "address": "BOULEVARD MOULAY DRISS 1ER - 30, RUE DES MAUSOLEES - QUARTIER DES HOPITAUX (DERRIERE GENDARMERIE ROYALE)",
+   "address": "Boulevard Moulay Driss 1er - 30, rue des Mausolees - Quartier des Hopitaux (Derriere Gendarmerie Royale)",
    "phone": "+212522862899",
    "lat": 33.5726,
    "lng": -7.61854,
@@ -62,16 +62,16 @@
   },
   {
    "name": "PHARMACIE DES SCIENCES",
-   "address": "CENTRE COMMERCIAL LAIMOUN II (PRES DE KSAR TALIB - FACULTES ROUTE EL JADIDA) LISSASFA",
+   "address": "Centre Commercial Laimoun II (près de Ksar Talib - Facultes route El Jadida) Lissasfa",
    "phone": "+212522994814",
-   "lat": 33.54526,
-   "lng": -7.6596112,
+   "lat": 33.545318,
+   "lng": -7.6598498,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Du C.A.F.",
-   "address": "1, RUE AL OUKHOUANE - BD OMAR AL KHAYAM - EX. JEAN MERMOZ - BEAUSEJOUR",
+   "address": "1, rue Al Oukhouane - Bd Omar Al Khayam - ex. Jean Mermoz - Beausejour",
    "phone": "+212522398973",
    "lat": 33.565642,
    "lng": -7.647476,

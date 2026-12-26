@@ -1,20 +1,11 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Loukkous",
-   "address": "9 rue Tlemcani",
-   "phone": "+212539918679",
-   "lat": 34.9968706,
-   "lng": -5.9077972,
-   "shift": "nuit",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Sidi Makhlouf",
    "address": "hay Salam 1-3 Merina",
@@ -26,7 +17,7 @@
   }
  ],
  "center": [
-  34.9964,
-  -5.9041
+  34.9959,
+  -5.9003
  ]
 }

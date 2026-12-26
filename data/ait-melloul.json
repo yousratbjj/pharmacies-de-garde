@@ -1,23 +1,41 @@
 {
  "city": "ait-melloul",
  "label": "Aït Melloul",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ait-melloul",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ait Oujrar (Al Amal)",
-   "address": "181 hay Al Amal Ait Oujrar, Aït Melloul",
-   "phone": "+212528244545",
-   "lat": 30.352463,
-   "lng": -9.491514,
-   "shift": "nuit",
+   "name": "Pharmacie Essenhaji Agadir",
+   "address": "bd hassan ii, complexe souss",
+   "phone": "+212528302130",
+   "lat": 30.3172602,
+   "lng": -9.5027479,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lamine",
+   "address": "lot argana, bh",
+   "phone": "+212528308206",
+   "lat": 30.3281945,
+   "lng": -9.4986379,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Les Chalets",
+   "address": "388 av. hassan ii rte de tiznit",
+   "phone": "+212528243425",
+   "lat": 30.3415702,
+   "lng": -9.5020954,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3525,
-  -9.4915
+  30.329,
+  -9.5012
  ]
 }

@@ -1,47 +1,11 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Ayad Disponsaire Essaada",
-   "address": "N°27 Angle Slaoui et Mohamed Diouri",
-   "phone": "+212536683404",
-   "lat": 34.6924,
-   "lng": -1.9180167,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Centrale",
-   "address": "55 Avenue Allal Benabdellah",
-   "phone": "+212536712800",
-   "lat": 34.6766,
-   "lng": -1.9193167,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Mouna",
-   "address": "Bd Hassan II rue El Hachmi Miloud N°24",
-   "phone": "+212536503353",
-   "lat": 34.6641032,
-   "lng": -1.8887503,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Pont Benkhirane صيدلية قنطرة بنخيران",
-   "address": "58 Rue B17",
-   "phone": "+212536510593",
-   "lat": 34.6567001,
-   "lng": -1.9337426,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Al Yousr صيدلية اليسر",
    "address": "26 Rue H1",
@@ -52,11 +16,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du progrès",
+   "name": "Pharmacie du Progrès",
    "address": "92 bd. Maghreb Al Arabi, Oujda",
    "phone": "+212536685510",
-   "lat": 34.6786,
-   "lng": -1.91135,
+   "lat": 34.6785243,
+   "lng": -1.9113108,
    "shift": "jour",
    "shift_label": ""
   },
@@ -64,17 +28,8 @@
    "name": "Pharmacie El Mrabet صيدلية المرابط",
    "address": "13 bis Boulevard Abderrahmane Mokhtari",
    "phone": "+212536749119",
-   "lat": 34.696747,
-   "lng": -1.88948,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Faculté de Médecine صيدلية كلية الطب",
-   "address": "2 Rue S",
-   "phone": "+212536531313",
-   "lat": 34.662,
-   "lng": -1.911467,
+   "lat": 34.69685,
+   "lng": -1.8895505,
    "shift": "jour",
    "shift_label": ""
   },
@@ -82,14 +37,14 @@
    "name": "Pharmacie Hay Toba",
    "address": "hay AlMohammadi rue 205 ang. rue 226, Oujda",
    "phone": "+212536520924",
-   "lat": 34.715867,
-   "lng": -1.920517,
+   "lat": 34.6991884,
+   "lng": -1.9205874,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6783,
-  -1.9142
+  34.684,
+  -1.9141
  ]
 }

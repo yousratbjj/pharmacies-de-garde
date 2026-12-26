@@ -1,23 +1,23 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie La Santé",
-   "address": "bd Al Majd - Autre ville 2, Ben Guerir",
-   "phone": "+212524325160",
-   "lat": 32.247569,
-   "lng": -7.939558,
-   "shift": "nuit",
+   "name": "Pharmacie Hay El Farah",
+   "address": "345 bd zerktouni hay el farah",
+   "phone": "+212524316538",
+   "lat": 32.2409105,
+   "lng": -7.9567023,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2476,
-  -7.9396
+  32.2409,
+  -7.9567
  ]
 }

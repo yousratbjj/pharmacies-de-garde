@@ -1,7 +1,7 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
@@ -50,19 +50,10 @@
    "lng": -2.940988,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Nador ElJadid",
-   "address": "hay AlMatar lot. 35 n°2",
-   "phone": "+212536606460",
-   "lat": 35.1515667,
-   "lng": -2.9274949,
-   "shift": "nuit",
-   "shift_label": ""
   }
  ],
  "center": [
-  35.1632,
-  -2.9436
+  35.1655,
+  -2.9469
  ]
 }

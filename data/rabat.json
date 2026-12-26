@@ -1,95 +1,95 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Faraj",
-   "address": "Akkari-Ocean-Orangers",
-   "phone": "+212537692746",
-   "lat": 34.0111008,
-   "lng": -6.8557601,
+   "name": "Pharmacie Abi Hourayra",
+   "address": "Yacoub El Mansour, Rabat",
+   "phone": "+212537795072",
+   "lat": 33.9881489,
+   "lng": -6.8824375,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Fatih",
-   "address": "Takadoum & Souissi",
-   "phone": "+212537631690",
-   "lat": 34.0083637,
-   "lng": -6.8538748,
+   "name": "Pharmacie Al Jazaa",
+   "address": "Medina",
+   "phone": "+212537721002",
+   "lat": 34.026735,
+   "lng": -6.8405101,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Mithaliya",
-   "address": "Yacoub El Mansour",
-   "phone": "+212537795934",
-   "lat": 33.9752553,
-   "lng": -6.892544,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Cite Amal",
-   "address": "Yacoub El Mansour",
-   "phone": "+212537795018",
-   "lat": 33.9872778,
-   "lng": -6.8756778,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de la Marne",
+   "name": "Pharmacie Chellah",
    "address": "Centre Ville",
-   "phone": "+212537764257",
-   "lat": 34.0140582,
-   "lng": -6.8290335,
+   "phone": "+212537724723",
+   "lat": 34.0223999,
+   "lng": -6.8345399,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Sina",
-   "address": "Agdal",
-   "phone": "+212537672016",
-   "lat": 33.9962606,
-   "lng": -6.8482013,
+   "name": "Pharmacie de l'Agdal",
+   "address": "Agdal, Rabat",
+   "phone": "+212537671600",
+   "lat": 33.9887734,
+   "lng": -6.848024,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Kawtar Riad",
+   "name": "Pharmacie Doum",
+   "address": "Takadoum & Souissi",
+   "phone": "+212537630417",
+   "lat": 33.9988096,
+   "lng": -6.8125718,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Joulane",
+   "address": "Takadoum & Souissi",
+   "phone": "+212537756756",
+   "lat": 33.9788267,
+   "lng": -6.8222431,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Toumerte",
+   "address": "Ocean-Orangers",
+   "phone": "+212537702095",
+   "lat": 34.0206986,
+   "lng": -6.8403301,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Warda",
    "address": "Hay Riad",
-   "phone": "+212537563638",
-   "lat": 33.9502701,
-   "lng": -6.8714316,
+   "phone": "+212537659977",
+   "lat": 33.9580134,
+   "lng": -6.8482804,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Marche de Gros",
-   "address": "Yacoub El Mansour",
-   "phone": "+212537231177",
-   "lat": 34.004286,
-   "lng": -6.868785,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Pinède",
-   "address": "155 avenue John Kennedy, Rabat",
-   "phone": "+212537630706",
-   "lat": 33.949207,
-   "lng": -6.823314,
+   "name": "Pharmacie Yacoub El Mansour",
+   "address": "Yacoub El Mansour, Rabat",
+   "phone": "+212537294841",
+   "lat": 34.0218454,
+   "lng": -6.8408929,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9885,
-  -6.8576
+  34.0005,
+  -6.8411
  ]
 }

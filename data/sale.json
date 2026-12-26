@@ -1,104 +1,86 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Abdedine",
-   "address": "Bettana",
-   "phone": "+212537845138",
-   "lat": 34.0309364,
-   "lng": -6.8125491,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Al Amana",
    "address": "Hay Essalam",
    "phone": "+212537807606",
-   "lat": 34.0127707,
-   "lng": -6.8488872,
-   "shift": "nuit",
+   "lat": 34.0127439,
+   "lng": -6.8488091,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Amar",
-   "address": "Lot Nejjar, Tabriquet, Av. Mohamed V, Salé 11000",
-   "phone": "+212537862094",
-   "lat": 34.0463021,
-   "lng": -6.8047871,
-   "shift": "nuit",
+   "name": "Pharmacie Athènes",
+   "address": "Sala El Jadida",
+   "phone": "+212537531827",
+   "lat": 34.0035496,
+   "lng": -6.7433659,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Chifaa",
-   "address": "Salé Medina & Sidi Moussa & Hay Chamou",
-   "phone": "+212537843589",
-   "lat": 33.9982925,
-   "lng": -6.7432456,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Darshabab",
-   "address": "Laayayda",
-   "phone": "+212537874444",
-   "lat": 34.044889,
-   "lng": -6.814017,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Du Quartier Industriel",
-   "address": "581 bd Ibn El Khatib ang. Ouarkziz dar Hamra, Salé",
-   "phone": "+212537871069",
-   "lat": 34.058667,
-   "lng": -6.788983,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie l'Oasis",
-   "address": "El Karia & My Ismail",
-   "phone": "+212537834144",
-   "lat": 34.0101104,
-   "lng": -6.8436866,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Taiba",
+   "name": "Pharmacie Azzedine",
    "address": "Al Mohit Abouab Sala",
-   "phone": "+212537877056",
-   "lat": 34.044899,
-   "lng": -6.8140202,
-   "shift": "nuit",
+   "phone": "+212537849195",
+   "lat": 34.087504,
+   "lng": -6.780839,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlManara",
-   "address": "501 bd de la Base Aérienne hay inbiaât, Salé",
-   "phone": "+212537802963",
-   "lat": 34.053486,
-   "lng": -6.773362,
-   "shift": "nuit",
+   "name": "Pharmacie Bentaleb Hajar",
+   "address": "Tabriquet",
+   "phone": "+212537861111",
+   "lat": 34.055438,
+   "lng": -6.801925,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Dahab",
-   "address": "47 bd Six Novembre hay Hourya Tabriquet, Salé",
-   "phone": "+212537851291",
-   "lat": 34.048433,
-   "lng": -6.805617,
-   "shift": "nuit",
+   "name": "Pharmacie des Villas",
+   "address": "Sala El Jadida",
+   "phone": "+212537531331",
+   "lat": 33.996983,
+   "lng": -6.7300312,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ilham",
+   "address": "Hay Arrahma",
+   "phone": "+212537873236",
+   "lat": 34.071921,
+   "lng": -6.7856562,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie les Arceaux",
+   "address": "Sidi Moussa",
+   "phone": "+212537781226",
+   "lat": 34.047746,
+   "lng": -6.816266,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mehdia",
+   "address": "My Ismail",
+   "phone": "+212538761420",
+   "lat": 34.2648909,
+   "lng": -6.6520185,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0349,
-  -6.8049
+  34.0676,
+  -6.7699
  ]
 }
