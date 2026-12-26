@@ -7,26 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Amoury",
-   "address": "20 X rue M'barek Loughlimi Derb Ghalef",
-   "phone": "+212523342869",
-   "lat": 33.2538389,
-   "lng": -8.5190577,
-   "shift": "jour",
+   "name": "Pharmacie derb ElHajjar",
+   "address": "140 derb El Hajjar",
+   "phone": "+212523340135",
+   "lat": 33.2305618,
+   "lng": -8.5325049,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie La Pleiade",
-   "address": "lotiss. Firdaouss lot. n°1 hay Al Matar",
-   "phone": "+212523355364",
-   "lat": 33.2313479,
-   "lng": -8.5190773,
-   "shift": "jour",
+   "name": "Pharmacie la santé",
+   "address": "rte Sidi Bouzid résid. Najmat AlJanoub III D1 n°5",
+   "phone": "+212523392487",
+   "lat": 33.2377031,
+   "lng": -8.5310191,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.2426,
-  -8.5191
+  33.2341,
+  -8.5318
  ]
 }

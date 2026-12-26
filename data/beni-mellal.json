@@ -10,8 +10,35 @@
    "name": "Pharmacie Bourra",
    "address": "10 bd. Mohammed V rte de Marrakech",
    "phone": "+212523420007",
-   "lat": 32.3318733,
-   "lng": -6.3642402,
+   "lat": 32.3321,
+   "lng": -6.3640833,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Sina",
+   "address": "178 av. Bourkia, Beni Mellal",
+   "phone": "+212523482467",
+   "lat": 32.3383223,
+   "lng": -6.345513,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rabat",
+   "address": "Rue de Rabat q. Elhouda bloc 2 n°40, Beni Mellal",
+   "phone": "+212523482851",
+   "lat": 32.3437348,
+   "lng": -6.3537675,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie RAM",
+   "address": "23 bd Hassan II imm. Belle vue, Beni Mellal",
+   "phone": "+212523429824",
+   "lat": 32.3265712,
+   "lng": -6.3570886,
    "shift": "jour",
    "shift_label": ""
   },
@@ -23,28 +50,10 @@
    "lng": -6.345837,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rabat",
-   "address": "Rue de Rabat q. Elhouda bloc 2 n°40, Beni Mellal",
-   "phone": "+212523482851",
-   "lat": 32.3445945,
-   "lng": -6.3490022,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie RAM",
-   "address": "23 bd Hassan II imm. Belle vue, Beni Mellal",
-   "phone": "+212523429824",
-   "lat": 32.3264034,
-   "lng": -6.3568071,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  32.334,
-  -6.354
+  32.3348,
+  -6.3533
  ]
 }

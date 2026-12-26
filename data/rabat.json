@@ -10,8 +10,8 @@
    "name": "Pharmacie Al Faraj",
    "address": "Akkari-Ocean-Orangers",
    "phone": "+212537692746",
-   "lat": 34.0107326,
-   "lng": -6.8564975,
+   "lat": 34.0111008,
+   "lng": -6.8557601,
    "shift": "jour",
    "shift_label": ""
   },
@@ -19,8 +19,26 @@
    "name": "Pharmacie Al Fatih",
    "address": "Takadoum & Souissi",
    "phone": "+212537631690",
-   "lat": 33.98271,
-   "lng": -6.826642,
+   "lat": 34.0083637,
+   "lng": -6.8538748,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Mithaliya",
+   "address": "Yacoub El Mansour",
+   "phone": "+212537795934",
+   "lat": 33.9752553,
+   "lng": -6.892544,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Cite Amal",
+   "address": "Yacoub El Mansour",
+   "phone": "+212537795018",
+   "lat": 33.9872778,
+   "lng": -6.8756778,
    "shift": "jour",
    "shift_label": ""
   },
@@ -28,8 +46,8 @@
    "name": "Pharmacie de la Marne",
    "address": "Centre Ville",
    "phone": "+212537764257",
-   "lat": 34.0140629,
-   "lng": -6.8290191,
+   "lat": 34.0140582,
+   "lng": -6.8290335,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,8 +55,26 @@
    "name": "Pharmacie Ibn Sina",
    "address": "Agdal",
    "phone": "+212537672016",
-   "lat": 33.996264,
-   "lng": -6.8482148,
+   "lat": 33.9962606,
+   "lng": -6.8482013,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Kawtar Riad",
+   "address": "Hay Riad",
+   "phone": "+212537563638",
+   "lat": 33.9502701,
+   "lng": -6.8714316,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Marche de Gros",
+   "address": "Yacoub El Mansour",
+   "phone": "+212537231177",
+   "lat": 34.004286,
+   "lng": -6.868785,
    "shift": "jour",
    "shift_label": ""
   },
@@ -53,7 +89,7 @@
   }
  ],
  "center": [
-  33.9906,
-  -6.8367
+  33.9885,
+  -6.8576
  ]
 }

@@ -7,11 +7,29 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Achifaa",
+   "address": "17 av. Mohamed Torres",
+   "phone": "+212539965511",
+   "lat": 35.56955,
+   "lng": -5.37185,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Bab El Okla",
    "address": "av. M'fadel Afailal ang. av. Med Ameziane Bab Okla",
    "phone": "+212539972738",
    "lat": 35.5706719,
    "lng": -5.3633031,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bouanane",
+   "address": "Saf ElHamam rte. Torreta n°6",
+   "phone": "+212539990022",
+   "lat": 35.5556,
+   "lng": -5.376317,
    "shift": "nuit",
    "shift_label": ""
   },
@@ -26,7 +44,7 @@
   }
  ],
  "center": [
-  35.5668,
-  -5.3692
+  35.5647,
+  -5.3717
  ]
 }

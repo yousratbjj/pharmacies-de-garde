@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hay Al Farah",
-   "address": "Hay Al Farah, N° 345 Sissane, près Mosquée Al Mohssinine",
-   "phone": "",
-   "lat": 32.2364792,
-   "lng": -7.9522474,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hay El Farah",
-   "address": "345 bd Zerktouni hay El Farah, Ben Guerir",
-   "phone": "+212524316538",
-   "lat": 32.237083,
-   "lng": -7.951933,
-   "shift": "jour",
+   "name": "Pharmacie La Santé",
+   "address": "bd Al Majd - Autre ville 2, Ben Guerir",
+   "phone": "+212524325160",
+   "lat": 32.247569,
+   "lng": -7.939558,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2368,
-  -7.9521
+  32.2476,
+  -7.9396
  ]
 }

@@ -7,35 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Essenhaji Agadir",
-   "address": "bd Hassan II - Autre ville, Aït Melloul",
-   "phone": "+212528302130",
-   "lat": 30.3172602,
-   "lng": -9.5027479,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Les Chalets",
-   "address": "388 av. Hassan II rte de Tiznit, Aït Melloul",
-   "phone": "+212528243425",
-   "lat": 30.3415702,
-   "lng": -9.5020954,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie alhouda",
-   "address": "rte Lkhmaiss koleaa, Aït Melloul",
-   "phone": "+212528310361",
-   "lat": 30.296267,
-   "lng": -9.4676,
-   "shift": "jour",
+   "name": "Pharmacie Ait Oujrar (Al Amal)",
+   "address": "181 hay Al Amal Ait Oujrar, Aït Melloul",
+   "phone": "+212528244545",
+   "lat": 30.352463,
+   "lng": -9.491514,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3184,
-  -9.4908
+  30.3525,
+  -9.4915
  ]
 }

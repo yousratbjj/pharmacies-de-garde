@@ -8,25 +8,25 @@
  "pharmacies": [
   {
    "name": "Pharmacie AlMassira",
-   "address": "cité AlMassira 1 bloc 3 n°93, Taza",
+   "address": "cité AlMassira 1 bloc 3 n°93",
    "phone": "+212535211053",
-   "lat": 34.235233,
-   "lng": -3.993533,
-   "shift": "jour",
+   "lat": 34.2350843,
+   "lng": -3.9933129,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie ElAlaouiyine",
-   "address": "hay ElAlaouiyine n°45, Taza",
+   "address": "hay ElAlaouiyine n°45",
    "phone": "+212535282973",
    "lat": 34.228817,
    "lng": -4.013933,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
   34.232,
-  -4.0037
+  -4.0036
  ]
 }

@@ -7,35 +7,44 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie AlMahatta",
+   "address": "254 av Hassan II",
+   "phone": "+212536604408",
+   "lat": 35.1752168,
+   "lng": -2.9227316,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Hamama",
-   "address": "K050 rte de Zghanghan km 5 Ehaddaden, Nador",
+   "address": "K050 rte de Zghanghan km 5 Ehaddaden",
    "phone": "+212536330425",
-   "lat": 35.161953,
-   "lng": -2.964738,
+   "lat": 35.1620235,
+   "lng": -2.9649007,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Ibn Hazm",
-   "address": "hay Laâroussi rue 4 n°78, Nador",
+   "address": "hay Laâroussi rue 4 n°78",
    "phone": "+212536606711",
-   "lat": 35.044467,
-   "lng": -2.922133,
+   "lat": 35.1658108,
+   "lng": -2.922218,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Jaadar",
-   "address": "Rte de Zghanghan, Nador",
+   "address": "Rte de Zghanghan",
    "phone": "+212536352755",
-   "lat": 35.154267,
-   "lng": -2.983483,
+   "lat": 35.15436,
+   "lng": -2.9834345,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Maghreb Arabe",
-   "address": "rte Zeghanghan, Nador",
+   "address": "rte Zeghanghan",
    "phone": "+212536334855",
    "lat": 35.170314,
    "lng": -2.940988,
@@ -48,12 +57,12 @@
    "phone": "+212536606460",
    "lat": 35.1515667,
    "lng": -2.9274949,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1365,
-  -2.9478
+  35.1632,
+  -2.9436
  ]
 }

@@ -19,8 +19,17 @@
    "name": "PHARMACIE ALOUATI",
    "address": "BOULEVARD FOUARAT, LOT CAPELUTO - LOT 16 - HAY MOHAMMADI",
    "phone": "+212522601675",
-   "lat": 33.580792,
-   "lng": -7.556754,
+   "lat": 33.5176501,
+   "lng": -7.6773563,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "PHARMACIE ANDALOUS",
+   "address": "394, ANGLE BD. PANORAMIQUE & AVENUE DU 2 MARS",
+   "phone": "+212522528031",
+   "lat": 33.4605822,
+   "lng": -7.6478776,
    "shift": "jour",
    "shift_label": ""
   },
@@ -46,8 +55,17 @@
    "name": "PHARMACIE DES MAUSOLEES",
    "address": "BOULEVARD MOULAY DRISS 1ER - 30, RUE DES MAUSOLEES - QUARTIER DES HOPITAUX (DERRIERE GENDARMERIE ROYALE)",
    "phone": "+212522862899",
-   "lat": 33.5576503,
-   "lng": -7.6449408,
+   "lat": 33.5726,
+   "lng": -7.61854,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "PHARMACIE DES SCIENCES",
+   "address": "CENTRE COMMERCIAL LAIMOUN II (PRES DE KSAR TALIB - FACULTES ROUTE EL JADIDA) LISSASFA",
+   "phone": "+212522994814",
+   "lat": 33.54526,
+   "lng": -7.6596112,
    "shift": "jour",
    "shift_label": ""
   },
@@ -62,7 +80,7 @@
   }
  ],
  "center": [
-  33.5736,
-  -7.5903
+  33.5499,
+  -7.6179
  ]
 }

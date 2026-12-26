@@ -7,26 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chabbak",
-   "address": "Q. Chabbak 1 n°117 bis",
-   "phone": "+212535969207",
-   "lat": 33.8299922,
-   "lng": -4.8383002,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Mhirez",
    "address": "lotiss. Essalam n°32 Mhirez",
    "phone": "+212535682650",
    "lat": 33.8355756,
    "lng": -4.8327067,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Slaoui Al Jadida",
+   "address": "530 av Yacoub El Mansour",
+   "phone": "+212535969200",
+   "lat": 33.8338924,
+   "lng": -4.8360216,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8328,
-  -4.8355
+  33.8347,
+  -4.8344
  ]
 }

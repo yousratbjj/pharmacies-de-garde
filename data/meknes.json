@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie AlFarabi",
+   "address": "34, Derb Essour , Diour Jaafar Touarga",
+   "phone": "+212535450970",
+   "lat": 33.8741322,
+   "lng": -5.5653916,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Zerhounia",
    "address": "7 Bis, lot. Sfia Zerhounia",
    "phone": "+212535534560",
@@ -16,44 +25,53 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Addoha Dkhissa",
-   "address": "28 douar Zoualeth Dkhissa, Meknès",
-   "phone": "+212535433959",
-   "lat": 33.936894,
-   "lng": -5.465416,
+   "name": "Pharmacie Almajd",
+   "address": "228 hay Ouislane lot AlYassmine 2, Meknès",
+   "phone": "+212535549469",
+   "lat": 33.9171712,
+   "lng": -5.4930455,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Mourad",
-   "address": "13 bd Bir Anzarane - Autre ville, Meknès",
-   "phone": "+212674802116",
-   "lat": 33.887543,
-   "lng": -5.541261,
+   "name": "Pharmacie Grande Gare",
+   "address": "hay Ismailia 2 imm. 5 n°3 bd. Ibn Sina, Meknès",
+   "phone": "+212535404493",
+   "lat": 33.8995553,
+   "lng": -5.5326192,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Avenue Sekka",
-   "address": "41 rue Sekka Ain Bidrou Borj My. Omar, Meknès",
-   "phone": "+212535524848",
-   "lat": 33.907467,
-   "lng": -5.529488,
+   "name": "Pharmacie Ibn Nafis",
+   "address": "hay Al Bassatine 7 El Hafra, Meknès",
+   "phone": "+212535501140",
+   "lat": 33.894141,
+   "lng": -5.507452,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Urgences",
-   "address": "9 bd Yacoub El Mansour, Meknès",
-   "phone": "+212535523814",
-   "lat": 33.9021,
-   "lng": -5.544517,
+   "name": "Pharmacie Injad",
+   "address": "297 lotiss. Dakhla hay Salam, Meknès",
+   "phone": "+212535530092",
+   "lat": 33.894869,
+   "lng": -5.5852147,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie l'Oum",
+   "address": "1 rue Ibn Zoubeir rte Mly Driss, Meknès",
+   "phone": "+212535403805",
+   "lat": 33.904406,
+   "lng": -5.5561406,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9067,
-  -5.532
+  33.8977,
+  -5.5456
  ]
 }

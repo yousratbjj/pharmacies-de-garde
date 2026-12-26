@@ -7,11 +7,38 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Essaada",
-   "address": "3 Rue Abdelmalek Saadi, Oujda",
+   "name": "Pharmacie Ayad Disponsaire Essaada",
+   "address": "N°27 Angle Slaoui et Mohamed Diouri",
    "phone": "+212536683404",
    "lat": 34.6924,
-   "lng": -1.918017,
+   "lng": -1.9180167,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Centrale",
+   "address": "55 Avenue Allal Benabdellah",
+   "phone": "+212536712800",
+   "lat": 34.6766,
+   "lng": -1.9193167,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Mouna",
+   "address": "Bd Hassan II rue El Hachmi Miloud N°24",
+   "phone": "+212536503353",
+   "lat": 34.6641032,
+   "lng": -1.8887503,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Pont Benkhirane صيدلية قنطرة بنخيران",
+   "address": "58 Rue B17",
+   "phone": "+212536510593",
+   "lat": 34.6567001,
+   "lng": -1.9337426,
    "shift": "jour",
    "shift_label": ""
   },
@@ -59,19 +86,10 @@
    "lng": -1.920517,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Pont Benkhirane صيدلية قنطرة بنخيران",
-   "address": "58 Rue B17",
-   "phone": "+212536510593",
-   "lat": 34.6593074,
-   "lng": -1.9303877,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.6809,
-  -1.9166
+  34.6783,
+  -1.9142
  ]
 }

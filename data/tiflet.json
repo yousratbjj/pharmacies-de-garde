@@ -8,11 +8,11 @@
  "pharmacies": [
   {
    "name": "Pharmacie Andalous",
-   "address": "hay Andalous résid. la Mosquée, Tiflet",
+   "address": "hay Andalous résid. la Mosquée",
    "phone": "+212537514011",
-   "lat": 33.89437,
-   "lng": -6.32763,
-   "shift": "jour",
+   "lat": 33.8941908,
+   "lng": -6.3278453,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -21,12 +21,12 @@
    "phone": "+212537511745",
    "lat": 33.8927623,
    "lng": -6.3181531,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8936,
-  -6.3229
+  33.8935,
+  -6.323
  ]
 }

@@ -10,18 +10,45 @@
    "name": "Pharmacie Abdedine",
    "address": "Bettana",
    "phone": "+212537845138",
-   "lat": 34.030947,
-   "lng": -6.812446,
-   "shift": "jour",
+   "lat": 34.0309364,
+   "lng": -6.8125491,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Amana",
+   "address": "Hay Essalam",
+   "phone": "+212537807606",
+   "lat": 34.0127707,
+   "lng": -6.8488872,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Amar",
+   "address": "Lot Nejjar, Tabriquet, Av. Mohamed V, Salé 11000",
+   "phone": "+212537862094",
+   "lat": 34.0463021,
+   "lng": -6.8047871,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chifaa",
+   "address": "Salé Medina & Sidi Moussa & Hay Chamou",
+   "phone": "+212537843589",
+   "lat": 33.9982925,
+   "lng": -6.7432456,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Darshabab",
    "address": "Laayayda",
    "phone": "+212537874444",
-   "lat": 34.070039,
-   "lng": -6.772442,
-   "shift": "jour",
+   "lat": 34.044889,
+   "lng": -6.814017,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -30,7 +57,7 @@
    "phone": "+212537871069",
    "lat": 34.058667,
    "lng": -6.788983,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -39,7 +66,16 @@
    "phone": "+212537834144",
    "lat": 34.0101104,
    "lng": -6.8436866,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Taiba",
+   "address": "Al Mohit Abouab Sala",
+   "phone": "+212537877056",
+   "lat": 34.044899,
+   "lng": -6.8140202,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +84,7 @@
    "phone": "+212537802963",
    "lat": 34.053486,
    "lng": -6.773362,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,12 +93,12 @@
    "phone": "+212537851291",
    "lat": 34.048433,
    "lng": -6.805617,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0453,
-  -6.7994
+  34.0349,
+  -6.8049
  ]
 }

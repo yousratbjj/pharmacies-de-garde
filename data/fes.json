@@ -7,20 +7,47 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Bouchra",
-   "address": "64 hay jdid bensouda",
-   "phone": "+212535655983",
-   "lat": 34.015767,
-   "lng": -5.05,
+   "name": "Pharmacie Al Israe",
+   "address": "lotiss. Bel Air - Autre ville Lot R9 n°2, Fès",
+   "phone": "+212535963733",
+   "lat": 33.989219,
+   "lng": -5.0137024,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Kobba",
+   "address": "rue 2 jnane hjij, ain nakbi proche de l'ancien dar dbegh",
+   "phone": "+212535669159",
+   "lat": 34.0644072,
+   "lng": -4.9549902,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Chaymae",
    "address": "Rte Bensouda lot Al Madina n°28, Fès",
-   "phone": "+212 5 35 72 13 54",
-   "lat": 34.0324461,
-   "lng": -5.0585174,
+   "phone": "+212535721354",
+   "lat": 34.0324029,
+   "lng": -5.0585278,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Soundous",
+   "address": "lotiss. Oued Fès rue 23, Fès",
+   "phone": "+212535752400",
+   "lat": 34.0668111,
+   "lng": -4.9580898,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Bouchra",
+   "address": "64 hay jdid bensouda",
+   "phone": "+212535655983",
+   "lat": 34.015767,
+   "lng": -5.05,
    "shift": "jour",
    "shift_label": ""
   },
@@ -32,28 +59,10 @@
    "lng": -4.9699202,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ElKobba",
-   "address": "X hay Ain Nokbi Jnane Hjiej rue 2 n°8 Ain Nokbi, Fès",
-   "phone": "+212535669159",
-   "lat": 34.064206,
-   "lng": -4.953426,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Soundous",
-   "address": "lotiss. Oued Fès rue 23, Fès",
-   "phone": "+212535752400",
-   "lat": 34.0593037,
-   "lng": -5.0364883,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.0378,
-  -5.0137
+  34.031,
+  -5.0009
  ]
 }

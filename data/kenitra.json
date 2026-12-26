@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "La Grande Pharmacie",
+   "address": "62 bd Mohamed Diouri",
+   "phone": "+212537371046",
+   "lat": 34.26065,
+   "lng": -6.5852833,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Famiri",
    "address": "lotiss. El Wafa 1 n°182 souk sebt, Kénitra",
    "phone": "+212669073411",
@@ -35,7 +44,7 @@
   }
  ],
  "center": [
-  34.2525,
-  -6.5561
+  34.2546,
+  -6.5634
  ]
 }

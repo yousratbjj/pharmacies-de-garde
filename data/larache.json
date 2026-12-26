@@ -8,16 +8,16 @@
  "pharmacies": [
   {
    "name": "Pharmacie AlAndalous",
-   "address": "165 av. Moulay Ismail, Larache",
+   "address": "165 av. Moulay Ismail",
    "phone": "+212539911313",
-   "lat": 35.194817,
-   "lng": -6.159483,
+   "lat": 35.1942528,
+   "lng": -6.1597529,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1948,
-  -6.1595
+  35.1943,
+  -6.1598
  ]
 }
