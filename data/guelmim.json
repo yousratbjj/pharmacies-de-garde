@@ -1,14 +1,14 @@
 {
  "city": "guelmim",
  "label": "Guelmim",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guelmim",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Badr",
-   "address": "q. Saadyine",
+   "address": "Q. Saadyine",
    "phone": "+212528872020",
    "lat": 28.9918272,
    "lng": -10.0470302,
@@ -17,7 +17,7 @@
   },
   {
    "name": "Pharmacie Corniche",
-   "address": "bd Ibn Batouta",
+   "address": "Bd Ibn Batouta",
    "phone": "+212528774700",
    "lat": 28.996762,
    "lng": -10.0633205,
