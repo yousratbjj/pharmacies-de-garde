@@ -1,7 +1,7 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
@@ -16,7 +16,7 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Almahatta",
+   "name": "Pharmacie AlMahatta",
    "address": "254 av Hassan II",
    "phone": "+212536604408",
    "lat": 35.1752168,
@@ -41,10 +41,28 @@
    "lng": -2.9240335,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ismailia",
+   "address": "92 av. Abdelkhalek Torres",
+   "phone": "+212536332408",
+   "lat": 35.1748178,
+   "lng": -2.9266758,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Le Monde",
+   "address": "Rue 10 n°67 ouled Mimoun",
+   "phone": "+212536334384",
+   "lat": 35.171119,
+   "lng": -2.9350865,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.1664,
-  -2.9479
+  35.1686,
+  -2.9422
  ]
 }

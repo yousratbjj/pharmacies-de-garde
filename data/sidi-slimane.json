@@ -1,7 +1,7 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212537503029",
    "lat": 34.2588689,
    "lng": -5.9277702,
-   "shift": "",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537502210",
    "lat": 34.2544771,
    "lng": -5.9088475,
-   "shift": "",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212537502762",
    "lat": 34.2622822,
    "lng": -5.9262334,
-   "shift": "",
+   "shift": "24h",
    "shift_label": ""
   }
  ],

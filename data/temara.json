@@ -1,7 +1,7 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212537415999",
    "lat": 33.917166,
    "lng": -6.923804,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212537403088",
    "lat": 33.9066667,
    "lng": -6.9154473,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212537561592",
    "lat": 33.9363891,
    "lng": -6.8877962,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212537614550",
    "lat": 33.9393202,
    "lng": -6.8991385,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212537641004",
    "lat": 33.9071462,
    "lng": -6.9271558,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

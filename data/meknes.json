@@ -1,35 +1,71 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Wifak",
-   "address": "Complexe des Habous, sidi Said 3",
-   "phone": "+212535535854",
-   "lat": 33.8966217,
-   "lng": -5.58049,
+   "name": "Pharmacie Chbicheb",
+   "address": "Lotiss. Zitouna km 6",
+   "phone": "+212535511904",
+   "lat": 33.853781,
+   "lng": -5.5132114,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Annajat",
-   "address": "Bab Bettioui, Marjane 6 n°170",
-   "phone": "+212535536287",
-   "lat": 33.8720197,
-   "lng": -5.5695681,
+   "name": "Pharmacie Dalia",
+   "address": "538 lotiss. Ismailia Al Mountazah 2 Meknes",
+   "phone": "+212535462337",
+   "lat": 33.8560893,
+   "lng": -5.588122,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Oued Dahab",
-   "address": "Sidi Bouzekri, rue 1 n° 26",
-   "phone": "+212535537319",
-   "lat": 33.863235,
-   "lng": -5.535701,
+   "name": "Pharmacie de l'Université",
+   "address": "2, av Ahmed Ben Hmad, Dighoussi Zitoune",
+   "phone": "+212535537435",
+   "lat": 33.8687658,
+   "lng": -5.5490291,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hopital Sidi Said",
+   "address": "1 rue Rahba Jdida dar Al Atfal",
+   "phone": "+212532454500",
+   "lat": 33.8935053,
+   "lng": -5.5829801,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Kobbat Essouk",
+   "address": "6, kobbat Essouk, kiss. ben Aouad",
+   "phone": "+212535556499",
+   "lat": 33.8950411,
+   "lng": -5.5654722,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Saadi",
+   "address": "Lotiss. Chahdia, bloc b résid Sunasr. a cote collège Mansour Chahdia. ou Marjane. Hôtel Menzeh Dalia. Marjane Al Manssour",
+   "phone": "",
+   "lat": 33.8652705,
+   "lng": -5.5901606,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Amal",
+   "address": "1 rue Driba Bab Lahjar Sidi Amer - Medina",
+   "phone": "+212535530786",
+   "lat": 33.892461,
+   "lng": -5.5591006,
    "shift": "jour",
    "shift_label": ""
   },
@@ -39,30 +75,21 @@
    "phone": "+212535400708",
    "lat": 33.9054484,
    "lng": -5.5420253,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bounoua",
-   "address": "3 rue Bir Anzarane. route Ezzaki. 20m du Clinique Ibn Rchd. Hamriya",
-   "phone": "+212535604774",
-   "lat": 33.8923247,
-   "lng": -5.547768,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jawharat Toulal",
-   "address": "57 lotiss. Al Massira",
-   "phone": "+212669749098",
-   "lat": 33.8859027,
-   "lng": -5.5976791,
-   "shift": "nuit",
+   "name": "Pharmacie Annajat",
+   "address": "Hay Marjane 6, Bab Bettioui n°170",
+   "phone": "+212535536287",
+   "lat": 33.8720197,
+   "lng": -5.5695681,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8859,
+  33.878,
   -5.5622
  ]
 }

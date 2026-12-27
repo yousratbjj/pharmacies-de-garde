@@ -1,18 +1,18 @@
 {
  "city": "youssoufia",
  "label": "Youssoufia",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/youssoufia",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Alqods",
+   "name": "Pharmacie AlQods",
    "address": "Hay ElWahda 3 n°23",
    "phone": "+212524647546",
    "lat": 32.2538836,
    "lng": -8.5358955,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212524646707",
    "lat": 32.0749202,
    "lng": -8.6303306,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

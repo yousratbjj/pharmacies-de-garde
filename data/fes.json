@@ -1,7 +1,7 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
@@ -9,10 +9,10 @@
   {
    "name": "Amal Chifae",
    "address": "N°113, lotissement. chams 2 bensouda fès Fes",
-   "phone": "+212535650544",
+   "phone": "+212601919462",
    "lat": 34.0404482,
    "lng": -5.0087851,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212535700377",
    "lat": 34.071724,
    "lng": -5.00249,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212535966400",
    "lat": 33.9877828,
    "lng": -5.0407775,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212535616169",
    "lat": 34.0332985,
    "lng": -5.0,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212535766762",
    "lat": 33.9984657,
    "lng": -4.9750457,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212535600514",
    "lat": 34.0221038,
    "lng": -5.0122016,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212535960503",
    "lat": 34.0288781,
    "lng": -4.9951509,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -75,13 +75,13 @@
    "phone": "+212535655068",
    "lat": 34.0154722,
    "lng": -5.0509725,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Chifae Oulad Maala",
    "address": "Hay Ain Chkef douar oulad Maala, Fès",
-   "phone": "+212535650544",
+   "phone": "+212666271416",
    "lat": 34.0404482,
    "lng": -5.0087851,
    "shift": "jour",

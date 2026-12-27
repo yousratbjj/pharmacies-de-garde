@@ -1,7 +1,7 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212523420007",
    "lat": 32.3321,
    "lng": -6.3640833,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212523424041",
    "lat": 32.3332299,
    "lng": -6.3458368,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212523482467",
    "lat": 32.3383223,
    "lng": -6.345513,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212523482851",
    "lat": 32.3437348,
    "lng": -6.3537675,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212523429824",
    "lat": 32.3265712,
    "lng": -6.3570886,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   }
  ],

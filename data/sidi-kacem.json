@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElJoulane",
-   "address": "Hay ElMerse n°39",
-   "phone": "+212537591012",
-   "lat": 34.216187,
-   "lng": -5.710463,
-   "shift": "nuit",
+   "name": "Pharmacie Azghar",
+   "address": "Q. Azghar ang. rue 1 n°94",
+   "phone": "+212537591302",
+   "lat": 34.2152582,
+   "lng": -5.7148705,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2162,
-  -5.7105
+  34.2153,
+  -5.7149
  ]
 }

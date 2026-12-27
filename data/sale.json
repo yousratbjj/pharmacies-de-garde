@@ -1,7 +1,7 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212537807606",
    "lat": 34.0127707,
    "lng": -6.8488872,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +21,16 @@
    "phone": "+212537878796",
    "lat": 34.0515706,
    "lng": -6.8125429,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Athènes",
+   "address": "Sala El Jadida, Salé",
+   "phone": "+212537531827",
+   "lat": 34.044899,
+   "lng": -6.8140202,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,7 +39,7 @@
    "phone": "+212537849195",
    "lat": 34.044899,
    "lng": -6.8140202,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,16 +48,16 @@
    "phone": "+212537861111",
    "lat": 34.0552472,
    "lng": -6.8038282,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie des Villas",
-   "address": "N°885 C2 Lot Villas Sala Al Jadida, (Prés Hammam Sofia)",
+   "address": "Sala El Jadida",
    "phone": "+212537531331",
    "lat": 33.996983,
    "lng": -6.7300312,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -57,7 +66,7 @@
    "phone": "+212537809821",
    "lat": 34.0339828,
    "lng": -6.8000194,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -66,7 +75,16 @@
    "phone": "+212537873236",
    "lat": 34.071921,
    "lng": -6.7856562,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie les Arceaux",
+   "address": "Sidi Moussa",
+   "phone": "+212537781226",
+   "lat": 34.0481169,
+   "lng": -6.816255,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -75,21 +93,12 @@
    "phone": "+212538761420",
    "lat": 34.2648909,
    "lng": -6.6520185,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Parc Addoha",
-   "address": "Laayayda, Salé",
-   "phone": "+212537887373",
-   "lat": 34.0633943,
-   "lng": -6.7632112,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0662,
-  -6.7789
+  34.0625,
+  -6.7877
  ]
 }
