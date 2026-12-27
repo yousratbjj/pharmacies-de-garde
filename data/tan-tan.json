@@ -1,140 +1,41 @@
 {
  "city": "tan-tan",
  "label": "Tan-Tan",
- "date": "2026-12-04",
- "source": "med.ma",
- "source_url": "https://www.med.ma/pharmacy/day-time/tan-tan",
- "kind": "directory",
+ "date": "2026-12-27",
+ "source": "sahha.ma",
+ "source_url": "https://sahha.ma/pharmacie-de-garde/tan-tan",
+ "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Nouvelle",
-   "address": "31 rte de Tiznit Lot Argana bloc E Ait melloul El Guerdan Agadir",
-   "phone": "+212 528 24 14 55",
-   "lat": 30.322781,
-   "lng": -9.5020714,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie AlFath",
+   "address": "Bd AlFath hay AlJadid, Tan Tan",
+   "phone": "+212528765161",
+   "lat": 28.442,
+   "lng": -11.092983,
+   "shift": "",
+   "shift_label": ""
   },
   {
-   "name": "Pharmacie AlWafa",
-   "address": "rte. principale tarrast Inezgane Agadir Agadir",
-   "phone": "+212 528 83 50 32",
-   "lat": 30.3520621,
-   "lng": -9.5505018,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
+   "name": "Pharmacie Ichbilia",
+   "address": "55 rue Ichbilia bloc Z, Tan Tan",
+   "phone": "+212528765859",
+   "lat": 28.434473,
+   "lng": -11.10331,
+   "shift": "",
+   "shift_label": ""
   },
   {
-   "name": "Pharmacie du Souk",
-   "address": "53 bd Mokhtar Soussi lot. Erac Inezgane - Maroc El Guerdan Agadir",
-   "phone": "+212 528 83 22 75",
-   "lat": 30.3256739,
-   "lng": -9.4972138,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie ElFarah",
-   "address": "lot. ElFarah , n°1 Agdal II Ait melloul Ait Melloul Agadir",
-   "phone": "+212 528 24 81 09",
-   "lat": 30.3335634,
-   "lng": -9.4999796,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "La Grande Pharmacie Ait Melloul",
-   "address": "Rte taroudant Hotel Joubir Ait melloul Ait Melloul Agadir",
-   "phone": "+212 670 80 02 12",
-   "lat": 30.3379283,
-   "lng": -9.5040247,
-   "shift": "jour",
-   "shift_label": "Pharmacies de jour"
-  },
-  {
-   "name": "Pharmacie Taghzoute",
-   "address": "avenue mohamed v ang. av 3 mars cité hassani Inezgane Agadir Agadir",
-   "phone": "+212 528 33 55 56",
-   "lat": 30.3600238,
-   "lng": -9.5339789,
-   "shift": "nuit",
-   "shift_label": "Pharmacies de nuit"
-  },
-  {
-   "name": "Pharmacie Moderne",
-   "address": "19 av. mohammed v AIT MELLOUL Ait Melloul Agadir",
-   "phone": "+212 528 24 91 65",
-   "lat": 30.3486199,
-   "lng": -9.5063254,
-   "shift": "nuit",
-   "shift_label": "Pharmacies de nuit"
-  },
-  {
-   "name": "Pharmacie Bairouk",
-   "address": "1 Quartier les Chalets 2 Biougra El Guerdan Agadir",
-   "phone": "+212 808 61 45 53",
-   "lat": 30.223369356063,
-   "lng": -9.3793463423282,
-   "shift": "24h",
-   "shift_label": "Pharmacies 24h/24"
-  },
-  {
-   "name": "Pharmacie Al Takaful",
-   "address": "Al Mazar Lotissement al qods N2, Al maghrib al arabi Aït Melloul, Agadir Ait Melloul Agadir",
-   "phone": "+212 528 30 60 50",
-   "lat": 30.3222172,
-   "lng": -9.5072537,
-   "shift": "24h",
-   "shift_label": "Pharmacies 24h/24"
-  },
-  {
-   "name": "Pharmacie Rady",
-   "address": "150, bd ibn khaldoun Agadir Agadir",
-   "phone": "+212 528 28 31 63",
-   "lat": 30.390524088087,
-   "lng": -9.5736429620421,
-   "shift": "24h",
-   "shift_label": "Pharmacies 24h/24"
-  },
-  {
-   "name": "Pharmacie Agadir Oufella",
-   "address": "6, bd Mohammed V, imm. Sabri Rte du Port Agadir Tamri Tamri Agadir",
-   "phone": "+212 528 82 81 65",
-   "lat": 30.4292454,
-   "lng": -9.624239,
-   "shift": "24h",
-   "shift_label": "Pharmacies 24h/24"
-  },
-  {
-   "name": "Pharmacie Souk El Had",
-   "address": "13 bis, lotiss. kasbah, en face du porte 13 Agadir Agadir",
-   "phone": "+212 528 22 65 84",
-   "lat": 30.4134787,
-   "lng": -9.5822236,
-   "shift": "24h",
-   "shift_label": "Pharmacies 24h/24"
-  },
-  {
-   "name": "Pharmacie Bachouch",
-   "address": "445 extention dakhla AGADIR Agadir",
-   "phone": "+212 528 23 82 07",
-   "lat": 30.4057351,
-   "lng": -9.5607237,
-   "shift": "24h",
-   "shift_label": "Pharmacies 24h/24"
-  },
-  {
-   "name": "Pharmacie Attadamoun",
-   "address": "hay bensergao, résid. attadamoun 2, imm. bicha mag. 22, derrière jet sakin Agadir Agadir",
-   "phone": "+212 528 32 03 35",
-   "lat": 30.4277547,
-   "lng": -9.5981072,
-   "shift": "24h",
-   "shift_label": "Pharmacies 24h/24"
+   "name": "Pharmacie Tiguiria",
+   "address": "Hay Tiguiria, Tan Tan",
+   "phone": "+212528765872",
+   "lat": 28.444667,
+   "lng": -11.107117,
+   "shift": "",
+   "shift_label": ""
   }
  ],
  "center": [
-  30.3566,
-  -9.53
+  28.4404,
+  -11.1011
  ]
 }
