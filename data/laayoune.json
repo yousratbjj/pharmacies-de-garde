@@ -8,11 +8,11 @@
  "pharmacies": [
   {
    "name": "Pharmacie Alaal",
-   "address": "lotiss. Al Wifak - Autre ville bloc C n°869, Laâyoune",
+   "address": "Lotiss. Al Wifak bloc C n°869, Laâyoune",
    "phone": "+212708262786",
    "lat": 27.113272,
    "lng": -13.180235,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

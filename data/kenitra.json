@@ -7,17 +7,53 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Taibia",
-   "address": "lotiss. Brika n°346 q. TaibIa",
-   "phone": "+212537362500",
-   "lat": 34.275246,
-   "lng": -6.5974252,
-   "shift": "jour",
+   "name": "Pharmacie Al Boustane",
+   "address": "Hay Bir Rami Est Jnane 3 n°903",
+   "phone": "+212622067905",
+   "lat": 34.2231366,
+   "lng": -6.617499,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Du Rif",
+   "address": "506 hay Bir Rami Est",
+   "phone": "+212537363300",
+   "lat": 34.2481677,
+   "lng": -6.5953142,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elandalous",
+   "address": "427 bd Bacha Abdelhamid El Alaoui",
+   "phone": "+212537380622",
+   "lat": 34.261301,
+   "lng": -6.5597712,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Eucalyptus",
+   "address": "138 hay El Haouzia bloc K",
+   "phone": "+212537351075",
+   "lat": 34.2713063,
+   "lng": -6.6201259,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Haitam",
+   "address": "Hay Saknia gpe. Berkane n°6",
+   "phone": "+212537391944",
+   "lat": 34.2498249,
+   "lng": -6.5501621,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2752,
-  -6.5974
+  34.2507,
+  -6.5886
  ]
 }

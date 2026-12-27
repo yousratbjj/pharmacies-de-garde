@@ -7,26 +7,35 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Oum Aicha",
-   "address": "Cité Al Massira rue 21 n°13",
-   "phone": "+212535791552",
-   "lat": 31.9174209,
-   "lng": -4.4214494,
-   "shift": "jour",
+   "name": "Pharmacie Atlas",
+   "address": "Av. Abou Salim Al Ayachi",
+   "phone": "+212535589967",
+   "lat": 31.940313,
+   "lng": -4.414179,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Zerktouni",
-   "address": "54 bd Prince Moulay Abdallah - Autre ville lot. Boutalammine",
-   "phone": "+212750281197",
-   "lat": 31.922847,
-   "lng": -4.441275,
-   "shift": "jour",
+   "name": "Pharmacie Ouled Lhaj",
+   "address": "72 oueld Lhaj rue 34",
+   "phone": "+212535571950",
+   "lat": 31.934092,
+   "lng": -4.408725,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Populaire",
+   "address": "Lot Mly Ali Chérif",
+   "phone": "+212535790685",
+   "lat": 31.9398745,
+   "lng": -4.4504035,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  31.9201,
-  -4.4314
+  31.9381,
+  -4.4244
  ]
 }

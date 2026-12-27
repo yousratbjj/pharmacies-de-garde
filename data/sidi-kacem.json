@@ -8,11 +8,11 @@
  "pharmacies": [
   {
    "name": "Pharmacie ElJoulane",
-   "address": "hay ElMerse n°39",
+   "address": "Hay ElMerse n°39",
    "phone": "+212537591012",
    "lat": 34.216187,
    "lng": -5.710463,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

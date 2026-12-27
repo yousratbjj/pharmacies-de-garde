@@ -7,35 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Jorf",
-   "address": "route pl de jorf, derb aliouat",
-   "phone": "+212528836313",
-   "lat": 30.3489706,
-   "lng": -9.537748,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie populaire",
-   "address": "132, rue ksima",
-   "phone": "+212528834927",
-   "lat": 30.3568301,
-   "lng": -9.5361553,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rahal Ben Ahmed",
-   "address": "103, lot amlal, en face lycée rahal ben ahmed",
-   "phone": "+212528836747",
-   "lat": 30.409047,
-   "lng": -9.5873048,
-   "shift": "jour",
+   "name": "Pharmacie de la Grande Mosquée",
+   "address": "Place de la grande mosquée, q. Tarraste",
+   "phone": "+212528330767",
+   "lat": 30.3494908,
+   "lng": -9.5488863,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3716,
-  -9.5537
+  30.3495,
+  -9.5489
  ]
 }

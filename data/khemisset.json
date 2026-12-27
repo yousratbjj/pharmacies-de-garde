@@ -7,17 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Jnane Zemmour",
-   "address": "Lot Jnane Zemmour 01",
-   "phone": "+212537558342",
-   "lat": 33.8260867,
-   "lng": -6.0714923,
-   "shift": "jour",
+   "name": "Pharmacie Atlas",
+   "address": "142 Avenue Mohammed V",
+   "phone": "",
+   "lat": 33.8258559,
+   "lng": -6.0691902,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie populaire",
+   "address": "147 Rue Ibnou Sina",
+   "phone": "+212537552543",
+   "lat": 33.8280338,
+   "lng": -6.0707597,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8261,
-  -6.0715
+  33.8269,
+  -6.07
  ]
 }

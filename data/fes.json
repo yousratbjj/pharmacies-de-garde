@@ -7,7 +7,25 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ahel Fes",
+   "name": "Amal Chifae",
+   "address": "N°113, lotissement. chams 2 bensouda fès Fes",
+   "phone": "+212535650544",
+   "lat": 34.0404482,
+   "lng": -5.0087851,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Mabrouka",
+   "address": "N 27 Belkhayat Terminus de Bus 37",
+   "phone": "+212535700377",
+   "lat": 34.071724,
+   "lng": -5.00249,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Ahel Fes",
    "address": "N 264 Lot l'Oliveraie - Doha a Cote Quartier Industriel Ain Chkef",
    "phone": "+212535966400",
    "lat": 33.9877828,
@@ -16,11 +34,38 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Alae Arrahmane",
+   "name": "Alae Arrahmane",
    "address": "Ryad Narjiss a Cote Dispensaire et Souk Aouinat El Hajjaj",
    "phone": "+212535616169",
    "lat": 34.0332985,
    "lng": -5.0,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Faculte Echariaa",
+   "address": "Residence Twins, Route de Sefrou",
+   "phone": "+212535766762",
+   "lat": 33.9984657,
+   "lng": -4.9750457,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Farah",
+   "address": "Hay Farah 2 Hay Saada Entre College Al Quods et l'a.R.a.d.E.E.F Agence Farah",
+   "phone": "+212535600514",
+   "lat": 34.0221038,
+   "lng": -5.0122016,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "L'Opera",
+   "address": "Bd. El Hosima Rue Taounat Entre Banque Populaire Atlas et Arrondisement Atlas",
+   "phone": "+212535960503",
+   "lat": 34.0288781,
+   "lng": -4.9951509,
    "shift": "jour",
    "shift_label": ""
   },
@@ -34,62 +79,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Amal Chifae",
-   "address": "n°113, lotissement. chams 2 bensouda fès Fes",
+   "name": "Pharmacie Chifae Oulad Maala",
+   "address": "Hay Ain Chkef douar oulad Maala, Fès",
    "phone": "+212535650544",
    "lat": 34.0404482,
    "lng": -5.0087851,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Faculté Echariaa",
-   "address": "Residence Twins, Route de Sefrou",
-   "phone": "+212535766762",
-   "lat": 33.9984657,
-   "lng": -4.9750457,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE FARAH",
-   "address": "Hay Farah 2 Hay Saada Entre College Al Quods et l'a.R.a.d.E.E.F Agence Farah",
-   "phone": "+212535600514",
-   "lat": 34.0221038,
-   "lng": -5.0122016,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE L'OPERA",
-   "address": "Bd. El Hosima Rue Taounat Entre Banque Populaire Atlas et Arrondisement Atlas",
-   "phone": "+212535960503",
-   "lat": 34.0288781,
-   "lng": -4.9951509,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE MABROUKA",
-   "address": "N 27 Belkhayat Terminus de Bus 37",
-   "phone": "",
-   "lat": 34.071724,
-   "lng": -5.00249,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Touzani",
-   "address": "Hay Tarik 1 a Cote Espace Foire (Ex : Police, Exposition du Cuir .) en Face BMCE (Banque Of Africa)",
-   "phone": "+212535612221",
-   "lat": 34.029135,
-   "lng": -5.0265075,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.0253,
-  -5.0124
+  34.0265,
+  -5.0105
  ]
 }

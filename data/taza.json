@@ -7,26 +7,44 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlMassira",
-   "address": "cité AlMassira 1 bloc 3 n°93",
-   "phone": "+212535211053",
-   "lat": 34.2350843,
-   "lng": -3.9933129,
-   "shift": "jour",
+   "name": "Pharmacie Al Irfane",
+   "address": "35 Rte d Oujda resid. Al Irfane",
+   "phone": "+212535211993",
+   "lat": 34.2272323,
+   "lng": -3.9934905,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ElAlaouiyine",
-   "address": "hay ElAlaouiyine n°45",
-   "phone": "+212535282973",
-   "lat": 34.228817,
-   "lng": -4.013933,
-   "shift": "jour",
+   "name": "Pharmacie Annahda",
+   "address": "Cité An-Nahda bloc \"A\" n°5",
+   "phone": "+212535673256",
+   "lat": 34.229733,
+   "lng": -4.02195,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie ElAmal",
+   "address": "Quartier Aviation bloc 3 n°75",
+   "phone": "+212535674804",
+   "lat": 34.221633,
+   "lng": -4.0033,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Fath",
+   "address": "3 av. 11 Janvier hay Tennis",
+   "phone": "+212535672364",
+   "lat": 34.2139772,
+   "lng": -4.0139717,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.232,
-  -4.0036
+  34.2231,
+  -4.0082
  ]
 }

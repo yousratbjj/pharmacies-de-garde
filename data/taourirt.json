@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ennour",
-   "address": "968 rue Ifrane hay Nahda",
-   "phone": "+212536679261",
-   "lat": 34.41132,
-   "lng": -2.88611,
-   "shift": "jour",
+   "name": "Pharmacie Amal",
+   "address": "6 bd. ElMaghreb ElArabi rte Nationale hay Lakdim",
+   "phone": "+212536694082",
+   "lat": 34.40575,
+   "lng": -2.895717,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4113,
-  -2.8861
+  34.4057,
+  -2.8957
  ]
 }

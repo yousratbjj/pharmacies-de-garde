@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Firdaous",
-   "address": "21 av. Allal Ben Abdellah, Zagora",
-   "phone": "+212524846493",
-   "lat": 30.3319,
-   "lng": -5.83725,
+   "name": "Pharmacie ElBaraka",
+   "address": "17 bd Hassan II",
+   "phone": "+212524847687",
+   "lat": 30.3255147,
+   "lng": -5.8375363,
    "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Israe",
-   "address": "hay El Qods, Zagora",
+   "address": "Hay El Qods",
    "phone": "+212524848819",
    "lat": 30.349423,
    "lng": -5.840955,
@@ -26,7 +26,7 @@
   }
  ],
  "center": [
-  30.3407,
-  -5.8391
+  30.3375,
+  -5.8392
  ]
 }

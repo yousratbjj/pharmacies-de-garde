@@ -8,79 +8,88 @@
  "pharmacies": [
   {
    "name": "Pharmacie Al Amana",
-   "address": "Hay Essalam",
+   "address": "349 Secteur 11 Bloc 16",
    "phone": "+212537807606",
-   "lat": 34.0127439,
-   "lng": -6.8488091,
-   "shift": "jour",
+   "lat": 34.0127707,
+   "lng": -6.8488872,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Athènes",
-   "address": "Sala El Jadida",
-   "phone": "+212537531827",
-   "lat": 34.0035496,
-   "lng": -6.7433659,
-   "shift": "jour",
+   "name": "Pharmacie Al Mohit",
+   "address": "Lot Said Hajji n°1432 Mag N°2, (Route de Kénitra)",
+   "phone": "+212537878796",
+   "lat": 34.0515706,
+   "lng": -6.8125429,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Azzedine",
-   "address": "Al Mohit Abouab Sala",
+   "address": "Route de mahdia résidence annajah 2, immeuble 17 magasin N° 1 Bouchouk",
    "phone": "+212537849195",
-   "lat": 34.087504,
-   "lng": -6.780839,
-   "shift": "jour",
+   "lat": 34.044899,
+   "lng": -6.8140202,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Bentaleb Hajar",
-   "address": "Tabriquet",
+   "address": "180 Bd 6 Novembre Hay Al qods",
    "phone": "+212537861111",
-   "lat": 34.055438,
-   "lng": -6.801925,
-   "shift": "jour",
+   "lat": 34.0552472,
+   "lng": -6.8038282,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie des Villas",
-   "address": "Sala El Jadida",
+   "address": "N°885 C2 Lot Villas Sala Al Jadida, (Prés Hammam Sofia)",
    "phone": "+212537531331",
    "lat": 33.996983,
    "lng": -6.7300312,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Khemis",
+   "address": "37, Avenue Benguerir",
+   "phone": "+212537809821",
+   "lat": 34.0339828,
+   "lng": -6.8000194,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Ilham",
-   "address": "Hay Arrahma",
+   "address": "Hay arrahma Seteur E N°1789, (Prés de la salle Cheradi)",
    "phone": "+212537873236",
    "lat": 34.071921,
    "lng": -6.7856562,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie les Arceaux",
-   "address": "Sidi Moussa",
-   "phone": "+212537781226",
-   "lat": 34.047746,
-   "lng": -6.816266,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Mehdia",
-   "address": "My Ismail",
+   "address": "Hay Moulay Ismail, N°2234 (Prés Ecole Al Amana)",
    "phone": "+212538761420",
    "lat": 34.2648909,
    "lng": -6.6520185,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Parc Addoha",
+   "address": "Laayayda, Salé",
+   "phone": "+212537887373",
+   "lat": 34.0633943,
+   "lng": -6.7632112,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0676,
-  -6.7699
+  34.0662,
+  -6.7789
  ]
 }

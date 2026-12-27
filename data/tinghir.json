@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Saghro",
-   "address": "bd Mohammed V",
-   "phone": "+212524834120",
-   "lat": 31.521386,
-   "lng": -5.5317635,
+   "name": "Pharmacie ElFilaha",
+   "address": "Hay Aït Barra El Filaha",
+   "phone": "",
+   "lat": 31.509514,
+   "lng": -5.5380676,
    "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  31.5214,
-  -5.5318
+  31.5095,
+  -5.5381
  ]
 }

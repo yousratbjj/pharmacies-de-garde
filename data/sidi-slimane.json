@@ -8,11 +8,11 @@
  "pharmacies": [
   {
    "name": "Pharmacie Enassr",
-   "address": "hay Essalam bloc 2 n°32",
+   "address": "Hay Essalam, bloc 2 n°32",
    "phone": "+212537503029",
    "lat": 34.2588689,
    "lng": -5.9277702,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
@@ -21,16 +21,16 @@
    "phone": "+212537502210",
    "lat": 34.2544771,
    "lng": -5.9088475,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Populaire",
-   "address": "av Istiqlal ang. av Nations Unies",
+   "address": "Av Istiqlal ang. av Nations Unies",
    "phone": "+212537502762",
    "lat": 34.2622822,
    "lng": -5.9262334,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   }
  ],

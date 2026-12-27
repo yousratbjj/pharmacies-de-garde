@@ -7,17 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Andalous",
-   "address": "hay Andalous résid. la Mosquée",
-   "phone": "+212537514011",
-   "lat": 33.8941908,
-   "lng": -6.3278453,
-   "shift": "jour",
+   "name": "Pharmacie Intilak",
+   "address": "15 q. Andaloussia",
+   "phone": "+212654044089",
+   "lat": 33.8931051,
+   "lng": -6.3301425,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Kotbiyine",
+   "address": "Hay Rachad Sect. 2 n°561",
+   "phone": "+212537514678",
+   "lat": 33.89852,
+   "lng": -6.3293,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8942,
-  -6.3278
+  33.8958,
+  -6.3297
  ]
 }

@@ -8,11 +8,11 @@
  "pharmacies": [
   {
    "name": "Pharmacie Annarjis",
-   "address": "4 bd Tafilelt - Autre ville",
+   "address": "4 bd Tafilelt",
    "phone": "+212535200459",
    "lat": 34.2243286,
    "lng": -3.3432199,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

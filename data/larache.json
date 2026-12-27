@@ -12,12 +12,21 @@
    "phone": "+212539911313",
    "lat": 35.1942528,
    "lng": -6.1597529,
-   "shift": "jour",
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie AlMaghreb ElJadid",
+   "address": "1871 lot Al Maghreb El Jadid",
+   "phone": "+212539523874",
+   "lat": 35.1646,
+   "lng": -6.1386,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1943,
-  -6.1598
+  35.1794,
+  -6.1492
  ]
 }

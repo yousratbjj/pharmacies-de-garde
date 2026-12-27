@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Sefrihi",
-   "address": "lotiss. Zaitoune bloc F n° 9, Tikiouine",
-   "phone": "+212528290939",
-   "lat": 30.3822804,
-   "lng": -9.4967334,
+   "name": "Pharmacie Al Walidayne",
+   "address": "Hay El Hajeb, bloc 10 rue 25 n°2",
+   "phone": "",
+   "lat": 30.3732072,
+   "lng": -9.4884837,
    "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3823,
-  -9.4967
+  30.3732,
+  -9.4885
  ]
 }

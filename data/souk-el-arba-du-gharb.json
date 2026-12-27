@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Rida",
-   "address": "ouled ben Sbaa Laghzawna, Souk El Arba du Gharb",
-   "phone": "+212537901986",
-   "lat": 34.689154,
-   "lng": -5.988943,
+   "name": "Pharmacie Essalam",
+   "address": "Av Houmane ElFetouaki hay Salam",
+   "phone": "+212537903333",
+   "lat": 34.6760747,
+   "lng": -5.9924021,
    "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6892,
-  -5.9889
+  34.6761,
+  -5.9924
  ]
 }

@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Caré For",
-   "address": "6 bd Mohammed V - Autre ville résid. Addiche 3 imm.A",
-   "phone": "+212524886216",
-   "lat": 30.92003,
-   "lng": -6.91968,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Itrane",
-   "address": "bd Al Maghrib Al Arabi",
-   "phone": "+212669846770",
-   "lat": 30.9258423,
-   "lng": -6.9095214,
-   "shift": "jour",
+   "name": "Pharmacie Al Fadilia",
+   "address": "2 bd Mohammed V lotiss. Ennader",
+   "phone": "+212524886886",
+   "lat": 30.9271763,
+   "lng": -6.8896044,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  30.9229,
-  -6.9146
+  30.9272,
+  -6.8896
  ]
 }

@@ -10,41 +10,41 @@
    "name": "Pharmacie Al Yousr صيدلية اليسر",
    "address": "26 Rue H1",
    "phone": "+212536517529",
-   "lat": 34.661467,
-   "lng": -1.934867,
-   "shift": "jour",
+   "lat": 34.6610302,
+   "lng": -1.9403115,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du Progrès",
-   "address": "92 bd. Maghreb Al Arabi, Oujda",
+   "name": "Pharmacie du Progres",
+   "address": "92 – 94 Bd El Maghreb Al Arabi, près de Dar Sebtti, en face place de Bus92-94",
    "phone": "+212536685510",
-   "lat": 34.6785243,
-   "lng": -1.9113108,
-   "shift": "jour",
+   "lat": 34.6786,
+   "lng": -1.91135,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie El Mrabet صيدلية المرابط",
    "address": "13 bis Boulevard Abderrahmane Mokhtari",
    "phone": "+212536749119",
-   "lat": 34.69685,
-   "lng": -1.8895505,
-   "shift": "jour",
+   "lat": 34.6967468,
+   "lng": -1.8894799,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Hay Toba",
-   "address": "hay AlMohammadi rue 205 ang. rue 226, Oujda",
+   "address": "Angle 205–226 Hay Al Mohammadi (Hay Toba Ext), en face de l'école Ibn Bassam et Khanssa, à gauche du centre de visite technique, station Shell Banana",
    "phone": "+212536520924",
-   "lat": 34.6991884,
-   "lng": -1.9205874,
-   "shift": "jour",
+   "lat": 34.7158667,
+   "lng": -1.9205167,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.684,
-  -1.9141
+  34.6881,
+  -1.9154
  ]
 }

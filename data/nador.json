@@ -7,7 +7,16 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlMahatta",
+   "name": "Pharmacie Al Hikma",
+   "address": "294 bd. Mohammed V Jaadar",
+   "phone": "+212536353338",
+   "lat": 35.15457,
+   "lng": -2.97977,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Almahatta",
    "address": "254 av Hassan II",
    "phone": "+212536604408",
    "lat": 35.1752168,
@@ -25,35 +34,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Hazm",
-   "address": "hay Laâroussi rue 4 n°78",
-   "phone": "+212536606711",
-   "lat": 35.1658108,
-   "lng": -2.922218,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jaadar",
-   "address": "Rte de Zghanghan",
-   "phone": "+212536352755",
-   "lat": 35.15436,
-   "lng": -2.9834345,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Maghreb Arabe",
-   "address": "rte Zeghanghan",
-   "phone": "+212536334855",
-   "lat": 35.170314,
-   "lng": -2.940988,
+   "name": "Pharmacie Ibn Rochd",
+   "address": "70 av des Far",
+   "phone": "+212536603239",
+   "lat": 35.1737402,
+   "lng": -2.9240335,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1655,
-  -2.9469
+  35.1664,
+  -2.9479
  ]
 }

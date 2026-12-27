@@ -8,11 +8,11 @@
  "pharmacies": [
   {
    "name": "Pharmacie Route Sebt",
-   "address": "rte Sebt Biougra-Chtouka Ait Baha",
+   "address": "Rte Sebt Biougra-Chtouka Ait Baha",
    "phone": "+212528810698",
    "lat": 30.2110429,
    "lng": -9.368478,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

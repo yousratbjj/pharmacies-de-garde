@@ -34,35 +34,35 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Addoha Dkhissa",
-   "address": "28 douar Zoualeth Dkhissa, Meknès",
-   "phone": "+212535433959",
-   "lat": 33.8984168,
-   "lng": -5.4739634,
-   "shift": "jour",
+   "name": "Pharmacie Al Hanane",
+   "address": "200.000 Logements Hay Rihane ex Ibn Rochd à Gauche de la Rentrée principale de l'Hôpital Med V Hamri",
+   "phone": "+212535400708",
+   "lat": 33.9054484,
+   "lng": -5.5420253,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlFarabi",
-   "address": "34, Derb Essour, Diour Jaafar Touarga",
-   "phone": "+212535450970",
-   "lat": 33.8741322,
-   "lng": -5.5653916,
-   "shift": "jour",
+   "name": "Pharmacie Bounoua",
+   "address": "3 rue Bir Anzarane. route Ezzaki. 20m du Clinique Ibn Rchd. Hamriya",
+   "phone": "+212535604774",
+   "lat": 33.8923247,
+   "lng": -5.547768,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Avenue Sekka",
-   "address": "41 rue Sekka Ain Bidrou Borj My. Omar, Meknès",
-   "phone": "+212535524848",
-   "lat": 33.907467,
-   "lng": -5.529488,
-   "shift": "jour",
+   "name": "Pharmacie Jawharat Toulal",
+   "address": "57 lotiss. Al Massira",
+   "phone": "+212669749098",
+   "lat": 33.8859027,
+   "lng": -5.5976791,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8853,
-  -5.5424
+  33.8859,
+  -5.5622
  ]
 }

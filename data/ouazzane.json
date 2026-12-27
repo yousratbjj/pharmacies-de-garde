@@ -8,11 +8,11 @@
  "pharmacies": [
   {
    "name": "Pharmacie El bidaoui",
-   "address": "81 bd Tarfaya - Autre ville quartier Palestine",
+   "address": "81 bd Tarfaya quartier Palestine",
    "phone": "",
    "lat": 34.80137,
    "lng": -5.5845061,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
