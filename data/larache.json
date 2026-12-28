@@ -1,27 +1,27 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlAndalous",
+   "name": "Pharmacie Alandalous",
    "address": "165 av. Moulay Ismail",
    "phone": "+212539911313",
    "lat": 35.1942528,
    "lng": -6.1597529,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlMaghreb ElJadid",
+   "name": "Pharmacie Almaghreb Eljadid",
    "address": "1871 lot Al Maghreb El Jadid",
    "phone": "+212539523874",
    "lat": 35.1646,
    "lng": -6.1386,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

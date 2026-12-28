@@ -1,7 +1,7 @@
 {
  "city": "azrou",
  "label": "Azrou",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/azrou",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212535560438",
    "lat": 33.4423969,
    "lng": -5.2354294,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

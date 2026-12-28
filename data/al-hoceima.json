@@ -1,23 +1,23 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Hilal",
-   "address": "105 av Sidi Abid",
-   "phone": "+212539980033",
-   "lat": 35.2520695,
-   "lng": -3.9342765,
-   "shift": "nuit",
+   "name": "Pharmacie Nouvelle",
+   "address": "4 rue Idriss Al Akbar",
+   "phone": "+212539982093",
+   "lat": 35.24325,
+   "lng": -3.930083,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2521,
-  -3.9343
+  35.2433,
+  -3.9301
  ]
 }

@@ -1,95 +1,32 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chbicheb",
-   "address": "Lotiss. Zitouna km 6",
-   "phone": "+212535511904",
-   "lat": 33.853781,
-   "lng": -5.5132114,
+   "name": "Pharmacie Prestige",
+   "address": "Anassi Imm 72 Route de Ensam Marjane.",
+   "phone": "+212535463672",
+   "lat": 33.854095,
+   "lng": -5.5633706,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Dalia",
-   "address": "538 lotiss. Ismailia Al Mountazah 2 Meknes",
-   "phone": "+212618889668",
-   "lat": 33.8560893,
-   "lng": -5.588122,
+   "name": "Pharmacie Riad Salam",
+   "address": "24, lotiss. Fatiha, Riad I",
+   "phone": "+212535454977",
+   "lat": 33.8861691,
+   "lng": -5.5785565,
    "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de l'Université",
-   "address": "2, av Ahmed Ben Hmad, Dighoussi Zitoune",
-   "phone": "+212535537435",
-   "lat": 33.8687658,
-   "lng": -5.5490291,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hopital Sidi Said",
-   "address": "1 rue Rahba Jdida dar Al Atfal",
-   "phone": "+212535553705",
-   "lat": 33.8935053,
-   "lng": -5.5829801,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kobbat Essouk",
-   "address": "6, kobbat Essouk, kiss. ben Aouad",
-   "phone": "+212535556499",
-   "lat": 33.8950411,
-   "lng": -5.5654722,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Saadi",
-   "address": "Lotiss. Chahdia, bloc b résid Sunasr. à côté collège Mansour Chahdia. ou Marjane. Hôtel Menzeh Dalia. Marjane Al Manssour",
-   "phone": "+212532031404",
-   "lat": 33.8652705,
-   "lng": -5.5901606,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Amal",
-   "address": "1 rue Driba Bab Lahjar Sidi Amer - Medina",
-   "phone": "+212535530786",
-   "lat": 33.892461,
-   "lng": -5.5591006,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Hanane",
-   "address": "200.000 Logements Hay Rihane ex Ibn Rochd à Gauche de la Rentrée principale de l'Hôpital Med V Hamri",
-   "phone": "+212535400708",
-   "lat": 33.9054484,
-   "lng": -5.5420253,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Annajat",
-   "address": "Hay Marjane 6, Bab Bettioui n°170",
-   "phone": "+212535536287",
-   "lat": 33.8720197,
-   "lng": -5.5695681,
-   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.878,
-  -5.5622
+  33.8701,
+  -5.571
  ]
 }

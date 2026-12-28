@@ -1,95 +1,50 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Amal Chifae",
-   "address": "N°113, lotissement. chams 2 bensouda Fes",
-   "phone": "+212601919462",
-   "lat": 34.0404482,
-   "lng": -5.0087851,
-   "shift": "24h",
+   "name": "Pharmacie Al Falah",
+   "address": "Lot 3 N°129 Al Hadika 1 Rte de Meknes à côté R.a.d.E.E.F Oued",
+   "phone": "+212535631412",
+   "lat": 34.0550044,
+   "lng": -5.0287002,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Mabrouka",
-   "address": "N 27 Belkhayat Terminus de Bus 37",
-   "phone": "+212535700377",
-   "lat": 34.071724,
-   "lng": -5.00249,
-   "shift": "24h",
+   "name": "Pharmacie Bouramana",
+   "address": "N° 29 Derb Cristiani à côté de l'Ecole Mekouar Bouremana",
+   "phone": "+212535733320",
+   "lat": 34.0225701,
+   "lng": -4.9940671,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Ahel Fes",
-   "address": "N 264 Lot l'Oliveraie - Doha à côté Quartier Industriel Ain Chkef",
-   "phone": "+212535966400",
-   "lat": 33.9877828,
-   "lng": -5.0407775,
-   "shift": "24h",
+   "name": "Pharmacie Kamal",
+   "address": "N 12 Rue Blad Saadani Sehb El Ward à côté du Terminus 5312",
+   "phone": "+212535762065",
+   "lat": 34.0571051,
+   "lng": -4.9544992,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Alae Arrahmane",
-   "address": "Ryad Narjiss à côté Dispensaire et Souk Aouinat El Hajjaj",
-   "phone": "+212535616169",
-   "lat": 34.0332985,
-   "lng": -5.0,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Faculte Echariaa",
-   "address": "Residence Twins, Route de Sefrou",
-   "phone": "+212535766762",
-   "lat": 33.9984657,
-   "lng": -4.9750457,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Farah",
-   "address": "Hay Farah 2 Hay Saada Entre College Al Quods et la RADEEF Agence Farah",
-   "phone": "+212535600514",
-   "lat": 34.0221038,
-   "lng": -5.0122016,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "L'Opera",
-   "address": "Bd. El Hosima Rue Taounat Entre Banque Populaire Atlas et Arrondisement Atlas",
-   "phone": "+212535960503",
-   "lat": 34.0288781,
-   "lng": -4.9951509,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AL QUODS",
-   "address": "Bd Principal N 1 Bensouda près Station Petit Taxi",
-   "phone": "+212535655068",
-   "lat": 34.0154722,
-   "lng": -5.0509725,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Chifae Oulad Maala",
-   "address": "Hay Ain Chkef douar oulad Maala, Fès",
-   "phone": "+212666271416",
-   "lat": 34.0404482,
-   "lng": -5.0087851,
+   "name": "Pharmacie l'Avenir",
+   "address": "N°122 Lot Tawfiq Quartier El Merja",
+   "phone": "+212535728299",
+   "lat": 34.0303541,
+   "lng": -5.0410357,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0265,
-  -5.0105
+  34.0413,
+  -5.0046
  ]
 }

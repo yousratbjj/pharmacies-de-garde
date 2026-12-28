@@ -1,104 +1,86 @@
 {
  "city": "mohammedia",
  "label": "Mohammedia",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mohammedia",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Aicha",
-   "address": "74, Lot Essalam EL Alia",
+   "address": "74, lotiss. Essalam",
    "phone": "+212523282805",
    "lat": 33.6933043,
    "lng": -7.3582414,
-   "shift": "",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Akssa",
+   "address": "Bd Palestine n° 5 lotissement ben hamdoun El Alia",
+   "phone": "",
+   "lat": 33.687663,
+   "lng": -7.3744439,
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Bismillah",
-   "address": "Hay Rachidia III Ecran samir n°39 Alia, Mohammedia",
+   "address": "Hay Errachidia III, Ecran samir n°39 Alia",
    "phone": "+212523280717",
    "lat": 33.6835563,
    "lng": -7.3856494,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Bradaa",
-   "address": "N° 700 la Colline Pont Al Qods",
+   "address": "700, lotiss. la Colline",
    "phone": "+212523312473",
    "lat": 33.7003444,
    "lng": -7.3700723,
-   "shift": "",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Chifa",
+   "address": "N° 213 bloc b hassania 2 el Alia",
+   "phone": "+212523282252",
+   "lat": 33.6819655,
+   "lng": -7.3983658,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de la Piscine",
+   "address": "Bd Abderrahmane Serghini",
+   "phone": "+212523311907",
+   "lat": 33.6955762,
+   "lng": -7.39261,
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie de l'Hôpital",
-   "address": "56-57 rue de la Fontaine quartier Nicholas",
+   "address": "56, rue la Fontaine, hay Nicolas",
    "phone": "+212523315166",
    "lat": 33.5829423,
    "lng": -7.6181703,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie des Eucalyptus",
-   "address": "242 Rues El Jahid et Ibn Abi Zaraa lot. Wafa",
+   "address": "242 rue El Jahid et Ibn Abi Zaraa lot. Wafa",
    "phone": "+212523301226",
    "lat": 33.6975761,
    "lng": -7.3953194,
-   "shift": "",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Essalam",
-   "address": "Lot 122 bloc c hassania 2 El Alia",
-   "phone": "+212523284338",
-   "lat": 33.6757058,
-   "lng": -7.3896294,
-   "shift": "",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jamila",
-   "address": "145 Bd Tadla derb jamila El Alia",
-   "phone": "+212523315128",
-   "lat": 33.545992,
-   "lng": -7.5764371,
-   "shift": "",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Laayoune",
-   "address": "N° 35 lotissement de la gare El Alia",
-   "phone": "+212521232620",
-   "lat": 33.6943834,
-   "lng": -7.3843837,
-   "shift": "",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mannesman",
-   "address": "4 Bd Hassan 2 mannesman plage",
-   "phone": "+212523305666",
-   "lat": 33.5576503,
-   "lng": -7.6449408,
-   "shift": "",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Miramar",
-   "address": "42 bd des F.a.r., Mohammedia",
-   "phone": "+212523310798",
-   "lat": 33.7041942,
-   "lng": -7.3950434,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.6536,
-  -7.4518
+  33.6779,
+  -7.4116
  ]
 }

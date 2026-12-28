@@ -1,32 +1,41 @@
 {
  "city": "safi",
  "label": "Safi",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/safi",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Centrale",
-   "address": "74 rue Lakhmiss q.i.",
-   "phone": "+212524464498",
-   "lat": 32.2857231,
-   "lng": -9.2422753,
-   "shift": "nuit",
+   "name": "Pharmacie Lamine",
+   "address": "Rue El Menzel n° 203, Zaouia Dar Bouaouda, près de Souar Faouzi",
+   "phone": "+212524652219",
+   "lat": 32.2612822,
+   "lng": -9.2448455,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Marouan",
-   "address": "Rte Sidi Bouzid",
-   "phone": "+212524664646",
-   "lat": 32.323828,
-   "lng": -9.251686,
-   "shift": "nuit",
+   "name": "Pharmacie Lemkhoudem",
+   "address": "Rue Wifak q. Fkih Haskouri Miftah El Kheir",
+   "phone": "+212524668663",
+   "lat": 32.3267386,
+   "lng": -9.223819,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mouslih",
+   "address": "931 lotiss. Marja q. Chems",
+   "phone": "+212525033989",
+   "lat": 32.2855676,
+   "lng": -9.2090895,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.3048,
-  -9.247
+  32.2912,
+  -9.2259
  ]
 }

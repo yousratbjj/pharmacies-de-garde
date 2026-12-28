@@ -1,7 +1,7 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
@@ -16,7 +16,16 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du Progres",
+   "name": "Pharmacie Dar Taliba",
+   "address": "À côté de Dar Taliba, entre la nouvelle Wilaya et l'hôpital de l'Université « CHU » (ex Ph. Faculté de Médecine)",
+   "phone": "+212536500550",
+   "lat": 34.662,
+   "lng": -1.9114667,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie du Progrés",
    "address": "92 – 94 Bd El Maghreb Al Arabi, près de Dar Sebtti, en face place de Bus92-94",
    "phone": "+212536685510",
    "lat": 34.6786,
@@ -41,10 +50,37 @@
    "lng": -1.9205167,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Manbae Rabie",
+   "address": "1 Rte Touissit Manzeh 1 Sahb Alkhayl",
+   "phone": "+212536543195",
+   "lat": 34.646655,
+   "lng": -1.866449,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sammara Centrale",
+   "address": "Hay Sammara",
+   "phone": "",
+   "lat": 34.6484397,
+   "lng": -1.9447965,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Zone Industrielle",
+   "address": "Route d’Algerie prés du pont Maghniya",
+   "phone": "+212536708900",
+   "lat": 34.7046667,
+   "lng": -1.8956667,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.6881,
-  -1.9154
+  34.6768,
+  -1.91
  ]
 }

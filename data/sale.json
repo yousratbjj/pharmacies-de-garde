@@ -1,18 +1,27 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie El Khemis",
+   "address": "37, avenue Benguerir",
+   "phone": "+212537809821",
+   "lat": 34.0339828,
+   "lng": -6.8000194,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Al Amana",
-   "address": "349 Secteur 11 Bloc 16",
+   "address": "349 secteur 11 bloc 16",
    "phone": "+212537807606",
-   "lat": 34.0127707,
-   "lng": -6.8488872,
-   "shift": "nuit",
+   "lat": 34.0127439,
+   "lng": -6.8488091,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,25 +30,25 @@
    "phone": "+212537878796",
    "lat": 34.0515706,
    "lng": -6.8125429,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Athènes",
-   "address": "Sala El Jadida, Salé",
+   "address": "3, bd Abderrahim Bouabid, C4",
    "phone": "+212537531827",
    "lat": 34.044899,
    "lng": -6.8140202,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Azzedine",
-   "address": "Route de mahdia résidence annajah 2, immeuble 17 magasin N° 1 Bouchouk",
+   "address": "Route de Mahdia résidence Annajah 2 immeuble 17 magasin n° 1bouchouk",
    "phone": "+212537849195",
    "lat": 34.044899,
    "lng": -6.8140202,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -48,48 +57,21 @@
    "phone": "+212537861111",
    "lat": 34.0552472,
    "lng": -6.8038282,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Khemis",
-   "address": "37, Avenue Benguerir",
-   "phone": "+212537809821",
-   "lat": 34.0339828,
-   "lng": -6.8000194,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ilham",
-   "address": "Hay arrahma Seteur E N°1789, (Prés de la salle Cheradi)",
-   "phone": "+212537873236",
-   "lat": 34.071921,
-   "lng": -6.7856562,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mehdia",
-   "address": "Hay Moulay Ismail, N°2234 (Prés Ecole Al Amana)",
-   "phone": "+212538761420",
-   "lat": 34.2648909,
-   "lng": -6.6520185,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Parc Addoha",
-   "address": "Laayayda, Salé",
-   "phone": "+212537887373",
-   "lat": 34.0633943,
-   "lng": -6.7632112,
-   "shift": "nuit",
+   "name": "Pharmacie des Villas",
+   "address": "N°885 c2 lot Villas Sala Al Jadida (prés hammam Sofia)",
+   "phone": "+212537531331",
+   "lat": 33.996983,
+   "lng": -6.7300312,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0715,
-  -6.7882
+  34.0343,
+  -6.8033
  ]
 }

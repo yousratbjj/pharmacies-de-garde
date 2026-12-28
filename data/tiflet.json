@@ -1,32 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Intilak",
-   "address": "15 q. Andaloussia",
-   "phone": "+212654044089",
-   "lat": 33.8931051,
-   "lng": -6.3301425,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kotbiyine",
-   "address": "Hay Rachad Sect. 2 n°561",
-   "phone": "+212537514678",
-   "lat": 33.89852,
-   "lng": -6.3293,
-   "shift": "nuit",
+   "name": "Pharmacie Ibn Nafiss",
+   "address": "33 rue Mohammed V",
+   "phone": "",
+   "lat": 33.8951312,
+   "lng": -6.3306736,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8958,
-  -6.3297
+  33.8951,
+  -6.3307
  ]
 }

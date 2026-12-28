@@ -1,7 +1,7 @@
 {
  "city": "khemisset",
  "label": "Khémisset",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khemisset",
  "kind": "roster",
@@ -12,16 +12,16 @@
    "phone": "",
    "lat": 33.8258559,
    "lng": -6.0691902,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie populaire",
+   "name": "Pharmacie Populaire",
    "address": "147 Rue Ibnou Sina",
    "phone": "+212537552543",
    "lat": 33.8280338,
    "lng": -6.0707597,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

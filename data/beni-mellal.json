@@ -1,14 +1,14 @@
 {
  "city": "beni-mellal",
  "label": "Béni Mellal",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/beni-mellal",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Bourra",
-   "address": "10 bd. Mohammed V rte de Marrakech",
+   "address": "10 Bd. Mohammed V Rte De Marrakech",
    "phone": "+212523420007",
    "lat": 32.3321,
    "lng": -6.3640833,
@@ -26,7 +26,7 @@
   },
   {
    "name": "Pharmacie Ibn Sina",
-   "address": "178 av. Bourkia, Beni Mellal",
+   "address": "178, Av. Bourkia",
    "phone": "+212523482467",
    "lat": 32.3383223,
    "lng": -6.345513,
@@ -34,8 +34,17 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Khelloufi",
+   "address": "Lotissement El Waha",
+   "phone": "+212523488833",
+   "lat": 32.334193,
+   "lng": -6.353335,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Rabat",
-   "address": "Rue de Rabat q. Elhouda bloc 2 n°40, Beni Mellal",
+   "address": "Rue De Rabat, Q. Elhouda, Bloc 2 N°40",
    "phone": "+212523482851",
    "lat": 32.3437348,
    "lng": -6.3537675,
@@ -43,17 +52,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie RAM",
-   "address": "23 bd Hassan II imm. Belle vue, Beni Mellal",
+   "name": "Pharmacie Ram",
+   "address": "23 Bd Hassan Ii Imm. Belle Vue",
    "phone": "+212523429824",
    "lat": 32.3265712,
    "lng": -6.3570886,
    "shift": "24h",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Route de Marrakech",
+   "address": "6 hay Ait Siham ouled Ayad ouled Slimane",
+   "phone": "+212523482844",
+   "lat": 32.3163808,
+   "lng": -6.3915679,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  32.3348,
-  -6.3533
+  32.3321,
+  -6.3587
  ]
 }

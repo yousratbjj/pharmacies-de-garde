@@ -1,7 +1,7 @@
 {
  "city": "tan-tan",
  "label": "Tan-Tan",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tan-tan",
  "kind": "roster",
@@ -16,26 +16,80 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ichbilia",
-   "address": "55 rue Ichbilia bloc Z, Tan",
-   "phone": "+212528765859",
-   "lat": 28.434473,
-   "lng": -11.10331,
+   "name": "Pharmacie AlJanoub",
+   "address": "190 bd Bir Anzarane, Tan",
+   "phone": "+212528765454",
+   "lat": 28.43925,
+   "lng": -11.108983,
    "shift": "",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Tiguiria",
-   "address": "Hay Tiguiria, Tan",
-   "phone": "+212528765872",
-   "lat": 28.444667,
-   "lng": -11.107117,
+   "name": "Pharmacie Almadina",
+   "address": "52 rue Tarfaya, Tan",
+   "phone": "+212528877264",
+   "lat": 28.439967,
+   "lng": -11.110633,
+   "shift": "",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Mahata",
+   "address": "Bd Mohammed V ang rue ouled Tidrarine, Tan",
+   "phone": "+212528878066",
+   "lat": 28.427905,
+   "lng": -11.109501,
+   "shift": "",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Andalous",
+   "address": "Hay Sahara bloc C n°7, Tan",
+   "phone": "+212528765252",
+   "lat": 28.437517,
+   "lng": -11.112967,
+   "shift": "",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Avenue Assalam",
+   "address": "67 av Assalam hay Jadid, Tan",
+   "phone": "+212528766333",
+   "lat": 28.440867,
+   "lng": -11.08905,
+   "shift": "",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Avenue Hassan II",
+   "address": "Hay El Massira Al Khadra, Tan",
+   "phone": "+212528765614",
+   "lat": 28.43566,
+   "lng": -11.09398,
+   "shift": "",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bir Anzarane",
+   "address": "88 av. Bir Anzaran, Tan",
+   "phone": "+212528878478",
+   "lat": 28.4404,
+   "lng": -11.09545,
+   "shift": "",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bouanane",
+   "address": "519 av. Mohamed V Ain Rahma, Tan",
+   "phone": "+212528765774",
+   "lat": 28.42635,
+   "lng": -11.109567,
    "shift": "",
    "shift_label": ""
   }
  ],
  "center": [
-  28.4404,
-  -11.1011
+  28.4367,
+  -11.1026
  ]
 }

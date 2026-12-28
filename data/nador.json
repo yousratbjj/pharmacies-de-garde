@@ -1,7 +1,7 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
@@ -25,24 +25,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hamama",
-   "address": "K050 rte de Zghanghan km 5 Ehaddaden",
-   "phone": "+212536330425",
-   "lat": 35.1620235,
-   "lng": -2.9649007,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Rochd",
-   "address": "70 av des Far",
-   "phone": "+212536603239",
-   "lat": 35.1737402,
-   "lng": -2.9240335,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Ismailia",
    "address": "92 av. Abdelkhalek Torres",
    "phone": "+212536332408",
@@ -62,7 +44,7 @@
   }
  ],
  "center": [
-  35.1686,
-  -2.9422
+  35.1689,
+  -2.9411
  ]
 }

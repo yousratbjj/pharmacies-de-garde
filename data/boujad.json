@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Haddioui",
-   "address": "2 lotiss. Al Majd",
-   "phone": "+212623950016",
-   "lat": 32.77353,
-   "lng": -6.37133,
-   "shift": "nuit",
+   "name": "Pharmacie ElMoujahidine",
+   "address": "55 av. ElMoujahidine",
+   "phone": "+212523414226",
+   "lat": 32.774344,
+   "lng": -6.390644,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7735,
-  -6.3713
+  32.7743,
+  -6.3906
  ]
 }

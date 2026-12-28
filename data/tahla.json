@@ -1,23 +1,23 @@
 {
  "city": "tahla",
  "label": "Tahla",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tahla",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Tazaka",
-   "address": "109 Bd. 3 Mars",
-   "phone": "+212535678608",
-   "lat": 34.046483,
-   "lng": -4.426683,
-   "shift": "nuit",
+   "name": "Pharmacie Ennacer",
+   "address": "Av Ennacer",
+   "phone": "+212535678951",
+   "lat": 34.0542897,
+   "lng": -4.4259259,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0465,
-  -4.4267
+  34.0543,
+  -4.4259
  ]
 }

@@ -1,18 +1,18 @@
 {
  "city": "oued-zem",
  "label": "Oued Zem",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oued-zem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie La Mosquée",
+   "name": "Pharmacie la Mosquée",
    "address": "106 bloc B Jamila Extention",
    "phone": "+212523520047",
    "lat": 32.8996485,
    "lng": -6.7751918,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
