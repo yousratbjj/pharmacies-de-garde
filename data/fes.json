@@ -8,7 +8,7 @@
  "pharmacies": [
   {
    "name": "Amal Chifae",
-   "address": "N°113, lotissement. chams 2 bensouda fès Fes",
+   "address": "N°113, lotissement. chams 2 bensouda Fes",
    "phone": "+212601919462",
    "lat": 34.0404482,
    "lng": -5.0087851,
@@ -26,7 +26,7 @@
   },
   {
    "name": "Ahel Fes",
-   "address": "N 264 Lot l'Oliveraie - Doha a Cote Quartier Industriel Ain Chkef",
+   "address": "N 264 Lot l'Oliveraie - Doha à côté Quartier Industriel Ain Chkef",
    "phone": "+212535966400",
    "lat": 33.9877828,
    "lng": -5.0407775,
@@ -35,7 +35,7 @@
   },
   {
    "name": "Alae Arrahmane",
-   "address": "Ryad Narjiss a Cote Dispensaire et Souk Aouinat El Hajjaj",
+   "address": "Ryad Narjiss à côté Dispensaire et Souk Aouinat El Hajjaj",
    "phone": "+212535616169",
    "lat": 34.0332985,
    "lng": -5.0,
@@ -53,7 +53,7 @@
   },
   {
    "name": "Farah",
-   "address": "Hay Farah 2 Hay Saada Entre College Al Quods et l'a.R.a.d.E.E.F Agence Farah",
+   "address": "Hay Farah 2 Hay Saada Entre College Al Quods et la RADEEF Agence Farah",
    "phone": "+212535600514",
    "lat": 34.0221038,
    "lng": -5.0122016,
@@ -71,7 +71,7 @@
   },
   {
    "name": "Pharmacie AL QUODS",
-   "address": "Bd Principal N 1 Bensouda Pres Station Petit Taxi",
+   "address": "Bd Principal N 1 Bensouda près Station Petit Taxi",
    "phone": "+212535655068",
    "lat": 34.0154722,
    "lng": -5.0509725,

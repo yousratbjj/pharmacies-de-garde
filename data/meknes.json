@@ -18,7 +18,7 @@
   {
    "name": "Pharmacie Dalia",
    "address": "538 lotiss. Ismailia Al Mountazah 2 Meknes",
-   "phone": "+212535462337",
+   "phone": "+212618889668",
    "lat": 33.8560893,
    "lng": -5.588122,
    "shift": "jour",
@@ -36,7 +36,7 @@
   {
    "name": "Pharmacie Hopital Sidi Said",
    "address": "1 rue Rahba Jdida dar Al Atfal",
-   "phone": "+212532454500",
+   "phone": "+212535553705",
    "lat": 33.8935053,
    "lng": -5.5829801,
    "shift": "jour",
@@ -53,8 +53,8 @@
   },
   {
    "name": "Pharmacie Saadi",
-   "address": "Lotiss. Chahdia, bloc b résid Sunasr. a cote collège Mansour Chahdia. ou Marjane. Hôtel Menzeh Dalia. Marjane Al Manssour",
-   "phone": "",
+   "address": "Lotiss. Chahdia, bloc b résid Sunasr. à côté collège Mansour Chahdia. ou Marjane. Hôtel Menzeh Dalia. Marjane Al Manssour",
+   "phone": "+212532031404",
    "lat": 33.8652705,
    "lng": -5.5901606,
    "shift": "jour",
@@ -66,7 +66,7 @@
    "phone": "+212535530786",
    "lat": 33.892461,
    "lng": -5.5591006,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -75,7 +75,7 @@
    "phone": "+212535400708",
    "lat": 33.9054484,
    "lng": -5.5420253,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -84,7 +84,7 @@
    "phone": "+212535536287",
    "lat": 33.8720197,
    "lng": -5.5695681,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

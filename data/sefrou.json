@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chabbak",
-   "address": "Q. Chabbak 1 n°117 bis",
-   "phone": "+212535969207",
-   "lat": 33.8299922,
-   "lng": -4.8383002,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie la Province",
-   "address": "Q. Chram v.n.",
-   "phone": "+212535682139",
-   "lat": 33.8270109,
-   "lng": -4.8398992,
-   "shift": "jour",
+   "name": "Pharmacie Route de Boulmane",
+   "address": "72 lotiss. Moulay Ismail",
+   "phone": "+212611262805",
+   "lat": 33.807883,
+   "lng": -4.830683,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8285,
-  -4.8391
+  33.8079,
+  -4.8307
  ]
 }
