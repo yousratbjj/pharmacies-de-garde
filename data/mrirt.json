@@ -1,23 +1,23 @@
 {
  "city": "mrirt",
  "label": "Mrirt",
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mrirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Douyazane",
-   "address": "395 hay El Farah - Autre ville zelaqua",
-   "phone": "+212535392466",
-   "lat": 33.164421,
-   "lng": -5.571539,
+   "name": "Pharmacie Oum Rabie",
+   "address": "333 bd Mohammed V Boulachfar",
+   "phone": "+212535391478",
+   "lat": 32.9382728,
+   "lng": -5.6746518,
    "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.1644,
-  -5.5715
+  32.9383,
+  -5.6747
  ]
 }
