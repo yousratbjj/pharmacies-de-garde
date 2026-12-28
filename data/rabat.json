@@ -1,45 +1,18 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Abi Hourayra",
-   "address": "Yacoub El Mansour, Rabat",
-   "phone": "+212537795072",
-   "lat": 33.9881489,
-   "lng": -6.8824375,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Jazaa",
-   "address": "Medina",
-   "phone": "+212537721002",
-   "lat": 34.026735,
-   "lng": -6.8405101,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Chellah",
-   "address": "Centre Ville",
-   "phone": "+212537724723",
-   "lat": 34.0223999,
-   "lng": -6.8345399,
-   "shift": "jour",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie de l'Agdal",
    "address": "Avenue des nations unies, rue ibn hanbal, Résidence ibn khaldoun, (à proximité de Paul Agdal et de la clinique des nations unies)",
    "phone": "+212537671600",
    "lat": 33.9887734,
    "lng": -6.848024,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,7 +21,7 @@
    "phone": "+212537630417",
    "lat": 33.9988096,
    "lng": -6.8125718,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -57,39 +30,21 @@
    "phone": "+212537756756",
    "lat": 33.9788267,
    "lng": -6.8222431,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Toumerte",
-   "address": "Ocean-Orangers",
-   "phone": "+212537702095",
-   "lat": 34.0206986,
-   "lng": -6.8403301,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Warda",
    "address": "7. Avenue Bir Kacem Souissi",
    "phone": "+212537659977",
-   "lat": 33.9580134,
-   "lng": -6.8482804,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Yacoub El Mansour",
-   "address": "IM 2 Mag 4 Av Al Majd /Massira 5, (En face terrain FUS) C.Y.M6",
-   "phone": "+212537294841",
-   "lat": 34.0218454,
-   "lng": -6.8408929,
-   "shift": "jour",
+   "lat": 33.9579784,
+   "lng": -6.8482276,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0005,
-  -6.8411
+  33.9811,
+  -6.8328
  ]
 }
