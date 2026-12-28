@@ -1,13 +1,13 @@
 {
  "city": "chefchaouen",
  "label": "Chefchaouen",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/chefchaouen",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElMachichi",
+   "name": "Pharmacie Elmachichi",
    "address": "Bd. El Machichi",
    "phone": "+212539987149",
    "lat": 35.170529,
