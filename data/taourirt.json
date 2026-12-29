@@ -1,23 +1,23 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-26",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Amal",
-   "address": "6 bd. ElMaghreb ElArabi rte Nationale hay Lakdim",
-   "phone": "+212536694082",
-   "lat": 34.40575,
-   "lng": -2.895717,
-   "shift": "nuit",
+   "name": "Pharmacie Oued Za",
+   "address": "244 X av My Abdellah hay Takaddoum",
+   "phone": "+212536694659",
+   "lat": 34.4008955,
+   "lng": -2.8982261,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4057,
-  -2.8957
+  34.4009,
+  -2.8982
  ]
 }
