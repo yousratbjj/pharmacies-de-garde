@@ -12,16 +12,16 @@
    "phone": "+212523282805",
    "lat": 33.6933043,
    "lng": -7.3582414,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Al Akssa",
    "address": "Bd Palestine n° 5 lotissement ben hamdoun El Alia",
-   "phone": "",
+   "phone": "+212523281080",
    "lat": 33.687663,
    "lng": -7.3744439,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212523280717",
    "lat": 33.6835563,
    "lng": -7.3856494,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
@@ -39,25 +39,25 @@
    "phone": "+212523312473",
    "lat": 33.7003444,
    "lng": -7.3700723,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Chifa",
    "address": "N° 213 bloc b hassania 2 el Alia",
    "phone": "+212523282252",
-   "lat": 33.6819655,
-   "lng": -7.3983658,
-   "shift": "jour",
+   "lat": 33.5726612,
+   "lng": -7.67402,
+   "shift": "",
    "shift_label": ""
   },
   {
    "name": "Pharmacie de la Piscine",
    "address": "Bd Abderrahmane Serghini",
    "phone": "+212523311907",
-   "lat": 33.6955762,
-   "lng": -7.39261,
-   "shift": "jour",
+   "lat": 33.6956437,
+   "lng": -7.3903903,
+   "shift": "",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212523315166",
    "lat": 33.5829423,
    "lng": -7.6181703,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
@@ -75,12 +75,12 @@
    "phone": "+212523301226",
    "lat": 33.6975761,
    "lng": -7.3953194,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   }
  ],
  "center": [
-  33.6779,
-  -7.4116
+  33.6642,
+  -7.4458
  ]
 }

@@ -7,44 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie 21 Août",
-   "address": "Rue 21 Août bloc D n°3",
-   "phone": "+212523561012",
-   "lat": 32.8826763,
-   "lng": -6.9159339,
-   "shift": "jour",
+   "name": "Pharmacie Irfane",
+   "address": "Rte Al Khatawate lotiss Al Hamraa n°12",
+   "phone": "+212540007324",
+   "lat": 32.884311,
+   "lng": -6.920099,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Assouna",
-   "address": "34 lot. AlOuhoud hay Riad",
-   "phone": "+212523490560",
-   "lat": 32.8770811,
-   "lng": -6.9288784,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Essaten",
-   "address": "29 rue Allal ElFassi bloc U q. Ennahda",
-   "phone": "+212523566833",
-   "lat": 32.893864,
-   "lng": -6.900969,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Grand Maghreb",
-   "address": "814 bd Al Maghrib Al Arabi hay ElQods",
-   "phone": "+212523567895",
-   "lat": 32.8873925,
-   "lng": -6.9279442,
-   "shift": "jour",
+   "name": "Pharmacie Yasser",
+   "address": "Hay El Inbiate",
+   "phone": "+212662796716",
+   "lat": 32.8739392,
+   "lng": -6.9308256,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.8853,
-  -6.9184
+  32.8791,
+  -6.9255
  ]
 }

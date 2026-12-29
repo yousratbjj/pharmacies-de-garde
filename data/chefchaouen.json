@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Elmachichi",
-   "address": "Bd. El Machichi",
-   "phone": "+212539987149",
-   "lat": 35.170529,
-   "lng": -5.2686114,
-   "shift": "jour",
+   "name": "Pharmacie ElHafa",
+   "address": "15 av. Mohamed. V",
+   "phone": "+212539883008",
+   "lat": 35.167417,
+   "lng": -5.268767,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1705,
-  -5.2686
+  35.1674,
+  -5.2688
  ]
 }

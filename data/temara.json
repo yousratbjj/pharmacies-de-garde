@@ -10,36 +10,9 @@
    "name": "Pharmacie de la Famille",
    "address": "Av Tarik Ibn Zyad Hay Massira 2",
    "phone": "+212537600690",
-   "lat": 33.9263524,
-   "lng": -6.8939364,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jardins des Oudayas",
-   "address": "141 Av Sahel Rhône Oulad Mtaà",
-   "phone": "+212537614550",
-   "lat": 33.9393202,
-   "lng": -6.8991385,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rim",
-   "address": "496 Guich Oudayas (en face Bim et à 150m de la mosquée Belbachir et Attijariwafa Bank)496",
-   "phone": "+212537561813",
-   "lat": 33.9403017,
-   "lng": -6.8877409,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie 15 Novembre",
-   "address": "Résidence Soufia, n4 avenue Mohamed 5",
-   "phone": "+212537415999",
-   "lat": 33.917166,
-   "lng": -6.923804,
-   "shift": "jour",
+   "lat": 33.9264648,
+   "lng": -6.893479,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -48,30 +21,21 @@
    "phone": "+212537403088",
    "lat": 33.9066687,
    "lng": -6.9152836,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Azur",
-   "address": "Lot 80 Dakhla 9 Guich Oudayas",
-   "phone": "+212537561592",
-   "lat": 33.9364125,
-   "lng": -6.8876555,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Sijilmassa",
-   "address": "Lot  Khiam 3  n°296",
-   "phone": "+212537641004",
-   "lat": 33.9072147,
-   "lng": -6.9270748,
-   "shift": "jour",
+   "name": "Pharmacie DE PALMA",
+   "address": "Harhoura, Témara",
+   "phone": "+212537747006",
+   "lat": 33.9342673,
+   "lng": -6.9439595,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9248,
-  -6.9049
+  33.9225,
+  -6.9176
  ]
 }

@@ -7,8 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie BEN OMAR",
-   "address": "Centre Ville, Rabat",
+   "name": "Pharmacie Al Masjid",
+   "address": "9, Av Sidi Mohamed Ben Abdellah - C.Y.M",
+   "phone": "+212537295809",
+   "lat": 34.0223999,
+   "lng": -6.8345399,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ben Omar",
+   "address": "72 Bis Av du chellah - Hassan",
    "phone": "+212537769930",
    "lat": 34.0154509,
    "lng": -6.8271485,
@@ -16,38 +25,29 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Abi Hourayra",
-   "address": "73, lot Haj Slimane j3 c.y.m ( prés de Souk Laghzel) 73",
-   "phone": "+212537795072",
-   "lat": 33.9882321,
-   "lng": -6.8824171,
+   "name": "Pharmacie des Facultes",
+   "address": "Av Ibn Khatab En face cite universitaire",
+   "phone": "+212537773440",
+   "lat": 33.9994604,
+   "lng": -6.8445409,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Jazaa",
-   "address": "75 -77 avenue Mohammed V Al Jazaa Rabat Medina",
-   "phone": "+212537721002",
-   "lat": 34.026735,
-   "lng": -6.8405101,
+   "name": "Pharmacie El Amine",
+   "address": "281, Av Hassan II - Diour Jamaa, (Prés Palais Kabbaj)",
+   "phone": "+212537726932",
+   "lat": 34.0173385,
+   "lng": -6.8447823,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AL MASJID",
-   "address": "Yacoub El Mansour, Rabat",
-   "phone": "+212537295809",
-   "lat": 34.0025588,
-   "lng": -6.8692028,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Chellah",
-   "address": "Place Melilia, Hassan (en face de l'Hôtel Malak)",
-   "phone": "+212537724723",
-   "lat": 34.0217171,
-   "lng": -6.8312237,
+   "name": "Pharmacie Fatima Zahraa",
+   "address": "Bloc 5 n 814 hay linbiat jbl raissi",
+   "phone": "+212537758973",
+   "lat": 33.9914968,
+   "lng": -6.8120636,
    "shift": "jour",
    "shift_label": ""
   },
@@ -61,15 +61,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie DES FACULTES",
-   "address": "Agdal, Rabat",
-   "phone": "+212537773440",
-   "lat": 33.9994604,
-   "lng": -6.8445409,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Doum",
    "address": "Av. Goundafa, Parti 211-212-213 Hay Abo Regrag Youssoufia",
    "phone": "+212537630417",
@@ -79,17 +70,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie EL AMINE",
-   "address": "Akkari-Ocean-Orangers, Rabat",
-   "phone": "+212537726932",
-   "lat": 34.0173385,
-   "lng": -6.8447823,
+   "name": "Pharmacie El Joulane",
+   "address": "54 Hay Nahda II Extention",
+   "phone": "+212537756756",
+   "lat": 33.9788267,
+   "lng": -6.8222431,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0066,
-  -6.8445
+  34.0016,
+  -6.8307
  ]
 }

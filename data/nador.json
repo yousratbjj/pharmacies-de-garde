@@ -41,10 +41,28 @@
    "lng": -2.9350865,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lotissement Sara",
+   "address": "Quartier Arrid II rue 104",
+   "phone": "+212536336076",
+   "lat": 35.154635,
+   "lng": -2.9343193,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Tizirine",
+   "address": "Souk Joutia Ouled Boutayeb sect. B",
+   "phone": "+212536605735",
+   "lat": 35.1790628,
+   "lng": -2.9518554,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  35.1689,
-  -2.9411
+  35.1682,
+  -2.9417
  ]
 }

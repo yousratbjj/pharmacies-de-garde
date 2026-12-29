@@ -7,11 +7,47 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Docteur Hilal",
+   "address": "El Mazza Sidi Abdellah",
+   "phone": "+212537868778",
+   "lat": 34.08083,
+   "lng": -6.767597,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elkharras",
+   "address": "Résidence émeraude Hssain Ouled Hlal Maamoura",
+   "phone": "+212530384838",
+   "lat": 34.0095139,
+   "lng": -6.7360716,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie El Khemis",
    "address": "37, avenue Benguerir",
    "phone": "+212537809821",
    "lat": 34.0339828,
    "lng": -6.8000194,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Mamounia",
+   "address": "R1, IMM, 11 Cité El Mamounia",
+   "phone": "+212537864757",
+   "lat": 34.0503377,
+   "lng": -6.8005667,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Kamar",
+   "address": "Lotissement shems lot 219 Route de Kenitra",
+   "phone": "+212651520998",
+   "lat": 34.0815191,
+   "lng": -6.7765555,
    "shift": "jour",
    "shift_label": ""
   },
@@ -32,46 +68,10 @@
    "lng": -6.8125429,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Athènes",
-   "address": "3, bd Abderrahim Bouabid, C4",
-   "phone": "+212537531827",
-   "lat": 34.044899,
-   "lng": -6.8140202,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Azzedine",
-   "address": "Route de Mahdia résidence Annajah 2 immeuble 17 magasin n° 1bouchouk",
-   "phone": "+212537849195",
-   "lat": 34.044899,
-   "lng": -6.8140202,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Bentaleb Hajar",
-   "address": "180 Bd 6 Novembre Hay Al qods",
-   "phone": "+212537861111",
-   "lat": 34.0552472,
-   "lng": -6.8038282,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie des Villas",
-   "address": "N°885 c2 lot Villas Sala Al Jadida (prés hammam Sofia)",
-   "phone": "+212537531331",
-   "lat": 33.996983,
-   "lng": -6.7300312,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  34.0343,
-  -6.8033
+  34.0458,
+  -6.7917
  ]
 }

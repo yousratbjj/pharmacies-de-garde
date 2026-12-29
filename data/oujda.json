@@ -28,8 +28,8 @@
    "name": "Pharmacie du Progrés",
    "address": "92 – 94 Bd El Maghreb Al Arabi, près de Dar Sebtti, en face place de Bus92-94",
    "phone": "+212536685510",
-   "lat": 34.6786,
-   "lng": -1.91135,
+   "lat": 34.6785243,
+   "lng": -1.9113108,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,8 +37,8 @@
    "name": "Pharmacie El Mrabet صيدلية المرابط",
    "address": "13 bis Boulevard Abderrahmane Mokhtari",
    "phone": "+212536749119",
-   "lat": 34.6967468,
-   "lng": -1.8894799,
+   "lat": 34.69685,
+   "lng": -1.8895505,
    "shift": "jour",
    "shift_label": ""
   },
@@ -46,8 +46,8 @@
    "name": "Pharmacie Hay Toba",
    "address": "Angle 205–226 Hay Al Mohammadi (Hay Toba Ext), en face de l'école Ibn Bassam et Khanssa, à gauche du centre de visite technique, station Shell Banana",
    "phone": "+212536520924",
-   "lat": 34.7158667,
-   "lng": -1.9205167,
+   "lat": 34.6991884,
+   "lng": -1.9205874,
    "shift": "jour",
    "shift_label": ""
   },
@@ -73,14 +73,14 @@
    "name": "Pharmacie Zone Industrielle",
    "address": "Route d’Algerie prés du pont Maghniya",
    "phone": "+212536708900",
-   "lat": 34.7046667,
-   "lng": -1.8956667,
+   "lat": 34.7046329,
+   "lng": -1.8956623,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6768,
+  34.6747,
   -1.91
  ]
 }

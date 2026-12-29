@@ -7,35 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Lamine",
-   "address": "Rue El Menzel n° 203, Zaouia Dar Bouaouda, près de Souar Faouzi",
-   "phone": "+212524652219",
-   "lat": 32.2612822,
-   "lng": -9.2448455,
-   "shift": "jour",
+   "name": "Pharmacie Alimane",
+   "address": "Jnane Zitoune rue 16 n°104 bis",
+   "phone": "+212524624788",
+   "lat": 32.2981257,
+   "lng": -9.219299,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lemkhoudem",
-   "address": "Rue Wifak q. Fkih Haskouri Miftah El Kheir",
-   "phone": "+212524668663",
-   "lat": 32.3267386,
-   "lng": -9.223819,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mouslih",
-   "address": "931 lotiss. Marja q. Chems",
-   "phone": "+212525033989",
-   "lat": 32.2855676,
-   "lng": -9.2090895,
-   "shift": "jour",
+   "name": "Pharmacie Skalli",
+   "address": "Hay Mohammadi n° 2048",
+   "phone": "+212524623248",
+   "lat": 32.278078,
+   "lng": -9.2319193,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2912,
-  -9.2259
+  32.2881,
+  -9.2256
  ]
 }

@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Meriem",
-   "address": "155 Derb Ouled Ben Sebaa hay Krayz Ghzaouna",
-   "phone": "+212537902864",
-   "lat": 34.6781595,
-   "lng": -6.0097456,
-   "shift": "jour",
+   "name": "Pharmacie Essalam",
+   "address": "Av Houmane ElFetouaki hay Salam",
+   "phone": "+212537903333",
+   "lat": 34.6760747,
+   "lng": -5.9924021,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6782,
-  -6.0097
+  34.6761,
+  -5.9924
  ]
 }
