@@ -1,17 +1,26 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Hikma",
-   "address": "294 bd. Mohammed V Jaadar",
-   "phone": "+212536353338",
-   "lat": 35.15457,
-   "lng": -2.97977,
+   "name": "Pharmacie Alikhlass",
+   "address": "Route Zghanghan Ihddaden",
+   "phone": "+212536330508",
+   "lat": 35.1597491,
+   "lng": -2.9696191,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alinbiat",
+   "address": "Arrid Sect. 3",
+   "phone": "+212536603130",
+   "lat": 35.1461451,
+   "lng": -2.9341367,
    "shift": "jour",
    "shift_label": ""
   },
@@ -25,20 +34,20 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ismailia",
-   "address": "92 av. Abdelkhalek Torres",
-   "phone": "+212536332408",
-   "lat": 35.1748178,
-   "lng": -2.9266758,
+   "name": "Pharmacie Assakina",
+   "address": "Hay Bouarourou rue n°95",
+   "phone": "+212536337843",
+   "lat": 35.1578729,
+   "lng": -2.9159094,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie le Monde",
-   "address": "Rue 10 n°67 ouled Mimoun",
-   "phone": "+212536334384",
-   "lat": 35.171119,
-   "lng": -2.9350865,
+   "name": "Pharmacie Laârassi",
+   "address": "356 bd Prince Héritier Sidi Mohamed q. Laârassi",
+   "phone": "+212536600380",
+   "lat": 35.1655401,
+   "lng": -2.9256544,
    "shift": "jour",
    "shift_label": ""
   },
@@ -62,7 +71,7 @@
   }
  ],
  "center": [
-  35.1682,
-  -2.9417
+  35.1626,
+  -2.9363
  ]
 }

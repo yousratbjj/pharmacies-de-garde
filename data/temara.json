@@ -1,41 +1,50 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie de la Famille",
-   "address": "Av Tarik Ibn Zyad Hay Massira 2",
-   "phone": "+212537600690",
-   "lat": 33.9264648,
-   "lng": -6.893479,
-   "shift": "nuit",
+   "name": "Pharmacie Atlantique",
+   "address": "257, Rue Casablanca (En face Restaurant Miramar)257",
+   "phone": "+212537747728",
+   "lat": 33.9464019,
+   "lng": -6.9330895,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Hilal",
-   "address": "Avenue Tarik Ibn Ziad (route Al Fourate).résidence Al Khaizourane 4 Commerce 16.",
-   "phone": "+212537403088",
-   "lat": 33.9066687,
-   "lng": -6.9152836,
-   "shift": "nuit",
+   "name": "Pharmacie Jardins des Oudayas",
+   "address": "Oulad Mtaâ, Témara",
+   "phone": "+212537614550",
+   "lat": 33.9393202,
+   "lng": -6.8991385,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie DE PALMA",
-   "address": "Harhoura, Témara",
-   "phone": "+212537747006",
-   "lat": 33.9342673,
-   "lng": -6.9439595,
-   "shift": "nuit",
+   "name": "Pharmacie Oum Aicha",
+   "address": "Ensemble Immo. Al Khaizourane II imm s n°3 (prés de l'École la Fraternelle)",
+   "phone": "+212537611884",
+   "lat": 33.9058091,
+   "lng": -6.9121661,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rim",
+   "address": "496 Guich Oudayas (en face Bim et à 150m de la mosquée Belbachir et Attijariwafa Bank)496",
+   "phone": "+212537561813",
+   "lat": 33.9403017,
+   "lng": -6.8877409,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9225,
-  -6.9176
+  33.933,
+  -6.908
  ]
 }

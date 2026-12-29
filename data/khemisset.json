@@ -1,32 +1,32 @@
 {
  "city": "khemisset",
  "label": "Khémisset",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khemisset",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Atlas",
-   "address": "142 Avenue Mohammed V",
-   "phone": "+212537552670",
-   "lat": 33.8258559,
-   "lng": -6.0691902,
+   "name": "Pharmacie AlFajr",
+   "address": "Lot Belmiloud",
+   "phone": "+212537065125",
+   "lat": 33.8071806,
+   "lng": -6.0857853,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Populaire",
-   "address": "147 Rue Ibnou Sina",
-   "phone": "+212537552543",
-   "lat": 33.8280338,
-   "lng": -6.0707597,
+   "name": "Pharmacie Nezha",
+   "address": "Cooperative Nahda n°25",
+   "phone": "",
+   "lat": 33.8394528,
+   "lng": -6.0701329,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8269,
-  -6.07
+  33.8233,
+  -6.078
  ]
 }

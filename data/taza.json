@@ -1,50 +1,32 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Irfane",
-   "address": "35 Rte d Oujda resid. Al Irfane",
-   "phone": "+212535211993",
-   "lat": 34.2272323,
-   "lng": -3.9934905,
-   "shift": "nuit",
+   "name": "Pharmacie AlBahra",
+   "address": "2 hay Essalam rte. de Fès",
+   "phone": "+212535673137",
+   "lat": 34.2325617,
+   "lng": -4.0287097,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Annahda",
-   "address": "Cité An-Nahda bloc \"A\" n°5",
-   "phone": "+212535673256",
-   "lat": 34.229733,
-   "lng": -4.02195,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Elamal",
-   "address": "Quartier Aviation bloc 3 n°75",
-   "phone": "+212535674804",
-   "lat": 34.221633,
-   "lng": -4.0033,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Fath",
-   "address": "3 av. 11 Janvier hay Tennis",
-   "phone": "+212535672364",
-   "lat": 34.2139772,
-   "lng": -4.0139717,
-   "shift": "nuit",
+   "name": "Pharmacie Assalam",
+   "address": "49 lotiss. Ourida Gh B",
+   "phone": "+212535674828",
+   "lat": 34.218973,
+   "lng": -4.00569,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2231,
-  -4.0082
+  34.2258,
+  -4.0172
  ]
 }

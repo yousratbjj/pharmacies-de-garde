@@ -1,23 +1,23 @@
 {
  "city": "benslimane",
  "label": "Ben Slimane",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chaouia",
+   "name": "Pharmacie Ibtissame",
    "address": "",
-   "phone": "+212523408225",
-   "lat": 33.6158093,
-   "lng": -7.1159318,
-   "shift": "nuit",
+   "phone": "",
+   "lat": 33.6179714,
+   "lng": -7.1250688,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.6158,
-  -7.1159
+  33.618,
+  -7.1251
  ]
 }

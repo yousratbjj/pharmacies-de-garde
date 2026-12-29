@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Oued Za",
-   "address": "244 X av My Abdellah hay Takaddoum",
-   "phone": "+212536694659",
-   "lat": 34.4008955,
-   "lng": -2.8982261,
+   "name": "Pharmacie Said",
+   "address": "237 lot El Massira",
+   "phone": "",
+   "lat": 34.4054146,
+   "lng": -2.8887435,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4009,
-  -2.8982
+  34.4054,
+  -2.8887
  ]
 }

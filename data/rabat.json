@@ -1,86 +1,68 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Masjid",
-   "address": "9, Av Sidi Mohamed Ben Abdellah - C.Y.M",
-   "phone": "+212537295809",
+   "name": "Pharmacie Berbich",
+   "address": "12 bis, avenue  alghazali quartier les orangers, (En face du Centre Commercial Les Orangers)",
+   "phone": "+212537260772",
+   "lat": 34.0141396,
+   "lng": -6.845154,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bouitat",
+   "address": "J3 Complement N°1, Rue El Faouz C.Y.M",
+   "phone": "+212537290867",
    "lat": 34.0223999,
    "lng": -6.8345399,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ben Omar",
-   "address": "72 Bis Av du chellah - Hassan",
-   "phone": "+212537769930",
-   "lat": 34.0154509,
-   "lng": -6.8271485,
+   "name": "Pharmacie des Nations Unies",
+   "address": "Avenue des nations unies Rue Jabal Al Ayachi, (à côté de station OLA Energy)",
+   "phone": "+212537670719",
+   "lat": 34.0223999,
+   "lng": -6.8345399,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Facultes",
-   "address": "Av Ibn Khatab En face cite universitaire",
-   "phone": "+212537773440",
-   "lat": 33.9994604,
-   "lng": -6.8445409,
+   "name": "Pharmacie des Residences",
+   "address": "233. Hay El Menzeh C.Y.M",
+   "phone": "+212537281197",
+   "lat": 33.973653,
+   "lng": -6.8985156,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Amine",
-   "address": "281, Av Hassan II - Diour Jamaa, (Prés Palais Kabbaj)",
-   "phone": "+212537726932",
-   "lat": 34.0173385,
-   "lng": -6.8447823,
+   "name": "Pharmacie Hyper Carrefour",
+   "address": "Centre Commercial Carrefour Gourmet, Av Mohamed VI (Route des Zaers)",
+   "phone": "+212537755555",
+   "lat": 33.9737251,
+   "lng": -6.8294568,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Fatima Zahraa",
-   "address": "Bloc 5 n 814 hay linbiat jbl raissi",
-   "phone": "+212537758973",
-   "lat": 33.9914968,
-   "lng": -6.8120636,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de l'Agdal",
-   "address": "Avenue des Nations Unies, rue Ibn Hanbal résidence Ibn Khaldoun (à Proximité de Paul Agdal et de la Clinique des Nations Unies)",
-   "phone": "+212537671600",
-   "lat": 33.9887734,
-   "lng": -6.848024,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Doum",
-   "address": "Av. Goundafa, Parti 211-212-213 Hay Abo Regrag Youssoufia",
-   "phone": "+212537630417",
-   "lat": 33.9988096,
-   "lng": -6.8125718,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Joulane",
-   "address": "54 Hay Nahda II Extention",
-   "phone": "+212537756756",
-   "lat": 33.9788267,
-   "lng": -6.8222431,
+   "name": "Pharmacie Layachi",
+   "address": "Avenue Essalam, (en face la prefecture de police) C.Y.M",
+   "phone": "+212537693015",
+   "lat": 33.9965291,
+   "lng": -6.8709525,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0016,
-  -6.8307
+  34.0005,
+  -6.8522
  ]
 }

@@ -1,32 +1,23 @@
 {
  "city": "zagora",
  "label": "Zagora",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/zagora",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElBaraka",
-   "address": "17 bd Hassan II",
-   "phone": "+212524847687",
-   "lat": 30.3255147,
-   "lng": -5.8375363,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Israe",
-   "address": "Hay El Qods",
-   "phone": "+212524848819",
-   "lat": 30.349423,
-   "lng": -5.840955,
-   "shift": "nuit",
+   "name": "Pharmacie Attakafa",
+   "address": "Hay Attadamoune Ouidadiyate",
+   "phone": "+212524848175",
+   "lat": 30.34176,
+   "lng": -5.8414,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3375,
-  -5.8392
+  30.3418,
+  -5.8414
  ]
 }

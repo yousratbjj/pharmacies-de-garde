@@ -1,50 +1,59 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Falah",
-   "address": "Lot 3 N°129 Al Hadika 1 Rte de Meknes à côté R.a.d.E.E.F Oued",
-   "phone": "+212535631412",
-   "lat": 34.0550044,
-   "lng": -5.0287002,
+   "name": "Al Ahbab",
+   "address": "254 Lot Al Fadila 3 Rte Ain Chkef à côté Hamam Riyad",
+   "phone": "+212534870090",
+   "lat": 33.9992501,
+   "lng": -5.004313,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bouramana",
-   "address": "N° 29 Derb Cristiani à côté de l'Ecole Mekouar Bouremana",
-   "phone": "+212535733320",
-   "lat": 34.0225701,
-   "lng": -4.9940671,
+   "name": "Azzahraouayne",
+   "address": "1, Bab Atlas, lot n° 41",
+   "phone": "+212535655250",
+   "lat": 34.0247453,
+   "lng": -5.0407415,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Kamal",
-   "address": "N 12 Rue Blad Saadani Sehb El Ward à côté du Terminus 5312",
-   "phone": "+212535762065",
-   "lat": 34.0571051,
-   "lng": -4.9544992,
+   "name": "Driss",
+   "address": "2 lot. Almssala, Hay Al Mssala Bab Ftouh",
+   "phone": "+212532002800",
+   "lat": 34.0501087,
+   "lng": -4.9644643,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie l'Avenir",
-   "address": "N°122 Lot Tawfiq Quartier El Merja",
-   "phone": "+212535728299",
-   "lat": 34.0303541,
-   "lng": -5.0410357,
+   "name": "Hay Laalou",
+   "address": "N 30 Hay Laalou Ain Haroun El Kebir près Terminus Bus 7-8-49",
+   "phone": "+212535751978",
+   "lat": 34.0651138,
+   "lng": -5.0121204,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Youssfi",
+   "address": "41 Lot Lazrak Mon Fleuri 2 à côté Mosque Saad Abi Wakas Terminus 2341",
+   "phone": "+212535618619",
+   "lat": 34.005817,
+   "lng": -4.983583,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0413,
-  -5.0046
+  34.029,
+  -5.001
  ]
 }

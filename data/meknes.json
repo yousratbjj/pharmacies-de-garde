@@ -1,32 +1,32 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Prestige",
-   "address": "Anassi Imm 72 Route de Ensam Marjane.",
-   "phone": "+212535463672",
-   "lat": 33.854095,
-   "lng": -5.5633706,
+   "name": "Pharmacie Hopital Sidi Said",
+   "address": "1 rue Rahba Jdida dar Al Atfal",
+   "phone": "+212532454500",
+   "lat": 33.8935053,
+   "lng": -5.5829801,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Riad Salam",
-   "address": "24, lotiss. Fatiha, Riad I",
-   "phone": "+212535454977",
-   "lat": 33.8861691,
-   "lng": -5.5785565,
+   "name": "Pharmacie Meziane",
+   "address": "8 Bis, derb ba sidi, Zitoune",
+   "phone": "+212535439822",
+   "lat": 33.8691663,
+   "lng": -5.5517328,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8701,
-  -5.571
+  33.8813,
+  -5.5674
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
@@ -25,11 +25,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du Progrés",
-   "address": "92 – 94 Bd El Maghreb Al Arabi, près de Dar Sebtti, en face place de Bus92-94",
+   "name": "Pharmacie du Progrès",
+   "address": "92 bd. Maghreb Al Arabi",
    "phone": "+212536685510",
-   "lat": 34.6785243,
-   "lng": -1.9113108,
+   "lat": 34.6786,
+   "lng": -1.91135,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,8 +37,8 @@
    "name": "Pharmacie El Mrabet صيدلية المرابط",
    "address": "13 bis Boulevard Abderrahmane Mokhtari",
    "phone": "+212536749119",
-   "lat": 34.69685,
-   "lng": -1.8895505,
+   "lat": 34.6967468,
+   "lng": -1.8894799,
    "shift": "jour",
    "shift_label": ""
   },
@@ -46,8 +46,8 @@
    "name": "Pharmacie Hay Toba",
    "address": "Angle 205–226 Hay Al Mohammadi (Hay Toba Ext), en face de l'école Ibn Bassam et Khanssa, à gauche du centre de visite technique, station Shell Banana",
    "phone": "+212536520924",
-   "lat": 34.6991884,
-   "lng": -1.9205874,
+   "lat": 34.7158667,
+   "lng": -1.9205167,
    "shift": "jour",
    "shift_label": ""
   },
@@ -63,9 +63,18 @@
   {
    "name": "Pharmacie Sammara Centrale",
    "address": "Hay Sammara",
-   "phone": "",
+   "phone": "+212536517268",
    "lat": 34.6484397,
    "lng": -1.9447965,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Souk Mellilia",
+   "address": "1 Rte. Bouknadel",
+   "phone": "+212536680404",
+   "lat": 34.67825,
+   "lng": -1.9051333,
    "shift": "jour",
    "shift_label": ""
   },
@@ -73,14 +82,14 @@
    "name": "Pharmacie Zone Industrielle",
    "address": "Route d’Algerie prés du pont Maghniya",
    "phone": "+212536708900",
-   "lat": 34.7046329,
-   "lng": -1.8956623,
+   "lat": 34.7046667,
+   "lng": -1.8956667,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6747,
-  -1.91
+  34.6769,
+  -1.9095
  ]
 }

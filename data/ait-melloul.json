@@ -1,23 +1,50 @@
 {
  "city": "ait-melloul",
  "label": "Aït Melloul",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ait-melloul",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlMostakbal",
-   "address": "Lotissement Almostakbal n°142 bloc 2 n°28, en face de la mosquée Al Mostakbal",
-   "phone": "+212528249105",
-   "lat": 30.3474716,
-   "lng": -9.4944622,
-   "shift": "nuit",
+   "name": "Pharmacie AlMasjid",
+   "address": "Hay Argana bloc C n°12, Aït Melloul",
+   "phone": "+212528249632",
+   "lat": 30.330967,
+   "lng": -9.497417,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie de la santé",
+   "address": "Rte Biougra",
+   "phone": "+212528242551",
+   "lat": 30.3442284,
+   "lng": -9.499627,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Masjid Admine",
+   "address": "Près école Sama Admine, et la mosquée Salam, Hay Admine rue 6 bloc a",
+   "phone": "+212700011313",
+   "lat": 30.3471376,
+   "lng": -9.4855269,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Taha",
+   "address": "40 rue 3 bloc d, Hay Nahda",
+   "phone": "+212528302121",
+   "lat": 30.3372127,
+   "lng": -9.5109943,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.3475,
-  -9.4945
+  30.3399,
+  -9.4984
  ]
 }

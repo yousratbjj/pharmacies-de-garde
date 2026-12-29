@@ -1,32 +1,32 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie la Santé",
-   "address": "Lotiss. Ibtissam n°22",
-   "phone": "+212537305529",
-   "lat": 34.2574841,
-   "lng": -6.61619,
-   "shift": "nuit",
+   "name": "Pharmacie de la Ville Haute",
+   "address": "15 rue Jamil Sidki Zouhaoui",
+   "phone": "+212537370453",
+   "lat": 34.2622662,
+   "lng": -6.5889061,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Omnia",
-   "address": "651 hay Saknia Al wafae 5",
-   "phone": "",
-   "lat": 34.2281088,
-   "lng": -6.5500843,
-   "shift": "nuit",
+   "name": "Pharmacie Riad",
+   "address": "137 bd Palestine",
+   "phone": "+212537362972",
+   "lat": 34.2664687,
+   "lng": -6.5614928,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2428,
-  -6.5831
+  34.2644,
+  -6.5752
  ]
 }

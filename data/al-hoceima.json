@@ -1,23 +1,23 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Nouvelle",
-   "address": "4 rue Idriss Al Akbar",
-   "phone": "+212539982093",
-   "lat": 35.24325,
-   "lng": -3.930083,
-   "shift": "nuit",
+   "name": "Pharmacie centrale du Rif",
+   "address": "23 Avenue Hassan II",
+   "phone": "+212539982582",
+   "lat": 35.2410208,
+   "lng": -3.930731,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.2433,
-  -3.9301
+  35.241,
+  -3.9307
  ]
 }

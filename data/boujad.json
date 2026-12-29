@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElMoujahidine",
-   "address": "55 av. ElMoujahidine",
-   "phone": "+212523414226",
-   "lat": 32.774344,
-   "lng": -6.390644,
-   "shift": "nuit",
+   "name": "Pharmacie Place Mohammed V",
+   "address": "3 place Mohammed V",
+   "phone": "+212523414928",
+   "lat": 32.769058,
+   "lng": -6.39655,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7743,
-  -6.3906
+  32.7691,
+  -6.3966
  ]
 }

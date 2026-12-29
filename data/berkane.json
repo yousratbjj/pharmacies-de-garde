@@ -1,50 +1,23 @@
 {
  "city": "berkane",
  "label": "Berkane",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/berkane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie El Mossalla",
-   "address": "6 rue Mly Idriss ang. rue El Karaouine hay Boukraa",
-   "phone": "+212536616101",
-   "lat": 34.9244904,
-   "lng": -2.3233605,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Granada",
-   "address": "115 bd Chouhada q. Al Massira, Berkane",
-   "phone": "+212536619551",
-   "lat": 34.93015,
-   "lng": -2.3359333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Khalid Ibnou El Walid Lazaret",
-   "address": "Hay El Moukawama rue 387 n°35",
-   "phone": "+212536612020",
-   "lat": 34.919094,
-   "lng": -2.311534,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mly Youssef",
-   "address": "79, bd Mly Youssef, hay El Hassani",
-   "phone": "+212536619584",
-   "lat": 34.926706,
-   "lng": -2.3367654,
+   "name": "Pharmacie Palestine",
+   "address": "Hay Palestine rte Ouartass",
+   "phone": "+212536611100",
+   "lat": 34.916845,
+   "lng": -2.323708,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.9251,
-  -2.3269
+  34.9168,
+  -2.3237
  ]
 }

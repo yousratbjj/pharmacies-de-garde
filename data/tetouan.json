@@ -1,32 +1,86 @@
 {
  "city": "tetouan",
  "label": "Tétouan",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tetouan",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Dar Mourssia",
-   "address": "Bd Ahmed al bakal",
-   "phone": "+212539968910",
-   "lat": 35.5854307,
-   "lng": -5.3714798,
-   "shift": "nuit",
+   "name": "Pharmacie 2000",
+   "address": "3 av. Moussaïd Med Mrabet Taboula",
+   "phone": "+212539712442",
+   "lat": 35.5703154,
+   "lng": -5.4017874,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Khandak Zerbouh",
-   "address": "96 av. Abdellah Chefchaouni",
-   "phone": "+212539714291",
-   "lat": 35.5665779,
-   "lng": -5.3957966,
-   "shift": "nuit",
+   "name": "Pharmacie Bab Nouader",
+   "address": "13 av. Laayoune",
+   "phone": "+212539700195",
+   "lat": 35.573167,
+   "lng": -5.374979,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Haoumat Issaoua",
+   "address": "84 av. Otman Ibn Affan, Tétouan",
+   "phone": "+212539713355",
+   "lat": 35.5790332,
+   "lng": -5.3880374,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jamaa Afailal",
+   "address": "107 av Sidi Mohamed ElKharraz",
+   "phone": "+212539973704",
+   "lat": 35.5791129,
+   "lng": -5.3597901,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Teknia",
+   "address": "21 X av. Kaboul Touabel",
+   "phone": "+212531166594",
+   "lat": 35.5754825,
+   "lng": -5.3497347,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Tnana",
+   "address": "294 av. Hassan II, Tétouan",
+   "phone": "+212539701711",
+   "lat": 35.567317,
+   "lng": -5.369783,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Wilaya Center",
+   "address": "5 rue Caire imm Nouria",
+   "phone": "+212808519468",
+   "lat": 35.587288,
+   "lng": -5.341887,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Yacoutat Al Andalus",
+   "address": "Av. Kallaline Boussafou",
+   "phone": "+212539972782",
+   "lat": 35.8506675,
+   "lng": -5.3547339,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.576,
-  -5.3836
+  35.6103,
+  -5.3676
  ]
 }

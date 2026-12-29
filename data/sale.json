@@ -1,77 +1,104 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Docteur Hilal",
-   "address": "El Mazza Sidi Abdellah",
-   "phone": "+212537868778",
-   "lat": 34.08083,
-   "lng": -6.767597,
+   "name": "Pharmacie Al Hikma",
+   "address": "Hay Linbiate, Salé",
+   "phone": "+212537813287",
+   "lat": 34.044899,
+   "lng": -6.8140202,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Elkharras",
-   "address": "Résidence émeraude Hssain Ouled Hlal Maamoura",
-   "phone": "+212530384838",
-   "lat": 34.0095139,
-   "lng": -6.7360716,
+   "name": "Pharmacie Amri",
+   "address": "Tabriquet, Salé",
+   "phone": "+212530912099",
+   "lat": 34.2215178,
+   "lng": -6.628677,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Khemis",
-   "address": "37, avenue Benguerir",
-   "phone": "+212537809821",
-   "lat": 34.0339828,
-   "lng": -6.8000194,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Mamounia",
-   "address": "R1, IMM, 11 Cité El Mamounia",
-   "phone": "+212537864757",
-   "lat": 34.0503377,
-   "lng": -6.8005667,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Kamar",
-   "address": "Lotissement shems lot 219 Route de Kenitra",
-   "phone": "+212651520998",
+   "name": "Pharmacie Amzar",
+   "address": "Al Mohit Abouab Sala, Salé",
+   "phone": "+212537822542",
    "lat": 34.0815191,
    "lng": -6.7765555,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Amana",
-   "address": "349 secteur 11 bloc 16",
-   "phone": "+212537807606",
-   "lat": 34.0127439,
-   "lng": -6.8488091,
+   "name": "Pharmacie Ar-Razi",
+   "address": "Rond point plateau Lot Zanfari N°1, Route de Meknes",
+   "phone": "+212537801750",
+   "lat": 34.044889,
+   "lng": -6.814017,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Mohit",
-   "address": "Lot Said Hajji n°1432 Mag N°2, (Route de Kénitra)",
-   "phone": "+212537878796",
-   "lat": 34.0515706,
-   "lng": -6.8125429,
+   "name": "Pharmacie du Myrte",
+   "address": "Mag N° 6 Imm N° 6 Résidence Rouihiyene Al Omrane, (Prés Mosquée Mohamed VI et Piscine Sala Al Jadida)",
+   "phone": "+212537535117",
+   "lat": 34.001919,
+   "lng": -6.7348576,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Sina",
+   "address": "Av Sidi Mohamed Rue Ain Assaa N°1, Hay El Farah",
+   "phone": "+212537828223",
+   "lat": 34.022806,
+   "lng": -6.771694,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Kamar",
+   "address": "Lotissement shems lot 219 Route de Kenitra",
+   "phone": "+212537822542",
+   "lat": 34.0815191,
+   "lng": -6.7765555,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Lazrak",
+   "address": "Secteur 11 Bloc 22 N°608 près de la Redal de",
+   "phone": "+212537809747",
+   "lat": 34.0465846,
+   "lng": -6.7806738,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mail Central",
+   "address": "Av Al wahda Imb A1 commerce N°1",
+   "phone": "+212537533327",
+   "lat": 33.9956835,
+   "lng": -6.7382401,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Zohour",
+   "address": "284 Sect D",
+   "phone": "+212537872535",
+   "lat": 34.0614525,
+   "lng": -6.7928351,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0458,
-  -6.7917
+  34.0603,
+  -6.7628
  ]
 }
