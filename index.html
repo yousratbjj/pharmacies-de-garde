@@ -9,9 +9,15 @@
 <style>
   * { box-sizing: border-box; }
   body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; color: #1a1a1a; background: #f6f7f9; }
-  header { background: #0d5c2e; color: #fff; padding: 14px 16px; }
-  header h1 { margin: 0; font-size: 20px; }
-  header p { margin: 4px 0 0; font-size: 13px; opacity: .9; }
+  header { background: #0d5c2e; color: #fff; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  header .brand { display: flex; align-items: center; gap: 12px; min-width: 260px; }
+  header .logo { background: #fff; color: #0d5c2e; font-weight: 800; font-size: 22px; width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex: none; }
+  header h1 { margin: 0; font-size: 20px; line-height: 1.25; }
+  header p { margin: 3px 0 0; font-size: 13px; opacity: .92; }
+  header nav { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; font-size: 14px; }
+  header nav a { color: #fff; text-decoration: none; opacity: .95; }
+  header nav a:hover { text-decoration: underline; }
+  header nav a.cta { background: #fff; color: #0d5c2e; font-weight: 700; padding: 9px 16px; border-radius: 999px; opacity: 1; }
   #map { height: 52vh; min-height: 300px; width: 100%; z-index: 0; position: relative; }
   #map .maplibregl-canvas { outline: none; }
   .bar { display: flex; gap: 8px; align-items: center; padding: 10px 16px; background: #fff; border-bottom: 1px solid #e3e6ea; flex-wrap: wrap; }
@@ -51,9 +57,19 @@
 </head>
 <body>
 <header>
-  <h1>Pharmacies de garde &ndash; <span id="cityName">Tanger</span></h1>
-  <p>Viveaunmejor &mdash; la carte vous localise et classe les pharmacies de garde de la plus proche &agrave; la plus &eacute;loign&eacute;e.</p>
-  <p style="margin-top:8px;font-size:14px"><a href="alertes.html" style="color:#fff;font-weight:700">Alertes email</a> &middot; <a href="anti-spam.html" style="color:#fff">Anti-spam policy</a> &middot; <a href="privacy.html" style="color:#fff">Confidentialit&eacute;</a> &middot; <a href="contact.html" style="color:#fff">Contact</a></p>
+  <div class="brand">
+    <div class="logo">V</div>
+    <div>
+      <h1>Pharmacies de garde &ndash; <span id="cityName">Tanger</span></h1>
+      <p><strong>Viveaunmejor</strong> &middot; pharmacies de garde au Maroc, class&eacute;es de la plus proche &agrave; la plus &eacute;loign&eacute;e</p>
+    </div>
+  </div>
+  <nav>
+    <a href="anti-spam.html">Anti-spam policy</a>
+    <a href="privacy.html">Confidentialit&eacute;</a>
+    <a href="contact.html">Contact</a>
+    <a class="cta" href="alertes.html">Alertes email</a>
+  </nav>
 </header>
 <div id="map"></div>
 <div class="bar">
