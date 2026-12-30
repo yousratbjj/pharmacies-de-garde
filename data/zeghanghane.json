@@ -1,23 +1,32 @@
 {
  "city": "zeghanghane",
  "label": "Zeghanghane",
- "date": "2026-12-28",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/zeghanghane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Essalam",
-   "address": "313 bd Mohammed V",
-   "phone": "+212536350190",
-   "lat": 35.1527799,
-   "lng": -3.0063099,
-   "shift": "nuit",
+   "name": "Pharmacie Ibn Baytar",
+   "address": "40 rue Marrakech Zeghanghane",
+   "phone": "+212536350220",
+   "lat": 35.1528965,
+   "lng": -3.0039591,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Le Prince",
+   "address": "Bd Mohammed V Jouhara Soufla",
+   "phone": "+212536351717",
+   "lat": 35.153767,
+   "lng": -2.959283,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1528,
-  -3.0063
+  35.1533,
+  -2.9816
  ]
 }
