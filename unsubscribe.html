@@ -29,8 +29,19 @@ définitive : vous ne recevrez plus aucune alerte.</p>
 <div class="ok" id="ok">C'est fait. Cette adresse ne recevra plus nos alertes.</div>
 </form></div>
 <script>
-document.getElementById('unsub').addEventListener('submit',function(e){
-e.preventDefault();document.getElementById('ok').style.display='block';});
+document.getElementById('unsub').addEventListener('submit',async function(e){
+e.preventDefault();
+var ok=document.getElementById('ok');
+try{
+  var r=await fetch('https://api.viveaunmejor.com/unsubscribe',{method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({email:document.getElementById('email').value})});
+  if(!r.ok)throw new Error(r.status);
+  ok.style.display='block';
+}catch(err){
+  ok.textContent="La désinscription a échoué. Réessayez, ou écrivez à contact@viveaunmejor.com.";
+  ok.style.display='block';
+}});
 </script>
 </main>
 <footer><a href="privacy.html">Politique de confidentialité</a><a href="terms.html">Conditions d'utilisation</a><a href="anti-spam.html">Anti-spam policy</a><a href="unsubscribe.html">Se désinscrire</a><a href="contact.html">Contact</a>

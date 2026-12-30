@@ -43,9 +43,8 @@ et double confirmation.</p>
 <span>J'accepte de recevoir les alertes pharmacies de garde par email.
 Je peux me désinscrire à tout moment en un clic, depuis chaque email.</span></label>
 <button type="submit">Recevoir les alertes</button>
-<div class="ok" id="ok">Les inscriptions sont en cours d'activation technique.
-Aucun email n'a encore été envoyé : revenez très bientôt, l'inscription avec
-double confirmation ouvrira dès que le service d'envoi sera vérifié de bout en bout.</div>
+<div class="ok" id="ok">Merci. Un email de confirmation vient de vous être envoyé :
+cliquez sur le lien qu'il contient pour activer vos alertes.</div>
 </form>
 <p class="small">Inscription en double confirmation : aucune alerte n'est envoyée
 tant que vous n'avez pas cliqué sur le lien de confirmation reçu par email.
@@ -57,8 +56,21 @@ Nous n'envoyons jamais d'email à une adresse qui ne s'est pas inscrite sur ce s
 3. Vous recevez les pharmacies de garde de votre ville.<br>
 4. Chaque email contient un lien de désinscription en un clic, sans mot de passe.</p>
 <script>
-document.getElementById('signup').addEventListener('submit',function(e){
-e.preventDefault();document.getElementById('ok').style.display='block';});
+document.getElementById('signup').addEventListener('submit',async function(e){
+e.preventDefault();
+var ok=document.getElementById('ok'),btn=this.querySelector('button');
+btn.disabled=true;btn.textContent='Envoi en cours…';
+try{
+  var r=await fetch('https://api.viveaunmejor.com/subscribe',{method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({email:document.getElementById('email').value,
+                         city:document.getElementById('city').value})});
+  if(!r.ok)throw new Error(r.status);
+  ok.style.display='block';
+}catch(err){
+  ok.textContent="L'inscription a échoué. Vérifiez votre adresse et réessayez dans un instant.";
+  ok.style.display='block';
+}finally{btn.disabled=false;btn.textContent='Recevoir les alertes';}});
 </script>
 </main>
 <footer><a href="privacy.html">Politique de confidentialité</a><a href="terms.html">Conditions d'utilisation</a><a href="anti-spam.html">Anti-spam policy</a><a href="unsubscribe.html">Se désinscrire</a><a href="contact.html">Contact</a>
