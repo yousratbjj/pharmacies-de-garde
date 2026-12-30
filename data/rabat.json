@@ -1,68 +1,77 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Berbich",
-   "address": "12 bis, avenue  alghazali quartier les orangers, (En face du Centre Commercial Les Orangers)",
-   "phone": "+212537260772",
-   "lat": 34.0141396,
-   "lng": -6.845154,
+   "name": "Pharmacie Assabah",
+   "address": "Residence Assabah Ilot 7 C3 C.Y.M",
+   "phone": "+212537790375",
+   "lat": 33.9925698,
+   "lng": -6.8818687,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bouitat",
-   "address": "J3 Complement N°1, Rue El Faouz C.Y.M",
-   "phone": "+212537290867",
-   "lat": 34.0223999,
-   "lng": -6.8345399,
+   "name": "Pharmacie Bab Marrakech",
+   "address": "Rue Al Achàari (face au monument Bab Marrakech)",
+   "phone": "+212537779500",
+   "lat": 34.0050011,
+   "lng": -6.8467798,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Nations Unies",
-   "address": "Avenue des nations unies Rue Jabal Al Ayachi, (à côté de station OLA Energy)",
-   "phone": "+212537670719",
-   "lat": 34.0223999,
-   "lng": -6.8345399,
+   "name": "Pharmacie Benjelloun",
+   "address": "3 Rue Zerhoune Souissi (Prés de l’école al Manbâa)",
+   "phone": "+212537636864",
+   "lat": 33.9639123,
+   "lng": -6.8374499,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie des Residences",
-   "address": "233. Hay El Menzeh C.Y.M",
-   "phone": "+212537281197",
-   "lat": 33.973653,
-   "lng": -6.8985156,
+   "name": "Pharmacie Centre Cheques Postaux",
+   "address": "45, Av Moulay Ismail Hassan",
+   "phone": "+212537726216",
+   "lat": 34.0206986,
+   "lng": -6.8271599,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hyper Carrefour",
-   "address": "Centre Commercial Carrefour Gourmet, Av Mohamed VI (Route des Zaers)",
-   "phone": "+212537755555",
-   "lat": 33.9737251,
-   "lng": -6.8294568,
+   "name": "Pharmacie El Kouass",
+   "address": "732 J5 Boulevard Al Massira Al Khadra C.Y.M",
+   "phone": "+212537794099",
+   "lat": 33.9823688,
+   "lng": -6.8809463,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Layachi",
-   "address": "Avenue Essalam, (en face la prefecture de police) C.Y.M",
-   "phone": "+212537693015",
-   "lat": 33.9965291,
-   "lng": -6.8709525,
+   "name": "Pharmacie LA MURAILLE",
+   "address": "Akkari-Ocean-Orangers, Rabat",
+   "phone": "+212537708877",
+   "lat": 34.019583,
+   "lng": -6.840333,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie l'Avenir",
+   "address": "23, M3 Av El Majd Hay El Fath C.Y.M",
+   "phone": "+212537798871",
+   "lat": 33.9712315,
+   "lng": -6.8859781,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0005,
-  -6.8522
+  33.9936,
+  -6.8572
  ]
 }

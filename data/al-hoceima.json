@@ -1,23 +1,23 @@
 {
  "city": "al-hoceima",
  "label": "Al Hoceïma",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-hoceima",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie centrale du Rif",
-   "address": "23 Avenue Hassan II",
-   "phone": "+212539982582",
-   "lat": 35.2410208,
-   "lng": -3.930731,
-   "shift": "nuit",
+   "name": "Pharmacie Anoual",
+   "address": "47 av. Imzouren",
+   "phone": "+212539982917",
+   "lat": 35.2415456,
+   "lng": -3.9277085,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.241,
-  -3.9307
+  35.2415,
+  -3.9277
  ]
 }

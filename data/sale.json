@@ -1,104 +1,95 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Hikma",
-   "address": "Hay Linbiate, Salé",
-   "phone": "+212537813287",
-   "lat": 34.044899,
-   "lng": -6.8140202,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Amri",
-   "address": "Tabriquet, Salé",
-   "phone": "+212530912099",
-   "lat": 34.2215178,
-   "lng": -6.628677,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Amzar",
    "address": "Al Mohit Abouab Sala, Salé",
-   "phone": "+212537822542",
+   "phone": "+212537873134",
    "lat": 34.0815191,
    "lng": -6.7765555,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Annaim",
+   "address": "Tabriquet, Salé",
+   "phone": "+212537786313",
+   "lat": 34.039833,
+   "lng": -6.800056,
    "shift": "jour",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Ar-Razi",
    "address": "Rond point plateau Lot Zanfari N°1, Route de Meknes",
-   "phone": "+212537801750",
-   "lat": 34.044889,
-   "lng": -6.814017,
+   "phone": "+212537829760",
+   "lat": 34.0125781,
+   "lng": -6.7366589,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du Myrte",
-   "address": "Mag N° 6 Imm N° 6 Résidence Rouihiyene Al Omrane, (Prés Mosquée Mohamed VI et Piscine Sala Al Jadida)",
-   "phone": "+212537535117",
-   "lat": 34.001919,
-   "lng": -6.7348576,
+   "name": "Pharmacie Assabil",
+   "address": "Villa 542, Lotissement des villas",
+   "phone": "+212530002434",
+   "lat": 34.0008065,
+   "lng": -6.729394,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Sina",
-   "address": "Av Sidi Mohamed Rue Ain Assaa N°1, Hay El Farah",
-   "phone": "+212537828223",
-   "lat": 34.022806,
-   "lng": -6.771694,
+   "name": "Pharmacie El Wahda",
+   "address": "Hay Linbiate, Salé",
+   "phone": "+212537812893",
+   "lat": 34.049388,
+   "lng": -6.78162,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Kamar",
-   "address": "Lotissement shems lot 219 Route de Kenitra",
-   "phone": "+212537822542",
-   "lat": 34.0815191,
-   "lng": -6.7765555,
+   "name": "Pharmacie Hamza",
+   "address": "N° 526 Av. Abou Dar El Ghaffari, secteur E Hay Errahma",
+   "phone": "+212537873134",
+   "lat": 34.0835776,
+   "lng": -6.7793434,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Lazrak",
-   "address": "Secteur 11 Bloc 22 N°608 près de la Redal de",
-   "phone": "+212537809747",
-   "lat": 34.0465846,
-   "lng": -6.7806738,
+   "name": "Pharmacie Ifriquia",
+   "address": "43 Avenue Ifriquia Hay saffa (Sect 3)",
+   "phone": "+212537833443",
+   "lat": 34.024917,
+   "lng": -6.771,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mail Central",
-   "address": "Av Al wahda Imb A1 commerce N°1",
-   "phone": "+212537533327",
-   "lat": 33.9956835,
-   "lng": -6.7382401,
+   "name": "Pharmacie Tajeddine",
+   "address": "Mag C 20 Résidence Al Amine 3 Laayayda",
+   "phone": "+212612719279",
+   "lat": 34.07358,
+   "lng": -6.75284,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Zohour",
-   "address": "284 Sect D",
-   "phone": "+212537872535",
-   "lat": 34.0614525,
-   "lng": -6.7928351,
+   "name": "Pharmacie Touti",
+   "address": "Bettana, Salé",
+   "phone": "+212537843798",
+   "lat": 34.033035,
+   "lng": -6.810081,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0603,
-  -6.7628
+  34.0444,
+  -6.7708
  ]
 }

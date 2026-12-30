@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Place Mohammed V",
-   "address": "3 place Mohammed V",
-   "phone": "+212523414928",
-   "lat": 32.769058,
-   "lng": -6.39655,
-   "shift": "nuit",
+   "name": "Pharmacie 20 Août",
+   "address": "Q. ben Aissa",
+   "phone": "+212523525656",
+   "lat": 32.768892,
+   "lng": -6.392698,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7691,
-  -6.3966
+  32.7689,
+  -6.3927
  ]
 }

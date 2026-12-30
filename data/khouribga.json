@@ -1,32 +1,41 @@
 {
  "city": "khouribga",
  "label": "Khouribga",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khouribga",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Irfane",
-   "address": "Rte Al Khatawate lotiss Al Hamraa n°12",
-   "phone": "+212540007324",
-   "lat": 32.884311,
-   "lng": -6.920099,
-   "shift": "nuit",
+   "name": "Pharmacie Al Khouadria",
+   "address": "Al Khouadria H bloc 1 n°16",
+   "phone": "+212523495894",
+   "lat": 32.9001484,
+   "lng": -6.9317759,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Yasser",
-   "address": "Hay El Inbiate",
-   "phone": "+212662796716",
-   "lat": 32.8739392,
-   "lng": -6.9308256,
-   "shift": "nuit",
+   "name": "Pharmacie Rochdi",
+   "address": "50 av. de l'Egypte lot. Errachaid",
+   "phone": "+212523567541",
+   "lat": 32.8921797,
+   "lng": -6.89802,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Zellaka",
+   "address": "1541 bd Mohammed VI hay EL Qods",
+   "phone": "+212523499335",
+   "lat": 32.8907209,
+   "lng": -6.9304266,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.8791,
-  -6.9255
+  32.8943,
+  -6.9201
  ]
 }

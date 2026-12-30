@@ -1,59 +1,59 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Al Ahbab",
-   "address": "254 Lot Al Fadila 3 Rte Ain Chkef à côté Hamam Riyad",
-   "phone": "+212534870090",
-   "lat": 33.9992501,
-   "lng": -5.004313,
+   "name": "Mabrouka",
+   "address": "N 27 Belkhayat Terminus de Bus 37",
+   "phone": "+212535700377",
+   "lat": 34.071724,
+   "lng": -5.00249,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Azzahraouayne",
-   "address": "1, Bab Atlas, lot n° 41",
-   "phone": "+212535655250",
-   "lat": 34.0247453,
-   "lng": -5.0407415,
+   "name": "Pharmacie bayrout",
+   "address": "139 Bvd Bayrout Rte de Sefrou à côté Farina",
+   "phone": "+212532111537",
+   "lat": 34.0078,
+   "lng": -4.967333,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Driss",
-   "address": "2 lot. Almssala, Hay Al Mssala Bab Ftouh",
-   "phone": "+212532002800",
-   "lat": 34.0501087,
-   "lng": -4.9644643,
+   "name": "Pharmacie Bensouda",
+   "address": "Hay M'Cella Bensouda à côté Arrondissement Bensouda",
+   "phone": "+212535726563",
+   "lat": 34.0170139,
+   "lng": -5.0531777,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Hay Laalou",
-   "address": "N 30 Hay Laalou Ain Haroun El Kebir près Terminus Bus 7-8-49",
-   "phone": "+212535751978",
-   "lat": 34.0651138,
-   "lng": -5.0121204,
+   "name": "Pharmacie Ilya",
+   "address": "Lotissement Bab El Ghoul a5 Dhar Lmehraz à côté Hopital El Ghassani",
+   "phone": "+212613917179",
+   "lat": 34.0450212,
+   "lng": -4.9888894,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Youssfi",
-   "address": "41 Lot Lazrak Mon Fleuri 2 à côté Mosque Saad Abi Wakas Terminus 2341",
-   "phone": "+212535618619",
-   "lat": 34.005817,
-   "lng": -4.983583,
+   "name": "Pharmacie Jerondi",
+   "address": "Commune Ain Chkef - Lot. Al Jinane 1",
+   "phone": "+212535691638",
+   "lat": 33.988472,
+   "lng": -4.985346,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.029,
-  -5.001
+  34.026,
+  -4.9994
  ]
 }

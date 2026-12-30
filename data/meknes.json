@@ -1,32 +1,23 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hopital Sidi Said",
-   "address": "1 rue Rahba Jdida dar Al Atfal",
-   "phone": "+212532454500",
-   "lat": 33.8935053,
-   "lng": -5.5829801,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Meziane",
-   "address": "8 Bis, derb ba sidi, Zitoune",
-   "phone": "+212535439822",
-   "lat": 33.8691663,
-   "lng": -5.5517328,
+   "name": "Pharmacie Palais Mansour",
+   "address": "Ex pharmacie M'hmdi avenue Chaouia près de Hri Al Mansour Roua - Zitoune",
+   "phone": "",
+   "lat": 33.8691684,
+   "lng": -5.5589181,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8813,
-  -5.5674
+  33.8692,
+  -5.5589
  ]
 }

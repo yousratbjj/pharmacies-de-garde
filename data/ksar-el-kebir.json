@@ -1,23 +1,23 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Sidi AlKamil",
-   "address": "135 rue de Rabat Sidi AlKamil",
-   "phone": "+212539903850",
-   "lat": 34.9915333,
-   "lng": -5.9043167,
-   "shift": "nuit",
+   "name": "Pharmacie Ibn Khaldoun",
+   "address": "25 av. de Municipalité",
+   "phone": "+212539904690",
+   "lat": 35.0049127,
+   "lng": -5.9054918,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.9915,
-  -5.9043
+  35.0049,
+  -5.9055
  ]
 }

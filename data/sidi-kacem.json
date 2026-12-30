@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Oued Eddahab",
-   "address": "41 av. Allal Ben Abdellah",
-   "phone": "+212537590294",
-   "lat": 34.226861,
-   "lng": -5.7104886,
-   "shift": "nuit",
+   "name": "Pharmacie Sahraoua",
+   "address": "Hay Sahraoua rue 80 n°15",
+   "phone": "+212537596045",
+   "lat": 34.225696,
+   "lng": -5.709995,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2269,
-  -5.7105
+  34.2257,
+  -5.71
  ]
 }

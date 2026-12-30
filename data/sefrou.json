@@ -1,32 +1,41 @@
 {
  "city": "sefrou",
  "label": "Sefrou",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sefrou",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assalam",
-   "address": "887 av. Mohamed Yakhlaf Ben Seffar",
-   "phone": "+212533740720",
-   "lat": 33.8296319,
-   "lng": -4.828748,
-   "shift": "nuit",
+   "name": "Pharmacie Rachad",
+   "address": "Rue Errachad",
+   "phone": "+212535662603",
+   "lat": 33.838359,
+   "lng": -4.82254,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Razi",
-   "address": "220 av Yaâcoub El Mansour",
-   "phone": "+212535969460",
-   "lat": 33.832817,
-   "lng": -4.834467,
-   "shift": "nuit",
+   "name": "Pharmacie Setti Massaouda",
+   "address": "134 bd Moulay Ismail",
+   "phone": "+212535660672",
+   "lat": 33.831279,
+   "lng": -4.834921,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sidi Lahcen Lyoussi",
+   "address": "281 derb El Miter",
+   "phone": "+212535660429",
+   "lat": 33.828331,
+   "lng": -4.834859,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8312,
-  -4.8316
+  33.8327,
+  -4.8308
  ]
 }

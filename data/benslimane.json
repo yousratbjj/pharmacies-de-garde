@@ -1,23 +1,32 @@
 {
  "city": "benslimane",
  "label": "Ben Slimane",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-slimane",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Aziz",
+   "address": "54 av. Hassan II, Benslimane",
+   "phone": "+212523290487",
+   "lat": 33.6140461,
+   "lng": -7.1216137,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Ibtissame",
    "address": "",
    "phone": "",
    "lat": 33.6179714,
    "lng": -7.1250688,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.618,
-  -7.1251
+  33.616,
+  -7.1233
  ]
 }

@@ -1,23 +1,32 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Hay Nour",
-   "address": "Hay Ennour, rue 10 n°267",
-   "phone": "+212524318236",
-   "lat": 32.2359364,
-   "lng": -7.9538378,
-   "shift": "nuit",
+   "name": "Pharmacie Al Masjid",
+   "address": "Bd Mohamed 5 Al Kachla",
+   "phone": "+212525002894",
+   "lat": 32.2373048,
+   "lng": -7.9587308,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Saada",
+   "address": "Hay Takadom, Loti. Saada 2, en face de lycée Technique Rhamna",
+   "phone": "+212524317396",
+   "lat": 32.250398,
+   "lng": -7.953925,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2359,
-  -7.9538
+  32.2439,
+  -7.9563
  ]
 }

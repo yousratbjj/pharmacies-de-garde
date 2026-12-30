@@ -1,32 +1,23 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlBahra",
-   "address": "2 hay Essalam rte. de Fès",
-   "phone": "+212535673137",
-   "lat": 34.2325617,
-   "lng": -4.0287097,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Assalam",
-   "address": "49 lotiss. Ourida Gh B",
-   "phone": "+212535674828",
-   "lat": 34.218973,
-   "lng": -4.00569,
-   "shift": "nuit",
+   "name": "La Grande Pharmacie",
+   "address": "ElMassira II bloc 9 n°66",
+   "phone": "+212535211540",
+   "lat": 34.2275428,
+   "lng": -3.9859959,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2258,
-  -4.0172
+  34.2275,
+  -3.986
  ]
 }

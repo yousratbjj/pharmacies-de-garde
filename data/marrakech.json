@@ -1,7 +1,7 @@
 {
  "city": "marrakech",
  "label": "Marrakech",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/marrakech",
  "kind": "roster",
@@ -13,15 +13,6 @@
    "lat": 31.6363423,
    "lng": -8.0724638,
    "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ACHAAB",
-   "address": "541, Lot. Berradi 2 Mhamid 7 à 400m de la BP (Mhamid9) derrière Lot. Nassim et à côté de l'école El Maali, Marrakech Lamhamid",
-   "phone": "+212524373649",
-   "lat": 31.585337,
-   "lng": -8.05901,
-   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -61,15 +52,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AL YOUSSR",
-   "address": "14 Résidence Rania 168, Lot. Yasmine 1 Al Izdihar, Marrakech Hay Charaf",
-   "phone": "+212626717368",
-   "lat": 31.671853,
-   "lng": -8.020152,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie AMADDAH",
    "address": "364, Bd. Laâyoune à côté de Barid Douar Iziki en direction du Souika (Douar Iziki), Marrakech Hay Hassani",
    "phone": "+212524342323",
@@ -86,10 +68,37 @@
    "lng": -8.0589518,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie BAB MANSOUR",
+   "address": "Op. Bab Mansour, centre Azzouzia à côté du Lycée Azzouzia, Marrakech Sidi Ghanem Azzouzia",
+   "phone": "+212622684513",
+   "lat": 31.687103,
+   "lng": -8.070108,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie BADR EDDAOUI",
+   "address": "26, Lot Taloujt II Amerchich en face de l’hôpital Amerchich, Marrakech Daoudiat",
+   "phone": "+212524304867",
+   "lat": 31.661162,
+   "lng": -7.995826,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie CHATER",
+   "address": "51, Arset Bardii près de Harat Soura, Marrakech Medina",
+   "phone": "+212524376444",
+   "lat": 31.63339,
+   "lng": -7.985147,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  31.6281,
-  -8.0447
+  31.6377,
+  -8.0374
  ]
 }

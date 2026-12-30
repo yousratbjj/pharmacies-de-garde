@@ -1,32 +1,32 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie de la Ville Haute",
-   "address": "15 rue Jamil Sidki Zouhaoui",
-   "phone": "+212537370453",
-   "lat": 34.2622662,
-   "lng": -6.5889061,
-   "shift": "nuit",
+   "name": "Pharmacie Arsat Elcadi",
+   "address": "Bd Mohammed V lot n°4",
+   "phone": "+212537382309",
+   "lat": 34.2631363,
+   "lng": -6.5738299,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Riad",
-   "address": "137 bd Palestine",
-   "phone": "+212537362972",
-   "lat": 34.2664687,
-   "lng": -6.5614928,
-   "shift": "nuit",
+   "name": "Pharmacie de la Gare",
+   "address": "162 bd Mohamed Diouri",
+   "phone": "",
+   "lat": 34.2547194,
+   "lng": -6.5819361,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2644,
-  -6.5752
+  34.2589,
+  -6.5779
  ]
 }

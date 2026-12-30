@@ -1,23 +1,23 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Said",
-   "address": "237 lot El Massira",
-   "phone": "",
-   "lat": 34.4054146,
-   "lng": -2.8887435,
-   "shift": "nuit",
+   "name": "Pharmacie Masjid Al Khalil",
+   "address": "6 bd Mly Abdellah hay Takaddoum",
+   "phone": "+212536695417",
+   "lat": 34.404992,
+   "lng": -2.8980454,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.4054,
-  -2.8887
+  34.405,
+  -2.898
  ]
 }

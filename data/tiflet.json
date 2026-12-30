@@ -1,23 +1,23 @@
 {
  "city": "tiflet",
  "label": "Tiflet",
- "date": "2026-12-28",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiflet",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibn Nafiss",
-   "address": "33 rue Mohammed V",
+   "name": "Pharmacie Masjid Dalia",
+   "address": "28 rue Palestine",
    "phone": "",
-   "lat": 33.8951312,
-   "lng": -6.3306736,
-   "shift": "nuit",
+   "lat": 33.8956076,
+   "lng": -6.3364404,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8951,
-  -6.3307
+  33.8956,
+  -6.3364
  ]
 }

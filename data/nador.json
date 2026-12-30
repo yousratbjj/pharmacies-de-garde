@@ -1,26 +1,17 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Alikhlass",
-   "address": "Route Zghanghan Ihddaden",
-   "phone": "+212536330508",
-   "lat": 35.1597491,
-   "lng": -2.9696191,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Alinbiat",
-   "address": "Arrid Sect. 3",
-   "phone": "+212536603130",
-   "lat": 35.1461451,
-   "lng": -2.9341367,
+   "name": "Pharmacie Al Kadaoui",
+   "address": "K050 Rte de Zegangan km 5 Ihdadden",
+   "phone": "+212536351995",
+   "lat": 35.174677,
+   "lng": -2.923315,
    "shift": "jour",
    "shift_label": ""
   },
@@ -34,44 +25,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Assakina",
-   "address": "Hay Bouarourou rue n°95",
-   "phone": "+212536337843",
-   "lat": 35.1578729,
-   "lng": -2.9159094,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Laârassi",
-   "address": "356 bd Prince Héritier Sidi Mohamed q. Laârassi",
-   "phone": "+212536600380",
-   "lat": 35.1655401,
-   "lng": -2.9256544,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Lotissement Sara",
-   "address": "Quartier Arrid II rue 104",
-   "phone": "+212536336076",
-   "lat": 35.154635,
-   "lng": -2.9343193,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Tizirine",
-   "address": "Souk Joutia Ouled Boutayeb sect. B",
-   "phone": "+212536605735",
-   "lat": 35.1790628,
-   "lng": -2.9518554,
+   "name": "Pharmacie Ouled Lahcen",
+   "address": "Quartier Ouled Lahcen",
+   "phone": "+212536320541",
+   "lat": 35.1628059,
+   "lng": -2.9403729,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1626,
-  -2.9363
+  35.1709,
+  -2.9288
  ]
 }
