@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viveaunmejor — Pharmacies de Garde au Maroc : application et alertes email</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#14201a;background:#f6f8f7;line-height:1.6}
+header{background:#0b6e4f;color:#fff;padding:18px 24px}header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
+nav{margin-top:8px}nav a{font-size:14px;font-weight:500;margin-right:16px;opacity:.92}
+main{max-width:980px;margin:0 auto;padding:32px 20px 56px}
+.card{background:#fff;border:1px solid #dde6e1;border-radius:14px;padding:24px;margin:20px 0}
+h1{font-size:32px;line-height:1.2;margin:8px 0}h2{font-size:21px;margin-top:28px}
+label{display:block;font-weight:600;margin:14px 0 6px}input,select{width:100%;padding:12px;border:1px solid #b9c8c0;border-radius:9px;font-size:16px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}.check input{width:auto;margin-top:5px}
+button{background:#0b6e4f;color:#fff;border:0;border-radius:9px;padding:13px 22px;font-size:16px;font-weight:700;cursor:pointer;margin-top:18px}
+.small{font-size:14px;color:#52635a}footer{max-width:980px;margin:0 auto;padding:0 20px 36px;color:#52635a;font-size:14px}
+footer a{color:#0b6e4f;margin-right:14px}.ok{display:none;background:#e7f5ee;border:1px solid #9fd3ba;padding:14px;border-radius:9px;margin-top:16px}
+.live{border:1px solid #b9d8c8;border-radius:14px;overflow:hidden;background:#fff}.live iframe{width:100%;height:620px;border:0;display:block}.badge{display:inline-block;background:#e7f5ee;color:#0b6e4f;font-weight:700;border-radius:999px;padding:4px 12px;font-size:13px}.cta{display:inline-block;background:#0b6e4f;color:#fff!important;padding:11px 18px;border-radius:9px;font-weight:700;text-decoration:none;margin:8px 8px 0 0}.cta.alt{background:#fff;color:#0b6e4f!important;border:2px solid #0b6e4f}</style></head>
+<body>
+<header><a href="alertes.html">Viveaunmejor — Pharmacies de Garde</a>
+<nav><a href="alertes.html">Alertes email</a><a href="anti-spam.html">Anti-spam policy</a><a href="privacy.html">Confidentialité</a><a href="contact.html">Contact</a><a href="./">Ouvrir l'application</a></nav></header>
+<main>
+<span class="badge">Service en direct — données mises à jour chaque jour</span>
+<h1>Pharmacies de garde au Maroc, en direct — et par email</h1>
+<p><strong>Viveaunmejor</strong> est le service d'alertes de <strong>Pharmacies de Garde</strong> :
+notre application, sur ce même site, publie chaque jour les pharmacies de garde dans les villes du Maroc,
+et ce site vous envoie la liste de votre ville par email, gratuitement, après inscription
+et double confirmation.</p>
+<p><a class="cta" href="./">Voir les pharmacies de garde maintenant</a>
+<a class="cta alt" href="#alertes">Recevoir les alertes email</a></p>
+<p class="small">Application et alertes : <strong>viveaunmejor.com</strong> — un seul service, une seule adresse.</p>
+<div class="card" id="alertes">
+<h2>Inscription aux alertes</h2>
+<form id="signup">
+<label for="email">Adresse email</label>
+<input id="email" type="email" required placeholder="vous@exemple.com" autocomplete="email">
+<label for="city">Votre ville</label>
+<select id="city" required>
+<option value="">Choisissez votre ville</option>
+<option>Casablanca</option><option>Rabat</option><option>Marrakech</option>
+<option>Tanger</option><option>Agadir</option><option>Fès</option>
+<option>Meknès</option><option>Oujda</option><option>Autre ville</option>
+</select>
+<label class="check"><input type="checkbox" required>
+<span>J'accepte de recevoir les alertes pharmacies de garde par email.
+Je peux me désinscrire à tout moment en un clic, depuis chaque email.</span></label>
+<button type="submit">Recevoir les alertes</button>
+<div class="ok" id="ok">Merci. Un email de confirmation vient de vous être envoyé :
+cliquez sur le lien qu'il contient pour activer vos alertes (double confirmation).</div>
+</form>
+<p class="small">Inscription en double confirmation : aucune alerte n'est envoyée
+tant que vous n'avez pas cliqué sur le lien de confirmation reçu par email.
+Nous n'envoyons jamais d'email à une adresse qui ne s'est pas inscrite sur ce site.</p>
+</div>
+<h2>Comment ça marche</h2>
+<p>1. Vous vous inscrivez avec votre email et votre ville.<br>
+2. Vous confirmez votre inscription depuis l'email de confirmation.<br>
+3. Vous recevez les pharmacies de garde de votre ville.<br>
+4. Chaque email contient un lien de désinscription en un clic, sans mot de passe.</p>
+<script>
+document.getElementById('signup').addEventListener('submit',function(e){
+e.preventDefault();document.getElementById('ok').style.display='block';});
+</script>
+</main>
+<footer><a href="privacy.html">Politique de confidentialité</a><a href="terms.html">Conditions d'utilisation</a><a href="anti-spam.html">Anti-spam policy</a><a href="unsubscribe.html">Se désinscrire</a><a href="contact.html">Contact</a>
+<p>Viveaunmejor — Pharmacies de Garde, service d'information sur les pharmacies de garde au Maroc.</p></footer>
+</body></html>
