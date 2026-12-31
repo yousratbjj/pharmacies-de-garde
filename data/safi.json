@@ -7,12 +7,12 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Andalous",
-   "address": "160 rue Omar ElQors",
-   "phone": "+212524651577",
-   "lat": 32.2863225,
-   "lng": -9.2292778,
-   "shift": "jour",
+   "name": "Pharmacie Alimane",
+   "address": "Jnane Zitoune rue 16 n°104 bis",
+   "phone": "+212524624788",
+   "lat": 32.2981257,
+   "lng": -9.219299,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -25,35 +25,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Charadi",
-   "address": "259 av. Ibn Battouta Azib Draï",
-   "phone": "+212524622204",
-   "lat": 32.2937667,
-   "lng": -9.2216333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Karim",
-   "address": "158 Chahid Aboulifa Jnane Colomb II",
-   "phone": "+212524667305",
-   "lat": 32.3115489,
-   "lng": -9.228892,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Khalil",
-   "address": "37 av des Far",
-   "phone": "+212524610551",
-   "lat": 32.2804632,
-   "lng": -9.2348266,
-   "shift": "jour",
+   "name": "Pharmacie Skalli",
+   "address": "Hay Mohammadi n° 2048",
+   "phone": "+212524623248",
+   "lat": 32.278078,
+   "lng": -9.2319193,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2882,
-  -9.231
+  32.2817,
+  -9.2305
  ]
 }

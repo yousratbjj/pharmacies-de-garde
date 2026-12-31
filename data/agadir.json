@@ -7,16 +7,7 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Adouz",
-   "address": "Hay Essalam, Imm. Bicha, Cplxe Azrou",
-   "phone": "+212528211874",
-   "lat": 30.3965547,
-   "lng": -9.5497102,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Abousaid",
+   "name": "Pharmacie Abousaïd",
    "address": "22, bd Abderrahim Bouabid, imm. Zerktouni bloc f, à côté de Cristal Strass",
    "phone": "+212528222492",
    "lat": 30.4182626,
@@ -37,6 +28,15 @@
    "name": "Pharmacie Adoha",
    "address": "Hay Mohammadi, Cplxe Adoha",
    "phone": "+212528238595",
+   "lat": 30.3965547,
+   "lng": -9.5497102,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Adouz",
+   "address": "Hay Essalam, Imm. Bicha, Cplxe Azrou",
+   "phone": "+212528211874",
    "lat": 30.3965547,
    "lng": -9.5497102,
    "shift": "jour",

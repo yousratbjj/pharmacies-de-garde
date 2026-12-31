@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Masjid",
-   "address": "Bd Mohamed 5 Al Kachla",
-   "phone": "+212525002894",
-   "lat": 32.2373048,
-   "lng": -7.9587308,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Saada",
-   "address": "Hay Takadom, Loti. Saada 2, en face de lycée Technique Rhamna",
-   "phone": "+212524317396",
-   "lat": 32.250398,
-   "lng": -7.953925,
-   "shift": "jour",
+   "name": "Pharmacie Oum Achraf",
+   "address": "137 Jnane El Kheir, près de Clinique Rhamna",
+   "phone": "+212687073378",
+   "lat": 32.2350004,
+   "lng": -7.9486958,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2439,
-  -7.9563
+  32.235,
+  -7.9487
  ]
 }

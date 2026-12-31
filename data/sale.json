@@ -19,8 +19,8 @@
    "name": "Pharmacie Annaim",
    "address": "Tabriquet, Salé",
    "phone": "+212537786313",
-   "lat": 34.039833,
-   "lng": -6.800056,
+   "lat": 34.044899,
+   "lng": -6.8140202,
    "shift": "jour",
    "shift_label": ""
   },
@@ -55,8 +55,8 @@
    "name": "Pharmacie Hamza",
    "address": "N° 526 Av. Abou Dar El Ghaffari, secteur E Hay Errahma",
    "phone": "+212537873134",
-   "lat": 34.0835776,
-   "lng": -6.7793434,
+   "lat": 34.044899,
+   "lng": -6.8140202,
    "shift": "jour",
    "shift_label": ""
   },
@@ -64,8 +64,17 @@
    "name": "Pharmacie Ifriquia",
    "address": "43 Avenue Ifriquia Hay saffa (Sect 3)",
    "phone": "+212537833443",
-   "lat": 34.024917,
-   "lng": -6.771,
+   "lat": 34.044899,
+   "lng": -6.8140202,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sidi Abdellah",
+   "address": "Al Mohit Abouab Sala, Salé",
+   "phone": "+212537822084",
+   "lat": 34.044899,
+   "lng": -6.8140202,
    "shift": "jour",
    "shift_label": ""
   },
@@ -73,8 +82,8 @@
    "name": "Pharmacie Tajeddine",
    "address": "Mag C 20 Résidence Al Amine 3 Laayayda",
    "phone": "+212612719279",
-   "lat": 34.07358,
-   "lng": -6.75284,
+   "lat": 34.0736351,
+   "lng": -6.7532153,
    "shift": "jour",
    "shift_label": ""
   },
@@ -82,14 +91,14 @@
    "name": "Pharmacie Touti",
    "address": "Bettana, Salé",
    "phone": "+212537843798",
-   "lat": 34.033035,
-   "lng": -6.810081,
+   "lat": 34.0313988,
+   "lng": -6.8085399,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0444,
-  -6.7708
+  34.0429,
+  -6.7842
  ]
 }

@@ -12,25 +12,25 @@
    "phone": "+212523281080",
    "lat": 33.687663,
    "lng": -7.3744439,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Chifa",
    "address": "N° 213 bloc b hassania 2 el Alia",
    "phone": "+212523282252",
-   "lat": 33.6819655,
-   "lng": -7.3983658,
-   "shift": "jour",
+   "lat": 33.5726612,
+   "lng": -7.67402,
+   "shift": "",
    "shift_label": ""
   },
   {
    "name": "Pharmacie de la Piscine",
    "address": "Bd Abderrahmane Serghini",
    "phone": "+212523311907",
-   "lat": 33.6955762,
-   "lng": -7.39261,
-   "shift": "jour",
+   "lat": 33.6956437,
+   "lng": -7.3903903,
+   "shift": "",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212523280971",
    "lat": 33.6145513,
    "lng": -7.4871759,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212523285840",
    "lat": 33.6804069,
    "lng": -7.3866348,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212523301236",
    "lat": 33.7111655,
    "lng": -7.3450107,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   },
   {
@@ -66,12 +66,12 @@
    "phone": "+212523329199",
    "lat": 33.7036033,
    "lng": -7.3866409,
-   "shift": "jour",
+   "shift": "",
    "shift_label": ""
   }
  ],
  "center": [
-  33.6821,
-  -7.3958
+  33.6665,
+  -7.4349
  ]
 }

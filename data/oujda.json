@@ -7,6 +7,15 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Manbae Rabie",
+   "address": "Menzah1 Sehb El Khayl",
+   "phone": "+212536543195",
+   "lat": 34.646655,
+   "lng": -1.866449,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Dar Taliba",
    "address": "À côté de Dar Taliba, entre la nouvelle Wilaya et l'hôpital de l'Université « CHU » (ex Ph. Faculté de Médecine)",
    "phone": "+212536500550",
@@ -43,12 +52,12 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Manbae Rabie",
-   "address": "1 Rte Touissit Manzeh 1 Sahb Alkhayl",
-   "phone": "+212536543195",
-   "lat": 34.646655,
-   "lng": -1.866449,
-   "shift": "24h",
+   "name": "Pharmacie Sammara Centrale",
+   "address": "Hay Sammara",
+   "phone": "+212536517268",
+   "lat": 34.6484397,
+   "lng": -1.9447965,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
@@ -61,17 +70,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Zone Industrielle",
-   "address": "Route d’Algerie prés du pont Maghniya",
+   "name": "Zone Industrielle",
+   "address": "N 77, Talhaoui, Route DʼAlgérie (près du Pont Maghniya) - Zone Industrielle",
    "phone": "+212536708900",
    "lat": 34.7046329,
    "lng": -1.8956623,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6809,
-  -1.9002
+  34.6768,
+  -1.9058
  ]
 }

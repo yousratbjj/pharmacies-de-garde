@@ -10,8 +10,8 @@
    "name": "Pharmacie Assabah",
    "address": "Residence Assabah Ilot 7 C3 C.Y.M",
    "phone": "+212537790375",
-   "lat": 33.9925698,
-   "lng": -6.8818687,
+   "lat": 33.9925619,
+   "lng": -6.8817746,
    "shift": "jour",
    "shift_label": ""
   },
@@ -19,8 +19,8 @@
    "name": "Pharmacie Bab Marrakech",
    "address": "Rue Al Achàari (face au monument Bab Marrakech)",
    "phone": "+212537779500",
-   "lat": 34.0050011,
-   "lng": -6.8467798,
+   "lat": 34.0074394,
+   "lng": -6.8481517,
    "shift": "jour",
    "shift_label": ""
   },
@@ -34,29 +34,11 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Centre Cheques Postaux",
-   "address": "45, Av Moulay Ismail Hassan",
-   "phone": "+212537726216",
-   "lat": 34.0206986,
-   "lng": -6.8271599,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie El Kouass",
    "address": "732 J5 Boulevard Al Massira Al Khadra C.Y.M",
    "phone": "+212537794099",
-   "lat": 33.9823688,
-   "lng": -6.8809463,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie LA MURAILLE",
-   "address": "Akkari-Ocean-Orangers, Rabat",
-   "phone": "+212537708877",
-   "lat": 34.019583,
-   "lng": -6.840333,
+   "lat": 33.9824049,
+   "lng": -6.8809576,
    "shift": "jour",
    "shift_label": ""
   },
@@ -71,7 +53,7 @@
   }
  ],
  "center": [
-  33.9936,
-  -6.8572
+  33.9835,
+  -6.8669
  ]
 }
