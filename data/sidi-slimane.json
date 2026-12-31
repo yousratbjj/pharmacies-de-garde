@@ -1,23 +1,23 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Masjid",
-   "address": "Hay Salam bloc 17 n°23",
-   "phone": "+212537502513",
-   "lat": 34.2543679,
-   "lng": -5.923932,
-   "shift": "",
+   "name": "Pharmacie Chifaa",
+   "address": "Hay Laymoune bloc 27 n°7",
+   "phone": "+212537503034",
+   "lat": 34.2512093,
+   "lng": -5.9293961,
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2544,
-  -5.9239
+  34.2512,
+  -5.9294
  ]
 }
