@@ -1,23 +1,23 @@
 {
  "city": "chefchaouen",
  "label": "Chefchaouen",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/chefchaouen",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElHafa",
-   "address": "15 av. Mohamed. V",
-   "phone": "+212539883008",
-   "lat": 35.167417,
-   "lng": -5.268767,
-   "shift": "nuit",
+   "name": "Pharmacie Centrale",
+   "address": "Bd Sidi Abd AlHamid Route Atil Asmae",
+   "phone": "+212539883264",
+   "lat": 35.1767427,
+   "lng": -5.2732192,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1674,
-  -5.2688
+  35.1767,
+  -5.2732
  ]
 }

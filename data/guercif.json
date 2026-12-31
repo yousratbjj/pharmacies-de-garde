@@ -1,32 +1,32 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie La Clinique",
-   "address": "3 X av. Abdelkrim El Khattabi hay Nougd",
-   "phone": "+212535675144",
-   "lat": 34.2327174,
-   "lng": -3.3511304,
-   "shift": "nuit",
+   "name": "Pharmacie L'Oriental",
+   "address": "Rte Saka",
+   "phone": "+212535676194",
+   "lat": 34.2378616,
+   "lng": -3.341287,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Rochdi",
-   "address": "Av Itihad",
-   "phone": "+212535675857",
-   "lat": 34.2226925,
-   "lng": -3.3489191,
-   "shift": "nuit",
+   "name": "Pharmacie Tarik",
+   "address": "89 bd Mohammed V",
+   "phone": "+212535676160",
+   "lat": 34.225151,
+   "lng": -3.3478469,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2277,
-  -3.35
+  34.2315,
+  -3.3446
  ]
 }

@@ -1,59 +1,41 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Mabrouka",
-   "address": "N 27 Belkhayat Terminus de Bus 37",
-   "phone": "+212535700377",
-   "lat": 34.071724,
-   "lng": -5.00249,
+   "name": "Almaz",
+   "address": "Lot. Almaz, immeuble 57, magasin 45, rte Sefrou, Zouhour 2",
+   "phone": "+212532110622",
+   "lat": 33.9905847,
+   "lng": -4.977379,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie bayrout",
-   "address": "139 Bvd Bayrout Rte de Sefrou à côté Farina",
-   "phone": "+212532111537",
-   "lat": 34.0078,
-   "lng": -4.967333,
+   "name": "Assalama",
+   "address": "N 7 Rue Jordanie ex Damas Hay La Gare à côté Institut Kortoba et Salle Zegoud",
+   "phone": "+212535621300",
+   "lat": 34.0451989,
+   "lng": -5.0029903,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bensouda",
-   "address": "Hay M'Cella Bensouda à côté Arrondissement Bensouda",
-   "phone": "+212535726563",
-   "lat": 34.0170139,
-   "lng": -5.0531777,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ilya",
-   "address": "Lotissement Bab El Ghoul a5 Dhar Lmehraz à côté Hopital El Ghassani",
-   "phone": "+212613917179",
-   "lat": 34.0450212,
-   "lng": -4.9888894,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jerondi",
-   "address": "Commune Ain Chkef - Lot. Al Jinane 1",
-   "phone": "+212535691638",
-   "lat": 33.988472,
-   "lng": -4.985346,
+   "name": "Sidi Boujida",
+   "address": "11 Arsat Bennani, Fès",
+   "phone": "+212535648703",
+   "lat": 34.0667762,
+   "lng": -4.9669479,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.026,
-  -4.9994
+  34.0342,
+  -4.9824
  ]
 }

@@ -1,23 +1,32 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "La Grande Pharmacie",
-   "address": "ElMassira II bloc 9 n°66",
-   "phone": "+212535211540",
-   "lat": 34.2275428,
-   "lng": -3.9859959,
-   "shift": "nuit",
+   "name": "Pharmacie Bin Jradi",
+   "address": "26 rue Hassan Ben Hamouch Zekriti",
+   "phone": "+212535281306",
+   "lat": 34.2284445,
+   "lng": -4.0083011,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Palestine",
+   "address": "1193 lotiss. Al Amal",
+   "phone": "+212535285351",
+   "lat": 34.2288107,
+   "lng": -4.0260673,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2275,
-  -3.986
+  34.2286,
+  -4.0172
  ]
 }

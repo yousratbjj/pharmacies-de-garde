@@ -1,23 +1,23 @@
 {
  "city": "mechraa-bel-ksiri",
  "label": "Mechraâ Bel Ksiri",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mechraa-bel-ksiri",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ElKaoutar",
-   "address": "19 av Moulay Driss",
-   "phone": "+212604163122",
-   "lat": 34.5777919,
-   "lng": -5.9491327,
-   "shift": "nuit",
+   "name": "Pharmacie Al Hikma",
+   "address": "170 q. Bouitat",
+   "phone": "+212537906464",
+   "lat": 34.5815403,
+   "lng": -5.9437831,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.5778,
-  -5.9491
+  34.5815,
+  -5.9438
  ]
 }

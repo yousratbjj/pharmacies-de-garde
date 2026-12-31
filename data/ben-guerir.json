@@ -1,23 +1,32 @@
 {
  "city": "ben-guerir",
  "label": "Ben Guérir",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-guerir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Oum Achraf",
-   "address": "137 Jnane El Kheir, près de Clinique Rhamna",
-   "phone": "+212687073378",
-   "lat": 32.2350004,
-   "lng": -7.9486958,
-   "shift": "nuit",
+   "name": "Pharmacie Al Masjid",
+   "address": "Bd Mohamed 5 Al Kachla",
+   "phone": "+212525002894",
+   "lat": 32.2374362,
+   "lng": -7.9585837,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Saada",
+   "address": "Hay Takadom, Loti. Saada 2, en face de lycée Technique Rhamna",
+   "phone": "+212524317396",
+   "lat": 32.2507185,
+   "lng": -7.9540583,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.235,
-  -7.9487
+  32.2441,
+  -7.9563
  ]
 }

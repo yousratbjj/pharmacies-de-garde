@@ -1,41 +1,32 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Arsat Elcadi",
-   "address": "Bd Mohammed V lot n°4",
-   "phone": "+212537382309",
-   "lat": 34.2631363,
-   "lng": -6.5738299,
-   "shift": "nuit",
+   "name": "Pharmacie Ain Sebaâ",
+   "address": "119 bd Massira El Khadra",
+   "phone": "+212537380644",
+   "lat": 34.2439737,
+   "lng": -6.5509158,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie de la Gare",
-   "address": "162 bd Mohamed Diouri",
-   "phone": "",
-   "lat": 34.2547194,
-   "lng": -6.5819361,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie GOLF",
-   "address": "قرب مسجد الأنوار وقرب بيم القجيم الهاتف. 14 80 38 0537",
-   "phone": "+212537388014",
-   "lat": 34.2624151,
-   "lng": -6.6430409,
+   "name": "Pharmacie Falh",
+   "address": "Hay Bir Rami douar El Hancha n° 3",
+   "phone": "+212638926650",
+   "lat": 34.2232704,
+   "lng": -6.627373,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2601,
-  -6.5996
+  34.2336,
+  -6.5891
  ]
 }

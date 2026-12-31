@@ -1,23 +1,50 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Hilal",
-   "address": "Avenue tarik ibn ziad (route al fourate), Résidence al khaizourane 4 commerce 16",
-   "phone": "+212537403088",
-   "lat": 33.9066687,
-   "lng": -6.9152836,
-   "shift": "nuit",
+   "name": "Pharmacie Ali",
+   "address": "199, Secteur 4 Oulad Benasser",
+   "phone": "+212537600032",
+   "lat": 33.9316675,
+   "lng": -6.9090848,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Essalama",
+   "address": "2 Avenue Mohamed 5 à côté de Masjid Ennour et du lycée Al Ghazali",
+   "phone": "+212537747662",
+   "lat": 33.9234226,
+   "lng": -6.9138434,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jardins des Oudayas",
+   "address": "Oulad Mtaâ, Témara",
+   "phone": "+212537614550",
+   "lat": 33.9393202,
+   "lng": -6.8991385,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rim",
+   "address": "496 Guich Oudayas (en face Bim et à 150m de la mosquée Belbachir et Attijariwafa Bank)496",
+   "phone": "+212537561813",
+   "lat": 33.9410544,
+   "lng": -6.8885059,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9067,
-  -6.9153
+  33.9339,
+  -6.9026
  ]
 }

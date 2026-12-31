@@ -1,7 +1,7 @@
 {
  "city": "casablanca",
  "label": "Casablanca",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/casablanca",
  "kind": "roster",
@@ -10,8 +10,8 @@
    "name": "Pharmacie Al Farah Essalam",
    "address": "N° 8, GH42, Quartier Al Farah Dar Essalam - Prefecture D'Arrondissement Hay Hassani",
    "phone": "+212522909447",
-   "lat": 33.6756847,
-   "lng": -7.3874107,
+   "lat": 33.5373175,
+   "lng": -7.6968748,
    "shift": "jour",
    "shift_label": ""
   },
@@ -43,17 +43,26 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Dadi",
-   "address": "500 bd de Dakhla Jamila 5 cité Djemaâ",
-   "phone": "+212522372828",
-   "lat": 33.5465098,
-   "lng": -7.5721609,
-   "shift": "nuit",
+   "name": "PHARMACIE DES PAPILLONS",
+   "address": "36, rue Jules Gros - Oasis (Croisement rue Jules Gros & rue des Papillons)",
+   "phone": "+212522256983",
+   "lat": 33.5579071,
+   "lng": -7.6416646,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "PHARMACIE DU CENTRE",
+   "address": "387, boulevard Mohamed V",
+   "phone": "+212522405259",
+   "lat": 33.5934396,
+   "lng": -7.6003812,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.582,
-  -7.5533
+  33.5628,
+  -7.6243
  ]
 }

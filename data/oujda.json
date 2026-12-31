@@ -1,13 +1,13 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Manbae Rabie",
+   "name": "Pharmacie Manbae Rabie",
    "address": "Menzah1 Sehb El Khayl",
    "phone": "+212536543195",
    "lat": 34.646655,
@@ -16,48 +16,12 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Dar Taliba",
-   "address": "À côté de Dar Taliba, entre la nouvelle Wilaya et l'hôpital de l'Université « CHU » (ex Ph. Faculté de Médecine)",
-   "phone": "+212536500550",
-   "lat": 34.662,
-   "lng": -1.9114667,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie du Progrès",
-   "address": "92 bd. Maghreb Al Arabi",
-   "phone": "+212536685510",
-   "lat": 34.6785243,
-   "lng": -1.9113108,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Mrabet صيدلية المرابط",
-   "address": "13 bis Boulevard Abderrahmane Mokhtari",
-   "phone": "+212536749119",
-   "lat": 34.69685,
-   "lng": -1.8895505,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Hay Toba",
-   "address": "Angle 205–226 Hay Al Mohammadi (Hay Toba Ext), en face de l'école Ibn Bassam et Khanssa, à gauche du centre de visite technique, station Shell Banana",
-   "phone": "+212536520924",
-   "lat": 34.6991884,
-   "lng": -1.9205874,
-   "shift": "24h",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Sammara Centrale",
    "address": "Hay Sammara",
    "phone": "+212536517268",
    "lat": 34.6484397,
    "lng": -1.9447965,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -66,11 +30,11 @@
    "phone": "+212536680404",
    "lat": 34.6784462,
    "lng": -1.9065907,
-   "shift": "24h",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Zone Industrielle",
+   "name": "Pharmacie Zone Industrielle",
    "address": "N 77, Talhaoui, Route DʼAlgérie (près du Pont Maghniya) - Zone Industrielle",
    "phone": "+212536708900",
    "lat": 34.7046329,
@@ -80,7 +44,7 @@
   }
  ],
  "center": [
-  34.6768,
-  -1.9058
+  34.6695,
+  -1.9034
  ]
 }

@@ -1,18 +1,27 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Achergui",
+   "address": "Bd Toum rte Taouima",
+   "phone": "+212536337033",
+   "lat": 35.1744,
+   "lng": -2.9285,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Al Kadaoui",
    "address": "K050 Rte de Zegangan km 5 Ihdadden",
    "phone": "+212536351995",
-   "lat": 35.174677,
-   "lng": -2.923315,
-   "shift": "jour",
+   "lat": 35.156065,
+   "lng": -2.9758787,
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -21,7 +30,7 @@
    "phone": "+212536604408",
    "lat": 35.1752168,
    "lng": -2.9227316,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,12 +39,12 @@
    "phone": "+212536320541",
    "lat": 35.1628059,
    "lng": -2.9403729,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1709,
-  -2.9288
+  35.1671,
+  -2.9419
  ]
 }

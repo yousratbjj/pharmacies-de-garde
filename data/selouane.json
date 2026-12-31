@@ -1,41 +1,41 @@
 {
  "city": "selouane",
  "label": "Selouane",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/selouane",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Charki",
+   "address": "220 bd Mohamed V",
+   "phone": "+212536358132",
+   "lat": 35.0759304,
+   "lng": -2.9391699,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie des Bougies",
    "address": "5 Route Zaio espace El Habib",
    "phone": "+212536358218",
    "lat": 35.064487,
    "lng": -2.962604,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Meriem et Abdelkarim",
-   "address": "Hay Al Omrane lot. n°25-98",
-   "phone": "+212536358866",
-   "lat": 35.064739,
-   "lng": -2.918673,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Selouane",
-   "address": "Bd. Mohammed V",
-   "phone": "+212536358469",
-   "lat": 35.0708771,
-   "lng": -2.9406773,
-   "shift": "nuit",
+   "name": "Pharmacie El Chouhada",
+   "address": "Hay ElJouhara n°73",
+   "phone": "+212536609253",
+   "lat": 35.0652,
+   "lng": -2.926417,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0667,
-  -2.9407
+  35.0685,
+  -2.9427
  ]
 }

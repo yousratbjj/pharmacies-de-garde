@@ -1,7 +1,7 @@
 {
  "city": "tiznit",
  "label": "Tiznit",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiznit",
  "kind": "roster",
@@ -12,21 +12,12 @@
    "phone": "+212528864433",
    "lat": 29.687548,
    "lng": -9.729171,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie de Tiznit",
-   "address": "126 rue Hamam",
-   "phone": "+212528862302",
-   "lat": 29.6974252,
-   "lng": -9.7304523,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  29.6925,
-  -9.7298
+  29.6875,
+  -9.7292
  ]
 }

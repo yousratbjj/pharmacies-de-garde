@@ -1,32 +1,23 @@
 {
  "city": "zeghanghane",
  "label": "Zeghanghane",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/zeghanghane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ibn Baytar",
-   "address": "40 rue Marrakech Zeghanghane",
-   "phone": "+212536350220",
-   "lat": 35.1528965,
-   "lng": -3.0039591,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Le Prince",
-   "address": "Bd Mohammed V Jouhara Soufla",
-   "phone": "+212536351717",
-   "lat": 35.153767,
-   "lng": -2.959283,
-   "shift": "nuit",
+   "name": "Pharmacie Al Yasmine",
+   "address": "32 rue Al Qods lotiss. Al Yasmine",
+   "phone": "+212536352020",
+   "lat": 35.1558981,
+   "lng": -3.0061087,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1533,
-  -2.9816
+  35.1559,
+  -3.0061
  ]
 }

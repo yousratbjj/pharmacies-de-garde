@@ -1,23 +1,23 @@
 {
  "city": "al-arrui",
  "label": "Al Arrui",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/al-arrui",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Qods Arruit",
-   "address": "159 bd Annakhil",
-   "phone": "+212536362474",
-   "lat": 35.0173,
-   "lng": -3.00352,
-   "shift": "nuit",
+   "name": "Pharmacie Rte L'Hopital",
+   "address": "Bd Allal El Fassi",
+   "phone": "",
+   "lat": 35.1756169,
+   "lng": -2.9342297,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.0173,
-  -3.0035
+  35.1756,
+  -2.9342
  ]
 }

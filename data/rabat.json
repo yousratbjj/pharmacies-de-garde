@@ -1,59 +1,68 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Assabah",
-   "address": "Residence Assabah Ilot 7 C3 C.Y.M",
-   "phone": "+212537790375",
-   "lat": 33.9925619,
-   "lng": -6.8817746,
+   "name": "Pharmacie Al Hikma",
+   "address": "Numéro 1376 Amal 5 C.Y.M",
+   "phone": "+212537293392",
+   "lat": 33.9707695,
+   "lng": -6.8909279,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Bab Marrakech",
-   "address": "Rue Al Achàari (face au monument Bab Marrakech)",
-   "phone": "+212537779500",
-   "lat": 34.0074394,
-   "lng": -6.8481517,
+   "name": "Pharmacie Chbanat",
+   "address": "349 Lot Chbanat C.Y.M",
+   "phone": "+212537290998",
+   "lat": 33.982118,
+   "lng": -6.8913054,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Benjelloun",
-   "address": "3 Rue Zerhoune Souissi (Prés de l’école al Manbâa)",
-   "phone": "+212537636864",
-   "lat": 33.9639123,
-   "lng": -6.8374499,
+   "name": "Pharmacie de la Resistance",
+   "address": "Akkari-Ocean-Orangers, Rabat",
+   "phone": "+212537724055",
+   "lat": 34.0229167,
+   "lng": -6.8462022,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Kouass",
-   "address": "732 J5 Boulevard Al Massira Al Khadra C.Y.M",
-   "phone": "+212537794099",
-   "lat": 33.9824049,
-   "lng": -6.8809576,
+   "name": "Pharmacie les Colonnes",
+   "address": "À côté de la clinique Amal-Rajae, Derrière le ministère des affaires étrangères, et dans la rue de l’ex. ambassade Américaine)",
+   "phone": "+212537660618",
+   "lat": 34.0132496,
+   "lng": -6.822307,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie l'Avenir",
-   "address": "23, M3 Av El Majd Hay El Fath C.Y.M",
-   "phone": "+212537798871",
-   "lat": 33.9712315,
-   "lng": -6.8859781,
+   "name": "Pharmacie Relais des Medecins",
+   "address": "Docteur Houda Benkirane Epouse Oualim, Rés. Ryad Al Andalous, Prestigia Al Ambra 4, Imm 35",
+   "phone": "+212537570106",
+   "lat": 33.950246,
+   "lng": -6.885469,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Tansift",
+   "address": "Angle Avenue Atlass Et Rue Tansift",
+   "phone": "+212537681676",
+   "lat": 33.997404,
+   "lng": -6.845653,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9835,
-  -6.8669
+  33.9895,
+  -6.8636
  ]
 }

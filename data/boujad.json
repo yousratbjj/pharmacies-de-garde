@@ -1,23 +1,23 @@
 {
  "city": "boujad",
  "label": "Boujad",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/boujad",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie 20 Août",
-   "address": "Q. ben Aissa",
-   "phone": "+212523525656",
-   "lat": 32.768892,
-   "lng": -6.392698,
-   "shift": "nuit",
+   "name": "Pharmacie Omar Ibn El Khattab",
+   "address": "Lot. Badr 1 n°134 Laktater",
+   "phone": "+212523413907",
+   "lat": 32.7780794,
+   "lng": -6.4004279,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  32.7689,
-  -6.3927
+  32.7781,
+  -6.4004
  ]
 }

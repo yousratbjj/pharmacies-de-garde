@@ -1,23 +1,41 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Palais Mansour",
-   "address": "Ex pharmacie M'hmdi avenue Chaouia près de Hri Al Mansour Roua - Zitoune",
-   "phone": "",
-   "lat": 33.8691684,
-   "lng": -5.5589181,
+   "name": "Pharmacie Bab Berdaine",
+   "address": "Place Bab Berdain",
+   "phone": "+212535533757",
+   "lat": 33.9002698,
+   "lng": -5.5675674,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Granada",
+   "address": "Rte. Agourai, marjane II n° 1314",
+   "phone": "+212535467556",
+   "lat": 33.8619146,
+   "lng": -5.5786473,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hay Laaouija",
+   "address": "Znkat 5 n° 14 Al Azhar derrière Plais Mansour (Laaouija) Lamsalla",
+   "phone": "+212535552718",
+   "lat": 33.8666631,
+   "lng": -5.5605651,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8692,
-  -5.5589
+  33.8763,
+  -5.5689
  ]
 }

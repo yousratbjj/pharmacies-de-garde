@@ -1,23 +1,23 @@
 {
  "city": "mrirt",
  "label": "Mrirt",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mrirt",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Masjid",
-   "address": "16 rue Arfoud",
-   "phone": "+212615791296",
-   "lat": 33.1688983,
-   "lng": -5.5684933,
-   "shift": "nuit",
+   "name": "Pharmacie Aït Sgougou",
+   "address": "2 bd Moulay Rachid rte Meknes hay Boulachfar",
+   "phone": "+212535391919",
+   "lat": 33.1629049,
+   "lng": -5.5700332,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.1689,
-  -5.5685
+  33.1629,
+  -5.57
  ]
 }
