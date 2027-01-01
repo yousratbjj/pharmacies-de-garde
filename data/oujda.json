@@ -28,8 +28,8 @@
    "name": "Pharmacie Souk Mellilia",
    "address": "1 Rte. Bouknadel",
    "phone": "+212536680404",
-   "lat": 34.6784462,
-   "lng": -1.9065907,
+   "lat": 34.67825,
+   "lng": -1.9051333,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,14 +37,14 @@
    "name": "Pharmacie Zone Industrielle",
    "address": "N 77, Talhaoui, Route DʼAlgérie (près du Pont Maghniya) - Zone Industrielle",
    "phone": "+212536708900",
-   "lat": 34.7046329,
-   "lng": -1.8956623,
+   "lat": 34.7046667,
+   "lng": -1.8956667,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
   34.6695,
-  -1.9034
+  -1.903
  ]
 }

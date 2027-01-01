@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Centrale",
-   "address": "Bd Sidi Abd AlHamid Route Atil Asmae",
-   "phone": "+212539883264",
-   "lat": 35.1767427,
-   "lng": -5.2732192,
-   "shift": "jour",
+   "name": "Pharmacie ElHafa",
+   "address": "15 av. Mohamed. V",
+   "phone": "+212539883008",
+   "lat": 35.167417,
+   "lng": -5.268767,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1767,
-  -5.2732
+  35.1674,
+  -5.2688
  ]
 }

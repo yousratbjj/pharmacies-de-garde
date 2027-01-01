@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Masjid",
-   "address": "Bd Mohamed 5 Al Kachla",
-   "phone": "+212525002894",
-   "lat": 32.2374362,
-   "lng": -7.9585837,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Saada",
-   "address": "Hay Takadom, Loti. Saada 2, en face de lycée Technique Rhamna",
-   "phone": "+212524317396",
-   "lat": 32.2507185,
-   "lng": -7.9540583,
-   "shift": "jour",
+   "name": "Pharmacie Zakari",
+   "address": "Hay Takadoum près du marché Hebdomadaire",
+   "phone": "+212524324399",
+   "lat": 32.256499,
+   "lng": -7.950606,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2441,
-  -7.9563
+  32.2565,
+  -7.9506
  ]
 }

@@ -16,6 +16,15 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Al Hikma",
+   "address": "294 bd. Mohammed V Jaadar",
+   "phone": "+212536353338",
+   "lat": 35.154565,
+   "lng": -2.9797733,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Al Kadaoui",
    "address": "K050 Rte de Zegangan km 5 Ihdadden",
    "phone": "+212536351995",
@@ -28,9 +37,36 @@
    "name": "Pharmacie Almahatta",
    "address": "254 av Hassan II",
    "phone": "+212536604408",
-   "lat": 35.1752168,
-   "lng": -2.9227316,
-   "shift": "24h",
+   "lat": 35.0144212,
+   "lng": -2.9971914,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dar El Makhzen",
+   "address": "Douar Bouyzarzaren",
+   "phone": "+212536330361",
+   "lat": 35.162859,
+   "lng": -2.9697609,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Marchica",
+   "address": "5 Hay Chaala",
+   "phone": "+212536334381",
+   "lat": 35.17551,
+   "lng": -2.9111,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Naanaa",
+   "address": "39 Route de Taouima",
+   "phone": "+212536380405",
+   "lat": 35.159125,
+   "lng": -2.930093,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -44,7 +80,7 @@
   }
  ],
  "center": [
-  35.1671,
-  -2.9419
+  35.145,
+  -2.9541
  ]
 }

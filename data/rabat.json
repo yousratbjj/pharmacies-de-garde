@@ -10,8 +10,8 @@
    "name": "Pharmacie Al Hikma",
    "address": "Numéro 1376 Amal 5 C.Y.M",
    "phone": "+212537293392",
-   "lat": 33.9707695,
-   "lng": -6.8909279,
+   "lat": 34.0223999,
+   "lng": -6.8345399,
    "shift": "jour",
    "shift_label": ""
   },
@@ -19,8 +19,8 @@
    "name": "Pharmacie Chbanat",
    "address": "349 Lot Chbanat C.Y.M",
    "phone": "+212537290998",
-   "lat": 33.982118,
-   "lng": -6.8913054,
+   "lat": 33.9820618,
+   "lng": -6.8913605,
    "shift": "jour",
    "shift_label": ""
   },
@@ -28,8 +28,8 @@
    "name": "Pharmacie de la Resistance",
    "address": "Akkari-Ocean-Orangers, Rabat",
    "phone": "+212537724055",
-   "lat": 34.0229167,
-   "lng": -6.8462022,
+   "lat": 34.0223999,
+   "lng": -6.8345399,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,8 +37,8 @@
    "name": "Pharmacie les Colonnes",
    "address": "À côté de la clinique Amal-Rajae, Derrière le ministère des affaires étrangères, et dans la rue de l’ex. ambassade Américaine)",
    "phone": "+212537660618",
-   "lat": 34.0132496,
-   "lng": -6.822307,
+   "lat": 34.0131792,
+   "lng": -6.8226534,
    "shift": "jour",
    "shift_label": ""
   },
@@ -46,8 +46,8 @@
    "name": "Pharmacie Relais des Medecins",
    "address": "Docteur Houda Benkirane Epouse Oualim, Rés. Ryad Al Andalous, Prestigia Al Ambra 4, Imm 35",
    "phone": "+212537570106",
-   "lat": 33.950246,
-   "lng": -6.885469,
+   "lat": 33.9502283,
+   "lng": -6.885435,
    "shift": "jour",
    "shift_label": ""
   },
@@ -55,14 +55,14 @@
    "name": "Pharmacie Tansift",
    "address": "Angle Avenue Atlass Et Rue Tansift",
    "phone": "+212537681676",
-   "lat": 33.997404,
-   "lng": -6.845653,
+   "lat": 34.0223999,
+   "lng": -6.8345399,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9895,
-  -6.8636
+  34.0021,
+  -6.8505
  ]
 }

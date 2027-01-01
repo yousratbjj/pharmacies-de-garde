@@ -19,17 +19,8 @@
    "name": "Pharmacie BENHIMA",
    "address": "Complexe Residentiel Bayti Sakan GH3 Imm 24 M3 Sidi Bernoussi",
    "phone": "+212676526220",
-   "lat": 33.5576503,
-   "lng": -7.6449408,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE CASA HILLS",
-   "address": "Projet Al Badr GH17 Immeuble 05 N°2 - Ahl Loughlam",
-   "phone": "+212600945845",
-   "lat": 33.6101028,
-   "lng": -7.4837895,
+   "lat": 33.624741,
+   "lng": -7.497811,
    "shift": "jour",
    "shift_label": ""
   },
@@ -46,23 +37,68 @@
    "name": "PHARMACIE DES PAPILLONS",
    "address": "36, rue Jules Gros - Oasis (Croisement rue Jules Gros & rue des Papillons)",
    "phone": "+212522256983",
-   "lat": 33.5579071,
-   "lng": -7.6416646,
+   "lat": 33.5559538,
+   "lng": -7.6402858,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE DU CENTRE",
-   "address": "387, boulevard Mohamed V",
-   "phone": "+212522405259",
-   "lat": 33.5934396,
-   "lng": -7.6003812,
+   "name": "PHARMACIE EL HADDAOUI",
+   "address": "Lot Dandoun - Lot N° 104 - Sidi Maarouf - Ouled Haddou",
+   "phone": "+212522335774",
+   "lat": 33.5145711,
+   "lng": -7.6494023,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Manal",
+   "address": "320, boulevard Oued Oum Errabii - El Oulfa (Mosquee Ben Rayen - ex. Ksabri)",
+   "phone": "+212522932829",
+   "lat": 33.5581436,
+   "lng": -7.6806141,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "PHARMACIE LA RESIDENCE",
+   "address": "Imm 17 Etages Bd de la Resistance (À côté Carrefour Market)",
+   "phone": "+212522445750",
+   "lat": 33.5841011,
+   "lng": -7.608764,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie ONZAC",
+   "address": "168, Lotissement Sindibad - Ain Diab",
+   "phone": "+212522797874",
+   "lat": 33.5827722,
+   "lng": -7.6851538,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie PANORAMIQUE",
+   "address": "15O boulevard. Panoramique, Ain Chok",
+   "phone": "+212522211426",
+   "lat": 33.5558392,
+   "lng": -7.5979993,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "PHARMACIE VIDAL",
+   "address": "404, Bd. de la Grande Ceinture - Ain Sebaa (face Terrain El Arbi Zaouli)",
+   "phone": "+212522343218",
+   "lat": 33.5972676,
+   "lng": -7.5446673,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.5628,
-  -7.6243
+  33.5631,
+  -7.628
  ]
 }

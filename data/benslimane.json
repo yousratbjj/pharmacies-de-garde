@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Alossra",
-   "address": "Hay Lalla Meryem bloc B n°190",
-   "phone": "+212523292295",
-   "lat": 33.6249524,
-   "lng": -7.124513,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Du Maghreb",
-   "address": "248 bd Lalla Meriem bloc D appt. 2",
-   "phone": "+212523296633",
-   "lat": 33.7007884,
-   "lng": -7.3910276,
-   "shift": "jour",
+   "name": "Pharmacie Chaouia",
+   "address": "",
+   "phone": "+212523408225",
+   "lat": 33.6158093,
+   "lng": -7.1159318,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.6629,
-  -7.2578
+  33.6158,
+  -7.1159
  ]
 }

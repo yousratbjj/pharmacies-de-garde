@@ -7,44 +7,26 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ali",
-   "address": "199, Secteur 4 Oulad Benasser",
-   "phone": "+212537600032",
-   "lat": 33.9316675,
-   "lng": -6.9090848,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Essalama",
    "address": "2 Avenue Mohamed 5 à côté de Masjid Ennour et du lycée Al Ghazali",
    "phone": "+212537747662",
    "lat": 33.9234226,
    "lng": -6.9138434,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Jardins des Oudayas",
-   "address": "Oulad Mtaâ, Témara",
-   "phone": "+212537614550",
-   "lat": 33.9393202,
-   "lng": -6.8991385,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rim",
-   "address": "496 Guich Oudayas (en face Bim et à 150m de la mosquée Belbachir et Attijariwafa Bank)496",
-   "phone": "+212537561813",
-   "lat": 33.9410544,
-   "lng": -6.8885059,
-   "shift": "jour",
+   "name": "Pharmacie MIRAMAR",
+   "address": "Harhoura, Témara",
+   "phone": "+212537744445",
+   "lat": 33.9436808,
+   "lng": -6.9340169,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9339,
-  -6.9026
+  33.9336,
+  -6.9239
  ]
 }

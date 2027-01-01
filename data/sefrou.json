@@ -7,35 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Rachad",
-   "address": "Rue Errachad",
-   "phone": "+212535662603",
-   "lat": 33.838359,
-   "lng": -4.82254,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Setti Massaouda",
-   "address": "134 bd Moulay Ismail",
-   "phone": "+212535660672",
-   "lat": 33.831279,
-   "lng": -4.834921,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Sidi Lahcen Lyoussi",
-   "address": "281 derb El Miter",
-   "phone": "+212535660429",
-   "lat": 33.828331,
-   "lng": -4.834859,
-   "shift": "jour",
+   "name": "Pharmacie Imane",
+   "address": "Rte El Menzel n°82/1 lotiss. El Hachmia bloc 6",
+   "phone": "+212532021550",
+   "lat": 33.8251628,
+   "lng": -4.8180792,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8327,
-  -4.8308
+  33.8252,
+  -4.8181
  ]
 }

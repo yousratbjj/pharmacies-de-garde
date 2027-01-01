@@ -19,17 +19,17 @@
    "name": "Pharmacie Dar Dbagh",
    "address": "107 bd Nouakchot rue 10 q. dar Dbagh, Beni Mellal",
    "phone": "+212523424041",
-   "lat": 32.3332299,
-   "lng": -6.3458368,
+   "lat": 32.3323781,
+   "lng": -6.343164,
    "shift": "24h",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Ibn Sina",
-   "address": "178, Av. Bourkia",
+   "address": "178, av. Bourkia",
    "phone": "+212523482467",
-   "lat": 32.3383223,
-   "lng": -6.345513,
+   "lat": 32.3382679,
+   "lng": -6.3455074,
    "shift": "24h",
    "shift_label": ""
   },
@@ -39,15 +39,15 @@
    "phone": "+212523488833",
    "lat": 32.334193,
    "lng": -6.353335,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Rabat",
-   "address": "Rue De Rabat, Q. Elhouda, Bloc 2 N°40",
+   "address": "Rue de Rabat, q. Elhouda, bloc 2 n°40",
    "phone": "+212523482851",
-   "lat": 32.3437348,
-   "lng": -6.3537675,
+   "lat": 32.3445945,
+   "lng": -6.3490022,
    "shift": "24h",
    "shift_label": ""
   },
@@ -66,12 +66,12 @@
    "phone": "+212523482844",
    "lat": 32.3163808,
    "lng": -6.3915679,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
   32.3321,
-  -6.3587
+  -6.3577
  ]
 }
