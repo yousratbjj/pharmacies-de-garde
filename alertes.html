@@ -32,6 +32,10 @@ et double confirmation.</p>
 <form id="signup">
 <label for="email">Adresse email</label>
 <input id="email" type="email" required placeholder="vous@exemple.com" autocomplete="email">
+<label for="email2">Deuxième email (optionnel)</label>
+<input id="email2" type="email" placeholder="vous@autre-exemple.com" autocomplete="email">
+<p class="small">Vous avez deux adresses ? Ajoutez la deuxième pour recevoir les alertes
+sur les deux boîtes et ne rien manquer. Chaque adresse reçoit son propre email de confirmation.</p>
 <label for="city">Votre ville</label>
 <select id="city" required>
 <option value="">Choisissez votre ville</option>
@@ -59,13 +63,32 @@ Nous n'envoyons jamais d'email à une adresse qui ne s'est pas inscrite sur ce s
 document.getElementById('signup').addEventListener('submit',async function(e){
 e.preventDefault();
 var ok=document.getElementById('ok'),btn=this.querySelector('button');
+var email=document.getElementById('email').value.trim();
+var email2=document.getElementById('email2').value.trim();
+var re=/^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+if(!re.test(email)||(email2&&!re.test(email2))){
+  ok.textContent="Veuillez vérifier vos adresses email : l'une d'elles semble incorrecte.";
+  ok.style.display='block';return;}
+if(email2&&email2.toLowerCase()===email.toLowerCase()){
+  ok.textContent="Les deux adresses sont identiques : une seule suffit, laissez le deuxième champ vide.";
+  ok.style.display='block';return;}
 btn.disabled=true;btn.textContent='Envoi en cours…';
 try{
+  var payload={email:email,city:document.getElementById('city').value};
+  if(email2)payload.email2=email2;
   var r=await fetch('https://api.viveaunmejor.com/subscribe',{method:'POST',
     headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({email:document.getElementById('email').value,
-                         city:document.getElementById('city').value})});
+    body:JSON.stringify(payload)});
   if(!r.ok)throw new Error(r.status);
+  var d=await r.json().catch(function(){return{};});
+  if(email2&&d.results){
+    var bad=d.results.filter(function(x){return x.status==='invalid-email';});
+    ok.textContent=bad.length?
+      "Merci. Un email de confirmation a été envoyé à l'adresse valide. L'autre adresse semble incorrecte, vérifiez-la et réessayez.":
+      "Merci. Un email de confirmation vient d'être envoyé à vos deux adresses : cliquez sur le lien dans chacune pour activer les alertes sur les deux boîtes.";
+  }else{
+    ok.textContent="Merci. Un email de confirmation vient de vous être envoyé : cliquez sur le lien qu'il contient pour activer vos alertes.";
+  }
   ok.style.display='block';
 }catch(err){
   ok.textContent="L'inscription a échoué. Vérifiez votre adresse et réessayez dans un instant.";
