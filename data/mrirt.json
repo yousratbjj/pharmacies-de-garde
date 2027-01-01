@@ -1,7 +1,7 @@
 {
  "city": "mrirt",
  "label": "Mrirt",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mrirt",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212535391919",
    "lat": 33.1629049,
    "lng": -5.5700332,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

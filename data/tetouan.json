@@ -1,7 +1,7 @@
 {
  "city": "tetouan",
  "label": "Tétouan",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tetouan",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212539712442",
    "lat": 35.57039,
    "lng": -5.401733,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212539700195",
    "lat": 35.573167,
    "lng": -5.374979,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212539713355",
    "lat": 35.5779,
    "lng": -5.37715,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212539973704",
    "lat": 35.5789667,
    "lng": -5.3599333,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -48,7 +48,7 @@
    "phone": "+212539997271",
    "lat": 35.5754167,
    "lng": -5.3494833,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -57,7 +57,7 @@
    "phone": "+212539701711",
    "lat": 35.5673167,
    "lng": -5.3697833,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -66,7 +66,7 @@
    "phone": "+212808519468",
    "lat": 35.587288,
    "lng": -5.341887,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -75,7 +75,7 @@
    "phone": "+212539972782",
    "lat": 35.59701,
    "lng": -5.34397,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   }
  ],

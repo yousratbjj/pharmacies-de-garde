@@ -1,7 +1,7 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212539903520",
    "lat": 35.154283,
    "lng": -5.895533,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   }
  ],

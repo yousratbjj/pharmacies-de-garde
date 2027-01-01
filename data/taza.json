@@ -1,18 +1,18 @@
 {
  "city": "taza",
  "label": "Taza",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taza",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Bin Jradi",
-   "address": "26 rue Hassan Ben Hamouch Zekriti",
+   "address": "26 rue Hassan Ben",
    "phone": "+212535281306",
    "lat": 34.2256667,
    "lng": -4.0111,
-   "shift": "nuit",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212535285351",
    "lat": 34.22853,
    "lng": -4.02534,
-   "shift": "nuit",
+   "shift": "24h",
    "shift_label": ""
   }
  ],

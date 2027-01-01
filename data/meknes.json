@@ -1,41 +1,41 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Bab Berdaine",
-   "address": "Place Bab Berdain",
-   "phone": "+212535533757",
-   "lat": 33.9002698,
-   "lng": -5.5675674,
+   "name": "Pharmacie El Mellah",
+   "address": "Av 6 Novembre, Riad",
+   "phone": "+212535538417",
+   "lat": 33.886267,
+   "lng": -5.572183,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Granada",
-   "address": "Rte. Agourai, marjane II n° 1314",
-   "phone": "+212535467556",
-   "lat": 33.8619146,
-   "lng": -5.5786473,
+   "name": "Pharmacie Ibn Sina",
+   "address": "10, bd. Rahal ElMeskini, Touarga",
+   "phone": "+212535538468",
+   "lat": 33.8764963,
+   "lng": -5.5664648,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hay Laaouija",
-   "address": "Znkat 5 n° 14 Al Azhar derrière Plais Mansour (Laaouija) Lamsalla",
-   "phone": "+212535552718",
-   "lat": 33.8666631,
-   "lng": -5.5605651,
+   "name": "Pharmacie Pharmassal",
+   "address": "858, Lot Al Mansour.",
+   "phone": "+212535469668",
+   "lat": 33.898209,
+   "lng": -5.5950056,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8763,
-  -5.5689
+  33.887,
+  -5.5779
  ]
 }

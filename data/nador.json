@@ -1,20 +1,11 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
-  {
-   "name": "Pharmacie Achergui",
-   "address": "Bd Toum rte Taouima",
-   "phone": "+212536337033",
-   "lat": 35.1744,
-   "lng": -2.9285,
-   "shift": "24h",
-   "shift_label": ""
-  },
   {
    "name": "Pharmacie Al Hikma",
    "address": "294 bd. Mohammed V Jaadar",
@@ -22,15 +13,6 @@
    "lat": 35.154565,
    "lng": -2.9797733,
    "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Kadaoui",
-   "address": "K050 Rte de Zegangan km 5 Ihdadden",
-   "phone": "+212536351995",
-   "lat": 35.156065,
-   "lng": -2.9758787,
-   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -68,19 +50,10 @@
    "lng": -2.930093,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ouled Lahcen",
-   "address": "Quartier Ouled Lahcen",
-   "phone": "+212536320541",
-   "lat": 35.1628059,
-   "lng": -2.9403729,
-   "shift": "24h",
-   "shift_label": ""
   }
  ],
  "center": [
-  35.145,
-  -2.9541
+  35.1333,
+  -2.9576
  ]
 }

@@ -1,35 +1,17 @@
 {
  "city": "agadir",
  "label": "Agadir",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/agadir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Adouz",
-   "address": "Hay Essalam, Imm. Bicha, Cplxe Azrou",
-   "phone": "+212528211874",
-   "lat": 30.3965547,
-   "lng": -9.5497102,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Abousaid",
-   "address": "22, bd Abderrahim Bouabid, imm. Zerktouni bloc f, à côté de Cristal Strass",
+   "address": "22, bd Abderrahim Bouabid, imm. Zerktouni bloc f",
    "phone": "+212528222492",
-   "lat": 30.4182626,
-   "lng": -9.564649,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Adlouni",
-   "address": "Hay Al Houda bloc K n°370, Agadir",
-   "phone": "+212528321112",
-   "lat": 30.3924646,
-   "lng": -9.5408751,
+   "lat": 30.418431,
+   "lng": -9.5651158,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,17 +19,8 @@
    "name": "Pharmacie Adoha",
    "address": "Hay Mohammadi, Cplxe Adoha",
    "phone": "+212528238595",
-   "lat": 30.3965547,
-   "lng": -9.5497102,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ait Souss",
-   "address": "Hay Mohammadi n°2934, Agadir",
-   "phone": "+212528292576",
-   "lat": 30.4289826,
-   "lng": -9.5536557,
+   "lat": 30.4310798,
+   "lng": -9.5654298,
    "shift": "jour",
    "shift_label": ""
   },
@@ -55,8 +28,53 @@
    "name": "Pharmacie Al Fath",
    "address": "Bd Ferhat Hachad, en face de la grande mosquée",
    "phone": "+212528239595",
-   "lat": 30.4131046,
-   "lng": -9.5543245,
+   "lat": 30.4130664,
+   "lng": -9.5542798,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Hanaa",
+   "address": "Bd Haj Lahbib, les Amicales ( en face Complexe Kheir Eddine et près Itissalat Almaghreb Ihchech)",
+   "phone": "+212528228894",
+   "lat": 30.4284367,
+   "lng": -9.5807165,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alma Vita",
+   "address": "Hay Al Houda bd Almahdi Ben Abboud",
+   "phone": "+212528323377",
+   "lat": 30.3990802,
+   "lng": -9.5393737,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Carrefour",
+   "address": "7 quartier Adrar, c. commercial Sela Park",
+   "phone": "+212528288587",
+   "lat": 30.3898668,
+   "lng": -9.5106458,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie le Complexe",
+   "address": "Hay Al Wifaq, n° a/478 Ben Sergao",
+   "phone": "+212528282307",
+   "lat": 30.3929645,
+   "lng": -9.560883,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mekka",
+   "address": "Sidi Youssef, imm. Ibn Zohr n°21, en face du lycée Technique Al Idrissi",
+   "phone": "+212528236732",
+   "lat": 30.4075013,
+   "lng": -9.5807576,
    "shift": "jour",
    "shift_label": ""
   },
@@ -70,26 +88,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AlMansour Eddahbi",
-   "address": "61 bd Mansour Eddahbi cité Dakhla, Agadir",
-   "phone": "+212528220145",
-   "lat": 30.4143704,
-   "lng": -9.5511032,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AlManzah",
-   "address": "Bd Cheikh Saadi Ang. Av Des Far, Entrée Charaf - Aswak Salam Et Belvie Talborjt",
-   "phone": "+212528844443",
-   "lat": 30.4272087,
-   "lng": -9.5928347,
+   "name": "Pharmacie Assoul",
+   "address": "N°128 Bloc A. Lotissement El Hassania",
+   "phone": "+212528214671",
+   "lat": 30.4600898,
+   "lng": -9.6608129,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.4129,
-  -9.5597
+  30.4169,
+  -9.5699
  ]
 }

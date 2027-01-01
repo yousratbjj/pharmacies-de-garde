@@ -1,77 +1,68 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Omrane",
-   "address": "52, Ain Mediouna (Près de l'hôpital aktidal)52",
-   "phone": "+212537780777",
-   "lat": 34.0328184,
-   "lng": -6.8043101,
+   "name": "Pharmacie Ahmed Hajji",
+   "address": "Avenue Hassan II (En face de la gare routiere)",
+   "phone": "+212537803271",
+   "lat": 34.0344681,
+   "lng": -6.8026931,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Amzar",
-   "address": "Al Mohit Abouab Sala, Salé",
-   "phone": "+212537822542",
-   "lat": 34.0815191,
-   "lng": -6.7765555,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Baassine",
-   "address": "Al Mohit Abouab Sala, Salé",
-   "phone": "+212661406943",
-   "lat": 34.056108,
-   "lng": -6.77489,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Belhaj",
-   "address": "Avenue Lalla Asmae N°19, (Derrière de la perception \"Dar Dariba\", et prés du café verre d'or)",
-   "phone": "+212537861648",
+   "name": "Pharmacie Al Aqsa",
+   "address": "Sala El Jadida, Salé",
+   "phone": "+212537830704",
    "lat": 34.044899,
    "lng": -6.8140202,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie du Bouregreg",
-   "address": "Av Du Bouregreg Lot 1071 N°2 Zone Villa",
-   "phone": "+212537534524",
+   "name": "Pharmacie Belmaati",
+   "address": "01, Imm 154, Abouab Sala, Route De Kenitra",
+   "phone": "+212537823186",
    "lat": 34.044899,
    "lng": -6.8140202,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Essania",
-   "address": "Rue 15, N°79 Hay Nasr Sidi Moussa",
-   "phone": "+212537885759",
-   "lat": 34.0475402,
-   "lng": -6.8128671,
+   "name": "Pharmacie El Ouedghiri de Sale",
+   "address": "Avenue 20 Aout Sect 11Bis, (Prés du terminus 15.14)",
+   "phone": "+212537801479",
+   "lat": 34.0444132,
+   "lng": -6.7811508,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Oum Salma",
-   "address": "Sidi Abdellah, Salé",
-   "phone": "+212662629818",
-   "lat": 33.8572628,
-   "lng": -7.0308915,
+   "name": "Pharmacie Moulay Ismail",
+   "address": "73 Secteur 1 Hay Moulay Ismail",
+   "phone": "+212537800874",
+   "lat": 34.0225932,
+   "lng": -6.8287715,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sidi Benacher",
+   "address": "Hay Errahma Secteur E (Douar Jdid), Avenue Ali Ibn Abi Taleb",
+   "phone": "+212537871658",
+   "lat": 34.068885,
+   "lng": -6.783924,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0236,
-  -6.8325
+  34.0434,
+  -6.8041
  ]
 }

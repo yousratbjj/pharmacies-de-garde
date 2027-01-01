@@ -1,23 +1,23 @@
 {
  "city": "sidi-kacem",
  "label": "Sidi Kacem",
- "date": "2026-12-30",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-kacem",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Sahraoua",
-   "address": "Hay Sahraoua rue 80 n°15",
-   "phone": "+212537596045",
-   "lat": 34.225696,
-   "lng": -5.709995,
-   "shift": "nuit",
+   "name": "Pharmacie Yasmina",
+   "address": "Hay Essalam bloc Hind n°37 lot Slaoui",
+   "phone": "+212537595810",
+   "lat": 34.2277307,
+   "lng": -5.7229105,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2257,
-  -5.71
+  34.2277,
+  -5.7229
  ]
 }

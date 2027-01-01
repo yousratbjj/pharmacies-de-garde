@@ -1,41 +1,59 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Almaz",
-   "address": "Lot. Almaz, immeuble 57, magasin 45, rte Sefrou, Zouhour 2",
-   "phone": "+212532110622",
-   "lat": 33.9905847,
-   "lng": -4.977379,
+   "name": "Pharmacie Al Imane",
+   "address": "Avenue Bilal Ibn Rabah - Oued Fes N 13 Derrier Hotel Zalagh Parc Palace - en face Marjane",
+   "phone": "+212535631793",
+   "lat": 34.0523514,
+   "lng": -5.0344778,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Assalama",
-   "address": "N 7 Rue Jordanie ex Damas Hay La Gare à côté Institut Kortoba et Salle Zegoud",
-   "phone": "+212535621300",
-   "lat": 34.0451989,
-   "lng": -5.0029903,
+   "name": "Pharmacie De L'atlas",
+   "address": "Place de l'Atlas",
+   "phone": "+212535641828",
+   "lat": 34.0318989,
+   "lng": -4.9948294,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Sidi Boujida",
-   "address": "11 Arsat Bennani, Fès",
-   "phone": "+212535648703",
-   "lat": 34.0667762,
-   "lng": -4.9669479,
+   "name": "PHARMACIE DOCTEUR MOUNIR",
+   "address": "Bd Anawal Narjiss d en face centre de Santé Aouinat El Hajjaj",
+   "phone": "+212535619377",
+   "lat": 34.018087,
+   "lng": -4.9665089,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mouene",
+   "address": "Dehors Bab Ftouh Hay M'Cella Lot Andalous Derriere Arrondissement Louizat",
+   "phone": "+212535711748",
+   "lat": 34.054109,
+   "lng": -4.959813,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Zahrat Al Jabal",
+   "address": "Commune Ain Chkef - douar tlalsa - sjaa",
+   "phone": "+212624860579",
+   "lat": 33.8176214,
+   "lng": -4.8288786,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0342,
-  -4.9824
+  33.9948,
+  -4.9569
  ]
 }

@@ -1,7 +1,7 @@
 {
  "city": "tiznit",
  "label": "Tiznit",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tiznit",
  "kind": "roster",
@@ -12,12 +12,21 @@
    "phone": "+212528864433",
    "lat": 29.687548,
    "lng": -9.729171,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Fath",
+   "address": "29 Lot Alfath Hay Afrag",
+   "phone": "+212528863442",
+   "lat": 29.685825,
+   "lng": -9.742638,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  29.6875,
-  -9.7292
+  29.6867,
+  -9.7359
  ]
 }

@@ -1,23 +1,23 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Chifaa",
-   "address": "Hay Laymoune bloc 27 n°7",
-   "phone": "+212537503034",
-   "lat": 34.2512093,
-   "lng": -5.9293961,
-   "shift": "",
+   "name": "Pharmacie Al Marjane",
+   "address": "Bd Hassan II Sidi slimane Lamkansa Sidi Slimane",
+   "phone": "+212530650730",
+   "lat": 34.2647314,
+   "lng": -5.9149458,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2512,
-  -5.9294
+  34.2647,
+  -5.9149
  ]
 }

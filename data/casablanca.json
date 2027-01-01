@@ -1,7 +1,7 @@
 {
  "city": "casablanca",
  "label": "Casablanca",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/casablanca",
  "kind": "roster",
@@ -25,11 +25,29 @@
    "shift_label": ""
   },
   {
+   "name": "PHARMACIE CASA HILLS",
+   "address": "Projet Al Badr GH17 Immeuble 05 N°2 - Ahl Loughlam",
+   "phone": "+212600945845",
+   "lat": 33.6101028,
+   "lng": -7.4837895,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "PHARMACIE CHARIF IDRISSI",
    "address": "Riad Sofia GH9, E1 N° 201 - Lissasfa",
    "phone": "+212522650191",
    "lat": 33.5202194,
    "lng": -7.6782281,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Dadi",
+   "address": "500 Bd De Dakhla Jamila 5 Cité Djemaâ",
+   "phone": "+212522372828",
+   "lat": 33.5465098,
+   "lng": -7.5721609,
    "shift": "jour",
    "shift_label": ""
   },
@@ -41,64 +59,10 @@
    "lng": -7.6402858,
    "shift": "jour",
    "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE EL HADDAOUI",
-   "address": "Lot Dandoun - Lot N° 104 - Sidi Maarouf - Ouled Haddou",
-   "phone": "+212522335774",
-   "lat": 33.5145711,
-   "lng": -7.6494023,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Manal",
-   "address": "320, boulevard Oued Oum Errabii - El Oulfa (Mosquee Ben Rayen - ex. Ksabri)",
-   "phone": "+212522932829",
-   "lat": 33.5581436,
-   "lng": -7.6806141,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE LA RESIDENCE",
-   "address": "Imm 17 Etages Bd de la Resistance (À côté Carrefour Market)",
-   "phone": "+212522445750",
-   "lat": 33.5841011,
-   "lng": -7.608764,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie ONZAC",
-   "address": "168, Lotissement Sindibad - Ain Diab",
-   "phone": "+212522797874",
-   "lat": 33.5827722,
-   "lng": -7.6851538,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie PANORAMIQUE",
-   "address": "15O boulevard. Panoramique, Ain Chok",
-   "phone": "+212522211426",
-   "lat": 33.5558392,
-   "lng": -7.5979993,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "PHARMACIE VIDAL",
-   "address": "404, Bd. de la Grande Ceinture - Ain Sebaa (face Terrain El Arbi Zaouli)",
-   "phone": "+212522343218",
-   "lat": 33.5972676,
-   "lng": -7.5446673,
-   "shift": "jour",
-   "shift_label": ""
   }
  ],
  "center": [
-  33.5631,
-  -7.628
+  33.5658,
+  -7.5949
  ]
 }

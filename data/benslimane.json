@@ -1,23 +1,32 @@
 {
  "city": "benslimane",
  "label": "Ben Slimane",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-slimane",
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Alossra",
+   "address": "Hay Lalla Meryem bloc B n°190",
+   "phone": "+212523292295",
+   "lat": 33.6249524,
+   "lng": -7.124513,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Chaouia",
-   "address": "",
+   "address": "Hay El Qods n°2",
    "phone": "+212523408225",
    "lat": 33.6158093,
    "lng": -7.1159318,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.6158,
-  -7.1159
+  33.6204,
+  -7.1202
  ]
 }

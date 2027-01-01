@@ -1,41 +1,23 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ain Sebaâ",
-   "address": "119 bd Massira El Khadra",
-   "phone": "+212537380644",
-   "lat": 34.2439737,
-   "lng": -6.5509158,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Falh",
-   "address": "Hay Bir Rami douar El Hancha n° 3",
-   "phone": "+212638926650",
-   "lat": 34.2232704,
-   "lng": -6.627373,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie MEHDIA",
-   "address": "شارع مولاي إسماعيل على بعد 300م من قصر مولاي إسماعيل قرب المدرسة الإبتدائية أحمد عثمان بن دلة الإدريسي الهاتف. 74 82 33 0537",
-   "phone": "+212537338274",
-   "lat": 34.2648909,
-   "lng": -6.6520185,
+   "name": "Pharmacie Principale",
+   "address": "204 bd Mohammed V",
+   "phone": "+212537338599",
+   "lat": 34.2553021,
+   "lng": -6.5202976,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.244,
-  -6.6101
+  34.2553,
+  -6.5203
  ]
 }
