@@ -14,6 +14,15 @@
    "lng": -5.5836185,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Fadlallah",
+   "address": "12 rue Agadir",
+   "phone": "",
+   "lat": 34.7962555,
+   "lng": -5.5836185,
+   "shift": "nuit",
+   "shift_label": ""
   }
  ],
  "center": [

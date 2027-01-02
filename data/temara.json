@@ -10,50 +10,14 @@
    "name": "Pharmacie Dakar",
    "address": "68 av Tarik Ibn Ziad Hay Nasr, Amical Al Moustaqbal",
    "phone": "+212537643855",
-   "lat": 33.9109284,
-   "lng": -6.9086615,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Essaada",
-   "address": "Lotiss. Laayoune C. Com. Avenue Mohamed VI, El Harhoura",
-   "phone": "+212537640764",
-   "lat": 33.9336122,
-   "lng": -6.9405162,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Essalama",
-   "address": "2 Avenue Mohamed 5 à côté de Masjid Ennour et du lycée Al Ghazali",
-   "phone": "+212537640764",
-   "lat": 33.9233742,
-   "lng": -6.9138331,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Jardins des Oudayas",
-   "address": "Oulad Mtaâ, Témara",
-   "phone": "+212537614550",
-   "lat": 33.9393202,
-   "lng": -6.8991385,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Rim",
-   "address": "496 Guich Oudayas",
-   "phone": "+212537561813",
-   "lat": 33.9410544,
-   "lng": -6.8885059,
-   "shift": "jour",
+   "lat": 33.910868,
+   "lng": -6.9087569,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9297,
-  -6.9101
+  33.9109,
+  -6.9088
  ]
 }

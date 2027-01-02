@@ -7,26 +7,44 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Al Mountazah",
+   "address": "311 lotiss. Seddik 1 Rte Oujda hay Al Mountazah",
+   "phone": "+212601622727",
+   "lat": 34.221479,
+   "lng": -4.00801,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Bin Jradi",
    "address": "26 rue Hassan Ben",
    "phone": "+212535281306",
-   "lat": 34.2256667,
-   "lng": -4.0111,
-   "shift": "24h",
+   "lat": 34.2284445,
+   "lng": -4.0083011,
+   "shift": "nuit",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Douar Ayad",
+   "address": "Hay Ennahda bloc B n°17",
+   "phone": "+212535674595",
+   "lat": 34.2274335,
+   "lng": -4.0230165,
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Palestine",
    "address": "1193 lotiss. Al Amal",
    "phone": "+212535285351",
-   "lat": 34.22853,
-   "lng": -4.02534,
-   "shift": "24h",
+   "lat": 34.2288107,
+   "lng": -4.0260673,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2271,
-  -4.0182
+  34.2265,
+  -4.0163
  ]
 }

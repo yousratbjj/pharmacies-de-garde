@@ -7,26 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Masjid",
-   "address": "Bd Mohamed 5 Al Kachla",
-   "phone": "+212525002894",
-   "lat": 32.2374362,
-   "lng": -7.9585837,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Saada",
-   "address": "Hay Takadom, Loti. Saada 2, en face de lycée Technique Rhamna",
-   "phone": "+212524317396",
-   "lat": 32.2507185,
-   "lng": -7.9540583,
-   "shift": "jour",
+   "name": "Pharmacie Medmad",
+   "address": "Route Kalaat Sraghna, Après centre Dialyse, et près de l'Autoécole Laabdi Hay Ryad",
+   "phone": "+212680892914",
+   "lat": 32.226966,
+   "lng": -7.939537,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  32.2441,
-  -7.9563
+  32.227,
+  -7.9395
  ]
 }

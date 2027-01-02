@@ -12,16 +12,16 @@
    "phone": "+212537065125",
    "lat": 33.8071806,
    "lng": -6.0857853,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   },
   {
    "name": "Pharmacie Nezha",
    "address": "Cooperative Nahda n°25",
-   "phone": "",
+   "phone": "+212537550039",
    "lat": 33.8394528,
    "lng": -6.0701329,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],

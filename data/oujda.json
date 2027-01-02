@@ -7,6 +7,60 @@
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Ahmed",
+   "address": "Lot Saadi n°5, Oujda",
+   "phone": "+212536503480",
+   "lat": 34.6580606,
+   "lng": -1.8928908,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alfath",
+   "address": "70 bd. Oued Addahab lot. Angad ElFath Lazaret",
+   "phone": "+212536747705",
+   "lat": 34.691312,
+   "lng": -1.8736378,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Al Maghreb Al Arabi",
+   "address": "Bd Sidi Yahya ang. bd. Sidi Maâfa, Oujda",
+   "phone": "+212536503830",
+   "lat": 34.6642882,
+   "lng": -1.8954525,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Diass Oriental",
+   "address": "32 rue Sanabil hay Sammara 2",
+   "phone": "+212808538706",
+   "lat": 34.6466763,
+   "lng": -1.9483332,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie El Ansari",
+   "address": "Hay ElWifak rue 115 n°137 Koulouch",
+   "phone": "+212536520919",
+   "lat": 34.7087526,
+   "lng": -1.9093411,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Elhouda",
+   "address": "Hay Elwahda E11 n°31 Tarik ElGharb",
+   "phone": "+212536518630",
+   "lat": 34.6793868,
+   "lng": -1.9392532,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Manbae Rabie",
    "address": "Menzah1 Sehb El Khayl",
    "phone": "+212536543195",
@@ -28,23 +82,14 @@
    "name": "Pharmacie Souk Mellilia",
    "address": "1 Rte. Bouknadel",
    "phone": "+212536680404",
-   "lat": 34.67825,
-   "lng": -1.9051333,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zone Industrielle",
-   "address": "N 77, Talhaoui, Route DʼAlgérie (près du Pont Maghniya) - Zone Industrielle",
-   "phone": "+212536708900",
-   "lat": 34.7046667,
-   "lng": -1.8956667,
+   "lat": 34.6784462,
+   "lng": -1.9065907,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.6695,
-  -1.903
+  34.6691,
+  -1.9085
  ]
 }

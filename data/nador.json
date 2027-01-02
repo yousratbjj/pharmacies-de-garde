@@ -19,8 +19,8 @@
    "name": "Pharmacie Almahatta",
    "address": "254 av Hassan II",
    "phone": "+212536604408",
-   "lat": 35.0144212,
-   "lng": -2.9971914,
+   "lat": 35.1752168,
+   "lng": -2.9227316,
    "shift": "jour",
    "shift_label": ""
   },
@@ -28,8 +28,8 @@
    "name": "Pharmacie Dar El Makhzen",
    "address": "Douar Bouyzarzaren",
    "phone": "+212536330361",
-   "lat": 35.162859,
-   "lng": -2.9697609,
+   "lat": 35.1628783,
+   "lng": -2.9698406,
    "shift": "jour",
    "shift_label": ""
   },
@@ -46,14 +46,14 @@
    "name": "Pharmacie Naanaa",
    "address": "39 Route de Taouima",
    "phone": "+212536380405",
-   "lat": 35.159125,
-   "lng": -2.930093,
+   "lat": 35.1591197,
+   "lng": -2.9301578,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1333,
-  -2.9576
+  35.1655,
+  -2.9427
  ]
 }

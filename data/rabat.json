@@ -28,8 +28,8 @@
    "name": "Pharmacie Attaissir",
    "address": "443 Rue Alhassoune Hay Al Manzah C.Y.M, (A Côté De Youpi Et Du Restaurant Piccola Italia)443",
    "phone": "+212537280296",
-   "lat": 34.0223999,
-   "lng": -6.8345399,
+   "lat": 33.9781106,
+   "lng": -6.8914703,
    "shift": "jour",
    "shift_label": ""
   },
@@ -37,8 +37,8 @@
    "name": "Pharmacie Choukroallah",
    "address": "À côté Av Al Majd 9 bis bloc DG Kouass, (Ancien poste pointage taxi et Achoura) C.Y.M",
    "phone": "+212537792355",
-   "lat": 33.9876508,
-   "lng": -6.8732679,
+   "lat": 33.9877056,
+   "lng": -6.8732178,
    "shift": "jour",
    "shift_label": ""
   },
@@ -48,15 +48,6 @@
    "phone": "+212537761695",
    "lat": 34.0110502,
    "lng": -6.8538356,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Mellah",
-   "address": "7, Rue El assouli (Mosquée El Mellah)",
-   "phone": "+212537201802",
-   "lat": 34.0257661,
-   "lng": -6.8296842,
    "shift": "jour",
    "shift_label": ""
   },
@@ -73,8 +64,8 @@
    "name": "Pharmacie Ibn Toumerte",
    "address": "Bd Ibn Toumerte Les Orangers, près clinique Al Boustane et l'école Badr",
    "phone": "+212537702095",
-   "lat": 34.0206986,
-   "lng": -6.8403301,
+   "lat": 34.0161602,
+   "lng": -6.8391178,
    "shift": "jour",
    "shift_label": ""
   },
@@ -89,7 +80,7 @@
   }
  ],
  "center": [
-  34.0112,
-  -6.8485
+  34.0033,
+  -6.8578
  ]
 }

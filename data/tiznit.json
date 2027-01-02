@@ -12,21 +12,12 @@
    "phone": "+212528864433",
    "lat": 29.687548,
    "lng": -9.729171,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Fath",
-   "address": "29 Lot Alfath Hay Afrag",
-   "phone": "+212528863442",
-   "lat": 29.685825,
-   "lng": -9.742638,
-   "shift": "jour",
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  29.6867,
-  -9.7359
+  29.6875,
+  -9.7292
  ]
 }

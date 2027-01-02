@@ -7,17 +7,17 @@
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Aït Sgougou",
-   "address": "2 bd Moulay Rachid rte Meknes hay Boulachfar",
-   "phone": "+212535391919",
-   "lat": 33.1629049,
-   "lng": -5.5700332,
-   "shift": "jour",
+   "name": "Pharmacie El Atlassi",
+   "address": "Bd Moulay Rachid",
+   "phone": "+212667765335",
+   "lat": 33.158948,
+   "lng": -5.562971,
+   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  33.1629,
-  -5.57
+  33.1589,
+  -5.563
  ]
 }
