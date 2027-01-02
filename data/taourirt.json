@@ -1,14 +1,14 @@
 {
  "city": "taourirt",
  "label": "Taourirt",
- "date": "2026-12-31",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/taourirt",
  "kind": "roster",
  "pharmacies": [
   {
    "name": "Pharmacie Karama",
-   "address": "1644 rue Tendrara hay Takaddoum",
+   "address": "1644 rue Tendrara",
    "phone": "+212536679278",
    "lat": 34.4088996,
    "lng": -2.8876547,
