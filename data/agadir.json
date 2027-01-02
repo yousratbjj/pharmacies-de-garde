@@ -1,7 +1,7 @@
 {
  "city": "agadir",
  "label": "Agadir",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/agadir",
  "kind": "roster",
@@ -10,8 +10,17 @@
    "name": "Pharmacie Abousaid",
    "address": "22, bd Abderrahim Bouabid, imm. Zerktouni bloc f",
    "phone": "+212528222492",
-   "lat": 30.418431,
-   "lng": -9.5651158,
+   "lat": 30.4182626,
+   "lng": -9.564649,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Abwab Tamait",
+   "address": "College, Tamait Izder El Guerdan Agadir",
+   "phone": "",
+   "lat": 30.3941903,
+   "lng": -9.3837785,
    "shift": "jour",
    "shift_label": ""
   },
@@ -28,8 +37,8 @@
    "name": "Pharmacie Al Fath",
    "address": "Bd Ferhat Hachad, en face de la grande mosquée",
    "phone": "+212528239595",
-   "lat": 30.4130664,
-   "lng": -9.5542798,
+   "lat": 30.4131046,
+   "lng": -9.5543245,
    "shift": "jour",
    "shift_label": ""
   },
@@ -43,47 +52,20 @@
    "shift_label": ""
   },
   {
+   "name": "Pharmacie Almasjid",
+   "address": "Centre Aourir",
+   "phone": "",
+   "lat": 30.3614608,
+   "lng": -9.4542824,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Alma Vita",
    "address": "Hay Al Houda bd Almahdi Ben Abboud",
    "phone": "+212528323377",
-   "lat": 30.3990802,
-   "lng": -9.5393737,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Carrefour",
-   "address": "7 quartier Adrar, c. commercial Sela Park",
-   "phone": "+212528288587",
-   "lat": 30.3898668,
-   "lng": -9.5106458,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie le Complexe",
-   "address": "Hay Al Wifaq, n° a/478 Ben Sergao",
-   "phone": "+212528282307",
-   "lat": 30.3929645,
-   "lng": -9.560883,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Mekka",
-   "address": "Sidi Youssef, imm. Ibn Zohr n°21, en face du lycée Technique Al Idrissi",
-   "phone": "+212528236732",
-   "lat": 30.4075013,
-   "lng": -9.5807576,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Hana",
-   "address": "Boulevard El Haj Lahbib",
-   "phone": "+212528228894",
-   "lat": 30.4283834,
-   "lng": -9.5805446,
+   "lat": 30.3990925,
+   "lng": -9.539537,
    "shift": "jour",
    "shift_label": ""
   },
@@ -95,10 +77,28 @@
    "lng": -9.6608129,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ben Rahal El Batoire",
+   "address": "Rue Fès bloc 6 les Abattoires",
+   "phone": "+212528230890",
+   "lat": 30.409047,
+   "lng": -9.5873048,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Carrefour",
+   "address": "7 quartier Adrar, c. commercial Sela Park",
+   "phone": "+212528288587",
+   "lat": 30.3898668,
+   "lng": -9.5106458,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  30.4169,
-  -9.5699
+  30.4105,
+  -9.5401
  ]
 }

@@ -1,23 +1,95 @@
 {
  "city": "temara",
  "label": "Témara",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/temara",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Al Anouar",
+   "address": "Oulad Mtaâ, Témara",
+   "phone": "+212537603990",
+   "lat": 33.9390192,
+   "lng": -6.8911083,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Centrale Annasr",
+   "address": "Centre, Témara",
+   "phone": "+212537622710",
+   "lat": 33.8995265,
+   "lng": -6.9306125,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Dakar",
    "address": "68 av Tarik Ibn Ziad Hay Nasr, Amical Al Moustaqbal",
    "phone": "+212537643855",
    "lat": 33.910868,
    "lng": -6.9087569,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie des Cites",
+   "address": "Lotissement Warda",
+   "phone": "+212537560335",
+   "lat": 33.9371887,
+   "lng": -6.8933101,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jorio",
+   "address": "1319, Im b, lot",
+   "phone": "+212537616589",
+   "lat": 33.921436,
+   "lng": -6.9342956,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Source",
+   "address": "1 Lotissement sapeur pompier Masjid Elikhaa Massira 11",
+   "phone": "+212537604778",
+   "lat": 33.9344817,
+   "lng": -6.8919746,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Masjid Annour",
+   "address": "39 Gr. 6 résidence Annour 1 - Tamesna 39",
+   "phone": "+212537619778",
+   "lat": 33.8470047,
+   "lng": -6.9359075,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Rochdi",
+   "address": "Hay Maamoura N°5 Sect 4 Massira 2",
+   "phone": "+212537402033",
+   "lat": 33.9217184,
+   "lng": -6.8854504,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sables d'Or",
+   "address": "Harhoura, Témara",
+   "phone": "+212530375067",
+   "lat": 33.9161007,
+   "lng": -6.970836,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9109,
-  -6.9088
+  33.9141,
+  -6.9158
  ]
 }

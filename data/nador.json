@@ -1,18 +1,27 @@
 {
  "city": "nador",
  "label": "Nador",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/nador",
  "kind": "roster",
  "pharmacies": [
+  {
+   "name": "Pharmacie Afra",
+   "address": "96 av Mly. Rachid Jaadar",
+   "phone": "+212536350808",
+   "lat": 35.1783432,
+   "lng": -2.9248347,
+   "shift": "jour",
+   "shift_label": ""
+  },
   {
    "name": "Pharmacie Al Hikma",
    "address": "294 bd. Mohammed V Jaadar",
    "phone": "+212536353338",
    "lat": 35.154565,
    "lng": -2.9797733,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -30,6 +39,15 @@
    "phone": "+212536330361",
    "lat": 35.1628783,
    "lng": -2.9698406,
+   "shift": "24h",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Grande Mosquée",
+   "address": "Hay Al Matar résid. Marwa",
+   "phone": "+212536380111",
+   "lat": 35.1778784,
+   "lng": -2.9267885,
    "shift": "jour",
    "shift_label": ""
   },
@@ -39,7 +57,7 @@
    "phone": "+212536334381",
    "lat": 35.17551,
    "lng": -2.9111,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   },
   {
@@ -48,12 +66,12 @@
    "phone": "+212536380405",
    "lat": 35.1591197,
    "lng": -2.9301578,
-   "shift": "jour",
+   "shift": "24h",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1655,
-  -2.9427
+  35.1691,
+  -2.9379
  ]
 }

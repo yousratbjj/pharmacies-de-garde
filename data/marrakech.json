@@ -1,95 +1,104 @@
 {
  "city": "marrakech",
  "label": "Marrakech",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/marrakech",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie ABWAB ADDOHA",
-   "address": "Les Portes de Marrakech II, zone 16 Targa Fit en direction de Al Afak le 1er feu rouge à gauche, à côté du Hammam Zerktouni et Fitness Oxygen, Marrakech Hay Hassani",
-   "phone": "+212524012944",
-   "lat": 31.6363423,
-   "lng": -8.0724638,
+   "name": "Pharmacie ADRAR",
+   "address": "2169, Lot. Maâtallah M’hamid la rte menant à Socoma Azli entre Mosquée Adrar et Lot. Zakaria, Marrakech Lamhamid",
+   "phone": "+212524372008",
+   "lat": 31.599327,
+   "lng": -8.05244,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ACHAAB",
-   "address": "541, Lot. Berradi 2 Mhamid 7 à 400m de la BP (Mhamid9) derrière Lot. Nassim et à côté de l'école El Maali, Marrakech Lamhamid",
-   "phone": "+212524373649",
-   "lat": 31.585337,
-   "lng": -8.05901,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AIN ITTI",
-   "address": "8, Qt. Ain Itti Jnanat V, prés de la poste et du Centre de Santé Ain Itti, Marrakech Aïn Itti",
-   "phone": "+212524329798",
-   "lat": 31.648475,
-   "lng": -7.98298,
+   "name": "Pharmacie AL AMANA",
+   "address": "78, Douar Ouled El Garne Rte Ait Ourir Marrakech, Marrakech Nakhil Sud",
+   "phone": "+212524328328",
+   "lat": 31.6343658,
+   "lng": -7.9205577,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AIN RAHA",
-   "address": "Mhamid, Lot. Ain Raha, Av. Guemmassa projet Chaabi lilIskan, Marrakech Lamhamid",
-   "phone": "+212525664141",
-   "lat": 31.58334,
-   "lng": -8.04331,
+   "name": "Pharmacie AL QUITAR",
+   "address": "15, Av. Hassan II Imm. Al Asbahani, en face de la Gare du Train, Marrakech Grand Gueliz",
+   "phone": "+212524433579",
+   "lat": 31.629764,
+   "lng": -8.017473,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AL HOUDA",
-   "address": "La rue entre Hay Bahja et Hay Targa derrière le poste (Idaâ) près piscine du Haouz en face Lot. Safsaf, Marrakech Hay Hassani",
-   "phone": "+212524343366",
-   "lat": 31.635222,
-   "lng": -8.04964,
+   "name": "Pharmacie BICHARA",
+   "address": "Doha, Les Portes de Marrakech 2 zone 25, à droite du Collège Fadwa Tawkan et à côté du nouveau Hammam Zerktouni, Marrakech Hay Hassani",
+   "phone": "+212524011174",
+   "lat": 31.6476692,
+   "lng": -8.0803624,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AL IKHLASSE",
-   "address": "773, Lot. Azli Sud près Mosquée Azli Sud et terminus du Bus n°14 et du parking de nuit des Voitures, Marrakech Hay Hassani",
-   "phone": "+212524345634",
-   "lat": 31.616689,
-   "lng": -8.054193,
+   "name": "Pharmacie CITE YASMINE",
+   "address": "Route de Casa, derrière Hôtel Wazoo, en face de l'Ecole Ben abde Allah, après Ecole Al Iraki II Hay Yasmine, Marrakech Daoudiat",
+   "phone": "+212524292077",
+   "lat": 31.677851,
+   "lng": -8.007134,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie AL YOUSSR",
-   "address": "14 Résidence Rania 168, Lot. Yasmine 1 Al Izdihar, Marrakech Hay Charaf",
-   "phone": "+212626717368",
-   "lat": 31.671853,
-   "lng": -8.020152,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie AMADDAH",
-   "address": "364, Bd. Laâyoune à côté de Barid Douar Iziki en direction du Souika (Douar Iziki), Marrakech Hay Hassani",
-   "phone": "+212524342323",
-   "lat": 31.625187,
-   "lng": -8.061446,
+   "name": "Pharmacie DAR TALEB",
+   "address": "Hôtel Ayoub en face de la Fac. de Médecine et Pharmacie Semlalia (derrière l’Hôpital Ibn Tofail), Marrakech Grand Gueliz",
+   "phone": "+212520052814",
+   "lat": 31.643428,
+   "lng": -8.012373,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie ATLAS TARGA",
-   "address": "Centre Commercial Carrefour Targa, Marrakech Targa",
-   "phone": "+212524392839",
-   "lat": 31.6505656,
-   "lng": -8.0589518,
+   "name": "Pharmacie EDDAFALI",
+   "address": "1, rue Imam Ali Mosquée l’Hivernage (face l’Eglise et restaurant la grillardière), Marrakech Grand Gueliz",
+   "phone": "+212524438909",
+   "lat": 31.629398,
+   "lng": -8.006374,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie EL IMAME ALI",
+   "address": "631, Zohour I Aïn Itti, à côté de l’Hôtel Tikida et poste de Police Ain Itti, Marrakech Aïn Itti",
+   "phone": "+212524328868",
+   "lat": 31.648676,
+   "lng": -7.979877,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie EL JANOUB",
+   "address": "15, Azli Sud derrière Lycée Mohamed 6 et collège Charif Idrissi, en face de l' I.T.A 1 et terminus 14 Alsa, Marrakech Hay Hassani",
+   "phone": "+212524490531",
+   "lat": 31.619195,
+   "lng": -8.052734,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie ENNOUR",
+   "address": "285, Socoma I, près de Hammam Al Baraka entre Douar Berrada et l'école Termidi, Marrakech Hay Hassani",
+   "phone": "+212524494000",
+   "lat": 31.618198,
+   "lng": -8.065607,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  31.6281,
-  -8.0447
+  31.6348,
+  -8.0195
  ]
 }

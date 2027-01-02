@@ -1,59 +1,77 @@
 {
  "city": "fes",
  "label": "Fès",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/fes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Imane",
-   "address": "Avenue Bilal Ibn Rabah - Oued Fes N 13 Derrier Hotel Zalagh Parc Palace - en face Marjane",
-   "phone": "+212535631793",
-   "lat": 34.0523514,
-   "lng": -5.0344778,
+   "name": "Pharmacie Al Amane Fes",
+   "address": "N 2 Residence Al Amane Rt la Feray à côté Banque Populaire Hay Al Massi Ra",
+   "phone": "+212535655149",
+   "lat": 34.06438,
+   "lng": -5.0110997,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie De L'atlas",
-   "address": "Place de l'Atlas",
-   "phone": "+212535641828",
-   "lat": 34.0318989,
-   "lng": -4.9948294,
+   "name": "Pharmacie Azzaytoune",
+   "address": "K070 rte Ras El Ma Bensouda lotiss. Azzaytoune km. 7 n°8, Fès",
+   "phone": "+212535726898",
+   "lat": 34.037498,
+   "lng": -5.044407,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "PHARMACIE DOCTEUR MOUNIR",
-   "address": "Bd Anawal Narjiss d en face centre de Santé Aouinat El Hajjaj",
-   "phone": "+212535619377",
-   "lat": 34.018087,
-   "lng": -4.9665089,
+   "name": "Pharmacie Bennani",
+   "address": "Hay Tarik 1 à côté Palais Sanabile",
+   "phone": "+212535608788",
+   "lat": 34.032488,
+   "lng": -5.02417,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Mouene",
-   "address": "Dehors Bab Ftouh Hay M'Cella Lot Andalous Derriere Arrondissement Louizat",
-   "phone": "+212535711748",
-   "lat": 34.054109,
-   "lng": -4.959813,
+   "name": "Pharmacie El Ghazi",
+   "address": "263 lotiss. Jad ex- Tajmouati Tghat Ain Kadous, Fès",
+   "phone": "+212535623456",
+   "lat": 34.0567516,
+   "lng": -5.0152941,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Zahrat Al Jabal",
-   "address": "Commune Ain Chkef - douar tlalsa - sjaa",
-   "phone": "+212624860579",
-   "lat": 33.8176214,
-   "lng": -4.8288786,
+   "name": "Pharmacie Espace Vert",
+   "address": "Commune Ain Chkef - Lot. Al Jinane C 3",
+   "phone": "+212602908696",
+   "lat": 33.966483,
+   "lng": -5.029347,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "PHARMACIE FES SHORE",
+   "address": "N° 212 lot Alhawaa El Jamil. 200m de la Faculté du Médecine, route Sidi Hrazem",
+   "phone": "",
+   "lat": 34.0093643,
+   "lng": -4.9616705,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "PHARMACIE LOUIZATE",
+   "address": "Bled Diouri n°44, douar Riafa, Bab Ftouh. ancien Rute Sidi Hrazem",
+   "phone": "+212535629882",
+   "lat": 34.0594572,
+   "lng": -4.9565656,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.9948,
-  -4.9569
+  34.0323,
+  -5.0061
  ]
 }

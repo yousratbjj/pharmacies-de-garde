@@ -1,7 +1,7 @@
 {
  "city": "benslimane",
  "label": "Ben Slimane",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ben-slimane",
  "kind": "roster",
@@ -12,12 +12,21 @@
    "phone": "+212523408225",
    "lat": 33.6158093,
    "lng": -7.1159318,
-   "shift": "nuit",
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Du Maghreb",
+   "address": "248 bd Lalla Meriem bloc D appt. 2",
+   "phone": "+212523296633",
+   "lat": 33.7007884,
+   "lng": -7.3910276,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.6158,
-  -7.1159
+  33.6583,
+  -7.2535
  ]
 }

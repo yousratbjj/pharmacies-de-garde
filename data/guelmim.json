@@ -1,23 +1,41 @@
 {
  "city": "guelmim",
  "label": "Guelmim",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guelmim",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie du Palais",
-   "address": "179 av. ElMassira place 20 Août",
-   "phone": "+212528771030",
-   "lat": 28.989643,
-   "lng": -10.0596443,
-   "shift": "nuit",
+   "name": "Pharmacie Charia Al Wad",
+   "address": "Bd Moulay Hicham Al Wad",
+   "phone": "+212528772853",
+   "lat": 28.983717,
+   "lng": -10.05581,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie du Sud",
+   "address": "Av Med VI route d'Agadir",
+   "phone": "+212528873474",
+   "lat": 28.9897,
+   "lng": -10.05625,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Oued Noun",
+   "address": "Av. Hassan II n°40",
+   "phone": "+212528873848",
+   "lat": 28.9872898,
+   "lng": -10.059278,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  28.9896,
-  -10.0596
+  28.9869,
+  -10.0571
  ]
 }

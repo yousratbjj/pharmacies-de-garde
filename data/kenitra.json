@@ -1,23 +1,50 @@
 {
  "city": "kenitra",
  "label": "Kénitra",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/kenitra",
  "kind": "roster",
  "pharmacies": [
   {
+   "name": "Pharmacie Abbouda",
+   "address": "159 lotiss. Al Bassatine al Fouarat",
+   "phone": "+212537385546",
+   "lat": 34.2551332,
+   "lng": -6.5241208,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Essoufi",
+   "address": "506 lotiss. le Vallon",
+   "phone": "",
+   "lat": 34.2645965,
+   "lng": -6.6012125,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jnane",
+   "address": "301 hay Bir Rami lotiss jnane 2",
+   "phone": "+212707127044",
+   "lat": 34.010933,
+   "lng": -6.52103,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
    "name": "Pharmacie Principale",
    "address": "204 bd Mohammed V",
-   "phone": "+212537338599",
+   "phone": "+212537363503",
    "lat": 34.2553021,
    "lng": -6.5202976,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2553,
-  -6.5203
+  34.1965,
+  -6.5417
  ]
 }

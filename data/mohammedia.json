@@ -1,7 +1,7 @@
 {
  "city": "mohammedia",
  "label": "Mohammedia",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/mohammedia",
  "kind": "roster",
@@ -12,7 +12,7 @@
    "phone": "+212523281080",
    "lat": 33.687663,
    "lng": -7.3744439,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,7 +21,7 @@
    "phone": "+212523282252",
    "lat": 33.5726612,
    "lng": -7.67402,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -30,7 +30,7 @@
    "phone": "+212523311907",
    "lat": 33.6956437,
    "lng": -7.3903903,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -39,7 +39,7 @@
    "phone": "+212523280971",
    "lat": 33.6145513,
    "lng": -7.4871759,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -48,30 +48,30 @@
    "phone": "+212523285840",
    "lat": 33.6804069,
    "lng": -7.3866348,
-   "shift": "",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Jardin des Orchidées",
-   "address": "Résidence les Orchidées 4, bd Mohamed VI",
-   "phone": "+212523301236",
-   "lat": 33.7111655,
-   "lng": -7.3450107,
-   "shift": "",
+   "name": "Pharmacie Palmier",
+   "address": "Résidence palmier n° 4 angle Bd zerktouni et abdelmoumen",
+   "phone": "+212523329895",
+   "lat": 33.705342,
+   "lng": -7.3971812,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie la Corniche",
-   "address": "Bd Moulay Youssef, résid. Bella Costa",
-   "phone": "+212523329199",
-   "lat": 33.7036033,
-   "lng": -7.3866409,
-   "shift": "",
+   "name": "Pharmacie Ville des Fleurs",
+   "address": "Quartier Riad Essalam Bloc AC N° 132 El Alia",
+   "phone": "+212523308485",
+   "lat": 33.7025351,
+   "lng": -7.3586691,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.6665,
-  -7.4349
+  33.6655,
+  -7.4384
  ]
 }

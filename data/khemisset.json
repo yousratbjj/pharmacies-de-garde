@@ -1,32 +1,23 @@
 {
  "city": "khemisset",
  "label": "Khémisset",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/khemisset",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie AlFajr",
-   "address": "Lot Belmiloud",
-   "phone": "+212537065125",
-   "lat": 33.8071806,
-   "lng": -6.0857853,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Nezha",
-   "address": "Cooperative Nahda n°25",
-   "phone": "+212537550039",
-   "lat": 33.8394528,
-   "lng": -6.0701329,
-   "shift": "nuit",
+   "name": "Pharmacie Zerktouni",
+   "address": "460 Rue Mohamed Zerktouni",
+   "phone": "",
+   "lat": 33.8348037,
+   "lng": -6.0781568,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.8233,
-  -6.078
+  33.8348,
+  -6.0782
  ]
 }

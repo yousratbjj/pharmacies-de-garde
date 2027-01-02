@@ -1,23 +1,32 @@
 {
  "city": "larache",
  "label": "Larache",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/larache",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Principale",
-   "address": "3 place des Martyrs",
-   "phone": "+212539501111",
-   "lat": 35.1908599,
-   "lng": -6.1514154,
-   "shift": "24h",
+   "name": "Pharmacie Al Mohit",
+   "address": "Hay Nador lotiss. Al Mohit imm. 8 mag. 16 rdc.",
+   "phone": "+212620088404",
+   "lat": 35.186945,
+   "lng": -6.16836,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ibn Sina",
+   "address": "299 lot. AlWafae",
+   "phone": "+212539500404",
+   "lat": 35.1751555,
+   "lng": -6.1526258,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1909,
-  -6.1514
+  35.1811,
+  -6.1605
  ]
 }

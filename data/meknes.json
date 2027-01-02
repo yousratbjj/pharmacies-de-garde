@@ -1,41 +1,68 @@
 {
  "city": "meknes",
  "label": "Meknès",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/meknes",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie El Mellah",
-   "address": "Av 6 Novembre, Riad",
-   "phone": "+212535538417",
-   "lat": 33.886267,
-   "lng": -5.572183,
+   "name": "Pharmacie AlWataniya",
+   "address": "65, rue Elmers Bab Bouaamair 50000",
+   "phone": "+212535532007",
+   "lat": 33.893183,
+   "lng": -5.556067,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Ibn Sina",
-   "address": "10, bd. Rahal ElMeskini, Touarga",
-   "phone": "+212535538468",
-   "lat": 33.8764963,
-   "lng": -5.5664648,
+   "name": "Pharmacie Conseil",
+   "address": "584, Douar Kdim, sidi Baba",
+   "phone": "+212535554339",
+   "lat": 33.6979067,
+   "lng": -5.3663126,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Pharmassal",
-   "address": "858, Lot Al Mansour.",
-   "phone": "+212535469668",
-   "lat": 33.898209,
-   "lng": -5.5950056,
+   "name": "PHARMACIE FLORENCE",
+   "address": "N° 9 Lotiss Loubaba Route Agourai à côté café Florence Route Agourai",
+   "phone": "+212535468842",
+   "lat": 33.8642095,
+   "lng": -5.575224,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Layane",
+   "address": "Meknès",
+   "phone": "+212535550958",
+   "lat": 33.8540675,
+   "lng": -5.547342,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie l'Océan",
+   "address": "Rte d'agourai, résid. sijilmassa, imm. B 10 n°6",
+   "phone": "+212535466207",
+   "lat": 33.8728265,
+   "lng": -5.5787371,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Touargha",
+   "address": "Lotiss. ElWafa n°3, bd Abderrahmane ElMeskini",
+   "phone": "+212535536417",
+   "lat": 33.8752933,
+   "lng": -5.5637104,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.887,
-  -5.5779
+  33.8429,
+  -5.5312
  ]
 }

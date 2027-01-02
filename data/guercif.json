@@ -1,32 +1,23 @@
 {
  "city": "guercif",
  "label": "Guercif",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/guercif",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Idrissi",
-   "address": "Lotissement Omrane",
-   "phone": "+212535202442",
-   "lat": 34.2166421,
-   "lng": -3.3598024,
-   "shift": "nuit",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Moderne",
-   "address": "Lotissement Laaricha",
-   "phone": "+212535201321",
-   "lat": 34.2381242,
-   "lng": -3.344852,
-   "shift": "nuit",
+   "name": "Pharmacie Moulay Ahmed",
+   "address": "Route Saka",
+   "phone": "+212535200573",
+   "lat": 34.231311,
+   "lng": -3.350973,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2274,
-  -3.3523
+  34.2313,
+  -3.351
  ]
 }

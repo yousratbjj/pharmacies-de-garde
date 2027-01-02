@@ -1,32 +1,95 @@
 {
  "city": "tetouan",
  "label": "Tétouan",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/tetouan",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Sidi ElMandri",
-   "address": "6 rue Mohamed Daoud",
-   "phone": "+212539974454",
-   "lat": 35.5758068,
-   "lng": -5.3427604,
-   "shift": "nuit",
+   "name": "Pharmacie Achahbar",
+   "address": "47 bd. Masket soukna wa Taamir",
+   "phone": "+212539974759",
+   "lat": 35.5784818,
+   "lng": -5.346328,
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Touebla",
-   "address": "10 Rue Nahr Souss Touebla",
-   "phone": "+212539712288",
-   "lat": 35.5647365,
-   "lng": -5.3988156,
-   "shift": "nuit",
+   "name": "Pharmacie Aïn Sidi Talha",
+   "address": "11 rue Zoubeir Bnou El Aouam Sidi Talha",
+   "phone": "+212539712804",
+   "lat": 35.576508,
+   "lng": -5.3796721,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Alamal",
+   "address": "343 av. Hadj Med. Bennouna",
+   "phone": "+212539998646",
+   "lat": 35.5844952,
+   "lng": -5.3583077,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Assalam",
+   "address": "51 bd Ibnou Hadifa",
+   "phone": "+212539969240",
+   "lat": 35.5676084,
+   "lng": -5.421996,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Coelma",
+   "address": "63 av. Sidi Abdellah Alfakhar, Tétouan",
+   "phone": "+212539726752",
+   "lat": 35.564988,
+   "lng": -5.347691,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Mosquée Hassan II",
+   "address": "70 av Chakib Arsalane",
+   "phone": "+212539701575",
+   "lat": 35.5698721,
+   "lng": -5.3779851,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Thami Ouazzani",
+   "address": "61 av. Massira Khadra, Tétouan",
+   "phone": "+212539970884",
+   "lat": 35.5690938,
+   "lng": -5.3610396,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie 2000",
+   "address": "3 av. Moussaïd Med Mrabet Taboula",
+   "phone": "+212539712442",
+   "lat": 35.5703154,
+   "lng": -5.4017874,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Bab Nouader",
+   "address": "13 av. Laayoune",
+   "phone": "+212539700195",
+   "lat": 35.573167,
+   "lng": -5.374979,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.5703,
-  -5.3708
+  35.5727,
+  -5.3744
  ]
 }

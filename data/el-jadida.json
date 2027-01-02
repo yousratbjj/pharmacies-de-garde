@@ -1,23 +1,104 @@
 {
  "city": "el-jadida",
  "label": "El Jadida",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/el-jadida",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Majd",
-   "address": "Hay Al Matar lot Alia 7 Imm. 65 mag. n°5",
-   "phone": "+212523374102",
-   "lat": 33.229155,
-   "lng": -8.52526,
-   "shift": "nuit",
+   "name": "Pharmacie Al Wahat",
+   "address": "Lotiss. Al Irfane n°3",
+   "phone": "+212523371171",
+   "lat": 33.2326482,
+   "lng": -8.4818477,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Amwaj",
+   "address": "53 lot Oussama 1 El Harraz",
+   "phone": "+212523800493",
+   "lat": 33.246642,
+   "lng": -8.534099,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Assaad",
+   "address": "1 hay Al Matar résid. Assad",
+   "phone": "+212521038542",
+   "lat": 33.232158,
+   "lng": -8.522027,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Commerciale",
+   "address": "Lotiss. Ennajd I imm. E n°4 bd de la Gare",
+   "phone": "+212523370825",
+   "lat": 33.2285084,
+   "lng": -8.5074016,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Jnane Al Matar",
+   "address": "14 bd Khalil Jabrane lotiss. Jinane El Matar",
+   "phone": "+212663351369",
+   "lat": 33.228372,
+   "lng": -8.516478,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie les Fleurs",
+   "address": "7 rue Zohour Alwifaq",
+   "phone": "+212523370777",
+   "lat": 33.2396834,
+   "lng": -8.5368492,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Moderne",
+   "address": "102 bd Moulay Ismail",
+   "phone": "+212523351930",
+   "lat": 33.2559889,
+   "lng": -8.5147903,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Principale",
+   "address": "3 bd Mohammed V",
+   "phone": "+212523373032",
+   "lat": 33.2514624,
+   "lng": -8.5025804,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sakr",
+   "address": "Lotiss. Saâda 3 résid. Ennour imm. C 1",
+   "phone": "+212523390723",
+   "lat": 33.2401333,
+   "lng": -8.5338833,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Sidi Daoui",
+   "address": "14 bd Moulay Abdelhafid",
+   "phone": "+212523353448",
+   "lat": 33.2593186,
+   "lng": -8.5062584,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  33.2292,
-  -8.5253
+  33.2415,
+  -8.5156
  ]
 }

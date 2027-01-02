@@ -1,18 +1,18 @@
 {
  "city": "selouane",
  "label": "Selouane",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/selouane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Jamiaa",
-   "address": "Lotiss. Al Omrane lot. n°3079",
-   "phone": "+212536358625",
-   "lat": 35.0626314,
-   "lng": -2.9121171,
-   "shift": "nuit",
+   "name": "Pharmacie Charki",
+   "address": "220 bd Mohamed V",
+   "phone": "+212536358132",
+   "lat": 35.0759304,
+   "lng": -2.9391699,
+   "shift": "jour",
    "shift_label": ""
   },
   {
@@ -21,21 +21,21 @@
    "phone": "+212536358218",
    "lat": 35.064487,
    "lng": -2.962604,
-   "shift": "nuit",
+   "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Selouane",
-   "address": "Bd. Mohammed V",
-   "phone": "+212536358469",
-   "lat": 35.0708771,
-   "lng": -2.9406773,
-   "shift": "nuit",
+   "name": "Pharmacie Meriem et Abdelkarim",
+   "address": "Hay Al Omrane lot. n°25-98",
+   "phone": "+212536358866",
+   "lat": 35.064739,
+   "lng": -2.918673,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.066,
-  -2.9385
+  35.0684,
+  -2.9401
  ]
 }

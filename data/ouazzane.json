@@ -1,32 +1,23 @@
 {
  "city": "ouazzane",
  "label": "Ouezzane",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouazzane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Fadl Allah",
-   "address": "",
-   "phone": "+212537466946",
-   "lat": 34.7962555,
-   "lng": -5.5836185,
+   "name": "Pharmacie Bouhlal",
+   "address": "10 Place de l indépendance",
+   "phone": "+212537907469",
+   "lat": 34.7965167,
+   "lng": -5.5801225,
    "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Fadlallah",
-   "address": "12 rue Agadir",
-   "phone": "",
-   "lat": 34.7962555,
-   "lng": -5.5836185,
-   "shift": "nuit",
    "shift_label": ""
   }
  ],
  "center": [
-  34.7963,
-  -5.5836
+  34.7965,
+  -5.5801
  ]
 }

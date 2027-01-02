@@ -1,86 +1,68 @@
 {
  "city": "rabat",
  "label": "Rabat",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/rabat",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "La Grande Pharmacie",
-   "address": "Rue Abou Fariss Al Marini",
-   "phone": "+212537709148",
-   "lat": 34.0164039,
-   "lng": -6.8318247,
+   "name": "Pharmacie Al Khawarizmi",
+   "address": "N°1180 Avenue El Menzeh Hay El Menzeh C.Y.M",
+   "phone": "+212537791179",
+   "lat": 33.9731035,
+   "lng": -6.8945642,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Anasse",
-   "address": "Résidence Ifrane Av Hassan II Mag D3, (A côté de la nouvelle Gare Rabat Agdal)",
-   "phone": "+212537298899",
-   "lat": 33.9985458,
-   "lng": -6.8606985,
+   "name": "Pharmacie de la Marne",
+   "address": "42 Rue Patrice Lumumba, (A coté du lycée Lalla Aicha)",
+   "phone": "+212537764257",
+   "lat": 34.0140629,
+   "lng": -6.8290191,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Attaissir",
-   "address": "443 Rue Alhassoune Hay Al Manzah C.Y.M, (A Côté De Youpi Et Du Restaurant Piccola Italia)443",
-   "phone": "+212537280296",
-   "lat": 33.9781106,
-   "lng": -6.8914703,
+   "name": "Pharmacie Ibn Zohr",
+   "address": "Yacoub El Mansour, Rabat",
+   "phone": "+212537695523",
+   "lat": 33.9915637,
+   "lng": -6.8681016,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Choukroallah",
-   "address": "À côté Av Al Majd 9 bis bloc DG Kouass, (Ancien poste pointage taxi et Achoura) C.Y.M",
-   "phone": "+212537792355",
-   "lat": 33.9877056,
-   "lng": -6.8732178,
+   "name": "Pharmacie Marassa",
+   "address": "Angle Avenue Misr Et Rue Qobross",
+   "phone": "+212537201963",
+   "lat": 34.0251367,
+   "lng": -6.8416741,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie El Hanae",
-   "address": "Akkari-Ocean, Rabat",
-   "phone": "+212537761695",
-   "lat": 34.0110502,
-   "lng": -6.8538356,
+   "name": "Pharmacie Oqba",
+   "address": "Agdal, Rabat",
+   "phone": "+212537772699",
+   "lat": 34.0031697,
+   "lng": -6.8496954,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Hay Al Kora",
-   "address": "93, Lot Sidi Elyabouri Douar Al Kora C.Y.M",
-   "phone": "+212537299176",
-   "lat": 33.9962381,
-   "lng": -6.8780082,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Ibn Toumerte",
-   "address": "Bd Ibn Toumerte Les Orangers, près clinique Al Boustane et l'école Badr",
-   "phone": "+212537702095",
-   "lat": 34.0161602,
-   "lng": -6.8391178,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Zahwa",
-   "address": "14 Avenue Tadla Aviation",
-   "phone": "+212537751019",
-   "lat": 34.0223999,
-   "lng": -6.8345399,
+   "name": "Pharmacie Souika",
+   "address": "172, Rue Souika Mag N°5 - Medina",
+   "phone": "+212537703036",
+   "lat": 34.0240345,
+   "lng": -6.834809,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0033,
-  -6.8578
+  34.0052,
+  -6.853
  ]
 }

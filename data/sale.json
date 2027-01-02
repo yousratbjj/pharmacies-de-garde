@@ -1,44 +1,71 @@
 {
  "city": "sale",
  "label": "Salé",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sale",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Ahmed Hajji",
-   "address": "Avenue Hassan II (En face de la gare routiere)",
-   "phone": "+212537803271",
-   "lat": 34.0344681,
-   "lng": -6.8026931,
+   "name": "Pharmacie Aicha",
+   "address": "Lot Said Hajji Route de Kénitra, à côté de l'école Salsabil",
+   "phone": "+212537878079",
+   "lat": 34.0743666,
+   "lng": -6.7868015,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Al Aqsa",
-   "address": "Sala El Jadida, Salé",
-   "phone": "+212537830704",
+   "name": "Pharmacie Al Maârid",
+   "address": "Avenue My Abdellah, Centre commercial Al Maârid Etage I",
+   "phone": "+212537534950",
+   "lat": 33.999806,
+   "lng": -6.7455,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Annajah",
+   "address": "Al Mohit Abouab Sala, Salé",
+   "phone": "+212700908914",
+   "lat": 34.085055,
+   "lng": -6.78166,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Ar-Razi",
+   "address": "Rond point plateau Lot Zanfari N°1, Route de Meknes",
+   "phone": "+212537801750",
+   "lat": 34.0125781,
+   "lng": -6.7366589,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Aryad",
+   "address": "Tabriquet, Salé",
+   "phone": "+212537862734",
+   "lat": 34.044768,
+   "lng": -6.804406,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Hamza",
+   "address": "N° 526 Av. Abou Dar El Ghaffari, secteur E Hay Errahma",
+   "phone": "+212537873134",
    "lat": 34.044899,
    "lng": -6.8140202,
    "shift": "jour",
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Belmaati",
-   "address": "01, Imm 154, Abouab Sala, Route De Kenitra",
-   "phone": "+212537823186",
-   "lat": 34.044899,
-   "lng": -6.8140202,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie El Ouedghiri de Sale",
-   "address": "Avenue 20 Aout Sect 11Bis, (Prés du terminus 15.14)",
-   "phone": "+212537801479",
-   "lat": 34.0444132,
-   "lng": -6.7811508,
+   "name": "Pharmacie la Base",
+   "address": "Cité de l'air 7/9 1er Bafra, (en face de la base Aérienne)",
+   "phone": "+212537805774",
+   "lat": 34.045388,
+   "lng": -6.774515,
    "shift": "jour",
    "shift_label": ""
   },
@@ -52,17 +79,17 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Sidi Benacher",
-   "address": "Hay Errahma Secteur E (Douar Jdid), Avenue Ali Ibn Abi Taleb",
-   "phone": "+212537871658",
-   "lat": 34.068885,
-   "lng": -6.783924,
+   "name": "Pharmacie Taiba",
+   "address": "Sala El Jadida, Salé",
+   "phone": "+212537817368",
+   "lat": 34.044899,
+   "lng": -6.8140202,
    "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.0434,
-  -6.8041
+  34.0416,
+  -6.7874
  ]
 }

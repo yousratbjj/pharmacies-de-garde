@@ -1,23 +1,32 @@
 {
  "city": "ouarzazate",
  "label": "Ouarzazate",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ouarzazate",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Fadilia",
-   "address": "2 bd Mohammed V lotiss. Ennader",
-   "phone": "+212524886886",
-   "lat": 30.9271763,
-   "lng": -6.8896044,
-   "shift": "nuit",
+   "name": "Pharmacie Ait Kdif",
+   "address": "Hay Ait Kdif n°1066",
+   "phone": "+212524885577",
+   "lat": 30.9254492,
+   "lng": -6.8842953,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie la Paix",
+   "address": "154 hay Mohammadi",
+   "phone": "+212524890511",
+   "lat": 30.93353,
+   "lng": -6.93697,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  30.9272,
-  -6.8896
+  30.9295,
+  -6.9106
  ]
 }

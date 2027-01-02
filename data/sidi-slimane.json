@@ -1,23 +1,23 @@
 {
  "city": "sidi-slimane",
  "label": "Sidi Slimane",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/sidi-slimane",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Al Marjane",
-   "address": "Bd Hassan II Sidi slimane Lamkansa Sidi Slimane",
-   "phone": "+212530650730",
-   "lat": 34.2647314,
-   "lng": -5.9149458,
-   "shift": "",
+   "name": "Pharmacie Karima",
+   "address": "141 q. administartif lotiss. Marjane",
+   "phone": "+212661254737",
+   "lat": 34.261281,
+   "lng": -5.9143657,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  34.2647,
-  -5.9149
+  34.2613,
+  -5.9144
  ]
 }

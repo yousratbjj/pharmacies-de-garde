@@ -1,7 +1,7 @@
 {
  "city": "oujda",
  "label": "Oujda",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/oujda",
  "kind": "roster",
@@ -21,15 +21,6 @@
    "phone": "+212536747705",
    "lat": 34.691312,
    "lng": -1.8736378,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
-   "name": "Pharmacie Al Maghreb Al Arabi",
-   "address": "Bd Sidi Yahya ang. bd. Sidi Maâfa, Oujda",
-   "phone": "+212536503830",
-   "lat": 34.6642882,
-   "lng": -1.8954525,
    "shift": "jour",
    "shift_label": ""
   },
@@ -70,15 +61,6 @@
    "shift_label": ""
   },
   {
-   "name": "Pharmacie Sammara Centrale",
-   "address": "Hay Sammara",
-   "phone": "+212536517268",
-   "lat": 34.6484397,
-   "lng": -1.9447965,
-   "shift": "jour",
-   "shift_label": ""
-  },
-  {
    "name": "Pharmacie Souk Mellilia",
    "address": "1 Rte. Bouknadel",
    "phone": "+212536680404",
@@ -86,10 +68,28 @@
    "lng": -1.9065907,
    "shift": "jour",
    "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Zohir",
+   "address": "Rue d'Oran ang. rue d'Alger",
+   "phone": "+212536682725",
+   "lat": 34.6858497,
+   "lng": -1.9143154,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Zone Industrielle",
+   "address": "N 77, Talhaoui, Route DʼAlgérie (près du Pont Maghniya) - Zone Industrielle",
+   "phone": "+212536708900",
+   "lat": 34.7046329,
+   "lng": -1.8956623,
+   "shift": "jour",
+   "shift_label": ""
   }
  ],
  "center": [
-  34.6691,
-  -1.9085
+  34.6778,
+  -1.9052
  ]
 }

@@ -1,23 +1,32 @@
 {
  "city": "ksar-el-kebir",
  "label": "Ksar El Kebir",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "sahha.ma",
  "source_url": "https://sahha.ma/pharmacie-de-garde/ksar-el-kebir",
  "kind": "roster",
  "pharmacies": [
   {
-   "name": "Pharmacie Taoud",
-   "address": "303 route de Tatoft",
-   "phone": "+212539903520",
-   "lat": 35.154283,
-   "lng": -5.895533,
-   "shift": "24h",
+   "name": "Pharmacie Bismillah",
+   "address": "1 douar oulad Hmid grpe H rue 23 ksar Lekbir",
+   "phone": "+212539902231",
+   "lat": 35.0248,
+   "lng": -5.90875,
+   "shift": "jour",
+   "shift_label": ""
+  },
+  {
+   "name": "Pharmacie Laboratoire Essaada",
+   "address": "101 Av. 20 Aout",
+   "phone": "+212539918477",
+   "lat": 34.994233,
+   "lng": -5.90285,
+   "shift": "jour",
    "shift_label": ""
   }
  ],
  "center": [
-  35.1543,
-  -5.8955
+  35.0095,
+  -5.9058
  ]
 }
